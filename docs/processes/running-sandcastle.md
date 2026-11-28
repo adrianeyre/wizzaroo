@@ -20,7 +20,7 @@ and the hooks. This file covers the parts that are specific to us.
 
 | Path           | What it is                                                                       |
 | -------------- | -------------------------------------------------------------------------------- |
-| `Dockerfile`   | The sandbox image: Node 26.10.0, pnpm 12.21.0, `git`, `gh`, `claude`             |
+| `Dockerfile`   | The sandbox image: Node 26.13.1, pnpm 12.23.0, `git`, `gh`, `claude`             |
 | `main.ts`      | The orchestration entrypoint: prompt selection, branch guard, hooks, sandbox     |
 | `prompt.md`    | The committed prompt template, with the parts every brief here must have         |
 | `prompt-*.md`  | Your working briefs. Ignored, so they stay out of the branch's diff              |
@@ -115,8 +115,8 @@ rather than `npx`, because `devEngines` names pnpm as the package manager.
 ## The image has to match the project
 
 The root `package.json` requires Node 26 or later (`engines`) and pins pnpm to
-12.21.0 (`packageManager` and `devEngines`). The image pins matching versions
-(Node 26.10.0, pnpm 12.21.0) so every sandbox is the same. If either changes,
+12.23.0 (`packageManager` and `devEngines`). The image pins matching versions
+(Node 26.13.1, pnpm 12.23.0) so every sandbox is the same. If either changes,
 change the Dockerfile in the same pull request. A sandbox on the wrong Node or
 pnpm usually installs fine and fails later, where the cause is much harder to
 find.

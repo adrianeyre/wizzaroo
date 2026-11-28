@@ -43,7 +43,6 @@ const buildServiceWorkerPlugin = (): Plugin => ({
   name: "wizzaroo:build-service-worker",
   apply: "build",
   closeBundle: {
-    sequential: true,
     handler: async () => {
       const builtFileNames = await listBuiltFileNames(clientDirectory);
       const appVersion = await hashBuiltFiles(clientDirectory, builtFileNames);

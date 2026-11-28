@@ -27,7 +27,7 @@ fnm install 26 && fnm default 26
 ## 2. Install pnpm and check every tool
 
 ```bash
-npm install --global pnpm@12.21.0
+npm install --global pnpm@12.23.0
 git --version
 node -v
 pnpm -v
@@ -37,7 +37,7 @@ docker compose version
 
 ![Installing pnpm, then checking the version of each tool](../images/installation/linux/2-install-pnpm.png)
 
-`node -v` must say `v26` or later, `pnpm -v` must say `12.21.0`, and `docker` must answer without `sudo`.
+`node -v` must say `v26` or later, `pnpm -v` must say `12.23.0`, and `docker` must answer without `sudo`.
 
 ## 3. Get the code and its packages
 

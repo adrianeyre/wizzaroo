@@ -79,7 +79,7 @@ Wizzaroo is intended for your own personal use only. It is not intended for use 
 | [Linux](docs/installation/linux.md)                      | Installing the tools on Ubuntu, Debian or Fedora, with Docker Engine                       |
 | [Development](docs/guide/development.md)                 | Every `pnpm` script, the tests and the pull-request checks                                 |
 
-In short, with Node 26 or later, pnpm 12.21.0 and Docker installed, and a GitHub token with `read:packages` in `GITHUB_TOKEN` (for the `@adrianeyre/email-client` package):
+In short, with Node 26 or later, pnpm 12.23.0 and Docker installed, and a GitHub token with `read:packages` in `GITHUB_TOKEN` (for the `@adrianeyre/email-client` package):
 
 ```bash
 pnpm install

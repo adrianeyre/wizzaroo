@@ -29,7 +29,7 @@ Every issue listed under "Blocked by" must already be closed. If one is open, st
 - Follow every ADR in `docs/architectural-decision-record/`. They are decisions, not suggestions.
 - Never put a credential in a prompt, a log or a commit.
 - Wizzaroo is for young children: never add tracking, third-party analytics or anything that collects a child's personal data unless the issue and the PRD both ask for it.
-- Node 26+ (26.10.0 in the sandbox), pnpm 12.21.0, ESM, strict TypeScript.
+- Node 26+ (26.13.1 in the sandbox), pnpm 12.23.0, ESM, strict TypeScript.
 - Never use common default ports. The app (Fastify serving the client and the API) listens on 4310; development Postgres is published on the host at 54320. Inside containers, services keep their usual ports.
 
 # Task

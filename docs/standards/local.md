@@ -7,7 +7,7 @@ How Wizzaroo's toolchain, layout and deployment differ from the estate setup it 
 | Estate standard | Wizzaroo | Why |
 | --- | --- | --- |
 | ADRs in `docs/adr/` | `docs/architectural-decision-record/` | The folder existed first, and the Sandcastle harness and its docs point at it |
-| Node 22, pnpm 10 | Node 26 (`engines`), pnpm 12.21.0 (`packageManager`) | The repo was set up on these; the Sandcastle image pins matching versions |
+| Node 22, pnpm 10 | Node 26 (`engines`), pnpm 12.23.0 (`packageManager`) | The repo was set up on these; the Sandcastle image pins matching versions |
 | A CDK app in `infrastructure/`, `config/` via node-config, `cdk:*` scripts | None. Deployment is Docker Compose on the home server | [ADR 0002](../architectural-decision-record/0002-self-hosted-behind-a-cloudflare-tunnel.md) |
 | A two-stage `node:22-slim` Dockerfile for the service | Two `node:26-slim` stages. The build stage installs pnpm with `npm install -g` rather than `corepack enable`, and copies `pnpm-workspace.yaml` and `vite.config.ts` too; the runtime stage also carries `src/server/schema.sql` and `docs/product-requirements-document/pen-testing.md`, and makes the `voice-models` folder the `voices` service fills (ADR 0062) | Matches the toolchain above. Node stopped shipping corepack as of 25, pnpm 12 won't install without the `allowBuilds` in `pnpm-workspace.yaml`, Vite builds the client, the server applies that schema to an empty database when it starts, and it reads the request-rate figures from that PRD's request-rate section, their only home |
 | Folders in `src/` are jobs and subsystems | `src/client`, `src/server`, `src/curriculum` | [ADR 0008](../architectural-decision-record/0008-one-package-with-client-server-and-curriculum.md) |
