@@ -20,7 +20,7 @@ Pick your operating system. Each page installs the same four things and checks t
 | --------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------- |
 | [Git](https://git-scm.com)                                | any                      | To get the code                                                        |
 | [Node.js](https://nodejs.org)                             | 26 or later              | Runs the server, the build and the tests (`engines` in `package.json`) |
-| [pnpm](https://pnpm.io)                                   | 12.21.0                  | Installs the packages (`packageManager` in `package.json`)             |
+| [pnpm](https://pnpm.io)                                   | 12.23.0                  | Installs the packages (`packageManager` in `package.json`)             |
 | [Docker](https://docs.docker.com/get-started/get-docker/) | with Compose v2 or later | The development database, the email platform and the integration tests |
 
 Only changing the voice-over also needs [Piper](../guide/voice-over.md), which needs Python. Nothing else is needed to run the game, but sending email needs two things more:

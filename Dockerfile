@@ -1,11 +1,11 @@
 # Every image is named by its digest, so a build runs exactly what the repo names and a new one is a reviewed commit.
 # The tag beside it is only for whoever reads this (pen test I4, #313). To move on, resolve the tag again with
 # `docker buildx imagetools inspect node:26-slim` and put its digest here.
-FROM node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc AS build
+FROM node:26-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS build
 WORKDIR /app
 # pnpm's tarball is checked against the sha512 npm publishes for this version before it is installed (#313).
-ARG PNPM_VERSION=12.21.0
-ARG PNPM_SHA512=66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0
+ARG PNPM_VERSION=12.23.0
+ARG PNPM_SHA512=02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975
 RUN npm pack "pnpm@$PNPM_VERSION" --pack-destination /tmp \
   && echo "$PNPM_SHA512  /tmp/pnpm-$PNPM_VERSION.tgz" | sha512sum --check --strict \
   && npm install -g "/tmp/pnpm-$PNPM_VERSION.tgz" \
@@ -25,7 +25,7 @@ COPY .git ./.git
 COPY src ./src
 RUN pnpm run build && pnpm prune --prod
 
-FROM node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc
+FROM node:26-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5
 WORKDIR /app
 COPY --from=build /app/package.json ./
 COPY --from=build /app/node_modules ./node_modules

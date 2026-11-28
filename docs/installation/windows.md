@@ -29,7 +29,7 @@ Open a **new** PowerShell window, so it finds what was just installed.
 
 ```powershell
 Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-npm install --global pnpm@12.21.0
+npm install --global pnpm@12.23.0
 git --version
 node -v
 pnpm -v
@@ -39,7 +39,7 @@ docker compose version
 
 ![Installing pnpm, then checking the version of each tool](../images/installation/windows/2-install-pnpm.png)
 
-`Set-ExecutionPolicy` lets PowerShell run the `pnpm` command npm installs; without it, `pnpm` stops with "running scripts is disabled on this system". `node -v` must say `v26` or later, and `pnpm -v` must say `12.21.0`.
+`Set-ExecutionPolicy` lets PowerShell run the `pnpm` command npm installs; without it, `pnpm` stops with "running scripts is disabled on this system". `node -v` must say `v26` or later, and `pnpm -v` must say `12.23.0`.
 
 ## 3. Get the code and its packages
 

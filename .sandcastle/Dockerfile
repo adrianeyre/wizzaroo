@@ -8,7 +8,7 @@
 # `engines` is a warning rather than a wall, so a sandbox on an older Node
 # installs happily and then fails somewhere further in. If that minimum moves
 # past this pin, move this one with it.
-FROM node:26.10.0-bookworm
+FROM node:26.13.1-bookworm
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
   git \
@@ -27,7 +27,7 @@ RUN curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg \
 
 # pnpm, pinned to the root package.json's `packageManager`. Node
 # stopped shipping corepack as of 25, so pnpm is installed directly.
-RUN npm install -g pnpm@12.21.0
+RUN npm install -g pnpm@12.23.0
 
 # UID/GID alignment. `sandcastle docker build-image` defaults these to the host
 # user's, so files the image writes and files the bind mount writes share an

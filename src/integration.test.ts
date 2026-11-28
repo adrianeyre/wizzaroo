@@ -31540,7 +31540,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
 
         it("names every base image and every pulled image by its tag and the digest the tag resolved to on 18 November 2026, so a moved tag changes nothing (regression)", async () => {
           const node =
-            "node:26-slim@sha256:e6bedef217677b276c591795e169840edd9096dbf13f29df8ef8d1856b8820bc";
+            "node:26-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5";
           const postgres =
             "postgres:18-alpine@sha256:b6972e1115a4ff8eba5d7f7d19184926d1e16d7d1136ae1e1a7ebf286da0f015";
 
