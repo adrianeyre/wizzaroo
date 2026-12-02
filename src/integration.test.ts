@@ -36468,7 +36468,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         ]);
       });
 
-      it("evaluates no expression in any workflow but the GITHUB_TOKEN handed to the PR title check, the PR checks', the Island sweeps' and the release's installs, and the release, the PR checks' concurrency group, and the PR checks' own literal matrix values handed to their steps through the environment, so no other secret and no pull request's text reaches a step", async () => {
+      it("evaluates no expression in any workflow but the GITHUB_TOKEN handed to the PR title check, the PR checks', the Island sweeps' and the release's installs, and the release, the PR checks' concurrency group, the PR checks' own literal matrix values handed to their steps through the environment, and the Codecov upload token handed to the coverage upload alone, so no other secret and no pull request's text reaches a step", async () => {
         const expressions = (await loadWorkflows()).flatMap((workflow) =>
           [...workflow.text.matchAll(workflowExpressionPattern)].map(
             ([, expression]) => `${workflow.fileName}: ${expression}`,
@@ -36491,6 +36491,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           "pr-checks.yml: matrix.part.name",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: secrets.CODECOV_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
         ]);

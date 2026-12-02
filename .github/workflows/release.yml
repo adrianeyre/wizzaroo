@@ -38,6 +38,19 @@ jobs:
       - run: pnpm install --frozen-lockfile
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: pnpm exec semantic-release
+      # semantic-release pushes the release commit, then its tag. GitHub has refused the tag a moment after the commit
+      # ("missing necessary objects": the commit not yet where the tag push looked for it), leaving the release commit
+      # on main untagged. That refusal alone is tried once more after a pause: the second run finds the release commit
+      # already on main, commits nothing, and tags and publishes it. Any other failure fails the release as before.
+      - run: |
+          set -o pipefail
+          if pnpm exec semantic-release 2>&1 | tee "$RUNNER_TEMP/release.log"; then
+            exit 0
+          fi
+          if ! grep -q "missing necessary objects" "$RUNNER_TEMP/release.log"; then
+            exit 1
+          fi
+          sleep 15
+          pnpm exec semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
