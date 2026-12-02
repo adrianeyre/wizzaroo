@@ -31984,6 +31984,10 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
             })),
         );
       }
+      // Thousands of rows stored at once leave the planner's statistics behind until autovacuum's next analyze, and a
+      // request timed in between took several times as long on a CI runner. Each history is timed as a settled
+      // database answers it.
+      await f4Database.execute(sql.raw("analyze play_events"));
     };
 
     const getF4DeviceToken = (familyDeviceId: string): string => {
