@@ -1,4 +1,6 @@
 import { configDefaults, defineConfig } from "vitest/config";
+import { BaseSequencer, type TestSpecification } from "vitest/node";
+import { relative } from "node:path";
 import { readReleaseVersion } from "./src/release-version.js";
 
 // The Island sweeps draw every Island model by model, minutes an Island: the sweeps project runs them, in the Island
@@ -13,6 +15,29 @@ const integrationTests = ["src/integration.test.ts"];
 // CI gives it a runner of its own rather than let it hold up the node project's shards. Each Island's whole solids suite
 // is a sweep, in by-island/*.solids.sweep.test.ts.
 const solidsTests = ["src/client/islands/island-solids.test.ts"];
+
+// Vitest's own sharding slices the files in the order of a hash of each path, which can leave several of the slowest
+// files in one shard. The slowest are the Island scenes, which sit side by side by path (island-explore-*, by-island/),
+// so dealing the files out in path order, one to each shard in turn, puts them in different shards.
+class RoundRobinSequencer extends BaseSequencer {
+  override shard(files: TestSpecification[]): Promise<TestSpecification[]> {
+    const { shard } = this.ctx.config;
+    if (shard === undefined) {
+      return Promise.resolve(files);
+    }
+    const byPath = files
+      .map((spec) => ({
+        spec,
+        key: `${relative(this.ctx.config.root, spec.moduleId)}:${spec.project.name}`,
+      }))
+      .toSorted((first, second) => (first.key < second.key ? -1 : 1));
+    return Promise.resolve(
+      byPath
+        .filter((_, position) => position % shard.count === shard.index - 1)
+        .map(({ spec }) => spec),
+    );
+  }
+}
 
 const domTests = [
   "src/client/parent/**/*.test.tsx",
@@ -52,6 +77,7 @@ export default defineConfig({
   },
   test: {
     silent: false,
+    sequence: { sequencer: RoundRobinSequencer },
     // The Island scenes build whole 3D worlds, which takes up to a minute a test on a busy CI runner with coverage on, far
     // past the 5 s default.
     testTimeout: 120_000,
