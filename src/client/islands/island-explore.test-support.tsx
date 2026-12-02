@@ -1,5 +1,4 @@
-// Each Island's explore scene and Quest; the arrivals and the journeys are in island-explore-arrivals.test.tsx and
-// island-explore-travel.test.tsx, so the three run side by side.
+// Each Island's explore scene and Quest, one Island a file in by-island/ so the Islands run side by side.
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import { findExploreAdventure } from "./island-adventures.js";
 import { questSites } from "./island-quest-sites.js";
@@ -9,18 +8,16 @@ import {
   exploreTriangleBudget,
   findNamed,
   frameSeconds,
-  islandsOnMap,
   listMeshes,
   renderExplore,
 } from "./island-explore-scene.test-support.js";
 
-beforeAll(() => {
-  vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
-});
+export const describeIslandExplore = (islandId: string): void => {
+  beforeAll(() => {
+    vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
+  });
 
-describe.each(islandsOnMap.map(({ id }) => [id] as const))(
-  "IslandExploreScene on %s",
-  (islandId) => {
+  describe(`IslandExploreScene on ${islandId}`, () => {
     it("draws the Child's Character on the Island with its trails, signs, bounce pads and treasures, within the explore budget", async () => {
       const { renderer } = await renderExplore(islandId);
       await renderer.advanceFrames(2, frameSeconds);
@@ -60,12 +57,9 @@ describe.each(islandsOnMap.map(({ id }) => [id] as const))(
       expect(meshes.length).toBeLessThanOrEqual(exploreMeshBudget);
       expect(triangles).toBeLessThanOrEqual(exploreTriangleBudget);
     });
-  },
-);
+  });
 
-describe.each(islandsOnMap.map(({ id }) => [id] as const))(
-  "the Quest on %s",
-  (islandId) => {
+  describe(`the Quest on ${islandId}`, () => {
     it("picks up a Find the Character walks onto", async () => {
       const find = (questSites[islandId] ?? []).find(
         ({ kind }) => kind === "find",
@@ -78,5 +72,5 @@ describe.each(islandsOnMap.map(({ id }) => [id] as const))(
       expect(record.questFindIds).toEqual([find?.id]);
       await renderer.unmount();
     });
-  },
-);
+  });
+};

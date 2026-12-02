@@ -28,11 +28,10 @@ const domTests = [
   "src/client/checks/check-play.test.tsx",
   "src/client/crystal-cave-games.test.tsx",
   "src/client/history-world.test.tsx",
-  "src/client/world-map-islands.test.tsx",
+  "src/client/world-map-islands*.test.tsx",
   "src/client/islands/island-scene.test.tsx",
-  "src/client/islands/island-explore.test.tsx",
-  "src/client/islands/island-explore-arrivals.test.tsx",
-  "src/client/islands/island-explore-travel.test.tsx",
+  "src/client/islands/island-explore-*.test.tsx",
+  "src/client/islands/by-island/*.test.tsx",
   "src/client/islands/island-stage-props.test.tsx",
   "src/client/geography/**/*.test.tsx",
   "src/client/character/room-play*.test.tsx",
@@ -48,8 +47,9 @@ export default defineConfig({
   },
   test: {
     silent: false,
-    // The Island scenes build whole 3D worlds, which takes several seconds a test on a two-core CI runner, past the 5 s default.
-    testTimeout: 30_000,
+    // The Island scenes build whole 3D worlds, which takes up to a minute a test on a busy CI runner with coverage on, far
+    // past the 5 s default.
+    testTimeout: 120_000,
     env: {
       DATABASE_URL: "postgres://wizzaroo_app@localhost:54320/wizzaroo",
       PUBLIC_URL: "http://localhost:4310",

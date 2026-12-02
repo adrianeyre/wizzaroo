@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 # Every check is its own job, so they all run at once: the build, typecheck, lint and Prettier, the node and dom tests
-# in four shards, and the integration suite in two parts, each part against its own Postgres container. The coverage
+# in eight shards, and the integration suite in two parts, each part against its own Postgres container. The coverage
 # job merges the test jobs' reports, checks the thresholds once over the whole run, and sends the report to Codecov.
 # The Island sweeps run in island-sweeps.yml instead.
 jobs:
@@ -103,7 +103,7 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: pnpm run prettier
 
-  # The node and dom projects, split by Vitest across four runners. Each shard writes a blob report, with its coverage,
+  # The node and dom projects, split by Vitest across eight runners. Each shard writes a blob report, with its coverage,
   # for the coverage job to merge.
   tests:
     runs-on: ubuntu-latest
@@ -111,7 +111,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
     env:
       VITEST_PARTIAL_RUN: "true"
     steps:
@@ -131,7 +131,7 @@ jobs:
       # The matrix values reach the shell through the environment, never spliced into the script.
       - run: >-
           pnpm exec vitest run --coverage --project node --project dom
-          --shard="$SHARD/4"
+          --shard="$SHARD/8"
           --reporter=default --reporter=blob
           --outputFile.blob=".vitest-reports/blob-tests-$SHARD.json"
         env:

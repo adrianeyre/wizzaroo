@@ -1,4 +1,5 @@
-// The scene and helpers shared by island-explore.test.tsx and island-explore.sweep.test.tsx.
+// The scene and helpers shared by the explore-mode tests (island-explore-*.test.tsx, by-island/) and
+// island-explore.sweep.test.tsx.
 import ReactThreeTestRenderer, {
   type ReactThreeTest,
 } from "@react-three/test-renderer";
