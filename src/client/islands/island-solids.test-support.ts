@@ -17,8 +17,8 @@ import { findObstacleField } from "./island-explore.js";
 import { obstacleBodyRadius } from "./island-obstacles.js";
 import { buildExploreWorld } from "./island-transport.js";
 
-// Preparing an Island's obstacles takes about a minute, and several on a busy CI runner with coverage on.
-export const prepareSolidsTimeoutMs = 300_000;
+// Preparing an Island's obstacles takes a minute or two, and Jungle Reach's about six on a CI runner.
+export const prepareSolidsTimeoutMs = 600_000;
 
 export const prepareSolids = (islandId: string) => {
   const world = buildExploreWorld(findExploreAdventure(islandId));

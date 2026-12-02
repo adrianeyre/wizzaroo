@@ -30216,12 +30216,18 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
       });
 
       it("refuses .env.example on its own, which holds none of the production stack's secrets", async () => {
-        const { isRefused, refusal } = await runComposeConfig(
-          await loadExampleEnvironment(),
-        );
+        const example = await loadExampleEnvironment();
+        const { isRefused, refusal } = await runComposeConfig(example);
+        // Compose names whichever missing variable it reaches first, which isn't always the same one.
+        const missing = /required variable (\w+) is missing a value/.exec(
+          refusal,
+        )?.[1];
 
         expect(isRefused).toBe(true);
-        expect(refusal).toMatch(/\b(POSTGRES|APP_DATABASE)_PASSWORD\b/);
+        expect(missing).toMatch(
+          /^(POSTGRES_PASSWORD|APP_DATABASE_PASSWORD|BACKUP_POSTGRES_PASSWORD|BACKUP_AGE_RECIPIENT|BACKUP_RCLONE_\w+|CLOUDFLARE_TUNNEL_TOKEN)$/,
+        );
+        expect(example).not.toHaveProperty(missing ?? "");
       });
 
       it("hands the app .env.example's development email platform key only for the app to refuse it, as one anyone can read (regression)", async () => {
