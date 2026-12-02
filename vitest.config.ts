@@ -5,6 +5,10 @@ import { readReleaseVersion } from "./src/release-version.js";
 // sweeps workflow and by `pnpm test:sweeps`, and `pnpm test` leaves them out.
 const sweepTests = ["src/**/*.sweep.test.{ts,tsx}"];
 
+// The integration suite runs against one Postgres container, minutes on its own: its own project, so CI can run it in
+// parts beside the sharded node and dom projects.
+const integrationTests = ["src/integration.test.ts"];
+
 const domTests = [
   "src/client/parent/**/*.test.tsx",
   "src/client/staff/**/*.test.tsx",
@@ -57,9 +61,11 @@ export default defineConfig({
     coverage: {
       include: ["src/**/*.{ts,tsx}"],
       exclude: ["**/*.test.{ts,tsx}", "**/*.test-support.{ts,tsx}"],
-      thresholds: process.env.CI
-        ? { statements: 88, branches: 70, functions: 80, lines: 88 }
-        : undefined,
+      // A CI shard covers only its own slice of the tests, so the thresholds are checked once, on the merged report.
+      thresholds:
+        process.env.CI && !process.env.VITEST_PARTIAL_RUN
+          ? { statements: 88, branches: 70, functions: 80, lines: 88 }
+          : undefined,
     },
     projects: [
       {
@@ -67,7 +73,20 @@ export default defineConfig({
         test: {
           name: "node",
           include: ["src/**/*.test.{ts,tsx}"],
-          exclude: [...configDefaults.exclude, ...domTests, ...sweepTests],
+          exclude: [
+            ...configDefaults.exclude,
+            ...domTests,
+            ...sweepTests,
+            ...integrationTests,
+          ],
+          environment: "node",
+        },
+      },
+      {
+        extends: true,
+        test: {
+          name: "integration",
+          include: integrationTests,
           environment: "node",
         },
       },

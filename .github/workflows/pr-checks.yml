@@ -1,7 +1,10 @@
 name: PR checks
 
+# Runs on every pull request to main, and on main once merged, so the README's status and coverage badges read main.
 on:
   pull_request:
+    branches: [main]
+  push:
     branches: [main]
   workflow_dispatch:
 
@@ -10,13 +13,25 @@ permissions:
   contents: read
   packages: read
 
+# A newer push to the same pull request cancels the run still going; main runs every merge to the end.
+concurrency:
+  group: pr-checks-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# Every check is its own job, so they all run at once: the build, typecheck, lint and Prettier, the node and dom tests
+# in four shards, and the integration suite in two parts, each part against its own Postgres container. The coverage
+# job merges the test jobs' reports, checks the thresholds once over the whole run, and sends the report to Codecov.
+# The Island sweeps run in island-sweeps.yml instead.
 jobs:
-  pr-checks:
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          # The build reads the release version from the tags.
           fetch-depth: 0
+          persist-credentials: false
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
@@ -30,15 +45,10 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: pnpm run build
-      - run: pnpm run typecheck
-      - run: pnpm run lint
-      - run: pnpm run prettier
 
-  # The tests run beside the build, typecheck, lint and Prettier, not after them. The Island sweeps run in
-  # island-sweeps.yml instead.
-  tests:
+  typecheck:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -53,7 +63,162 @@ jobs:
       - run: pnpm install --frozen-lockfile
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: pnpm test
+      - run: pnpm run typecheck
+
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@adrianeyre"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: pnpm run lint
+
+  prettier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@adrianeyre"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: pnpm run prettier
+
+  # The node and dom projects, split by Vitest across four runners. Each shard writes a blob report, with its coverage,
+  # for the coverage job to merge.
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    env:
+      VITEST_PARTIAL_RUN: "true"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@adrianeyre"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # The matrix values reach the shell through the environment, never spliced into the script.
+      - run: >-
+          pnpm exec vitest run --coverage --project node --project dom
+          --shard="$SHARD/4"
+          --reporter=default --reporter=blob
+          --outputFile.blob=".vitest-reports/blob-tests-$SHARD.json"
+        env:
+          SHARD: ${{ matrix.shard }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blob-tests-${{ matrix.shard }}
+          path: .vitest-reports/
+          include-hidden-files: true
+          retention-days: 1
+
+  # The integration suite is one file against one Postgres container, so Vitest can't shard it: it runs in two parts by
+  # test name instead, the "pen test F" and "pen test I" groups in one and everything else in the other, each part
+  # starting its own container. The second part's pattern is the first's complement, so every test runs in one part.
+  integration-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part:
+          - name: pen-tests-f-and-i
+            pattern: "pen test [FI]\\d"
+          - name: the-rest
+            pattern: "^(?!.*pen test [FI]\\d)"
+    env:
+      VITEST_PARTIAL_RUN: "true"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@adrianeyre"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: >-
+          pnpm exec vitest run --coverage --project integration
+          --testNamePattern="$TEST_NAME_PATTERN"
+          --reporter=default --reporter=blob
+          --outputFile.blob=".vitest-reports/blob-integration-$PART.json"
+        env:
+          PART: ${{ matrix.part.name }}
+          TEST_NAME_PATTERN: ${{ matrix.part.pattern }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blob-integration-${{ matrix.part.name }}
+          path: .vitest-reports/
+          include-hidden-files: true
+          retention-days: 1
+
+  # Merges every test job's blob report into one, which checks the coverage thresholds over the whole run, then sends
+  # the coverage to Codecov for the README's badge. A failed upload doesn't fail the checks.
+  coverage:
+    needs: [tests, integration-tests]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@adrianeyre"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: blob-*
+          path: .vitest-reports
+          merge-multiple: true
+      - run: pnpm exec vitest run --merge-reports=.vitest-reports --coverage --coverage.reporter=text-summary --coverage.reporter=lcov
+      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        with:
+          files: ./coverage/lcov.info
+          disable_search: true
+          fail_ci_if_error: false
 
   dependency-advisories:
     runs-on: ubuntu-latest

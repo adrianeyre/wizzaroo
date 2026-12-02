@@ -1,5 +1,14 @@
 # Wizzaroo
 
+[![CI](https://github.com/adrianeyre/wizzaroo/actions/workflows/pr-checks.yml/badge.svg?branch=main)](https://github.com/adrianeyre/wizzaroo/actions/workflows/pr-checks.yml?query=branch%3Amain)
+[![Coverage](https://codecov.io/gh/adrianeyre/wizzaroo/graph/badge.svg?branch=main)](https://codecov.io/gh/adrianeyre/wizzaroo)
+[![Release](https://github.com/adrianeyre/wizzaroo/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/adrianeyre/wizzaroo/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/adrianeyre/wizzaroo?sort=semver)](https://github.com/adrianeyre/wizzaroo/releases/latest)
+[![Node](https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white)](package.json)
+[![pnpm](https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white)](package.json)
+[![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org)
+[![semantic-release](https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release)](https://github.com/semantic-release/semantic-release)
+
 > **Personal use only.** Wizzaroo is intended for your own personal use only. It is not intended for use with or by a school, teacher, parent or student. Only use it for yourself.
 
 A 3D learning game for primary-school children, covering the UK National Curriculum for Years 1-6. Children earn Items for their own Character by learning. It is built for one family, runs as an offline-first PWA, and is self-hosted at `wizzaroo.adrianeyre.co.uk`.

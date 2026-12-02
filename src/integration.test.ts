@@ -36414,7 +36414,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         ]);
       });
 
-      it("runs each workflow only on a pull request to main, by hand, for the scheduled audit and the Island sweeps on a schedule, or for the release on a merge to main, never on pull_request_target, workflow_run or issue_comment", async () => {
+      it("runs each workflow only on a pull request to main, by hand, for the scheduled audit and the Island sweeps on a schedule, or for the release and the PR checks on a merge to main, never on pull_request_target, workflow_run or issue_comment", async () => {
         const workflows = await loadWorkflows();
 
         expect(
@@ -36438,8 +36438,8 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           },
           {
             fileName: "pr-checks.yml",
-            triggers: ["pull_request", "workflow_dispatch"],
-            branches: ["branches: [main]"],
+            triggers: ["pull_request", "push", "workflow_dispatch"],
+            branches: ["branches: [main]", "branches: [main]"],
           },
           {
             fileName: "release.yml",
@@ -36454,7 +36454,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         ]);
       });
 
-      it("evaluates no expression in any workflow but the GITHUB_TOKEN handed to the PR title check, the PR checks', the Island sweeps' and the release's installs, and the release, so no other secret and no pull request's text reaches a step", async () => {
+      it("evaluates no expression in any workflow but the GITHUB_TOKEN handed to the PR title check, the PR checks', the Island sweeps' and the release's installs, and the release, the PR checks' concurrency group, and the PR checks' own literal matrix values handed to their steps through the environment, so no other secret and no pull request's text reaches a step", async () => {
         const expressions = (await loadWorkflows()).flatMap((workflow) =>
           [...workflow.text.matchAll(workflowExpressionPattern)].map(
             ([, expression]) => `${workflow.fileName}: ${expression}`,
@@ -36464,7 +36464,19 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         expect(expressions).toEqual([
           "island-sweeps.yml: secrets.GITHUB_TOKEN",
           "lint-pr-title.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: github.ref",
+          "pr-checks.yml: github.event_name == 'pull_request'",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: matrix.shard",
+          "pr-checks.yml: matrix.shard",
+          "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: matrix.part.name",
+          "pr-checks.yml: matrix.part.pattern",
+          "pr-checks.yml: matrix.part.name",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
@@ -36493,8 +36505,9 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           ),
         );
 
-        // The PR checks' two jobs, the Island sweeps, the release and the image.
-        expect(installLines).toHaveLength(5);
+        // The PR checks' build, typecheck, lint, Prettier, tests, integration tests and coverage jobs, the Island
+        // sweeps, the release and the image.
+        expect(installLines).toHaveLength(10);
         expect(
           installLines.filter((line) => line.includes("--frozen-lockfile")),
         ).toEqual(installLines);
@@ -36693,7 +36706,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         ).toEqual([
           {
             fileName: "pr-checks.yml",
-            triggers: ["pull_request", "workflow_dispatch"],
+            triggers: ["pull_request", "push", "workflow_dispatch"],
             auditCommands: [
               `- run: pnpm audit --audit-level=${advisoryGateLevel}`,
             ],
