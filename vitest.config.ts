@@ -9,12 +9,10 @@ const sweepTests = ["src/**/*.sweep.test.{ts,tsx}"];
 // parts beside the sharded node and dom projects.
 const integrationTests = ["src/integration.test.ts"];
 
-// Each Island's solids suite builds that Island's obstacles first, a minute or more of work on its own: its own project,
-// so CI can give the suites runners of their own rather than let them hold up the node project's shards.
-const solidsTests = [
-  "src/client/islands/island-solids.test.ts",
-  "src/client/islands/by-island/*.solids.test.ts",
-];
+// Walking into something solid builds Meadow Isle's obstacles first, minutes of work on a CI runner: its own project, so
+// CI gives it a runner of its own rather than let it hold up the node project's shards. Each Island's whole solids suite
+// is a sweep, in by-island/*.solids.sweep.test.ts.
+const solidsTests = ["src/client/islands/island-solids.test.ts"];
 
 const domTests = [
   "src/client/parent/**/*.test.tsx",

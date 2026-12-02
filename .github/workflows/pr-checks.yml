@@ -19,9 +19,10 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 # The checks run as jobs side by side: the build, typecheck and Prettier in one, lint, the node and dom tests in six
-# shards, each Island's solids suite in four, without coverage, and the integration suite in two parts, each part
-# against its own Postgres container. The coverage job merges the test jobs' reports, checks the thresholds once over
-# the whole run, and sends the report to Codecov. The Island sweeps run in island-sweeps.yml instead.
+# shards, walking into something solid on a runner of its own, without coverage, and the integration suite in two
+# parts, each part against its own Postgres container. The coverage job merges the test jobs' reports, checks the
+# thresholds once over the whole run, and sends the report to Codecov. The Island sweeps, each Island's whole solids
+# suite among them, run in island-sweeps.yml instead.
 jobs:
   # The build, typecheck and Prettier take half a minute each, so they share one runner.
   build:
@@ -153,16 +154,12 @@ jobs:
           include-hidden-files: true
           retention-days: 1
 
-  # Each Island's solids suite builds that Island's obstacles first, a minute or more on its own, so the solids project
-  # has four runners of its own, two suites at most on each. It runs without coverage, which would make that build half
-  # as slow again; island-obstacles.test.ts covers the obstacle code it drives.
+  # The solids project builds Meadow Isle's obstacles first, minutes on its own, so it has a runner of its own. It runs
+  # without coverage, which would make that build half as slow again; island-obstacles.test.ts covers the obstacle code
+  # it drives. Each Island's whole solids suite runs in island-sweeps.yml instead.
   solids-tests:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -177,9 +174,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: pnpm exec vitest run --project solids --shard="$SHARD/4"
-        env:
-          SHARD: ${{ matrix.shard }}
+      - run: pnpm exec vitest run --project solids
 
   # Merges every test job's blob report into one, which checks the coverage thresholds over the whole run, then sends
   # the coverage to Codecov for the README's badge. A failed upload doesn't fail the checks.

@@ -1,4 +1,5 @@
-// Walking into something solid. Everything solid on each Island is in by-island/, one Island a file.
+// Walking into something solid. Everything solid on each Island is a sweep in by-island/, one Island a file, run by
+// `pnpm test:sweeps`.
 import { describe, expect, it } from "vitest";
 import { findWalkSurface } from "./island-adventures.js";
 import { findStalledSeconds } from "./island-explore.js";

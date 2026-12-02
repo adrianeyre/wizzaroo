@@ -1,4 +1,5 @@
-// Everything solid on each Island, one Island a file in by-island/ so the Islands run side by side.
+// Everything solid on each Island, one Island a file in by-island/. Preparing an Island's obstacles takes minutes, so
+// these run in the Island sweeps (`pnpm test:sweeps`), every day, rather than on every pull request.
 import { beforeAll, describe, expect, it } from "vitest";
 import {
   findExploreAdventure,

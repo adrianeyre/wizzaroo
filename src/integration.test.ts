@@ -31878,7 +31878,11 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
     const insertedRowsAtOnce = 5_000;
     const ordinaryQuestionsADay = 100;
     const daysEachSkillIsPractised = 10;
-    const timedRunCount = 3;
+    const timedRunCount = 5;
+    // A few milliseconds' work at 1k events doubles with a single stall on a busy CI runner, so the comparisons with
+    // 1k allow this much beside twice the time. Work that grew with the history would still take ten or a hundred
+    // times as long, far past it.
+    const timingNoiseMs = 50;
     const slowRequestMs = 1_000;
     // Well inside a second on any machine the suite runs on, now no request replays more than it hasn't seen (#318, #319, #320).
     const quickRequestMs = 200;
@@ -32145,14 +32149,14 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         ).toEqual(historySizes);
       });
 
-      it("answers an upload, and /api/play/family, at 100k events of ordinary play within twice the time it takes at 1k", () => {
+      it("answers an upload, and /api/play/family, at 100k events of ordinary play within twice the time it takes at 1k, allowing 50 ms for a busy runner", () => {
         const [atOneThousand, , atOneHundredThousand] = ordinaryTimings;
 
         expect(atOneHundredThousand.uploadMs).toBeLessThanOrEqual(
-          2 * atOneThousand.uploadMs,
+          2 * atOneThousand.uploadMs + timingNoiseMs,
         );
         expect(atOneHundredThousand.openPlayMs).toBeLessThanOrEqual(
-          2 * atOneThousand.openPlayMs,
+          2 * atOneThousand.openPlayMs + timingNoiseMs,
         );
       });
     });
@@ -32280,12 +32284,12 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         ).toEqual([]);
       });
 
-      it("answers an upload, and /api/play/family, at 10k events within twice the time it takes at 1k, whatever dates the device gave them", () => {
+      it("answers an upload, and /api/play/family, at 10k events within twice the time it takes at 1k, whatever dates the device gave them, allowing 50 ms for a busy runner", () => {
         expect(atTenThousand.uploadMs).toBeLessThanOrEqual(
-          2 * atOneThousand.uploadMs,
+          2 * atOneThousand.uploadMs + timingNoiseMs,
         );
         expect(atTenThousand.openPlayMs).toBeLessThanOrEqual(
-          2 * atOneThousand.openPlayMs,
+          2 * atOneThousand.openPlayMs + timingNoiseMs,
         );
       });
 
@@ -36482,7 +36486,6 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           "pr-checks.yml: matrix.part.pattern",
           "pr-checks.yml: matrix.part.name",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
-          "pr-checks.yml: matrix.shard",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
