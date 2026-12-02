@@ -18,3 +18,4 @@ rclone.conf
 .pen-test-deployment/
 # Read it to me's Piper voices, downloaded by `pnpm download:voices` (ADR 0062)
 voice-models/
+.vitest-reports/
