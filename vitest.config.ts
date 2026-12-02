@@ -78,6 +78,7 @@ export default defineConfig({
   test: {
     silent: false,
     sequence: { sequencer: RoundRobinSequencer },
+    setupFiles: ["src/wait-for-timeout.test-support.ts"],
     // The Island scenes build whole 3D worlds, which takes up to a minute a test on a busy CI runner with coverage on, far
     // past the 5 s default.
     testTimeout: 120_000,
