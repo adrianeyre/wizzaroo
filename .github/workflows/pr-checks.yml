@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 # The checks run as jobs side by side: the build, typecheck and Prettier in one, lint, the node and dom tests in six
-# shards, walking into something solid on a runner of its own, without coverage, and the integration suite in two
+# shards, walking into something solid on a runner of its own, without coverage, and the integration suite in three
 # parts, each part against its own Postgres container. The coverage job merges the test jobs' reports, checks the
 # thresholds once over the whole run, and sends the report to Codecov. The Island sweeps, each Island's whole solids
 # suite among them, run in island-sweeps.yml instead.
@@ -109,9 +109,9 @@ jobs:
           include-hidden-files: true
           retention-days: 1
 
-  # The integration suite is one file against one Postgres container, so Vitest can't shard it: it runs in two parts by
-  # test name instead, the "pen test F" and "pen test I" groups in one and everything else in the other, each part
-  # starting its own container. The second part's pattern is the first's complement, so every test runs in one part.
+  # The integration suite is one file against one Postgres container, so Vitest can't shard it: it runs in three parts
+  # by test name instead, the "pen test F" groups, the "pen test I" groups and everything else, each part starting its
+  # own container. The last part's pattern is the complement of the first two, so every test runs in one part.
   integration-tests:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -119,8 +119,10 @@ jobs:
       fail-fast: false
       matrix:
         part:
-          - name: pen-tests-f-and-i
-            pattern: "pen test [FI]\\d"
+          - name: pen-tests-f
+            pattern: "pen test F\\d"
+          - name: pen-tests-i
+            pattern: "pen test I\\d"
           - name: the-rest
             pattern: "^(?!.*pen test [FI]\\d)"
     env:

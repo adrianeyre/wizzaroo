@@ -5242,6 +5242,12 @@ describe("FamilyDevicePage", () => {
       await vi.waitFor(() => {
         expect(reachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
       });
+      // The server has them before the page has heard back and cleared its outbox; on a busy runner the next minute's
+      // try can come in between, so wait for the outbox to empty first.
+      const outbox = openPlayEventOutbox();
+      await vi.waitFor(async () => {
+        expect((await outbox.listWaitingPlayEventIds()).size).toBe(0);
+      });
       const uploadCount = reachable.uploads.length;
       await vi.advanceTimersByTimeAsync(playEventUploadRetryMs);
       expect(reachable.uploads).toHaveLength(uploadCount);
