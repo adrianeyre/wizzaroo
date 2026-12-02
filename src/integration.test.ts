@@ -36469,14 +36469,14 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
-          "pr-checks.yml: secrets.GITHUB_TOKEN",
-          "pr-checks.yml: secrets.GITHUB_TOKEN",
           "pr-checks.yml: matrix.shard",
           "pr-checks.yml: matrix.shard",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "pr-checks.yml: matrix.part.name",
           "pr-checks.yml: matrix.part.pattern",
           "pr-checks.yml: matrix.part.name",
+          "pr-checks.yml: secrets.GITHUB_TOKEN",
+          "pr-checks.yml: matrix.shard",
           "pr-checks.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
           "release.yml: secrets.GITHUB_TOKEN",
@@ -36505,9 +36505,9 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           ),
         );
 
-        // The PR checks' build, typecheck, lint, Prettier, tests, integration tests and coverage jobs, the Island
-        // sweeps, the release and the image.
-        expect(installLines).toHaveLength(10);
+        // The PR checks' build, lint, tests, integration tests, solids tests and coverage jobs, the Island sweeps, the
+        // release and the image.
+        expect(installLines).toHaveLength(9);
         expect(
           installLines.filter((line) => line.includes("--frozen-lockfile")),
         ).toEqual(installLines);

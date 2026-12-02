@@ -18,11 +18,12 @@ concurrency:
   group: pr-checks-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-# Every check is its own job, so they all run at once: the build, typecheck, lint and Prettier, the node and dom tests
-# in eight shards, and the integration suite in two parts, each part against its own Postgres container. The coverage
-# job merges the test jobs' reports, checks the thresholds once over the whole run, and sends the report to Codecov.
-# The Island sweeps run in island-sweeps.yml instead.
+# The checks run as jobs side by side: the build, typecheck and Prettier in one, lint, the node and dom tests in six
+# shards, each Island's solids suite in four, without coverage, and the integration suite in two parts, each part
+# against its own Postgres container. The coverage job merges the test jobs' reports, checks the thresholds once over
+# the whole run, and sends the report to Codecov. The Island sweeps run in island-sweeps.yml instead.
 jobs:
+  # The build, typecheck and Prettier take half a minute each, so they share one runner.
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -45,25 +46,8 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: pnpm run build
-
-  typecheck:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: 26
-          cache: pnpm
-          registry-url: https://npm.pkg.github.com
-          scope: "@adrianeyre"
-      - run: pnpm install --frozen-lockfile
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: pnpm run typecheck
+      - run: pnpm run prettier
 
   lint:
     runs-on: ubuntu-latest
@@ -84,26 +68,7 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: pnpm run lint
 
-  prettier:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: 26
-          cache: pnpm
-          registry-url: https://npm.pkg.github.com
-          scope: "@adrianeyre"
-      - run: pnpm install --frozen-lockfile
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: pnpm run prettier
-
-  # The node and dom projects, split by Vitest across eight runners. Each shard writes a blob report, with its coverage,
+  # The node and dom projects, split by Vitest across six runners. Each shard writes a blob report, with its coverage,
   # for the coverage job to merge.
   tests:
     runs-on: ubuntu-latest
@@ -111,7 +76,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+        shard: [1, 2, 3, 4, 5, 6]
     env:
       VITEST_PARTIAL_RUN: "true"
     steps:
@@ -131,7 +96,7 @@ jobs:
       # The matrix values reach the shell through the environment, never spliced into the script.
       - run: >-
           pnpm exec vitest run --coverage --project node --project dom
-          --shard="$SHARD/8"
+          --shard="$SHARD/6"
           --reporter=default --reporter=blob
           --outputFile.blob=".vitest-reports/blob-tests-$SHARD.json"
         env:
@@ -187,6 +152,34 @@ jobs:
           path: .vitest-reports/
           include-hidden-files: true
           retention-days: 1
+
+  # Each Island's solids suite builds that Island's obstacles first, a minute or more on its own, so the solids project
+  # has four runners of its own, two suites at most on each. It runs without coverage, which would make that build half
+  # as slow again; island-obstacles.test.ts covers the obstacle code it drives.
+  solids-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@adrianeyre"
+      - run: pnpm install --frozen-lockfile
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: pnpm exec vitest run --project solids --shard="$SHARD/4"
+        env:
+          SHARD: ${{ matrix.shard }}
 
   # Merges every test job's blob report into one, which checks the coverage thresholds over the whole run, then sends
   # the coverage to Codecov for the README's badge. A failed upload doesn't fail the checks.

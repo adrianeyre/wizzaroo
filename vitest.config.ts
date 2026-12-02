@@ -9,6 +9,13 @@ const sweepTests = ["src/**/*.sweep.test.{ts,tsx}"];
 // parts beside the sharded node and dom projects.
 const integrationTests = ["src/integration.test.ts"];
 
+// Each Island's solids suite builds that Island's obstacles first, a minute or more of work on its own: its own project,
+// so CI can give the suites runners of their own rather than let them hold up the node project's shards.
+const solidsTests = [
+  "src/client/islands/island-solids.test.ts",
+  "src/client/islands/by-island/*.solids.test.ts",
+];
+
 const domTests = [
   "src/client/parent/**/*.test.tsx",
   "src/client/staff/**/*.test.tsx",
@@ -78,7 +85,16 @@ export default defineConfig({
             ...domTests,
             ...sweepTests,
             ...integrationTests,
+            ...solidsTests,
           ],
+          environment: "node",
+        },
+      },
+      {
+        extends: true,
+        test: {
+          name: "solids",
+          include: solidsTests,
           environment: "node",
         },
       },
