@@ -179,7 +179,8 @@ jobs:
       - run: pnpm exec vitest run --project solids
 
   # Merges every test job's blob report into one, which checks the coverage thresholds over the whole run, then sends
-  # the coverage to Codecov for the README's badge. A failed upload doesn't fail the checks.
+  # the coverage to Codecov for the README's badge, with the repository's CODECOV_TOKEN secret. A failed upload, as
+  # before the secret is set, doesn't fail the checks.
   coverage:
     needs: [tests, integration-tests]
     runs-on: ubuntu-latest
@@ -206,6 +207,9 @@ jobs:
       - run: pnpm exec vitest run --merge-reports=.vitest-reports --coverage --coverage.reporter=text-summary --coverage.reporter=lcov
       - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
+          # Codecov refuses a public repository's upload without its upload token. The token can only add a report to
+          # this repository on Codecov.
+          token: ${{ secrets.CODECOV_TOKEN }}
           files: ./coverage/lcov.info
           disable_search: true
           fail_ci_if_error: false
