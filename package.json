@@ -65,7 +65,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "fake-indexeddb": "^6.2.8",
     "happy-dom": "^21.0.4",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "semantic-release": "^26.0.1",
     "testcontainers": "^12.2.2",
     "tsx": "^4.23.15",
