@@ -18,6 +18,9 @@ services:
       # The stand-in's fixed address below, as production names cloudflared's (#332).
       TUNNEL_PROXY_ADDRESS: 10.43.11.2
     ports: !reset []
+    # Production's Lookout label would list this deployment on Lookout's Websites page as a second Wizzaroo, checked at
+    # production's address (#44).
+    labels: !reset {}
     networks:
       - mail
 
