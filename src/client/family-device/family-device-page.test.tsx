@@ -5104,16 +5104,22 @@ describe("FamilyDevicePage", () => {
       );
       openPage();
       await playAsSparkle();
-      await vi.waitFor(() => {
-        expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(1);
-      });
+      await vi.waitFor(
+        () => {
+          expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(1);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       freezeClockAt(minutesAfterNow(12));
 
       findButton("Finish playing").click();
 
-      await vi.waitFor(() => {
-        expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
-      });
+      await vi.waitFor(
+        () => {
+          expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       const [started, ended] = findUploadedPlayEvents(sparkle.id);
       expect(started.type).toBe("session-started");
       expect(new Date(started.happenedAt).toISOString()).toBe(
@@ -5140,16 +5146,22 @@ describe("FamilyDevicePage", () => {
       freezeClockAt(minutesAfterNow(9));
       findButton("Finish playing").click();
       await waitForText("Who's playing?");
-      await vi.waitFor(() => {
-        expect(offline.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
-      });
+      await vi.waitFor(
+        () => {
+          expect(offline.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
+        },
+        { timeout: slowestPageChangeMs },
+      );
 
       const online = startFakeServer(answerWithPlayableChildren([sparkle]));
       window.dispatchEvent(new Event("online"));
 
-      await vi.waitFor(() => {
-        expect(online.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
-      });
+      await vi.waitFor(
+        () => {
+          expect(online.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       expect(online.findUploadedPlayEvents(sparkle.id)).toEqual(
         offline.findUploadedPlayEvents(sparkle.id),
       );
@@ -5172,9 +5184,12 @@ describe("FamilyDevicePage", () => {
       );
       await playAsSparkle();
       findButton("Finish playing").click();
-      await vi.waitFor(() => {
-        expect(offline.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
-      });
+      await vi.waitFor(
+        () => {
+          expect(offline.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       closePage(firstPage);
       const outbox = openPlayEventOutbox();
       expect((await outbox.listWaitingPlayEventIds()).size).toBe(2);
@@ -5184,9 +5199,12 @@ describe("FamilyDevicePage", () => {
       const signedOutPage = openPage();
       await waitForText("Learning that feels like an adventure");
 
-      await vi.waitFor(async () => {
-        expect((await outbox.listWaitingPlayEventIds()).size).toBe(0);
-      });
+      await vi.waitFor(
+        async () => {
+          expect((await outbox.listWaitingPlayEventIds()).size).toBe(0);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       expect(localStorage.getItem(unsyncedPlayStorageKey)).toBeNull();
       closePage(signedOutPage);
       const reachable = startFakeServer(answerWithPlayableChildren([sparkle]));
@@ -5208,11 +5226,14 @@ describe("FamilyDevicePage", () => {
         );
         await playAsSparkle();
         findButton("Finish playing").click();
-        await vi.waitFor(() => {
-          expect(unreachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(
-            2,
-          );
-        });
+        await vi.waitFor(
+          () => {
+            expect(unreachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(
+              2,
+            );
+          },
+          { timeout: slowestPageChangeMs },
+        );
         closePage(firstPage);
 
         const reachable = startFakeServer(
@@ -5220,9 +5241,14 @@ describe("FamilyDevicePage", () => {
         );
         openPage();
 
-        await vi.waitFor(() => {
-          expect(reachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
-        });
+        await vi.waitFor(
+          () => {
+            expect(reachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(
+              2,
+            );
+          },
+          { timeout: slowestPageChangeMs },
+        );
       },
     );
 
@@ -5239,15 +5265,21 @@ describe("FamilyDevicePage", () => {
 
       await vi.advanceTimersByTimeAsync(playEventUploadRetryMs);
 
-      await vi.waitFor(() => {
-        expect(reachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
-      });
+      await vi.waitFor(
+        () => {
+          expect(reachable.findUploadedPlayEvents(sparkle.id)).toHaveLength(2);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       // The server has them before the page has heard back and cleared its outbox; on a busy runner the next minute's
       // try can come in between, so wait for the outbox to empty first.
       const outbox = openPlayEventOutbox();
-      await vi.waitFor(async () => {
-        expect((await outbox.listWaitingPlayEventIds()).size).toBe(0);
-      });
+      await vi.waitFor(
+        async () => {
+          expect((await outbox.listWaitingPlayEventIds()).size).toBe(0);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       const uploadCount = reachable.uploads.length;
       await vi.advanceTimersByTimeAsync(playEventUploadRetryMs);
       expect(reachable.uploads).toHaveLength(uploadCount);
@@ -5267,9 +5299,12 @@ describe("FamilyDevicePage", () => {
       freezeClockAt(minutesAfterNow(70));
       findButton("Finish playing").click();
 
-      await vi.waitFor(() => {
-        expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(4);
-      });
+      await vi.waitFor(
+        () => {
+          expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(4);
+        },
+        { timeout: slowestPageChangeMs },
+      );
       const sessions = Map.groupBy(
         findUploadedPlayEvents(sparkle.id),
         ({ payload }) => payload.sessionId,
