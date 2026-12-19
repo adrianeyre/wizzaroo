@@ -306,20 +306,27 @@ reaches back at most 30 MB; what the server's log holds is in
 
 Lookout lists a container on its Websites page, and checks its address, when
 the container has a `lookout.url` label. `app` has
-`lookout.url: https://wizzaroo.home/` (#44), so Wizzaroo appears there as the
-home server's other apps do. The pen-test deployment clears the label, so it
-isn't listed beside production.
-
-`wizzaroo.home` is a site in the home server's Caddy, which passes it on to port 4310. It isn't in this repo. Create it once, as the other apps' sites were
-created, then recreate `app` so Lookout sees the label:
+`lookout.url: https://wizzaroo.adrianeyre.co.uk/` (#44), so Wizzaroo appears
+there, linked to its public address, as the home server's other apps do. The
+check goes out through Cloudflare and the tunnel, so it fails when either is
+down, not only when the app is. Recreate `app` after changing the label, so
+Lookout sees it:
 
 ```bash
-/home/adrian/home-server/add-site wizzaroo 4310
 docker compose up -d app
 ```
 
-`https://wizzaroo.home/` should then answer with the Child's start page, and
-Wizzaroo's check on Lookout's Websites page should be green.
+The pen-test deployment clears the label, so it isn't listed beside production.
+
+`wizzaroo.home` is a site in the home server's Caddy, which passes it on to port
+4310, for reaching the app from the LAN without the tunnel. It isn't in this
+repo. Create it once, as the other apps' sites were created:
+
+```bash
+/home/adrian/home-server/add-site wizzaroo 4310
+```
+
+`https://wizzaroo.home/` should then answer with the Child's start page.
 
 `wizzaroo.home` is for checking that the app is up. Signing in and playing happen
 at `https://wizzaroo.adrianeyre.co.uk`. The app turns away a change sent from any

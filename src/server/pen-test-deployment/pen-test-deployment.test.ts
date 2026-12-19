@@ -339,14 +339,14 @@ describe.skipIf(!hasDockerCompose)(
       ]);
     });
 
-    it("lists the production app on Lookout's Websites page at wizzaroo.home, and not the pen-test deployment's (#44)", () => {
+    it("lists the production app on Lookout's Websites page at its public address, and not the pen-test deployment's (#44)", () => {
       const readAppLabels = (config: Record<string, unknown>) =>
         readObject(
           readObject(readObject(readObject(config.services).app).labels),
         );
 
       expect(readAppLabels(productionConfig)).toEqual({
-        "lookout.url": "https://wizzaroo.home/",
+        "lookout.url": "https://wizzaroo.adrianeyre.co.uk/",
       });
       expect(readAppLabels(penTestConfig)).toEqual({});
     });
