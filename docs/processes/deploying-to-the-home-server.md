@@ -28,7 +28,8 @@ platform. A one-shot `voices` service downloads Read it to me's voices, about
 bridges are named `wizzaroo-tunnel`, `wizzaroo-mail` and `wizzaroo-voices`, so
 [the firewall](#keeping-the-tunnel-and-the-app-off-the-lan) can keep them off
 the LAN. `app` also publishes port 4310 on `127.0.0.1`, so you can check it
-from the server itself; the LAN can't reach it.
+from the server itself. The LAN reaches it only through the server's Caddy, at
+`wizzaroo.home`; see [Lookout and wizzaroo.home](#lookout-and-wizzaroohome).
 
 Every container runs on a read-only filesystem, with a tmpfs where it must
 write, drops every Linux capability and can't gain privileges through a setuid
@@ -300,6 +301,32 @@ curl http://127.0.0.1:4310/health
 container's log rotates at 10 MB and keeps three files, so `docker compose logs`
 reaches back at most 30 MB; what the server's log holds is in
 [keeping data safe](../guide/security-and-backups.md#the-servers-log).
+
+### Lookout and wizzaroo.home
+
+Lookout lists a container on its Websites page, and checks its address, when
+the container has a `lookout.url` label. `app` has
+`lookout.url: https://wizzaroo.home/` (#44), so Wizzaroo appears there as the
+home server's other apps do. The pen-test deployment clears the label, so it
+isn't listed beside production.
+
+`wizzaroo.home` is a site in the home server's Caddy, which passes it on to port 4310. It isn't in this repo. Create it once, as the other apps' sites were
+created, then recreate `app` so Lookout sees the label:
+
+```bash
+/home/adrian/home-server/add-site wizzaroo 4310
+docker compose up -d app
+```
+
+`https://wizzaroo.home/` should then answer with the Child's start page, and
+Wizzaroo's check on Lookout's Websites page should be green.
+
+`wizzaroo.home` is for checking that the app is up. Signing in and playing happen
+at `https://wizzaroo.adrianeyre.co.uk`. The app turns away a change sent from any
+other origin than `PUBLIC_URL` with a 403 (#247), and each passkey belongs to
+`wizzaroo.adrianeyre.co.uk`. Every request through Caddy also comes from Caddy's
+own address, not through the tunnel, so the app records and rate limits all of
+them under that one address (#332).
 
 ## Backups
 

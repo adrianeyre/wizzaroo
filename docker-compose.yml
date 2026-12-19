@@ -90,6 +90,10 @@ services:
       TUNNEL_PROXY_ADDRESS: 10.43.10.2
     ports:
       - "127.0.0.1:4310:4310"
+    # Lookout lists a container on its Websites page, and checks it, when it has this label. The home server's Caddy
+    # serves wizzaroo.home from the port above (#44).
+    labels:
+      lookout.url: https://wizzaroo.home/
     networks:
       - database
       - tunnel
