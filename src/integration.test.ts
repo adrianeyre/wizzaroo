@@ -31546,7 +31546,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
 
         it("names every base image and every pulled image by its tag and the digest the tag resolved to on 18 November 2026, so a moved tag changes nothing (regression)", async () => {
           const node =
-            "node:26-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5";
+            "node:26-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e";
           const postgres =
             "postgres:18-alpine@sha256:b6972e1115a4ff8eba5d7f7d19184926d1e16d7d1136ae1e1a7ebf286da0f015";
 
@@ -36690,7 +36690,8 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
           ).match(ghsaPattern) ?? [];
         const ignoredByAudit =
           (
-            /ignoreGhsas:\n((?: +- .*\n?)*)/.exec(workspaceText)?.[1] ?? ""
+            /^audit:\n +ignore:\n((?: +- .*\n?)*)/m.exec(workspaceText)?.[1] ??
+            ""
           ).match(ghsaPattern) ?? [];
 
         expect([...allowedInReview].sort()).toEqual([...ignoredByAudit].sort());

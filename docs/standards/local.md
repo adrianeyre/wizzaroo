@@ -31,7 +31,7 @@ The level is **`high`**: a high or critical advisory against any package in `pnp
 - Development packages count, because they run in CI and build the image.
 - `moderate` was turned down: most moderate advisories in a JavaScript tree are denial-of-service in development tooling, often fixed only in a new major of a tool's own dependency, and a check that is red on every pull request stops being read.
 - The level is written in three places: `pnpm audit --audit-level=high` and the dependency review's `fail-on-severity: high` in `.github/workflows/pr-checks.yml`, and `pnpm audit --audit-level=high` in `.github/workflows/scheduled-audit.yml`. All three change with this section, in one commit.
-- An advisory that can't be fixed is waived only with the owner's written reason in an issue, by its GHSA id in `auditConfig.ignoreGhsas` in `pnpm-workspace.yaml` and in the dependency review's `allow-ghsas`.
+- An advisory that can't be fixed is waived only with the owner's written reason in an issue, by its GHSA id in `audit.ignore` in `pnpm-workspace.yaml` and in the dependency review's `allow-ghsas`.
 
 Waived today:
 

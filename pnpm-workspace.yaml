@@ -1,5 +1,5 @@
-auditConfig:
-  ignoreGhsas:
+audit:
+  ignore:
     - GHSA-fc5q-39xc-vjpf
 # @adrianeyre/email-client is published by its own repo, so a new version is taken at once rather than after the
 # minimum release age.
