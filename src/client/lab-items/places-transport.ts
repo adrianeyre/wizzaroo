@@ -120,8 +120,8 @@ const slab = (
   bevel = 0,
 ): ModelPart => {
   const shape = new Shape(outline.map(([x, y]) => new Vector2(x, y)));
-  shape.holes = holes.map(
-    (hole) => new Path(hole.map(([x, y]) => new Vector2(x, y))),
+  shape.holes.push(
+    ...holes.map((hole) => new Path(hole.map(([x, y]) => new Vector2(x, y)))),
   );
   const core = depth - bevel * 2;
   const geometry = new ExtrudeGeometry(shape, {

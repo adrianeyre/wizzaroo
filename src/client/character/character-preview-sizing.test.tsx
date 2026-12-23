@@ -6,7 +6,7 @@ import { CharacterHead, CharacterPreview } from "./character-preview.js";
 const canvasResizes: unknown[] = [];
 
 vi.mock("@react-three/fiber", () => ({
-  Canvas: ({ resize }: { resize?: unknown; children?: ReactNode }) => {
+  Canvas: ({ resize }: { resize?: unknown }) => {
     canvasResizes.push(resize);
     return <canvas />;
   },
