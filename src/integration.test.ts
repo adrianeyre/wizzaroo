@@ -10857,6 +10857,7 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         isExploringLocked: true,
         exploreLockedIslandIds: ["ember-isle"],
         gamesFirstMinutes: 10,
+        isUnlockShortcutAllowed: true,
       };
       const limitsWithNoTeacherLocks = {
         ...limits,
@@ -10921,6 +10922,35 @@ describe.skipIf(!hasContainerRuntime)("against a real Postgres", () => {
         isExploringLocked: true,
       });
       expect(isExploringLocked).toBe(false);
+    });
+
+    it("keeps whether Shift + ` unlocks everything for a Child when a Parent's limits don't mention it, off until a Parent allows it", async () => {
+      const token = await signInMary();
+      const childId = readChildResponse(
+        (
+          await injectAs(token, {
+            method: "POST",
+            url: "/api/children",
+            payload: { ...otherFamilyChild, nickname: "Shortcut" },
+          })
+        ).json(),
+      ).id;
+      const { isUnlockShortcutAllowed, ...limitsBeforeTheShortcut } =
+        noParentChoices;
+      expect(isUnlockShortcutAllowed).toBe(false);
+      await setLimitsAs(token, childId, {
+        ...noParentChoices,
+        isUnlockShortcutAllowed: true,
+      });
+
+      const response = await setLimitsAs(
+        token,
+        childId,
+        limitsBeforeTheShortcut,
+      );
+
+      expect(response.statusCode).toBe(200);
+      expect(response.json()).toMatchObject({ isUnlockShortcutAllowed: true });
     });
 
     it("keeps a Child's Islands locked for exploring when a Parent's limits don't mention them, as from a dashboard that predates the locks", async () => {

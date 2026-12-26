@@ -4,8 +4,10 @@ import {
   buildIslandsOnMap,
   buildRegionsOnMap,
   canExploreIsland,
+  listGamesOnMap,
   lockIslandForTeacher,
   switchIsland,
+  unlockEveryLimit,
   type ChildLimits,
   type IslandOnMap,
 } from "./island-access.js";
@@ -178,4 +180,43 @@ const getIslandLists = ({
 }: ChildLimits) => ({
   unlockedIslandIds,
   lockedIslandIds,
+});
+
+describe("Every limit unlocked", () => {
+  it("opens every Island, Region and Game and exploring, whatever a Parent or Teacher locked, and keeps the daily limit", () => {
+    const limits = unlockEveryLimit(
+      buildChildLimits(
+        {
+          dailyMinutes: 30,
+          gamesFirstMinutes: 10,
+          isMusicMuted: true,
+          isExploringLocked: true,
+          exploreLockedIslandIds: ["frost-isle"],
+          lockedIslandIds: ["meadow-isle"],
+          turnedOffRegionKeys: ["frost-isle/icicle-inlet"],
+          lockedGameKeys: ["meadow-isle/bubble-bay/pop-the-bubbles"],
+        },
+        {
+          lockedIslandIds: ["frost-isle"],
+          turnedOffRegionKeys: ["meadow-isle/bubble-bay"],
+        },
+      ),
+    );
+    const islands = buildIslandsOnMap(1, limits);
+    const regions = buildRegionsOnMap(islands, limits);
+
+    expect(islands.filter(({ isUnlocked }) => !isUnlocked)).toEqual([]);
+    expect(regions.filter(({ isUnlocked }) => !isUnlocked)).toEqual([]);
+    expect(
+      regions
+        .flatMap((region) => listGamesOnMap(region, [], limits))
+        .filter(({ isUnlocked }) => !isUnlocked),
+    ).toEqual([]);
+    expect(islands.every(({ id }) => canExploreIsland(limits, id))).toBe(true);
+    expect(limits).toMatchObject({
+      dailyMinutes: 30,
+      gamesFirstMinutes: null,
+      isMusicMuted: true,
+    });
+  });
 });

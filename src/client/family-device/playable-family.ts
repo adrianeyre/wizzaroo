@@ -181,6 +181,7 @@ const addMissingLimits = (limits: Record<string, unknown>): unknown => {
     isExploringLocked: false,
     exploreLockedIslandIds: [],
     gamesFirstMinutes: null,
+    isUnlockShortcutAllowed: false,
     lockedGameKeys: [],
     teacherLocks: buildTeacherLocks({}),
     ...limits,

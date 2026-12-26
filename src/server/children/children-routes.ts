@@ -274,6 +274,7 @@ type OptionalLimit =
   | "isExploringLocked"
   | "exploreLockedIslandIds"
   | "gamesFirstMinutes"
+  | "isUnlockShortcutAllowed"
   | "lockedGameKeys";
 
 type ChildLimitsBody = Omit<ParentChoices, OptionalLimit> &
@@ -331,6 +332,7 @@ const childLimitsBodySchema = {
     isCheckClockOff: { type: "boolean" },
     isExploringLocked: { type: "boolean" },
     exploreLockedIslandIds: islandIdListSchema,
+    isUnlockShortcutAllowed: { type: "boolean" },
     gamesFirstMinutes: {
       type: ["integer", "null"],
       minimum: shortestGamesFirstMinutes,
@@ -661,6 +663,7 @@ export const registerChildrenRoutes = (
           isExploringLocked: storedLimits.isExploringLocked,
           exploreLockedIslandIds: storedLimits.exploreLockedIslandIds,
           gamesFirstMinutes: storedLimits.gamesFirstMinutes,
+          isUnlockShortcutAllowed: storedLimits.isUnlockShortcutAllowed,
           ...request.body,
         });
         await reachDatabase

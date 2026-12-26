@@ -50,6 +50,7 @@ const twoey = {
     isExploringLocked: false,
     exploreLockedIslandIds: [],
     gamesFirstMinutes: null,
+    isUnlockShortcutAllowed: false,
     teacherLocks: {
       lockedIslandIds: [],
       turnedOffRegionKeys: [],

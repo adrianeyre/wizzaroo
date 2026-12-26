@@ -28,6 +28,15 @@ Only time in a Game counts: from starting a Game (a Mission, a puzzle or a Check
 
 The Parent page's **Islands** page has a card for each Island, with a **Regions open** switch ([ADR 0071](../architectural-decision-record/0071-islands-above-a-childs-year-are-explored-but-not-played-by-default.md)). By default it is on for the Islands for the Child's own Year and below, and off for those above, badged "Locked: above (name)'s Year". Turning it on for an Island above opens it early, held in the synced limits as `unlockedIslandIds` and badged "Opened early"; turning it off for an Island at or below their Year locks it, held as `lockedIslandIds` and badged "Locked by you". Turning either back returns the Island to its default. A Parent's lock wins over an early opening, and a Teacher's lock wins over both ([ADR 0035](../architectural-decision-record/0035-teachers-lock-what-a-child-plays.md)). The switch decides only what the Child plays: they can travel to and explore every Island whatever it says, unless it is locked for exploring above. Each Region and Game on the card has its own switch, and **All Games open** opens every Game in a Region at once; these are kept while the Island is locked and apply once it is open.
 
+### Unlocking everything
+
+**Let Shift + \` unlock everything while (name) plays**, in the same form, is off for every Child until a Parent turns it on for them, held in the synced limits as `isUnlockShortcutAllowed`. Once on, **Shift + \`** unlocks everything while that Child is playing, and pressing it again puts every lock back. It opens every Island, Region and Game, exploring and Games first, whatever a Parent or Teacher has locked, and every Item in the Wardrobe, the Room and the Vehicles. It does nothing while typing in a box.
+
+- **Locks are neither changed nor synced.** They come back with the next press, on finishing playing, or on reloading the page.
+- **Items are only tried out.** A look or a Room using an Item the Child doesn't hold is not recorded, and their own comes back with the locks. Games played while unlocked count as usual, and earn Stars.
+- **The daily limit still applies**, since it limits time rather than locking anything.
+- **There is no password.** Once a Parent turns it on, anyone at the keyboard can press it, the Child included. A limits change that doesn't mention the setting keeps the one stored.
+
 ## Game sound
 
 Besides voice-over, the game makes chiptune sound in the browser with the Web Audio API (`src/client/game-sound.ts`), so it adds no files to the offline download:

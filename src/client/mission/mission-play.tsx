@@ -112,6 +112,7 @@ import {
   addGameSecondsToday,
   findGameSecondsToday,
 } from "../family-device/play-time.js";
+import { holdEveryItem } from "../family-device/unlock-everything.js";
 import { ModalDialog } from "../modal-dialog.js";
 import { stopMusic } from "../music-player.js";
 import {
@@ -1172,6 +1173,7 @@ interface WorldMapScreenProps extends Omit<
   onSettings: () => void;
   onFinishPlaying: () => void;
   limits: ChildLimits;
+  heldVehicleIds: readonly string[];
   listRegionCards: (region: Region) => MissionCardDetails[];
   renderWorldMap: (worldMapProps: WorldMapSceneProps) => ReactNode;
   renderIslandExplore: (sceneProps: IslandExploreSceneProps) => ReactNode;
@@ -1474,6 +1476,7 @@ const useMapDockHeight = () => {
 
 const WorldMapScreen = ({
   limits,
+  heldVehicleIds,
   listRegionCards,
   renderWorldMap,
   renderIslandExplore,
@@ -1996,7 +1999,7 @@ const WorldMapScreen = ({
           regions={regions}
           everyRegion={everyRegion}
           loadout={navProps.rewards.loadout}
-          heldVehicleIds={navProps.rewards.heldItemIds}
+          heldVehicleIds={heldVehicleIds}
           soundSettings={limits}
           startNearRegionId={exploring.enteredRegionId}
           startAt={exploring.startAt}
@@ -3087,6 +3090,7 @@ const MissionScreen = ({
   onForParents,
   child,
   rewards,
+  isEverythingUnlocked,
   familyChestActivityCount,
   siblings,
   recordPractice,
@@ -3119,6 +3123,10 @@ const MissionScreen = ({
     viewPlace?.regionId,
     child.limits.isMusicMuted,
   );
+  // Only where Items are chosen: a Mission's celebration compares the Items really held.
+  const itemRewards = isEverythingUnlocked ? holdEveryItem(rewards) : rewards;
+  // The Wardrobe and the Room start again from what is really worn when the locks change.
+  const itemPageKey = isEverythingUnlocked ? "unlocked" : "earned";
   const today = getLocalDate(new Date());
   const phonicsProgramme = phonicsProgrammes.find(
     ({ id }) => id === child.phonicsProgrammeId,
@@ -3361,8 +3369,9 @@ const MissionScreen = ({
           menu={pageMenu}
         />
         <Wardrobe
+          key={itemPageKey}
           characterName={child.characterName}
-          rewards={rewards}
+          rewards={itemRewards}
           siblings={siblings}
           today={today}
           onBuy={buyItem}
@@ -3385,9 +3394,10 @@ const MissionScreen = ({
           menu={pageMenu}
         />
         <Room
+          key={itemPageKey}
           childId={child.id}
           characterName={child.characterName}
-          rewards={rewards}
+          rewards={itemRewards}
           siblings={siblings}
           canVisitClassmates={child.classmateVisitsAllowed}
           today={today}
@@ -3426,6 +3436,7 @@ const MissionScreen = ({
         }}
         onFinishPlaying={finishPlaying}
         limits={child.limits}
+        heldVehicleIds={itemRewards.heldItemIds}
         renderWorldMap={renderWorldMap}
         renderIslandExplore={renderIslandExplore}
         exploring={exploring}

@@ -2810,6 +2810,38 @@ describe("ParentPage", () => {
       });
     });
 
+    it("lets Shift + ` unlock everything for one Child, off until a Parent turns it on", async () => {
+      const { requests } = startFakeApi({
+        isSignedIn: true,
+        familyChildren: [bea],
+      });
+      await showDashboard();
+      expect(getPageText()).not.toContain("Shift + ` unlocks everything.");
+      findButton("Set Bea's limits").click();
+      await vi.waitFor(() => {
+        expect(
+          findElement('input[name="unlockShortcut"]', isInput).checked,
+        ).toBe(false);
+      });
+
+      findElement('input[name="unlockShortcut"]', isInput).click();
+      findButton("Save the limits").click();
+
+      await vi.waitFor(() => {
+        expect(requests).toContainEqual({
+          method: "PUT",
+          path: `/api/children/${bea.id}/limits`,
+          body: getParentChoices({
+            ...noLimits,
+            isUnlockShortcutAllowed: true,
+          }),
+        });
+      });
+      await vi.waitFor(() => {
+        expect(getPageText()).toContain("Shift + ` unlocks everything.");
+      });
+    });
+
     it("locks single Islands for exploring, every Island open until a Parent turns it off", async () => {
       const { requests } = startFakeApi({
         isSignedIn: true,

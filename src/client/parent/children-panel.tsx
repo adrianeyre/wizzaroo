@@ -307,6 +307,7 @@ export const describeLimits = ({
   isExploringLocked,
   exploreLockedIslandIds,
   gamesFirstMinutes,
+  isUnlockShortcutAllowed,
 }: ChildLimits) => {
   const dailyLimit =
     dailyMinutes === null
@@ -357,6 +358,7 @@ export const describeLimits = ({
           "Islands locked for exploring",
           listIslandNames(exploreLockedIslandIds),
         ),
+    isUnlockShortcutAllowed ? " Shift + ` unlocks everything." : "",
   ].join("");
 };
 
@@ -702,6 +704,7 @@ const LimitsForm = ({ child, onSaved, onCancelled }: LimitsFormProps) => {
         .map(({ id }) => id)
         .filter((islandId) => answers.get(`explore-${islandId}`) === null),
       gamesFirstMinutes: readGamesFirstMinutes(answers),
+      isUnlockShortcutAllowed: answers.get("unlockShortcut") !== null,
     });
     // Until the School approves Classmate visits the switch is disabled, so it sends nothing and the Parent's stored choice is kept.
     if (
@@ -808,6 +811,23 @@ const LimitsForm = ({ child, onSaved, onCancelled }: LimitsFormProps) => {
             explore it, and they can't travel there on foot.
           </p>
         </fieldset>
+      </fieldset>
+      <fieldset>
+        <legend>Unlocking everything</legend>
+        <label>
+          <input
+            name="unlockShortcut"
+            type="checkbox"
+            defaultChecked={child.limits.isUnlockShortcutAllowed}
+          />
+          Let Shift + ` unlock everything while {child.nickname} plays
+        </label>
+        <p className="form-hint">
+          Pressing Shift + ` on a keyboard then opens every Island, Region, Game
+          and Item, whatever you or a Teacher have locked, and pressing it again
+          locks them. There is no password, so {child.nickname} can press it
+          too. The daily time limit still applies.
+        </p>
       </fieldset>
       <fieldset>
         <legend>Checks in the Challenge Arena</legend>
