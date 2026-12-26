@@ -45,6 +45,8 @@ export interface ParentChoices {
    * the Wardrobe, the Room and Explore open, or null for none (the default).
    */
   gamesFirstMinutes: number | null;
+  /** Whether Shift + ` unlocks everything while this Child plays: off by default. */
+  isUnlockShortcutAllowed: boolean;
 }
 
 export const shortestGamesFirstMinutes = 1;
@@ -69,6 +71,7 @@ export const buildParentChoices = ({
   isExploringLocked,
   exploreLockedIslandIds,
   gamesFirstMinutes,
+  isUnlockShortcutAllowed,
 }: Partial<ParentChoices>): ParentChoices => ({
   dailyMinutes: dailyMinutes ?? null,
   unlockedIslandIds: unlockedIslandIds ?? [],
@@ -82,6 +85,7 @@ export const buildParentChoices = ({
   isExploringLocked: isExploringLocked ?? false,
   exploreLockedIslandIds: exploreLockedIslandIds ?? [],
   gamesFirstMinutes: gamesFirstMinutes ?? null,
+  isUnlockShortcutAllowed: isUnlockShortcutAllowed ?? false,
 });
 
 /**
@@ -103,6 +107,24 @@ export const buildChildLimits = (
 ): ChildLimits => ({
   ...buildParentChoices(parentChoices),
   teacherLocks: buildTeacherLocks(teacherLocks),
+});
+
+/**
+ * The limits with every lock open: every Island, Region and Game, exploring
+ * and Games first. The daily limit and the sound and clock choices, which
+ * lock nothing, stay as they are.
+ */
+export const unlockEveryLimit = (limits: ChildLimits): ChildLimits => ({
+  ...limits,
+  unlockedIslandIds: worldMap.islands.map(({ id }) => id),
+  lockedIslandIds: [],
+  turnedOffRegionKeys: [],
+  openRegionKeys: worldMap.regions.map(findRegionKey),
+  lockedGameKeys: [],
+  isExploringLocked: false,
+  exploreLockedIslandIds: [],
+  gamesFirstMinutes: null,
+  teacherLocks: buildTeacherLocks({}),
 });
 
 export type LockOwner = "teacher" | "parent";
@@ -332,6 +354,8 @@ export const isParentChoices = (value: unknown): value is ParentChoices =>
   typeof value.isExploringLocked === "boolean" &&
   "exploreLockedIslandIds" in value &&
   isIdList(value.exploreLockedIslandIds) &&
+  "isUnlockShortcutAllowed" in value &&
+  typeof value.isUnlockShortcutAllowed === "boolean" &&
   "gamesFirstMinutes" in value &&
   (value.gamesFirstMinutes === null ||
     (typeof value.gamesFirstMinutes === "number" &&

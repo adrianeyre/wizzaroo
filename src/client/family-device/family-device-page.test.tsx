@@ -4511,6 +4511,153 @@ describe("FamilyDevicePage", () => {
       });
     });
 
+    const pressUnlockShortcut = (
+      target: EventTarget = window,
+      keys: KeyboardEventInit = {},
+    ) => {
+      target.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "~",
+          code: "Backquote",
+          shiftKey: true,
+          bubbles: true,
+          cancelable: true,
+          ...keys,
+        }),
+      );
+    };
+
+    const shortcutAllowed = buildChildLimits({ isUnlockShortcutAllowed: true });
+
+    const isUnlockAnnounced = () =>
+      getPageText().includes("Everything is unlocked");
+
+    it("unlocks every Island, Region and Game with Shift + `, and locks them again with the next press", async () => {
+      startFakeServer(
+        answerWithPlayableChildren([
+          sparkle,
+          {
+            ...thunderpaws,
+            limits: {
+              ...shortcutAllowed,
+              isExploringLocked: true,
+              gamesFirstMinutes: 10,
+              lockedIslandIds: ["sunscorch-sands"],
+            },
+          },
+        ]),
+      );
+      openPage(renderMission());
+      await playAsThunderpaws("Icicle Inlet, Maths");
+      await tapRegionOn("sunscorch-sands", "Oasis Pools, Maths, locked");
+      expect(listRegionPanelCards()).toHaveLength(0);
+
+      pressUnlockShortcut();
+      await vi.waitFor(() => {
+        expect(listRegionPanelCards().length).toBeGreaterThan(0);
+      });
+      expect(listRegionPanelCards().some(({ disabled }) => disabled)).toBe(
+        false,
+      );
+      expect(document.querySelector(".is-games-first")).toBeNull();
+      findButton("Explore");
+      expect(isUnlockAnnounced()).toBe(true);
+
+      pressUnlockShortcut();
+      await vi.waitFor(() => {
+        expect(listRegionPanelCards()).toHaveLength(0);
+      });
+      findButton("Oasis Pools, Maths, locked");
+      expect(document.querySelector(".is-games-first")).not.toBeNull();
+      expect(isUnlockAnnounced()).toBe(false);
+    });
+
+    it("leaves everything locked on Shift + ` for a Child whose Parent hasn't allowed it, whatever a sibling's Parent chose", async () => {
+      startFakeServer(
+        answerWithPlayableChildren([
+          sparkle,
+          { ...thunderpaws, limits: shortcutAllowed },
+        ]),
+      );
+      openPage(renderMission());
+      await playAsSparkleOnTheWorldMap();
+
+      pressUnlockShortcut();
+      await new Promise((settled) => setTimeout(settled, closedPageSettleMs));
+
+      expect(isUnlockAnnounced()).toBe(false);
+      expect(listRegionPanelCards()[1].disabled).toBe(true);
+    });
+
+    it("unlocks only for Shift + ` itself, not a held key, another shortcut or typing", async () => {
+      startFakeServer(
+        answerWithPlayableChildren([{ ...sparkle, limits: shortcutAllowed }]),
+      );
+      openPage(renderMission());
+      await playAsSparkleOnTheWorldMap();
+      const nameBox = document.createElement("input");
+      document.body.append(nameBox);
+
+      pressUnlockShortcut(window, { shiftKey: false });
+      pressUnlockShortcut(window, { repeat: true });
+      pressUnlockShortcut(window, { ctrlKey: true });
+      pressUnlockShortcut(window, { code: "Backslash" });
+      pressUnlockShortcut(nameBox);
+      await new Promise((settled) => setTimeout(settled, closedPageSettleMs));
+      expect(isUnlockAnnounced()).toBe(false);
+
+      pressUnlockShortcut(window, { code: "IntlBackslash" });
+      await vi.waitFor(() => {
+        expect(isUnlockAnnounced()).toBe(true);
+      });
+    });
+
+    it("lets a Child try on every Item while everything is unlocked, recording nothing, and gives back their own look after", async () => {
+      const { findUploadedPlayEvents } = startFakeServer(
+        answerWithPlayableChildren([
+          withRewards(
+            { ...sparkle, limits: shortcutAllowed },
+            { loadout: { hat: "hat-pointy-purple" } },
+          ),
+        ]),
+      );
+      openPage(renderMission());
+      await playAsSparkleOnTheWorldMap();
+      findButton("Wardrobe").click();
+      await waitForText("Sparkle's wardrobe");
+      pressUnlockShortcut();
+      await vi.waitFor(() => {
+        expect(isUnlockAnnounced()).toBe(true);
+      });
+      findButton("Hats").click();
+      await waitForText("Try on Pirate hat");
+      expect(document.querySelector(".wardrobe-price")).toBeNull();
+      findButton("Try on Pirate hat").click();
+      await vi.waitFor(() => {
+        expect(
+          findButton("Try on Pirate hat").getAttribute("aria-pressed"),
+        ).toBe("true");
+      });
+      findButton("Save my look").click();
+      await waitForText("Sparkle looks wonderful!");
+
+      pressUnlockShortcut();
+      await vi.waitFor(() => {
+        expect(isUnlockAnnounced()).toBe(false);
+      });
+      findButton("Hats").click();
+      await waitForText("Buy Pirate hat");
+      expect(
+        findButton("Try on Pointy purple hat").getAttribute("aria-pressed"),
+      ).toBe("true");
+      expect(
+        findUploadedOfType(
+          findUploadedPlayEvents(sparkle.id),
+          "character-dressed",
+        ),
+      ).toEqual([]);
+    });
+
     it("saves what the Child is wearing as a named outfit and puts it back on in a tap, uploading both", async () => {
       const { findUploadedPlayEvents } = startFakeServer(
         answerWithPlayableChildren([

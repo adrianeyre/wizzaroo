@@ -13,10 +13,12 @@ import type {
   CheckAnswerTiming,
   CheckResult,
 } from "../../curriculum/checks.js";
+import { unlockEveryLimit } from "../../curriculum/island-access.js";
 import { getLocalDate } from "../../curriculum/mastery.js";
 import type { GamePlace } from "../../curriculum/world-map.js";
 import {
   applyPlayRecords,
+  buildWornLoadout,
   findChildRewards,
   type ChildRewards,
   type FamilyRewards,
@@ -68,6 +70,7 @@ import {
   keepPlayStillWaitingIn,
   listUnsyncedPlayRecords,
 } from "./unsynced-play.js";
+import { isEveryChoiceHeld, useUnlockEverything } from "./unlock-everything.js";
 import { ReadAloudButton } from "../read-aloud-button.js";
 import { BusyProgress, useBusyAction } from "../busy/busy-progress.js";
 import {
@@ -113,6 +116,7 @@ export interface Sibling {
 export interface PlayingChild {
   child: PlayableChild;
   rewards: ChildRewards;
+  isEverythingUnlocked: boolean;
   familyChestActivityCount: number;
   siblings: Sibling[];
   recordPractice: (practiceRecord: PracticeRecord, place: GamePlace) => void;
@@ -424,6 +428,12 @@ const TimeUpScreen = ({ onFinished }: { onFinished: () => void }) => {
   );
 };
 
+/** What a Child is trying out, never recorded, while everything is unlocked. */
+interface TriedOut {
+  loadout?: CharacterLoadout;
+  room?: RoomLoadout;
+}
+
 const PlayingSession = ({
   child,
   playableFamily,
@@ -437,6 +447,10 @@ const PlayingSession = ({
   const [familyRewards, setFamilyRewards] = useState(() =>
     buildProvisionalFamilyRewards(playableFamily),
   );
+  const isEverythingUnlocked = useUnlockEverything(
+    child.limits.isUnlockShortcutAllowed,
+  );
+  const [triedOut, setTriedOut] = useState<TriedOut>({});
   const [isTimeUp, setIsTimeUp] = useState(() =>
     isOverDailyLimit(
       child,
@@ -492,11 +506,29 @@ const PlayingSession = ({
     setFamilyRewards(buildProvisionalFamilyRewards(playableFamily));
   };
 
+  const earnedRewards = findChildRewards(familyRewards, child.id);
+  const rewards = isEverythingUnlocked
+    ? {
+        ...earnedRewards,
+        loadout: triedOut.loadout ?? earnedRewards.loadout,
+        room: triedOut.room ?? earnedRewards.room,
+      }
+    : earnedRewards;
+  // An Item only open for now is tried on, not recorded: the server would take it off, and the Child's own look with it.
+  const isOnlyTriedOut = (choices: CharacterLoadout | RoomLoadout) =>
+    isEverythingUnlocked && !isEveryChoiceHeld(earnedRewards, choices);
+
   return (
     <div className="play">
+      <p role="status" className="visually-hidden">
+        {isEverythingUnlocked ? "Everything is unlocked" : ""}
+      </p>
       {renderGame({
-        child,
-        rewards: findChildRewards(familyRewards, child.id),
+        child: isEverythingUnlocked
+          ? { ...child, limits: unlockEveryLimit(child.limits) }
+          : child,
+        rewards,
+        isEverythingUnlocked,
         familyChestActivityCount: familyRewards.familyChestActivityCount,
         siblings: playableFamily.playableChildren
           .filter(isSetUpChild)
@@ -519,6 +551,11 @@ const PlayingSession = ({
           showRecordedPlay();
         },
         dressCharacter: (loadout) => {
+          if (isOnlyTriedOut(loadout)) {
+            setTriedOut({ ...triedOut, loadout });
+            return;
+          }
+          setTriedOut({ room: triedOut.room });
           sessionRecorder.dressCharacter(loadout);
           showRecordedPlay();
         },
@@ -527,10 +564,25 @@ const PlayingSession = ({
           showRecordedPlay();
         },
         wearOutfit: (outfitId) => {
+          const outfit = rewards.outfits.find(({ id }) => id === outfitId);
+          const loadout =
+            outfit === undefined
+              ? rewards.loadout
+              : buildWornLoadout(rewards.loadout, outfit, () => true);
+          if (isOnlyTriedOut(loadout)) {
+            setTriedOut({ ...triedOut, loadout });
+            return;
+          }
+          setTriedOut({ room: triedOut.room });
           sessionRecorder.wearOutfit(outfitId);
           showRecordedPlay();
         },
         furnishRoom: (room) => {
+          if (isOnlyTriedOut(room)) {
+            setTriedOut({ ...triedOut, room });
+            return;
+          }
+          setTriedOut({ loadout: triedOut.loadout });
           sessionRecorder.furnishRoom(room);
           showRecordedPlay();
         },
