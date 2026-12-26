@@ -137,8 +137,20 @@ const playParade = (
   }
 };
 
+const finishPuzzle = () => {
+  const finish = [...document.querySelectorAll("button")].find(
+    ({ textContent }) => textContent === "Finish",
+  );
+  if (finish === undefined) {
+    throw new Error("no Finish button");
+  }
+  expect(onSolved).not.toHaveBeenCalled();
+  click(finish);
+};
+
 const expectSolvedOnce = (yearGroup: YearGroup) => {
   const skillId = findPuzzleSkillId("sentence-parade", yearGroup);
+  finishPuzzle();
   expect(onSolved).toHaveBeenCalledTimes(1);
   expect(listQuestionRecords()).toHaveLength(sentenceCountByYear[yearGroup]);
   expect(

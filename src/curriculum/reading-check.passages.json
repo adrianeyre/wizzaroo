@@ -17,7 +17,9 @@
           "Reading a book",
           "Ringing the bell"
         ],
-        "answers": ["Mending a net"]
+        "answers": ["Mending a net"],
+        "whyRight": "The second paragraph tells you directly: “Ada's grandmother sat by the stove, mending a net.” Looking back at the start of a text is the best way to check a fact like this.",
+        "whyNot": "She sits by the stove, but nothing says she is cooking dinner, and no book is mentioned. The bell is rung much later in the story, and it is Ada who rings it."
       },
       {
         "id": "word-for-throwing-hard",
@@ -26,7 +28,9 @@
         "prompt": "Look at the first paragraph. Find and copy one word that shows the wind was throwing the rain hard.",
         "answerShape": "words",
         "choices": [],
-        "answers": ["hurling"]
+        "answers": ["hurling"],
+        "whyRight": "The text says the wind was “hurling rain against the cottage windows like handfuls of gravel”. To hurl something is to throw it with great force.",
+        "whyNot": "Rising and gravel are easy mix-ups. Rising tells you the wind was getting stronger, and gravel is what the rain is compared with. Neither is the action of throwing."
       },
       {
         "id": "why-gran-stopped",
@@ -40,7 +44,9 @@
           "She had finished the net.",
           "Her hands were cold."
         ],
-        "answers": ["She was worried about Grandad."]
+        "answers": ["She was worried about Grandad."],
+        "whyRight": "Gran has just said, “Your grandad's boat should be home by now,” and there is a storm outside. Her fingers “never usually paused”, so stopping is a sign that something is troubling her.",
+        "whyNot": "The text doesn't say that she was tired or that her hands were cold, and she was sitting by a warm stove. The net can't be finished either, because she was still mending it when she spoke."
       },
       {
         "id": "what-the-teeth-were",
@@ -54,7 +60,9 @@
           "A row of jagged rocks",
           "An old bell tower"
         ],
-        "answers": ["A row of jagged rocks"]
+        "answers": ["A row of jagged rocks"],
+        "whyRight": "The text explains the name: “The Teeth were a row of jagged rocks at the mouth of the bay.” The name suits rocks that were said to have “swallowed” ships.",
+        "whyNot": "The cliff path and the bell tower are both in the story, but they are up on the cliff and not in the sea. The only boat mentioned is the one heading for the Teeth, so they weren't fishing boats."
       },
       {
         "id": "first-event",
@@ -68,7 +76,9 @@
           "Ada saw a light out past the rocks.",
           "Grandad hugged Ada."
         ],
-        "answers": ["Ada saw a light out past the rocks."]
+        "answers": ["Ada saw a light out past the rocks."],
+        "whyRight": "Ada looks out of the window and “thought she saw a light” before she leaves the cottage. Seeing it is the reason for everything she does next.",
+        "whyNot": "She climbs the cliff path after spotting the light, and the bell clangs only once she has reached the tower. Grandad's hug comes in the very last paragraph."
       },
       {
         "id": "little-more-than-a-hut",
@@ -82,7 +92,9 @@
           "It had just been built.",
           "It was made of wood."
         ],
-        "answers": ["It was small and simple."]
+        "answers": ["It was small and simple."],
+        "whyRight": "Little more than means only slightly better than. The tower is just “a stone hut with a rusty bell hanging from a beam”, so it is small and has nothing fancy about it.",
+        "whyNot": "Very grand is the opposite of a hut. It can't have just been built, because the bell is rusty, the rope is frayed and nobody had climbed there for years. It was made of stone, not wood."
       },
       {
         "id": "pulls-before-the-clang",
@@ -91,7 +103,9 @@
         "prompt": "How many times did Ada pull the rope before the bell made a sound?",
         "answerShape": "words",
         "choices": [],
-        "answers": ["twice", "two", "2", "two times", "2 times"]
+        "answers": ["twice", "two", "2", "two times", "2 times"],
+        "whyRight": "Follow the pulls in order. She “pulled with all her strength. Nothing happened.” Then “She pulled again”, and at last the bell clanged, so that makes two pulls.",
+        "whyNot": "A common slip is to answer once, by counting only the pull when nothing happened. The second pull is the one that makes the bell “at last” give its clang, so it counts too."
       },
       {
         "id": "how-hard-ada-worked",
@@ -110,7 +124,9 @@
           "with all her strength",
           "leaning back until she was almost sitting on the floor",
           "again and again she rang it"
-        ]
+        ],
+        "whyRight": "Look for words about effort or pain. Ada rang the bell “until her arms burned and her palms were raw”, which shows that she carried on even when it hurt. “With all her strength” is good evidence too.",
+        "whyNot": "A common slip is to copy words that describe the bell, such as “a deep, groaning clang”. Those tell you about the sound, but the question asks about Ada's effort."
       },
       {
         "id": "why-the-light-turned",
@@ -124,7 +140,9 @@
           "Ada waved a torch.",
           "The sailors heard the bell and changed course."
         ],
-        "answers": ["The sailors heard the bell and changed course."]
+        "answers": ["The sailors heard the bell and changed course."],
+        "whyRight": "The text says the light “swung away from the rocks” while Ada was ringing the bell. Earlier you learn that the bell was used “to warn sailors away”, so the sailors must have understood the warning.",
+        "whyNot": "The light was still shining as it moved “along the safe channel”, so the wind hadn't blown it out. The tide isn't mentioned, and Ada was pulling a rope, not waving a torch."
       },
       {
         "id": "who-was-in-the-boat",
@@ -140,7 +158,9 @@
           "grandfather",
           "her grandfather",
           "ada's grandfather"
-        ]
+        ],
+        "whyRight": "There are two clues. Gran says, “Your grandad's boat should be home by now,” and at the end Grandad is in the kitchen, “dripping seawater onto the floor”.",
+        "whyNot": "A common slip is to answer sailors or a fisherman, but the clues point to one particular person. Gran can't be right, because she was at home by the stove."
       },
       {
         "id": "snatched-means",
@@ -149,7 +169,9 @@
         "prompt": "\"The wind snatched her breath away.\" Which word is closest in meaning to snatched? Tick one.",
         "answerShape": "choice",
         "choices": ["gave", "grabbed", "blew", "calmed"],
-        "answers": ["grabbed"]
+        "answers": ["grabbed"],
+        "whyRight": "To snatch is to take something suddenly and roughly, and grabbed means almost the same. The wind seems to grab Ada's breath as if it had hands.",
+        "whyNot": "Gave is the opposite, because the wind takes her breath away. Blew is what wind normally does, but it isn't what snatched means. Calmed would suggest something gentle."
       },
       {
         "id": "how-grandad-felt",
@@ -158,7 +180,9 @@
         "prompt": "How do you think Grandad felt at the end of the story? Tick one.",
         "answerShape": "choice",
         "choices": ["Angry", "Bored", "Confused", "Grateful"],
-        "answers": ["Grateful"]
+        "answers": ["Grateful"],
+        "whyRight": "Grandad “simply wrapped her in a hug” and “held on for a very long time”. A long, silent hug shows deep thanks to the person who saved him.",
+        "whyNot": "He “didn't say a word”, but the hug shows that he wasn't angry. Someone who was bored wouldn't hold on for so long, and nothing suggests that he was confused about what Ada had done."
       },
       {
         "id": "sum-up-the-story",
@@ -174,7 +198,9 @@
         ],
         "answers": [
           "A girl bravely rings an old bell to guide a boat to safety."
-        ]
+        ],
+        "whyRight": "A summary covers the most important events from beginning to end. Ada goes out into the storm, rings the old bell, and the boat follows “the safe channel towards the harbour”.",
+        "whyNot": "Ada doesn't hide at home, because she runs out into the storm. Mending nets is only a small detail at the start. The fisherman isn't lost for ever, because Grandad gets home safely."
       }
     ]
   },
@@ -191,7 +217,9 @@
         "prompt": "When do hedgehogs come out to look for food? Tick one.",
         "answerShape": "choice",
         "choices": ["At dawn", "At midday", "In the morning", "At dusk"],
-        "answers": ["At dusk"]
+        "answers": ["At dusk"],
+        "whyRight": "The first paragraph says that hedgehogs “sleep during the day and come out at dusk to search for food”. Dusk is the time in the evening when it starts to get dark.",
+        "whyNot": "Midday and the morning are in the daytime, when the text says hedgehogs sleep. Dawn is easy to mix up with dusk, but dawn is when the sun comes up."
       },
       {
         "id": "word-for-active-at-night",
@@ -200,7 +228,9 @@
         "prompt": "Look at the first paragraph. Find and copy one word that means active at night.",
         "answerShape": "words",
         "choices": [],
-        "answers": ["nocturnal"]
+        "answers": ["nocturnal"],
+        "whyRight": "The colon after the word gives you a clue, because the explanation follows it: “hedgehogs are nocturnal: they sleep during the day and come out at dusk”.",
+        "whyNot": "Dusk is a common slip, but it is a time of day and doesn't mean active at night. The question asks for a word that describes the animals."
       },
       {
         "id": "when-frightened",
@@ -214,7 +244,9 @@
           "It hides in a pond.",
           "It makes a loud noise."
         ],
-        "answers": ["It rolls into a tight ball."]
+        "answers": ["It rolls into a tight ball."],
+        "whyRight": "The text says, “When a hedgehog is frightened, it rolls into a tight ball”. This hides its soft face and belly, so that only the sharp spines point outwards.",
+        "whyNot": "Running up a tree, hiding in a pond and making a loud noise aren't mentioned anywhere in the text. The hedgehog relies on its spines for protection instead of escaping."
       },
       {
         "id": "despite-their-name",
@@ -228,7 +260,9 @@
           "To show that hedgehogs are greedy",
           "To describe a hedgehog's spines"
         ],
-        "answers": ["To correct a mistake a reader might make"]
+        "answers": ["To correct a mistake a reader might make"],
+        "whyRight": "The name hedgehog contains the word hedge, so a reader might think that hedges are its food. The word “Despite” shows that the truth is not what the name suggests.",
+        "whyNot": "The sentence says nothing about where hedges grow, how much hedgehogs eat or what their spines are like. The spines are described in an earlier section of the text."
       },
       {
         "id": "insectivores-means",
@@ -242,7 +276,9 @@
           "They mostly eat insects and other small creatures.",
           "They eat hedges."
         ],
-        "answers": ["They mostly eat insects and other small creatures."]
+        "answers": ["They mostly eat insects and other small creatures."],
+        "whyRight": "The text explains the word straight away: “which means that most of their diet is made up of insects and other small creatures”. The words which means that often introduce a definition.",
+        "whyNot": "An animal that mostly eats plants is a herbivore. Being active at night is called nocturnal, and it isn't about diet. The text says clearly that hedgehogs “do not eat hedges!”"
       },
       {
         "id": "distance-in-a-night",
@@ -260,7 +296,9 @@
           "up to 2 km",
           "2km",
           "two km"
-        ]
+        ],
+        "whyRight": "The answer is in the section about food: “A hungry hedgehog can travel up to two kilometres in a single night”. The words up to show that this is the greatest distance.",
+        "whyNot": "A common slip is to pick up a different number. 25 centimetres is the length of an adult hedgehog, and 13 centimetres is the size of the hole in a fence."
       },
       {
         "id": "why-temperature-drops",
@@ -274,7 +312,9 @@
           "So that its spines grow",
           "So that it uses very little energy"
         ],
-        "answers": ["So that it uses very little energy"]
+        "answers": ["So that it uses very little energy"],
+        "whyRight": "The text gives the reason after the words so that: its temperature drops “so that they use very little energy”. Saving energy matters because food is hard to find in winter.",
+        "whyNot": "A hibernating hedgehog sleeps, so it isn't trying to stay awake or to find more food. The text describes spines, but it never says that they grow in the winter."
       },
       {
         "id": "not-milk",
@@ -283,7 +323,9 @@
         "prompt": "Which of these should you never give a hedgehog? Tick one.",
         "answerShape": "choice",
         "choices": ["Fresh water", "A pile of leaves", "Milk", "A wild corner"],
-        "answers": ["Milk"]
+        "answers": ["Milk"],
+        "whyRight": "The text gives a clear warning: “Never give hedgehogs milk, because it can make them very ill.” The word Never shows how important it is.",
+        "whyNot": "Fresh water, a pile of leaves and a wild corner are all things the text tells you to provide. They give hedgehogs something safe to drink and places to shelter."
       },
       {
         "id": "check-the-bonfire",
@@ -297,7 +339,9 @@
           "Hedgehogs like warm fires.",
           "The wood might be wet."
         ],
-        "answers": ["A hedgehog may be sleeping inside it."]
+        "answers": ["A hedgehog may be sleeping inside it."],
+        "whyRight": "The text says that hedgehogs nest under “a pile of logs” and among dry leaves. A bonfire is a heap of similar things, so a hedgehog could easily have chosen it as a nest.",
+        "whyNot": "Dry leaves and wet wood are about how well a fire burns, but this section is about keeping hedgehogs safe. The text never says that they like warm fires, which would badly hurt them."
       },
       {
         "id": "fallen-sharply",
@@ -311,7 +355,9 @@
           "Quickly and by a lot",
           "Loudly"
         ],
-        "answers": ["Quickly and by a lot"]
+        "answers": ["Quickly and by a lot"],
+        "whyRight": "Here sharply describes how the number has changed. A sharp fall is sudden and large, which fits with homes that “have disappeared” and roads that are “a serious danger”.",
+        "whyNot": "Sharply can be linked with a pointed edge, like a hedgehog's spine, but a number can't be pointed. Slowly and gently means the opposite, and loudly is about sound."
       },
       {
         "id": "first-topic",
@@ -325,7 +371,9 @@
           "What hedgehogs look like",
           "How hedgehogs survive the winter"
         ],
-        "answers": ["What hedgehogs look like"]
+        "answers": ["What hedgehogs look like"],
+        "whyRight": "The headings show the order of the text. After the introduction, the first one is “What do hedgehogs look like?”, before the sections on food, winter and helping.",
+        "whyNot": "What hedgehogs eat is the second section and surviving the winter is the third. How you can help comes at the end, after the reasons why help is needed."
       },
       {
         "id": "purpose-of-the-text",
@@ -339,7 +387,9 @@
           "To tell readers about hedgehogs and how to help them",
           "To explain how to build a garden shed"
         ],
-        "answers": ["To tell readers about hedgehogs and how to help them"]
+        "answers": ["To tell readers about hedgehogs and how to help them"],
+        "whyRight": "Most of the text gives facts about hedgehogs, and a whole section called “How can you help?” gives advice. The best answer has to cover both parts.",
+        "whyNot": "The text is factual, so it isn't a funny story. It describes hedgehogs as wild animals and never suggests keeping one as a pet. A shed is mentioned only as a place to nest under."
       },
       {
         "id": "another-heading",
@@ -353,7 +403,9 @@
           "Spines and more spines",
           "Sleeping through winter"
         ],
-        "answers": ["A creature in trouble"]
+        "answers": ["A creature in trouble"],
+        "whyRight": "A good heading tells you the main idea. This section says that hedgehog numbers have “fallen sharply”, their homes have “disappeared” and roads are “a serious danger”, so they are in trouble.",
+        "whyNot": "Dinner would suit the section on what hedgehogs eat, and spines would suit the one on what they look like. Sleeping through winter would suit the section on hibernation."
       }
     ]
   },
@@ -370,7 +422,9 @@
         "prompt": "At what time does the night train arrive at the platform? Tick one.",
         "answerShape": "choice",
         "choices": ["Nine o'clock", "Ten o'clock", "Midnight", "Dawn"],
-        "answers": ["Ten o'clock"]
+        "answers": ["Ten o'clock"],
+        "whyRight": "The poem opens with the time: “At ten o'clock the platform sighs”. The train rumbles out of the darkness in the same verse, so this is when it arrives.",
+        "whyNot": "Nine o'clock and midnight aren't mentioned in the poem. Dawn is when the journey ends, because the train slows down “when the eastern sky turns grey”."
       },
       {
         "id": "rows-of-moons",
@@ -384,7 +438,9 @@
           "They are very dirty.",
           "They are open."
         ],
-        "answers": ["They shine brightly in the dark."]
+        "answers": ["They shine brightly in the dark."],
+        "whyRight": "This is a simile, comparing the windows with moons by using the word like. A moon is a bright shape in a dark sky, and the word “glow” also tells you that the windows give out light.",
+        "whyNot": "Nothing in the verse suggests that the windows are broken or open. Very dirty windows would look dull, but these ones glow."
       },
       {
         "id": "missing-passenger",
@@ -398,7 +454,9 @@
           "A police officer",
           "A girl with a cello"
         ],
-        "answers": ["A police officer"]
+        "answers": ["A police officer"],
+        "whyRight": "The third verse lists the passengers: a sleepy man, a girl with a cello, a grandmother and a puppy. No police officer appears anywhere in the poem.",
+        "whyNot": "The puppy has “a paper tag”, the grandmother has a “knitting bag” and the girl “hugs a shining cello”. All three are in the third verse, so they are in the poem."
       },
       {
         "id": "empty-streets",
@@ -412,7 +470,9 @@
           "It is late at night and people are asleep.",
           "The streets have been closed for repairs."
         ],
-        "answers": ["It is late at night and people are asleep."]
+        "answers": ["It is late at night and people are asleep."],
+        "whyRight": "Put the clues together. The train leaves after ten o'clock at night, and it passes towns “where every curtain's drawn”. People are indoors and asleep, so nobody is out in the streets.",
+        "whyNot": "The poem doesn't mention a storm or any repairs. Only a few passengers climb aboard, so the whole town can't be on the train."
       },
       {
         "id": "sound-of-the-wheels",
@@ -421,7 +481,9 @@
         "prompt": "Look at the fifth verse. Find and copy the word that copies the sound of the wheels.",
         "answerShape": "words",
         "choices": [],
-        "answers": ["clickety-clack", "clickety clack"]
+        "answers": ["clickety-clack", "clickety clack"],
+        "whyRight": "Clickety-clack is an example of onomatopoeia, a word that sounds like the noise it describes. The verse says “Clickety-clack, the wheels begin”.",
+        "whyNot": "Words such as begin and spins tell you what is happening, but they don't imitate a sound. Hums and whistle do suggest sounds, but they are in other verses and don't describe the wheels."
       },
       {
         "id": "first-thing-passed",
@@ -435,7 +497,9 @@
           "Towns where every curtain's drawn",
           "Tunnels black as ink"
         ],
-        "answers": ["The sleeping fields"]
+        "answers": ["The sleeping fields"],
+        "whyRight": "Follow the poem in order. As soon as the wheels begin, the first thing listed is “the sleeping fields”, in the fifth verse.",
+        "whyNot": "The tunnels, the rivers and the towns are all in the sixth verse, which comes later. Tunnels black as ink are first in that verse, but the fields have already gone by."
       },
       {
         "id": "black-as-ink",
@@ -449,7 +513,9 @@
           "They are very dark.",
           "They are freshly painted."
         ],
-        "answers": ["They are very dark."]
+        "answers": ["They are very dark."],
+        "whyRight": "This simile compares the tunnels with ink. Black ink lets no light through, so the comparison tells you that the tunnels are completely dark.",
+        "whyNot": "Ink is wet and might remind you of paint, but the poem compares only the colour. Nothing tells you how long the tunnels are, so very short is just a guess."
       },
       {
         "id": "what-gran-dropped",
@@ -458,7 +524,9 @@
         "prompt": "What has the grandmother dropped?",
         "answerShape": "words",
         "choices": [],
-        "answers": ["a stitch", "stitch", "her stitch"]
+        "answers": ["a stitch", "stitch", "her stitch"],
+        "whyRight": "The seventh verse says “the grandmother has dropped a stitch”. This is a knitting phrase, which means that a loop of wool has slipped off her needle.",
+        "whyNot": "A common slip is to answer her knitting bag or her knitting, because she carries one in the third verse. The poem says that only a stitch was dropped."
       },
       {
         "id": "train-seems-alive",
@@ -472,7 +540,9 @@
           "By telling us the driver's name",
           "By listing every station"
         ],
-        "answers": ["By saying that it sighs and breathes"]
+        "answers": ["By saying that it sighs and breathes"],
+        "whyRight": "The poet uses personification, giving human actions to something that isn't alive. The train “stops to breathe a cloud of steam”, and at the end “It sighs again”.",
+        "whyNot": "The poem never gives a speed in miles per hour, a driver's name or a list of stations. Those would be plain facts about a train and wouldn't make it seem like a living thing."
       },
       {
         "id": "last-event",
@@ -486,7 +556,9 @@
           "The wheels begin to clack.",
           "The eastern sky turns grey."
         ],
-        "answers": ["The eastern sky turns grey."]
+        "answers": ["The eastern sky turns grey."],
+        "whyRight": "The eighth verse begins “And when the eastern sky turns grey”. That is dawn, near the end of the journey, so it comes after everything that happens at the first station.",
+        "whyNot": "The passengers climb aboard first, then the guard's whistle sounds as the doors shut, and next the wheels begin to clack. All three happen at the start of the night."
       },
       {
         "id": "mood-at-the-end",
@@ -500,7 +572,9 @@
           "Calm and hopeful",
           "Sad and lonely"
         ],
-        "answers": ["Calm and hopeful"]
+        "answers": ["Calm and hopeful"],
+        "whyRight": "The poet uses gentle, bright words: the train “settles down”, and travellers step out “with morning shining through and through”. New beginnings and sunshine make the mood calm and full of hope.",
+        "whyNot": "There is nothing to be frightened or gloomy about, because “not a passenger is lost”. The town is “still-sleeping”, so it isn't loud or angry, and stepping out “new” isn't sad or lonely."
       },
       {
         "id": "sum-up-the-poem",
@@ -516,7 +590,9 @@
         ],
         "answers": [
           "A train carries sleepy passengers safely through the night to a new town."
-        ]
+        ],
+        "whyRight": "A summary covers the whole poem. Passengers climb aboard at ten o'clock, sleep while the train travels, and step out in “some new, still-sleeping town”, with nobody lost on the way.",
+        "whyNot": "The train goes through tunnels but never breaks down. The puppy sleeps and dreams on the train and doesn't run away. The grandmother does knit, but she is only one small detail."
       }
     ]
   },
@@ -533,7 +609,9 @@
         "prompt": "What warms the water at the start of the water cycle? Tick one.",
         "answerShape": "choice",
         "choices": ["The Moon", "The wind", "The Sun", "The clouds"],
-        "answers": ["The Sun"]
+        "answers": ["The Sun"],
+        "whyRight": "The first step says, “The journey begins when the Sun warms the water in seas, lakes and rivers.” The Sun's heat is what turns some of the water into vapour.",
+        "whyNot": "The Moon isn't mentioned in the text, and neither is the wind. Clouds are, but they form later in the cycle and don't heat the water."
       },
       {
         "id": "why-a-dinosaur",
@@ -549,7 +627,9 @@
         ],
         "answers": [
           "To show that the water cycle has been going on for a very long time"
-        ]
+        ],
+        "whyRight": "The writer says that water has been making this journey “for billions of years”. Dinosaurs lived many millions of years ago, so the same water being drunk by one shows how old the cycle is.",
+        "whyNot": "The text doesn't explain how dinosaurs died out or say how thirsty they were. It isn't a story either: the dinosaur is one surprising example in a text about water."
       },
       {
         "id": "name-of-the-gas",
@@ -558,7 +638,9 @@
         "prompt": "Find and copy the name of the invisible gas that water turns into when it is heated.",
         "answerShape": "words",
         "choices": [],
-        "answers": ["water vapour", "vapour"]
+        "answers": ["water vapour", "vapour"],
+        "whyRight": "The text says that some of the water “turns into an invisible gas called water vapour”. The words called and invisible gas point you straight to the name.",
+        "whyNot": "Evaporation is the most common mix-up, but that is the name of the process, not of the gas. Steam isn't used in this text, so it can't be copied from it."
       },
       {
         "id": "other-sources-of-vapour",
@@ -576,7 +658,9 @@
           "washing",
           "wet washing hanging on a line",
           "washing on a line"
-        ]
+        ],
+        "whyRight": "The answer is in the last sentence of Step 1: vapour “also rises from the leaves of plants, and even from wet washing hanging on a line”. Either of these is right.",
+        "whyNot": "A common slip is to name the sea, a lake or a river, but the question says apart from those. A bathroom mirror is where vapour turns back into droplets, not where it rises from."
       },
       {
         "id": "what-droplets-form",
@@ -585,7 +669,9 @@
         "prompt": "What do billions of droplets form when they gather together? Tick one.",
         "answerShape": "choice",
         "choices": ["Rivers", "Puddles", "Snowflakes", "Clouds"],
-        "answers": ["Clouds"]
+        "answers": ["Clouds"],
+        "whyRight": "Step 2 tells you that “Billions of these droplets gather together to form clouds.” Each droplet is tiny, so it takes a huge number to make a cloud you can see.",
+        "whyNot": "Rivers and puddles are made of water that has already reached the ground. Snowflakes are a kind of precipitation, which falls from a cloud after it has formed."
       },
       {
         "id": "why-the-mirror",
@@ -599,7 +685,9 @@
           "To show that showers waste water",
           "To describe how plants give off water"
         ],
-        "answers": ["To give an everyday example of condensation"]
+        "answers": ["To give an everyday example of condensation"],
+        "whyRight": "The writer says, “You can see condensation at home, too”. The misty droplets on a cold mirror are a familiar example that helps you to picture what happens high in the sky.",
+        "whyNot": "The writer doesn't explain how to clean a mirror and says nothing about wasting water. Plants giving off water is in Step 1, about evaporation, not in this part."
       },
       {
         "id": "after-condensation",
@@ -608,7 +696,9 @@
         "prompt": "Which step comes straight after condensation? Tick one.",
         "answerShape": "choice",
         "choices": ["Evaporation", "Collection", "Precipitation", "Melting"],
-        "answers": ["Precipitation"]
+        "answers": ["Precipitation"],
+        "whyRight": "The steps are numbered. Condensation is Step 2, and the next heading is “Step 3: Precipitation”, when drops fall from the clouds.",
+        "whyNot": "Evaporation is Step 1, so it comes before condensation. Collection is Step 4, which is one step too late. Melting isn't one of the steps in this text."
       },
       {
         "id": "why-droplets-fall",
@@ -622,7 +712,9 @@
           "The wind pushes them down.",
           "The Sun pulls them down."
         ],
-        "answers": ["They become too heavy for the air to hold up."]
+        "answers": ["They become too heavy for the air to hold up."],
+        "whyRight": "Step 3 says the droplets “grow larger and heavier, until the air can no longer hold them up”. Joining together makes them heavy enough to fall.",
+        "whyNot": "The text doesn't say that the cloud gets hot or that the wind pushes the droplets down. The Sun warms the water at the start of the cycle, but it doesn't pull anything down."
       },
       {
         "id": "not-precipitation",
@@ -631,7 +723,9 @@
         "prompt": "Which of these is not a kind of precipitation? Tick one.",
         "answerShape": "choice",
         "choices": ["Rain", "Hail", "Steam", "Snow"],
-        "answers": ["Steam"]
+        "answers": ["Steam"],
+        "whyRight": "Precipitation is “any water that falls from the sky”. Steam doesn't fall as rain or ice does: it forms when water is heated, and it rises.",
+        "whyNot": "Rain, hail and snow are all named in Step 3 as things that fall from a cloud. Rain is liquid, while hail and snow fall when it is cold enough for water to freeze."
       },
       {
         "id": "order-of-the-steps",
@@ -645,7 +739,9 @@
           "Precipitation, collection, condensation, evaporation",
           "Collection, precipitation, evaporation, condensation"
         ],
-        "answers": ["Evaporation, condensation, precipitation, collection"]
+        "answers": ["Evaporation, condensation, precipitation, collection"],
+        "whyRight": "The numbered headings give the order. Water rises as vapour (evaporation), cools into droplets (condensation), falls (precipitation) and gathers on the ground (collection).",
+        "whyNot": "The other three orders each start with a later step. Water can't condense before it has evaporated, and it can't be collected on the ground before it has fallen from the clouds."
       },
       {
         "id": "reservoir-means",
@@ -659,7 +755,9 @@
           "A type of plant",
           "A misty mirror"
         ],
-        "answers": ["A large store of water"]
+        "answers": ["A large store of water"],
+        "whyRight": "The last paragraph says the water cycle “fills our rivers and reservoirs”. If something can be filled with water, it must hold it, and a reservoir is a large lake where water is stored for people to use.",
+        "whyNot": "Clouds and plants are both in the text, but neither is filled alongside the rivers. The misty mirror is only an example of condensation, from Step 2."
       },
       {
         "id": "sum-up-the-text",
@@ -675,7 +773,9 @@
         ],
         "answers": [
           "Water moves round and round between the sea, the sky and the land."
-        ]
+        ],
+        "whyRight": "The text describes a journey that goes round again and again: water rises from the sea, forms clouds, falls on the land and flows back until “the whole cycle begins again”.",
+        "whyNot": "The text never says that rain falls only in winter. It says clouds are made of water droplets, and it doesn't mention dust. The dinosaur is just one detail, and it didn't use up the water."
       }
     ]
   }

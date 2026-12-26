@@ -16,47 +16,65 @@
         {
           "ask": "What does \"bonjour\" mean?",
           "answer": "Hello",
-          "distractors": ["Goodbye", "Thank you", "Please"]
+          "distractors": ["Goodbye", "Thank you", "Please"],
+          "whyRight": "Bonjour is made from two French words, bon (good) and jour (day). French people say it to greet someone in the daytime.",
+          "whyNot": "Goodbye is au revoir, which you say when you leave. Thank you is merci, and please is s'il vous plaît."
         },
         {
           "ask": "What does \"au revoir\" mean?",
           "answer": "Goodbye",
-          "distractors": ["Hello", "Good night", "See you soon"]
+          "distractors": ["Hello", "Good night", "See you soon"],
+          "whyRight": "Au revoir means something like \"until we see each other again\". You say it when you are leaving.",
+          "whyNot": "Hello is bonjour, for when you meet. Good night is bonne nuit, and see you soon is à bientôt."
         },
         {
           "ask": "What does \"merci\" mean?",
           "answer": "Thank you",
-          "distractors": ["Please", "Sorry", "Yes"]
+          "distractors": ["Please", "Sorry", "Yes"],
+          "whyRight": "French people say merci when someone gives them something or helps them. It is a polite word, just like our thank you.",
+          "whyNot": "Please is s'il vous plaît, which you say when you ask for something. Sorry is pardon or désolé, and yes is oui."
         },
         {
           "ask": "What does \"s'il vous plaît\" mean?",
           "answer": "Please",
-          "distractors": ["Thank you", "Excuse me", "You're welcome"]
+          "distractors": ["Thank you", "Excuse me", "You're welcome"],
+          "whyRight": "S'il vous plaît means \"if it pleases you\". You add it when you ask for something politely, such as in a shop.",
+          "whyNot": "Thank you is merci, for after you get something. Excuse me is excusez-moi, and you're welcome is de rien."
         },
         {
           "ask": "What does \"bonsoir\" mean?",
           "answer": "Good evening",
-          "distractors": ["Good morning", "Goodbye", "Good night"]
+          "distractors": ["Good morning", "Goodbye", "Good night"],
+          "whyRight": "Bon means good and soir means evening. You say bonsoir instead of bonjour when you greet someone late in the day.",
+          "whyNot": "French people say bonjour in the morning. Goodbye is au revoir, and good night is bonne nuit, which you say at bedtime."
         },
         {
           "ask": "What does \"salut\" mean?",
           "answer": "Hi",
-          "distractors": ["Sorry", "Thanks", "Good night"]
+          "distractors": ["Sorry", "Thanks", "Good night"],
+          "whyRight": "Salut is a friendly, informal greeting. That means you use it with friends and family, just like hi in English.",
+          "whyNot": "Sorry is pardon or désolé, and thanks is merci. Good night is bonne nuit, which is for bedtime."
         },
         {
           "ask": "What does \"oui\" mean?",
           "answer": "Yes",
-          "distractors": ["No", "Hello", "Maybe"]
+          "distractors": ["No", "Hello", "Maybe"],
+          "whyRight": "Oui sounds like \"wee\". You say it when you agree or when something is true.",
+          "whyNot": "No is non in French, the opposite of oui. Hello is bonjour, and maybe is peut-être."
         },
         {
           "ask": "What does \"non\" mean?",
           "answer": "No",
-          "distractors": ["Yes", "Now", "Name"]
+          "distractors": ["Yes", "Now", "Name"],
+          "whyRight": "Non looks a lot like the English word no, and it means the same. The n at the end is not said clearly, because the sound goes through your nose.",
+          "whyNot": "Yes is oui, the opposite of non. Now is maintenant and name is nom, which looks like non but ends in m."
         },
         {
           "ask": "What does \"bonne nuit\" mean?",
           "answer": "Good night",
-          "distractors": ["Good evening", "Good day", "Good luck"]
+          "distractors": ["Good evening", "Good day", "Good luck"],
+          "whyRight": "Bonne means good and nuit means night. You say bonne nuit when someone is going to bed.",
+          "whyNot": "Good evening is bonsoir, which greets people. Good day is bonjour, and good luck is bonne chance."
         }
       ]
     },
@@ -74,47 +92,65 @@
         {
           "ask": "un, deux, trois … what comes next?",
           "answer": "quatre",
-          "distractors": ["cinq", "deux", "six"]
+          "distractors": ["cinq", "deux", "six"],
+          "whyRight": "The numbers count up in ones: 1, 2, 3. After trois (3) comes 4, which is quatre in French.",
+          "whyNot": "Cinq is 5, so it skips a number. Deux is 2, which has already been counted, and six is 6."
         },
         {
           "ask": "quatre, cinq, six … what comes next?",
           "answer": "sept",
-          "distractors": ["huit", "cinq", "neuf"]
+          "distractors": ["huit", "cinq", "neuf"],
+          "whyRight": "Quatre, cinq, six means 4, 5, 6. One more than 6 is 7, which is sept, and you do not say the p.",
+          "whyNot": "Huit is 8 and neuf is 9, so they come a little later. Cinq is 5, which has already been counted."
         },
         {
           "ask": "sept, huit, neuf … what comes next?",
           "answer": "dix",
-          "distractors": ["onze", "six", "douze"]
+          "distractors": ["onze", "six", "douze"],
+          "whyRight": "Sept, huit, neuf means 7, 8, 9. The next number is 10, which is dix and sounds like \"deess\".",
+          "whyNot": "Onze is 11 and douze is 12, so both come after dix. Six is 6, which comes before sept."
         },
         {
           "ask": "deux, quatre, six … what comes next?",
           "answer": "huit",
-          "distractors": ["sept", "dix", "neuf"]
+          "distractors": ["sept", "dix", "neuf"],
+          "whyRight": "Deux, quatre, six means 2, 4, 6. The pattern goes up in twos, so the next number is 8, or huit.",
+          "whyNot": "Sept is 7 and only goes up by one. Neuf is 9, which goes up by three, and dix is 10, the one after huit in this pattern."
         },
         {
           "ask": "dix, neuf, huit … what comes next?",
           "answer": "sept",
-          "distractors": ["six", "neuf", "onze"]
+          "distractors": ["six", "neuf", "onze"],
+          "whyRight": "Dix, neuf, huit means 10, 9, 8, so the numbers are counting down. One less than 8 is 7, which is sept.",
+          "whyNot": "Six is 6, so it comes after sept when you count down. Neuf is 9 and has already been said, and onze is 11, which goes the other way."
         },
         {
           "ask": "un, trois, cinq … what comes next?",
           "answer": "sept",
-          "distractors": ["six", "huit", "neuf"]
+          "distractors": ["six", "huit", "neuf"],
+          "whyRight": "Un, trois, cinq means 1, 3, 5. These odd numbers go up in twos, so 7 is next, and that is sept.",
+          "whyNot": "Six is 6, only one more than 5. Huit is 8, which is an even number, and neuf is 9, which comes after sept in this pattern."
         },
         {
           "ask": "zéro, un, deux … what comes next?",
           "answer": "trois",
-          "distractors": ["quatre", "treize", "dix"]
+          "distractors": ["quatre", "treize", "dix"],
+          "whyRight": "Zéro, un, deux means 0, 1, 2. The next number is 3, which is trois in French.",
+          "whyNot": "Quatre is 4, so it skips over 3. Treize is 13, which sounds a bit like trois, and dix is 10."
         },
         {
           "ask": "cinq, six, sept … what comes next?",
           "answer": "huit",
-          "distractors": ["neuf", "quatre", "dix"]
+          "distractors": ["neuf", "quatre", "dix"],
+          "whyRight": "Cinq, six, sept means 5, 6, 7. One more than 7 is 8, which is huit in French.",
+          "whyNot": "Neuf is 9, so it skips a number. Quatre is 4, which comes before cinq, and dix is 10."
         },
         {
           "ask": "six, cinq, quatre … what comes next?",
           "answer": "trois",
-          "distractors": ["deux", "cinq", "sept"]
+          "distractors": ["deux", "cinq", "sept"],
+          "whyRight": "Six, cinq, quatre means 6, 5, 4, so the numbers are going down. One less than 4 is 3, which is trois.",
+          "whyNot": "Deux is 2, which comes after trois when you count down. Cinq is 5 and has already been said, and sept is 7, which goes up instead."
         }
       ]
     },
@@ -132,52 +168,72 @@
         {
           "ask": "What colour is \"rouge\"?",
           "answer": "Red",
-          "distractors": ["Pink", "Orange", "Brown"]
+          "distractors": ["Pink", "Orange", "Brown"],
+          "whyRight": "Rouge is the colour of ripe tomatoes and strawberries. It is also the last stripe on the French flag, next to the white one.",
+          "whyNot": "Pink is rose in French. Orange is spelt the same in both languages, and brown is marron."
         },
         {
           "ask": "What colour is \"bleu\"?",
           "answer": "Blue",
-          "distractors": ["Black", "Brown", "Green"]
+          "distractors": ["Black", "Brown", "Green"],
+          "whyRight": "Bleu is nearly the same as our word blue, with the last two letters swapped. It is one of the colours on the French flag.",
+          "whyNot": "Black is noir and brown is marron. Green is vert, the colour of grass."
         },
         {
           "ask": "What colour is \"vert\"?",
           "answer": "Green",
-          "distractors": ["White", "Grey", "Purple"]
+          "distractors": ["White", "Grey", "Purple"],
+          "whyRight": "Vert is the colour of grass and leaves. The t at the end is silent, so it sounds like \"vair\".",
+          "whyNot": "White is blanc and grey is gris. Purple is violet, which also starts with v, so it is easy to mix up."
         },
         {
           "ask": "What colour is \"jaune\"?",
           "answer": "Yellow",
-          "distractors": ["Orange", "Green", "White"]
+          "distractors": ["Orange", "Green", "White"],
+          "whyRight": "Jaune is the colour of lemons and the sun. The j has a soft sound, like the s in treasure.",
+          "whyNot": "Orange is the same word in French. Green is vert, and white is blanc."
         },
         {
           "ask": "What colour is \"noir\"?",
           "answer": "Black",
-          "distractors": ["Brown", "White", "Blue"]
+          "distractors": ["Brown", "White", "Blue"],
+          "whyRight": "Noir is the colour of the sky at night. The letters oi in French sound like \"wa\", so you say \"nwar\".",
+          "whyNot": "Brown is marron and white is blanc, the opposite of noir. Blue is bleu."
         },
         {
           "ask": "What colour is \"blanc\"?",
           "answer": "White",
-          "distractors": ["Black", "Grey", "Pink"]
+          "distractors": ["Black", "Grey", "Pink"],
+          "whyRight": "Blanc is the colour of snow, and it is the middle stripe of the French flag. The c at the end is silent.",
+          "whyNot": "Black is noir. Blanc starts with bl like our word black, so they are easy to mix up. Grey is gris and pink is rose."
         },
         {
           "ask": "What colour is \"rose\"?",
           "answer": "Pink",
-          "distractors": ["Red", "Purple", "Orange"]
+          "distractors": ["Red", "Purple", "Orange"],
+          "whyRight": "Rose is the French word for pink, just like the colour of many roses. It is a word you can work out from a flower.",
+          "whyNot": "Red is rouge, which also starts with r. Purple is violet, and orange is the same in French and English."
         },
         {
           "ask": "What colour is \"marron\"?",
           "answer": "Brown",
-          "distractors": ["Red", "Purple", "Orange"]
+          "distractors": ["Red", "Purple", "Orange"],
+          "whyRight": "Marron is also the French name for a kind of chestnut, which is brown. That can help you remember the colour.",
+          "whyNot": "Red is rouge and purple is violet. Orange is spelt the same in both languages."
         },
         {
           "ask": "Finish it: \"Le ciel est …\" (The sky is …)",
           "answer": "bleu",
-          "distractors": ["rouge", "noir", "rose"]
+          "distractors": ["rouge", "noir", "rose"],
+          "whyRight": "Le ciel means the sky. On a clear day the sky is blue, and blue is bleu in French.",
+          "whyNot": "Rouge means red, noir means black and rose means pink. The sky may look like that at sunset or at night, but in the daytime it is usually blue."
         },
         {
           "ask": "Finish it: \"Le soleil est …\" (The sun is …)",
           "answer": "jaune",
-          "distractors": ["noir", "vert", "bleu"]
+          "distractors": ["noir", "vert", "bleu"],
+          "whyRight": "Le soleil means the sun. We usually draw the sun yellow, and yellow is jaune in French.",
+          "whyNot": "Noir means black, vert means green and bleu means blue. Bleu is better for the sky than for the sun."
         }
       ]
     },
@@ -195,47 +251,65 @@
         {
           "ask": "lundi, mardi, mercredi … what comes next?",
           "answer": "jeudi",
-          "distractors": ["vendredi", "samedi", "mardi"]
+          "distractors": ["vendredi", "samedi", "mardi"],
+          "whyRight": "These are the days Monday, Tuesday, Wednesday. Thursday comes next, and that is jeudi.",
+          "whyNot": "Vendredi is Friday and samedi is Saturday, so they come later. Mardi is Tuesday, which is already in the list."
         },
         {
           "ask": "jeudi, vendredi, samedi … what comes next?",
           "answer": "dimanche",
-          "distractors": ["lundi", "jeudi", "mardi"]
+          "distractors": ["lundi", "jeudi", "mardi"],
+          "whyRight": "These are the days Thursday, Friday, Saturday. Sunday comes next, and that is dimanche, the only French day that does not end in -di.",
+          "whyNot": "Lundi is Monday, the day after dimanche. Jeudi is Thursday, which is already in the list, and mardi is Tuesday."
         },
         {
           "ask": "samedi, dimanche … what comes next?",
           "answer": "lundi",
-          "distractors": ["mardi", "samedi", "vendredi"]
+          "distractors": ["mardi", "samedi", "vendredi"],
+          "whyRight": "Samedi is Saturday and dimanche is Sunday. After Sunday the week starts again with Monday, or lundi.",
+          "whyNot": "Mardi is Tuesday, so it skips a day. Samedi is Saturday, which has already been said, and vendredi is Friday, the day before samedi."
         },
         {
           "ask": "mardi, mercredi … what comes next?",
           "answer": "jeudi",
-          "distractors": ["lundi", "vendredi", "dimanche"]
+          "distractors": ["lundi", "vendredi", "dimanche"],
+          "whyRight": "Mardi is Tuesday and mercredi is Wednesday. The next day is Thursday, which is jeudi.",
+          "whyNot": "Lundi is Monday, the day before mardi. Vendredi is Friday, which skips a day, and dimanche is Sunday."
         },
         {
           "ask": "Today is lundi. What day is tomorrow?",
           "answer": "mardi",
-          "distractors": ["dimanche", "jeudi", "mercredi"]
+          "distractors": ["dimanche", "jeudi", "mercredi"],
+          "whyRight": "Lundi means Monday. The day after Monday is Tuesday, and that is mardi in French.",
+          "whyNot": "Dimanche is Sunday, which was yesterday. Mercredi is Wednesday and jeudi is Thursday, so they are more than one day away."
         },
         {
           "ask": "Today is vendredi. What day is tomorrow?",
           "answer": "samedi",
-          "distractors": ["jeudi", "dimanche", "lundi"]
+          "distractors": ["jeudi", "dimanche", "lundi"],
+          "whyRight": "Vendredi means Friday. The day after Friday is Saturday, which is samedi, the start of the weekend.",
+          "whyNot": "Jeudi is Thursday, which was yesterday. Dimanche is Sunday and lundi is Monday, so they come after samedi."
         },
         {
           "ask": "Yesterday was mercredi. What day is today?",
           "answer": "jeudi",
-          "distractors": ["mardi", "vendredi", "samedi"]
+          "distractors": ["mardi", "vendredi", "samedi"],
+          "whyRight": "Mercredi means Wednesday. If Wednesday was yesterday, today is one day later, so it is Thursday, or jeudi.",
+          "whyNot": "Mardi is Tuesday, the day before mercredi. Vendredi is Friday, which will be tomorrow, and samedi is Saturday."
         },
         {
           "ask": "Going backwards: dimanche, samedi, vendredi … what comes next?",
           "answer": "jeudi",
-          "distractors": ["lundi", "mercredi", "dimanche"]
+          "distractors": ["lundi", "mercredi", "dimanche"],
+          "whyRight": "These days go backwards: Sunday, Saturday, Friday. The day before Friday is Thursday, which is jeudi.",
+          "whyNot": "Lundi is Monday, which is the day after Sunday. Mercredi is Wednesday, one step too far back, and dimanche is Sunday, where the list began."
         },
         {
           "ask": "In France, which day starts the week?",
           "answer": "lundi",
-          "distractors": ["dimanche", "samedi", "mardi"]
+          "distractors": ["dimanche", "samedi", "mardi"],
+          "whyRight": "French calendars begin the week with Monday, which is lundi. The week then ends with dimanche.",
+          "whyNot": "Dimanche is Sunday, which starts the week on some calendars in other countries. Samedi is Saturday, and mardi is Tuesday, the second day."
         }
       ]
     },
@@ -254,55 +328,73 @@
           "ask": "I say \"woof\" and I am a pet. What am I in French?",
           "answer": "un chien",
           "distractors": ["un chat", "un lapin", "un oiseau"],
-          "model": "dog"
+          "model": "dog",
+          "whyRight": "Dogs say woof, and un chien means a dog. French dogs are said to go \"ouaf ouaf\"!",
+          "whyNot": "Un chat is a cat, which miaows. Un lapin is a rabbit, and un oiseau is a bird, which tweets."
         },
         {
           "ask": "I say \"miaow\" and I like to lap up milk. What am I in French?",
           "answer": "un chat",
           "distractors": ["un chien", "une souris", "un cheval"],
-          "model": "cat"
+          "model": "cat",
+          "whyRight": "Cats say miaow, and un chat means a cat. You say it like \"sha\", because the t is silent.",
+          "whyNot": "Un chien is a dog, which barks. Une souris is a mouse, which squeaks, and un cheval is a horse, which neighs."
         },
         {
           "ask": "I am small and grey, and I squeak. What am I in French?",
           "answer": "une souris",
           "distractors": ["un lapin", "un poisson", "un chat"],
-          "model": "mouse"
+          "model": "mouse",
+          "whyRight": "Mice are small and they squeak. Une souris means a mouse, and the s at the end is silent.",
+          "whyNot": "Un lapin is a rabbit, which has long ears. Un poisson is a fish, which lives in water, and un chat is a cat, which miaows."
         },
         {
           "ask": "I have long ears and I hop. What am I in French?",
           "answer": "un lapin",
           "distractors": ["un cheval", "une souris", "un oiseau"],
-          "model": "rabbit"
+          "model": "rabbit",
+          "whyRight": "Rabbits have long ears and hop along. Un lapin means a rabbit in French.",
+          "whyNot": "Un cheval is a horse, which gallops. Une souris is a mouse, which has small round ears, and un oiseau is a bird, which has wings."
         },
         {
           "ask": "I live in water and I swim. What am I in French?",
           "answer": "un poisson",
           "distractors": ["un oiseau", "un lapin", "un chien"],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "Fish live in water and swim with their fins. Un poisson means a fish, and it has the oi sound, \"wa\", in it.",
+          "whyNot": "Un oiseau is a bird, which mostly flies. Un lapin is a rabbit and un chien is a dog, and both of them live on land."
         },
         {
           "ask": "I have feathers and I fly. What am I in French?",
           "answer": "un oiseau",
           "distractors": ["un poisson", "un cheval", "une souris"],
-          "model": "bird"
+          "model": "bird",
+          "whyRight": "Birds are the only animals with feathers. Un oiseau means a bird, and you say it like \"wa-zo\".",
+          "whyNot": "Un poisson is a fish, which has scales. Un cheval is a horse and une souris is a mouse, and both of them have fur or hair."
         },
         {
           "ask": "I am big and you can ride me. What am I in French?",
           "answer": "un cheval",
           "distractors": ["un lapin", "un chat", "un poisson"],
-          "model": "horse"
+          "model": "horse",
+          "whyRight": "People ride horses, and un cheval means a horse. It is linked to our old word chivalry, which is about knights on horseback.",
+          "whyNot": "Un lapin is a rabbit and un chat is a cat, so both are far too small to ride. Un poisson is a fish, which lives in water."
         },
         {
           "ask": "I live on a farm and say \"moo\". What am I in French?",
           "answer": "une vache",
           "distractors": ["un cochon", "un mouton", "un cheval"],
-          "model": "cow"
+          "model": "cow",
+          "whyRight": "Cows live on farms and say moo. Une vache means a cow in French.",
+          "whyNot": "Un cochon is a pig, which oinks. Un mouton is a sheep, which goes baa, and un cheval is a horse, which neighs."
         },
         {
           "ask": "I live on a farm, I am pink and I say \"oink\". What am I in French?",
           "answer": "un cochon",
           "distractors": ["une vache", "un mouton", "un lapin"],
-          "model": "pig"
+          "model": "pig",
+          "whyRight": "Pigs are often pink and they oink. Un cochon means a pig in French.",
+          "whyNot": "Une vache is a cow, which moos. Un mouton is a sheep, which goes baa, and un lapin is a rabbit, which does not oink at all."
         }
       ]
     },
@@ -320,7 +412,9 @@
         {
           "ask": "Someone says \"Bonjour !\" Which is a good reply?",
           "answer": "Bonjour !",
-          "distractors": ["Au revoir !", "Merci !", "Bonne nuit !"]
+          "distractors": ["Au revoir !", "Merci !", "Bonne nuit !"],
+          "whyRight": "Bonjour means hello. When someone greets you, it is polite to greet them back with the same word.",
+          "whyNot": "Au revoir means goodbye, so it is for leaving. Merci means thank you, and bonne nuit means good night, for bedtime."
         },
         {
           "ask": "What does \"Comment ça va ?\" mean?",
@@ -329,42 +423,58 @@
             "What's your name?",
             "How old are you?",
             "Where do you live?"
-          ]
+          ],
+          "whyRight": "Comment means how, and ça va asks how things are going. People ask it to find out how you feel.",
+          "whyNot": "What's your name is Comment t'appelles-tu ? How old are you is Quel âge as-tu ? Where do you live is Où habites-tu ?"
         },
         {
           "ask": "Which is the best reply to \"Comment ça va ?\"",
           "answer": "Ça va bien, merci.",
-          "distractors": ["Je m'appelle Léo.", "J'ai huit ans.", "Au revoir."]
+          "distractors": ["Je m'appelle Léo.", "J'ai huit ans.", "Au revoir."],
+          "whyRight": "The question asks how you are. Ça va bien, merci means \"I'm well, thank you\", so it answers politely.",
+          "whyNot": "Je m'appelle Léo tells someone your name, and J'ai huit ans says you are eight. Au revoir means goodbye, which is for leaving."
         },
         {
           "ask": "Which is the best reply to \"Comment t'appelles-tu ?\"",
           "answer": "Je m'appelle Zoé.",
-          "distractors": ["J'ai sept ans.", "Ça va bien.", "J'habite à Paris."]
+          "distractors": ["J'ai sept ans.", "Ça va bien.", "J'habite à Paris."],
+          "whyRight": "The question means \"What is your name?\" You start the answer with Je m'appelle, which means \"I am called\".",
+          "whyNot": "J'ai sept ans means \"I am seven\", so it gives an age. Ça va bien means \"I'm well\", and J'habite à Paris means \"I live in Paris\"."
         },
         {
           "ask": "Which is the best reply to \"Quel âge as-tu ?\"",
           "answer": "J'ai huit ans.",
-          "distractors": ["Je m'appelle Tom.", "Ça va mal.", "Merci beaucoup."]
+          "distractors": ["Je m'appelle Tom.", "Ça va mal.", "Merci beaucoup."],
+          "whyRight": "The question means \"How old are you?\" J'ai huit ans tells your age, as huit is eight and ans means years.",
+          "whyNot": "Je m'appelle Tom gives a name. Ça va mal means \"things are going badly\", and merci beaucoup means \"thank you very much\"."
         },
         {
           "ask": "Someone asks \"Ça va ?\" Which reply means \"I'm not well\"?",
           "answer": "Ça ne va pas.",
-          "distractors": ["Ça va bien.", "Très bien !", "Super !"]
+          "distractors": ["Ça va bien.", "Très bien !", "Super !"],
+          "whyRight": "Ne and pas go around a French verb, or doing word, to mean not. So Ça ne va pas says that things are not going well.",
+          "whyNot": "Ça va bien means \"I'm well\". Très bien means \"very well\" and Super means \"great\", so all of them are happy replies."
         },
         {
           "ask": "Someone says \"Merci !\" Which is a good reply?",
           "answer": "De rien.",
-          "distractors": ["Pardon.", "Bonjour.", "Oui."]
+          "distractors": ["Pardon.", "Bonjour.", "Oui."],
+          "whyRight": "De rien means \"it's nothing\", and French people use it like \"you're welcome\". It is the polite reply to thank you.",
+          "whyNot": "Pardon means sorry or excuse me. Bonjour means hello, and oui means yes, so they do not fit after a thank you."
         },
         {
           "ask": "Your friend leaves and says \"Au revoir !\" Which is a good reply?",
           "answer": "Au revoir !",
-          "distractors": ["Bonjour !", "Merci !", "Ça va ?"]
+          "distractors": ["Bonjour !", "Merci !", "Ça va ?"],
+          "whyRight": "Au revoir means goodbye. When a friend is leaving and says it, you say goodbye back.",
+          "whyNot": "Bonjour means hello, for when you meet. Merci means thank you, and Ça va ? asks how someone is."
         },
         {
           "ask": "What does \"Et toi ?\" mean?",
           "answer": "And you?",
-          "distractors": ["Are you?", "It's you.", "Thank you."]
+          "distractors": ["Are you?", "It's you.", "Thank you."],
+          "whyRight": "Et means and, and toi means you. You say it to ask someone the same question that they asked you.",
+          "whyNot": "The word et means and, not are or it's. Thank you is merci in French."
         }
       ]
     },
@@ -383,59 +493,87 @@
           "ask": "Which word for \"the\" goes with \"chat\" (cat)?",
           "answer": "le (masculine)",
           "distractors": ["la (feminine)", "les (plural)", "l' (vowel start)"],
-          "model": "cat"
+          "model": "cat",
+          "whyRight": "Every French noun, or naming word, is masculine or feminine. Chat is masculine, so it goes with le: le chat.",
+          "whyNot": "La goes with feminine nouns, and les goes with more than one. L' is for words that start with a vowel sound, but chat starts with ch."
         },
         {
           "ask": "Which word for \"the\" goes with \"maison\" (house)?",
           "answer": "la (feminine)",
           "distractors": ["le (masculine)", "les (plural)", "l' (vowel start)"],
-          "model": "house"
+          "model": "house",
+          "whyRight": "Every French noun, or naming word, is masculine or feminine. Maison is feminine, so it goes with la: la maison.",
+          "whyNot": "Le goes with masculine nouns, and les goes with more than one. L' is for words that start with a vowel sound, but maison starts with m."
         },
         {
           "ask": "Which word for \"the\" goes with \"chiens\" (dogs)?",
           "answer": "les (plural)",
-          "distractors": ["le (masculine)", "la (feminine)", "l' (vowel start)"]
+          "distractors": [
+            "le (masculine)",
+            "la (feminine)",
+            "l' (vowel start)"
+          ],
+          "whyRight": "Chiens ends in s because there is more than one dog. That is called plural, and plural nouns go with les: les chiens.",
+          "whyNot": "Le is for just one masculine thing, like le chien. La is for one feminine thing, and l' is for one thing that starts with a vowel sound."
         },
         {
           "ask": "Which word for \"the\" goes with \"école\" (school)?",
           "answer": "l' (vowel start)",
           "distractors": ["le (masculine)", "la (feminine)", "les (plural)"],
-          "model": "school"
+          "model": "school",
+          "whyRight": "École starts with the vowel é. In front of a vowel, le or la gets shorter and becomes l', so it is easier to say: l'école.",
+          "whyNot": "Le école and la école would have two vowels bumping together, so French does not use them. Les is for more than one school."
         },
         {
           "ask": "Which word for \"the\" goes with \"pomme\" (apple)?",
           "answer": "la (feminine)",
           "distractors": ["le (masculine)", "les (plural)", "l' (vowel start)"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Pomme is a feminine noun, or naming word. Feminine nouns go with la, so you say la pomme.",
+          "whyNot": "Le goes with masculine nouns, and les would need more than one apple. L' is for words that start with a vowel sound, but pomme starts with p."
         },
         {
           "ask": "Which word for \"the\" goes with \"livre\" (book)?",
           "answer": "le (masculine)",
           "distractors": ["la (feminine)", "les (plural)", "l' (vowel start)"],
-          "model": "book"
+          "model": "book",
+          "whyRight": "Livre is a masculine noun, or naming word. Masculine nouns go with le, so you say le livre.",
+          "whyNot": "La goes with feminine nouns, and les would need more than one book. L' is for words that start with a vowel sound, but livre starts with l."
         },
         {
           "ask": "Which word for \"the\" goes with \"amis\" (friends)?",
           "answer": "les (plural)",
-          "distractors": ["le (masculine)", "la (feminine)", "l' (vowel start)"]
+          "distractors": [
+            "le (masculine)",
+            "la (feminine)",
+            "l' (vowel start)"
+          ],
+          "whyRight": "Amis has an s because there is more than one friend. Plural means more than one, and plural nouns go with les.",
+          "whyNot": "Le and la are only for one thing. L' does go in front of a vowel, but only for one friend, as in l'ami."
         },
         {
           "ask": "Which word for \"the\" goes with \"orange\" (orange)?",
           "answer": "l' (vowel start)",
           "distractors": ["le (masculine)", "la (feminine)", "les (plural)"],
-          "model": "orange"
+          "model": "orange",
+          "whyRight": "Orange starts with the vowel o. In front of a vowel, le or la gets shorter and becomes l', so you say l'orange.",
+          "whyNot": "Le orange and la orange would have two vowels bumping together, so French does not use them. Les is for more than one orange."
         },
         {
           "ask": "Which word for \"the\" goes with \"table\" (table)?",
           "answer": "la (feminine)",
           "distractors": ["le (masculine)", "les (plural)", "l' (vowel start)"],
-          "model": "table"
+          "model": "table",
+          "whyRight": "Table is a feminine noun in French, so it goes with la: la table. Even things that are not alive are masculine or feminine in French.",
+          "whyNot": "Le goes with masculine nouns, and les would need more than one table. L' is for words that start with a vowel sound, but table starts with t."
         },
         {
           "ask": "Which word for \"the\" goes with \"garçon\" (boy)?",
           "answer": "le (masculine)",
           "distractors": ["la (feminine)", "les (plural)", "l' (vowel start)"],
-          "model": "boy"
+          "model": "boy",
+          "whyRight": "Garçon means boy and is a masculine noun, so it goes with le: le garçon.",
+          "whyNot": "La goes with feminine nouns, like la fille, the girl. Les would need more than one boy, and l' is for words that start with a vowel sound."
         }
       ]
     },
@@ -453,52 +591,72 @@
         {
           "ask": "In \"petit\", the t at the end is silent.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Many French words end in a letter you write but do not say. Petit, which means small, sounds like \"puh-tee\".",
+          "whyNot": "If the t was said, it would sound like petite. That is the feminine spelling, where the extra e makes you say the t."
         },
         {
           "ask": "In \"trois\", you say the s at the end.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The s at the end of trois is silent. The word means three, and it sounds like \"trwa\".",
+          "whyNot": "In English we usually say the s at the end of a word, so it is easy to expect it here. In French, a final s is usually silent."
         },
         {
           "ask": "In \"grand\", the d at the end is silent.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Grand means big or tall. In French you stop before the d, so it sounds a bit like \"gron\", said through your nose.",
+          "whyNot": "In English we do say the d in grand, so it is easy to think French does too. You only hear the d in the feminine word grande."
         },
         {
           "ask": "The h at the start of \"hôtel\" is silent in French.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "French speakers do not breathe out an h sound. Hôtel starts with the o sound, a bit like \"oh-tel\".",
+          "whyNot": "In English we do say the h in hotel, so it is easy to mix them up. In French, h does not make a sound of its own at the start of a word."
         },
         {
           "ask": "In \"vert\", you say the t at the end out loud.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The t at the end of vert is silent. Vert means green, and it sounds like \"vair\".",
+          "whyNot": "A final t is usually silent in French. You do hear it in the feminine word verte, because the e after it wakes the t up."
         },
         {
           "ask": "In \"chat\", the t at the end is silent.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Chat means cat, and it sounds like \"sha\". The t is written but not said.",
+          "whyNot": "If you said the t, it would sound more like chatte, which is a female cat. A t at the very end of a French word is usually silent."
         },
         {
           "ask": "In \"souris\" (mouse), you say the s at the end.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The s at the end of souris is silent. It sounds like \"soo-ree\".",
+          "whyNot": "The s at the start of souris is said, but the one at the end is not. A final s in French is usually silent."
         },
         {
           "ask": "In \"chocolat\", the t at the end is silent.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "French chocolat ends with an \"a\" sound, like \"sho-ko-la\". The t at the end is not said.",
+          "whyNot": "In English we do say the t in chocolate, so it is easy to think it is said here. French chocolat has no e after the t, so the t stays silent."
         },
         {
           "ask": "In \"deux\", you say the x at the end.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The x at the end of deux is silent. Deux means two, and it rhymes with bleu.",
+          "whyNot": "In English an x at the end says \"ks\", as in box. In French, the x at the end of a word like deux is usually not said."
         },
         {
           "ask": "French speakers say the s at the end of \"Paris\".",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "French speakers say \"Pa-ree\". The s at the end is silent, as it is in many French words.",
+          "whyNot": "English speakers do say the s in Paris, so it is easy to mix up. In French, the s at the end is written but not heard."
         }
       ]
     },
@@ -520,47 +678,69 @@
             "Ding, dang, dong.",
             "Sonnez les matines !",
             "Bonjour !"
-          ]
+          ],
+          "whyRight": "The song first calls Brother Jacques twice, then asks him a question. Dormez-vous ? means \"Are you sleeping?\"",
+          "whyNot": "Sonnez les matines comes after the question, and ding, dang, dong is the last line. Bonjour means hello and is not in the song."
         },
         {
           "ask": "\"Dormez-vous ? Dormez-vous ? …\" Which line comes next?",
           "answer": "Sonnez les matines !",
-          "distractors": ["Frère Jacques", "Ding, dang, dong.", "Au revoir !"]
+          "distractors": ["Frère Jacques", "Ding, dang, dong.", "Au revoir !"],
+          "whyRight": "First the singer asks if Jacques is asleep. Then they tell him to ring the morning bells: Sonnez les matines !",
+          "whyNot": "Frère Jacques is the first line, and ding, dang, dong comes at the very end. Au revoir means goodbye and is not in the song."
         },
         {
           "ask": "\"Sonnez les matines ! Sonnez les matines ! …\" Which line comes next?",
           "answer": "Ding, dang, dong.",
-          "distractors": ["Dormez-vous ?", "Frère Jacques", "Bonne nuit !"]
+          "distractors": ["Dormez-vous ?", "Frère Jacques", "Bonne nuit !"],
+          "whyRight": "Sonnez les matines tells Jacques to ring the morning bells. Then we hear the bells ring: ding, dang, dong.",
+          "whyNot": "Frère Jacques is the first line and Dormez-vous ? is the second, so both have already been sung. Bonne nuit means good night and is not in the song."
         },
         {
           "ask": "In the song, what does \"frère\" mean?",
           "answer": "brother",
-          "distractors": ["sister", "father", "friend"]
+          "distractors": ["sister", "father", "friend"],
+          "whyRight": "Frère means brother. In the song, Jacques is a monk, and monks who live together call each other brother.",
+          "whyNot": "Sister is sœur and father is père, which rhymes with frère. Friend is ami."
         },
         {
           "ask": "What does \"Dormez-vous ?\" ask?",
           "answer": "Are you sleeping?",
-          "distractors": ["Are you eating?", "Are you happy?", "Where are you?"]
+          "distractors": [
+            "Are you eating?",
+            "Are you happy?",
+            "Where are you?"
+          ],
+          "whyRight": "Dormez comes from dormir, to sleep, and vous means you. Our word dormitory, a room for sleeping, is from the same family.",
+          "whyNot": "Are you eating is Mangez-vous ? Happy is content, and where is où, but none of those words are in this question."
         },
         {
           "ask": "In the song, \"ding, dang, dong\" is the sound of …",
           "answer": "bells",
-          "distractors": ["a dog", "rain", "a drum"]
+          "distractors": ["a dog", "rain", "a drum"],
+          "whyRight": "Jacques has to ring the bells, and ding, dang, dong is the sound they make. It is like \"ding dong\" in English.",
+          "whyNot": "A French dog goes \"ouaf\". Rain makes a plip plop sound, and a drum goes boom."
         },
         {
           "ask": "\"Sonnez les matines !\" tells Jacques to …",
           "answer": "ring the bells",
-          "distractors": ["wake the dog", "sing a song", "eat breakfast"]
+          "distractors": ["wake the dog", "sing a song", "eat breakfast"],
+          "whyRight": "Sonnez means ring, and les matines are the bells for an early morning church service. Jacques has slept in and needs to ring them!",
+          "whyNot": "There is no dog in the song, as dog is chien. Sing is chantez, and eat is mangez, but the song says sonnez."
         },
         {
           "ask": "What is the English version of the song called?",
           "answer": "Are You Sleeping?",
-          "distractors": ["Twinkle Twinkle", "Row Your Boat", "Old MacDonald"]
+          "distractors": ["Twinkle Twinkle", "Row Your Boat", "Old MacDonald"],
+          "whyRight": "The English song has the same tune. It starts \"Are you sleeping?\", which is what Dormez-vous ? means.",
+          "whyNot": "Twinkle Twinkle is about a star, Row Your Boat is about a stream, and Old MacDonald is about a farm. They all have different tunes."
         },
         {
           "ask": "Which word in the song is a person's name?",
           "answer": "Jacques",
-          "distractors": ["frère", "matines", "dormez"]
+          "distractors": ["frère", "matines", "dormez"],
+          "whyRight": "Jacques is a boy's name in France. The capital J is a clue, because names start with a capital letter.",
+          "whyNot": "Frère means brother. Matines are the early morning bells, and dormez is the word for sleep, so none of them are names."
         }
       ]
     },
@@ -578,17 +758,23 @@
         {
           "ask": "Fill the gap: \"Je m'… Sophie.\" (My name is Sophie.)",
           "answer": "appelle",
-          "distractors": ["appelles", "suis", "ai"]
+          "distractors": ["appelles", "suis", "ai"],
+          "whyRight": "Je m'appelle means \"I call myself\". With je, which means I, the verb ends in -e: appelle.",
+          "whyNot": "Appelles has an extra s, which goes with tu (you). Suis means am, and ai means have, so they do not fit after m' here."
         },
         {
           "ask": "Fill the gap: \"J'… huit ans.\" (I am eight.)",
           "answer": "ai",
-          "distractors": ["suis", "as", "est"]
+          "distractors": ["suis", "as", "est"],
+          "whyRight": "In French you say that you have years, not that you are an age. J'ai means \"I have\", so J'ai huit ans is \"I have eight years\".",
+          "whyNot": "Suis means am, as in English, but French uses have for ages. As goes with tu (you), and est means is."
         },
         {
           "ask": "Which means \"I am eight years old\"?",
           "answer": "J'ai huit ans.",
-          "distractors": ["Je suis huit.", "J'ai huit an.", "Il a huit ans."]
+          "distractors": ["Je suis huit.", "J'ai huit an.", "Il a huit ans."],
+          "whyRight": "French uses avoir, to have, for ages. J'ai huit ans means \"I have eight years\", and ans has an s because there are eight of them.",
+          "whyNot": "Je suis huit means \"I am eight\", which French does not say for ages. J'ai huit an needs an s on ans, and Il a huit ans is about a boy: \"He is eight\"."
         },
         {
           "ask": "Which means \"My name is Tom\"?",
@@ -597,7 +783,9 @@
             "Il s'appelle Tom.",
             "Tu t'appelles Tom.",
             "Je suis appelle Tom"
-          ]
+          ],
+          "whyRight": "Je means I, and Je m'appelle means \"I call myself\". You just add your name at the end.",
+          "whyNot": "Il s'appelle Tom means \"His name is Tom\", and Tu t'appelles Tom means \"Your name is Tom\". Je suis appelle mixes up two verbs, \"I am\" and \"call\"."
         },
         {
           "ask": "Which means \"I have a dog\"?",
@@ -607,7 +795,9 @@
             "J'ai une chien.",
             "Il a un chien."
           ],
-          "model": "dog"
+          "model": "dog",
+          "whyRight": "J'ai means \"I have\". Chien is a masculine noun, so a dog is un chien.",
+          "whyNot": "Je suis un chien means \"I am a dog\"! J'ai une chien uses the feminine une by mistake, and Il a un chien means \"He has a dog\"."
         },
         {
           "ask": "Which means \"I have a sister\"?",
@@ -616,7 +806,9 @@
             "J'ai un sœur.",
             "Je suis une sœur.",
             "J'ai une frère."
-          ]
+          ],
+          "whyRight": "J'ai means \"I have\". Sœur is a feminine noun, so it goes with une.",
+          "whyNot": "J'ai un sœur uses the masculine un by mistake. Je suis une sœur means \"I am a sister\", and frère means brother, not sister."
         },
         {
           "ask": "Change \"J'ai un chat.\" so it means \"I have a dog\".",
@@ -626,7 +818,9 @@
             "J'ai un chat.",
             "J'ai deux chats."
           ],
-          "model": "dog"
+          "model": "dog",
+          "whyRight": "Chat means cat and chien means dog. You only need to swap that one word, because both nouns use un.",
+          "whyNot": "J'ai un lapin means \"I have a rabbit\". J'ai un chat still means \"I have a cat\", and J'ai deux chats means \"I have two cats\"."
         },
         {
           "ask": "Which means \"I live in London\"?",
@@ -635,12 +829,16 @@
             "J'habite en Londres",
             "Je suis Londres.",
             "J'ai à Londres."
-          ]
+          ],
+          "whyRight": "J'habite means \"I live\". Before the name of a town or city, French uses à, and Londres is the French name for London.",
+          "whyNot": "En goes with many countries, like en France, but not with cities. Je suis Londres means \"I am London\", and J'ai à Londres means \"I have in London\"."
         },
         {
           "ask": "Which means \"I have a brother\"?",
           "answer": "J'ai un frère.",
-          "distractors": ["J'ai une frère.", "Je suis frère.", "J'ai un sœur."]
+          "distractors": ["J'ai une frère.", "Je suis frère.", "J'ai un sœur."],
+          "whyRight": "J'ai means \"I have\". Frère is a masculine noun, so a brother is un frère.",
+          "whyNot": "J'ai une frère uses the feminine une by mistake. Je suis frère means \"I am brother\", and sœur means sister, not brother."
         }
       ]
     }

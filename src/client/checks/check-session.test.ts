@@ -13,7 +13,7 @@ import {
   findMainCheckSkillId,
   finishCheckPause,
   markReadAloudQuestion,
-  moveOnFromShownAnswer,
+  moveOnFromSettledQuestion,
   startCheckAfterWarmUp,
   startCheckSession,
   type CheckSession,
@@ -32,6 +32,8 @@ const buildQuestion = (
   answerShape: "number",
   choices: [],
   acceptedAnswers: [String(answer)],
+  whyRight: "It fits the sum.",
+  whyNot: "They do not fit.",
 });
 
 const paper: CheckPaper = {
@@ -123,12 +125,19 @@ describe("a Timed Check with a clock for each question", () => {
     expect(answerCheckQuestion(session, "4", 100).session.stage).toEqual({
       kind: "warming-up",
       index: 0,
+      wrongAnswerCount: 1,
+      wrongAnswers: ["4"],
       feedback: "wrong",
     });
-    const warmedUp = answerCheckQuestion(session, "5", 100);
-    expect(warmedUp.answered).toBeUndefined();
-    expect(warmedUp.session.stage.kind).toBe("ready-to-start");
-    const started = startCheckAfterWarmUp(warmedUp.session, 10_000);
+    const right = answerCheckQuestion(session, "5", 100);
+    expect(right.answered).toBeUndefined();
+    expect(right.session.stage).toMatchObject({
+      kind: "warming-up",
+      feedback: "right",
+    });
+    const warmedUp = moveOnFromSettledQuestion(right.session, 200);
+    expect(warmedUp.stage.kind).toBe("ready-to-start");
+    const started = startCheckAfterWarmUp(warmedUp, 10_000);
     expect(findCheckDeadline(started)).toBe(16_000);
     expect(started.outcomes).toEqual([]);
   });
@@ -162,14 +171,18 @@ describe("Practice", () => {
       wrongAnswerCount: 1,
     });
     const twice = answerCheckQuestion(once.session, "8", 200);
-    expect(twice.session.stage).toMatchObject({ feedback: "answer-shown" });
-    const movedOn = moveOnFromShownAnswer(twice.session, 300);
-    expect(movedOn.answered).toMatchObject({
+    expect(twice.session.stage).toMatchObject({
+      feedback: "answer-shown",
+      wrongAnswers: ["7", "8"],
+    });
+    expect(twice.answered).toMatchObject({
       isRightFirstTime: false,
       wrongAnswerCount: 2,
     });
-    expect(movedOn.session.outcomes[0].isRight).toBe(false);
-    expect(findCurrentCheckQuestion(movedOn.session)?.key).toBe("q2");
+    expect(twice.session.outcomes[0].isRight).toBe(false);
+    const movedOn = moveOnFromSettledQuestion(twice.session, 300);
+    expect(movedOn.outcomes).toHaveLength(1);
+    expect(findCurrentCheckQuestion(movedOn)?.key).toBe("q2");
   });
 
   it("counts a right answer after a wrong one as practised, not right first time", () => {
@@ -182,9 +195,25 @@ describe("Practice", () => {
     });
     expect(right.session.stage).toMatchObject({
       kind: "answering",
-      index: 1,
+      index: 0,
       feedback: "right",
     });
+    expect(moveOnFromSettledQuestion(right.session, 300).stage).toMatchObject({
+      kind: "answering",
+      index: 1,
+      feedback: "none",
+    });
+  });
+
+  it("takes no more answers to a question that is over, and moves on from no other", () => {
+    const session = start(timesTables, "practice");
+    const right = answerCheckQuestion(session, "1", 100).session;
+
+    expect(answerCheckQuestion(right, "1", 200)).toEqual({
+      session: right,
+      answered: undefined,
+    });
+    expect(moveOnFromSettledQuestion(session, 100)).toBe(session);
   });
 
   it("ignores an empty answer", () => {

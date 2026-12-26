@@ -15,7 +15,9 @@
             "marker": "source"
           },
           "answer": "Source",
-          "wrongAnswers": ["Mouth", "Meander", "Delta"]
+          "wrongAnswers": ["Mouth", "Meander", "Delta"],
+          "whyRight": "The source is the place where a river begins, usually high in hills or mountains. Rain, melting snow or a spring feeds the first small stream.",
+          "whyNot": "The mouth is the opposite end, where the river meets the sea. A meander is a bend further down the river. A delta is flat land built from mud and sand near the sea."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -23,7 +25,9 @@
             "marker": "tributary"
           },
           "answer": "Tributary",
-          "wrongAnswers": ["Waterfall", "Ox-bow lake", "Estuary"]
+          "wrongAnswers": ["Waterfall", "Ox-bow lake", "Estuary"],
+          "whyRight": "A tributary is a smaller stream or river that flows into a bigger one. It adds its water to the main river, which grows wider as it goes.",
+          "whyNot": "A waterfall is where the river drops over a ledge of rock. An ox-bow lake is a curved lake cut off from the river. An estuary is the wide part where river water mixes with the sea."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -31,7 +35,9 @@
             "marker": "confluence"
           },
           "answer": "Confluence",
-          "wrongAnswers": ["Source", "Waterfall", "Delta"]
+          "wrongAnswers": ["Source", "Waterfall", "Delta"],
+          "whyRight": "A confluence is the place where two rivers join together. After it, the main river carries the water of both.",
+          "whyNot": "The source is where a river begins. A waterfall is a sudden drop over a ledge of rock. A delta is where a river splits into smaller channels, which is almost the opposite of joining."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -39,7 +45,9 @@
             "marker": "waterfall"
           },
           "answer": "Waterfall",
-          "wrongAnswers": ["Floodplain", "Estuary", "Confluence"]
+          "wrongAnswers": ["Floodplain", "Estuary", "Confluence"],
+          "whyRight": "A waterfall forms where the river flows over hard rock and then soft rock. The soft rock wears away faster, which leaves a steep drop for the water to fall over.",
+          "whyNot": "A floodplain is the flat land beside a river. An estuary is the wide part where the river meets the sea. A confluence is where two rivers join."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -47,7 +55,9 @@
             "marker": "meander"
           },
           "answer": "Meander",
-          "wrongAnswers": ["Source", "Waterfall", "Estuary"]
+          "wrongAnswers": ["Source", "Waterfall", "Estuary"],
+          "whyRight": "A meander is a bend in a river. Water flows faster on the outside of the bend and wears the bank away, so the bend slowly grows.",
+          "whyNot": "The source is where the river begins. A waterfall is a steep drop over rock. An estuary is the wide part of the river where it meets the sea."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -55,7 +65,9 @@
             "marker": "ox-bow-lake"
           },
           "answer": "Ox-bow lake",
-          "wrongAnswers": ["Source", "Waterfall", "Tributary"]
+          "wrongAnswers": ["Source", "Waterfall", "Tributary"],
+          "whyRight": "An ox-bow lake is a curved lake beside a river. It was once a big bend, but the river cut straight across the neck and left the bend behind.",
+          "whyNot": "The source is where the river begins. A waterfall is a steep drop over rock. A tributary is a stream that joins the main river, but an ox-bow lake has been cut off from it."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -63,7 +75,9 @@
             "marker": "floodplain"
           },
           "answer": "Floodplain",
-          "wrongAnswers": ["Source", "Waterfall", "Tributary"]
+          "wrongAnswers": ["Source", "Waterfall", "Tributary"],
+          "whyRight": "A floodplain is the wide, flat land on each side of a river. When the river floods, water spreads over it and leaves behind mud, which makes good soil for farming.",
+          "whyNot": "The source is where the river begins, high up in the hills. A waterfall is a steep drop over rock. A tributary is a smaller stream that joins the main river."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -71,7 +85,9 @@
             "marker": "mouth"
           },
           "answer": "Mouth",
-          "wrongAnswers": ["Source", "Meander", "Tributary"]
+          "wrongAnswers": ["Source", "Meander", "Tributary"],
+          "whyRight": "The mouth is where a river ends, as it flows into the sea or a lake. You can think of the river pouring out through an open mouth.",
+          "whyNot": "The source is the opposite end, where the river begins. A meander is a bend along the way. A tributary is a smaller stream that joins the main river."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -79,7 +95,9 @@
             "marker": "estuary"
           },
           "answer": "Estuary",
-          "wrongAnswers": ["Source", "Waterfall", "Ox-bow lake"]
+          "wrongAnswers": ["Source", "Waterfall", "Ox-bow lake"],
+          "whyRight": "An estuary is the wide mouth of a river where fresh river water mixes with salty seawater. The tide flows in and out of it.",
+          "whyNot": "The source is where the river begins, far from the sea. A waterfall is a steep drop over rock. An ox-bow lake is a curved lake cut off from the river."
         },
         {
           "ask": "Which river feature is the marker pointing at?",
@@ -87,7 +105,9 @@
             "marker": "delta"
           },
           "answer": "Delta",
-          "wrongAnswers": ["Source", "Waterfall", "Confluence"]
+          "wrongAnswers": ["Source", "Waterfall", "Confluence"],
+          "whyRight": "A delta forms when a river slows down at the sea and drops its mud and sand. This builds new, flat land, and the river splits into smaller channels to cross it.",
+          "whyNot": "The source is where the river begins. A waterfall is a steep drop over rock. A confluence is where two rivers join into one, but at a delta one river splits into several."
         },
         {
           "ask": "This is where the river begins. What is it called?",
@@ -95,7 +115,9 @@
             "marker": "source"
           },
           "answer": "Source",
-          "wrongAnswers": ["Mouth", "Floodplain", "Estuary"]
+          "wrongAnswers": ["Mouth", "Floodplain", "Estuary"],
+          "whyRight": "A river's source is its starting point. The word source means where something comes from, and the water often comes from a spring or from rain on high ground.",
+          "whyNot": "The mouth is where a river ends, not where it begins. An estuary is a wide kind of mouth. A floodplain is the flat land beside the lower part of a river."
         },
         {
           "ask": "Two rivers join together here. What is this place called?",
@@ -103,7 +125,9 @@
             "marker": "confluence"
           },
           "answer": "Confluence",
-          "wrongAnswers": ["Meander", "Source", "Waterfall"]
+          "wrongAnswers": ["Meander", "Source", "Waterfall"],
+          "whyRight": "When two rivers meet and carry on as one, the meeting place is called a confluence. The word comes from Latin for flowing together.",
+          "whyNot": "A meander is a bend in just one river. The source is where a river begins. A waterfall is where a river drops over a ledge of rock."
         }
       ]
     },
@@ -121,7 +145,9 @@
             "marker": "evaporation"
           },
           "answer": "Evaporation",
-          "wrongAnswers": ["Condensation", "Precipitation", "Transpiration"]
+          "wrongAnswers": ["Condensation", "Precipitation", "Transpiration"],
+          "whyRight": "The Sun heats water in the sea, and some of it turns into an invisible gas called water vapour. This is evaporation, and the vapour rises into the air.",
+          "whyNot": "Condensation is the opposite change, when vapour cools into droplets. Precipitation is water falling from clouds. Transpiration also makes vapour, but it comes from the leaves of plants."
         },
         {
           "ask": "Which stage of the water cycle is shown?",
@@ -129,7 +155,9 @@
             "marker": "condensation"
           },
           "answer": "Condensation",
-          "wrongAnswers": ["Precipitation", "Collection", "Infiltration"]
+          "wrongAnswers": ["Precipitation", "Collection", "Infiltration"],
+          "whyRight": "High up, the air is colder. Water vapour cools there and turns back into tiny drops of water, which gather to make clouds. This change is condensation.",
+          "whyNot": "Precipitation is when the drops get heavy and fall. Collection is when water gathers in rivers, lakes and the sea. Infiltration is when water soaks into the ground."
         },
         {
           "ask": "Which stage of the water cycle is shown?",
@@ -137,7 +165,9 @@
             "marker": "precipitation"
           },
           "answer": "Precipitation",
-          "wrongAnswers": ["Collection", "Transpiration", "Evaporation"]
+          "wrongAnswers": ["Collection", "Transpiration", "Evaporation"],
+          "whyRight": "Precipitation is any water that falls from clouds. Rain, snow, sleet and hail are all kinds of precipitation.",
+          "whyNot": "Collection happens afterwards, when fallen water gathers in rivers and the sea. Transpiration is vapour leaving plants. Evaporation is water rising as vapour, so it goes up rather than down."
         },
         {
           "ask": "Which stage of the water cycle is shown?",
@@ -145,7 +175,9 @@
             "marker": "collection"
           },
           "answer": "Collection",
-          "wrongAnswers": ["Transpiration", "Infiltration", "Condensation"]
+          "wrongAnswers": ["Transpiration", "Infiltration", "Condensation"],
+          "whyRight": "After rain falls, it runs downhill into streams, rivers and lakes, and most of it ends up in the sea. This gathering of water is called collection.",
+          "whyNot": "Transpiration is vapour leaving plants. Infiltration is water soaking down into the soil. Condensation is vapour cooling into droplets to make clouds."
         },
         {
           "ask": "Which stage of the water cycle is shown?",
@@ -153,7 +185,9 @@
             "marker": "transpiration"
           },
           "answer": "Transpiration",
-          "wrongAnswers": ["Infiltration", "Evaporation", "Precipitation"]
+          "wrongAnswers": ["Infiltration", "Evaporation", "Precipitation"],
+          "whyRight": "Plants take in water through their roots and lose some through tiny holes in their leaves. It leaves as water vapour, and this is called transpiration.",
+          "whyNot": "Infiltration is water going down into the soil. Evaporation makes vapour too, but from places like seas and puddles. Precipitation is water falling from clouds."
         },
         {
           "ask": "Which stage of the water cycle is shown?",
@@ -161,7 +195,9 @@
             "marker": "infiltration"
           },
           "answer": "Infiltration",
-          "wrongAnswers": ["Evaporation", "Condensation", "Collection"]
+          "wrongAnswers": ["Evaporation", "Condensation", "Collection"],
+          "whyRight": "Infiltration is when water soaks down into the soil and through tiny gaps in the rock. Some of it is stored there, and plant roots can drink it.",
+          "whyNot": "Evaporation is water rising into the air as vapour. Condensation is vapour cooling to make clouds. Collection is water gathering on the surface, in rivers, lakes and the sea."
         },
         {
           "ask": "What is happening where the arrows point?",
@@ -173,7 +209,9 @@
             "Vapour cools into cloud",
             "Water flows back to sea",
             "Water soaks into ground"
-          ]
+          ],
+          "whyRight": "The Sun's heat gives the water enough energy to change from a liquid into a gas, called water vapour. The arrows go up because the vapour rises.",
+          "whyNot": "Vapour cooling into cloud happens later, high in the cold air. Water flowing back to the sea stays liquid, and so does water soaking into the ground. Both of those move down, not up."
         },
         {
           "ask": "What is happening where the arrows point?",
@@ -185,7 +223,9 @@
             "Rain falls from clouds",
             "Plants give off vapour",
             "Water turns to vapour"
-          ]
+          ],
+          "whyRight": "The higher you go, the colder the air gets. The cold makes the water vapour turn back into tiny liquid drops, and millions of them together make a cloud.",
+          "whyNot": "Rain falls after the cloud has formed. Plants giving off vapour happens down among the leaves. Water turning to vapour is the opposite change, and it needs heat."
         },
         {
           "ask": "What is happening where the arrows point?",
@@ -197,7 +237,9 @@
             "Water flows back to sea",
             "Water soaks into ground",
             "Vapour cools into cloud"
-          ]
+          ],
+          "whyRight": "Drops in a cloud bump together and grow. When they are too heavy to stay up, they fall as rain.",
+          "whyNot": "Water flowing back to the sea and water soaking into the ground both happen after the rain has landed. Vapour cooling into cloud happens before the rain can fall."
         },
         {
           "ask": "What is happening where the arrows point?",
@@ -209,7 +251,9 @@
             "Plants give off vapour",
             "Water turns to vapour",
             "Rain falls from clouds"
-          ]
+          ],
+          "whyRight": "Water always flows downhill. Rain that lands on hills runs into streams and rivers, and they carry it back to the sea.",
+          "whyNot": "Plants giving off vapour and water turning to vapour both send water up into the air. Rain falling from clouds happens first, before the rivers can carry the water away."
         },
         {
           "ask": "What is happening where the arrows point?",
@@ -221,7 +265,9 @@
             "Water soaks into ground",
             "Vapour cools into cloud",
             "Water flows back to sea"
-          ]
+          ],
+          "whyRight": "A plant's roots drink water from the soil. The water travels up to the leaves, and some leaves as vapour through tiny holes.",
+          "whyNot": "Water soaking into the ground moves down, before the roots take it in. Vapour cools into cloud high in the sky. Water flowing back to the sea happens in rivers."
         },
         {
           "ask": "What is happening where the arrows point?",
@@ -233,7 +279,9 @@
             "Water turns to vapour",
             "Rain falls from clouds",
             "Plants give off vapour"
-          ]
+          ],
+          "whyRight": "Soil and some rocks have tiny gaps in them. When rain lands, some of it trickles down through these gaps and is stored underground.",
+          "whyNot": "Water turning to vapour goes up into the air. Rain falling from clouds happens just before the water reaches the ground. Plants give off vapour through their leaves, above the soil."
         }
       ]
     },
@@ -255,7 +303,9 @@
             "Prime Meridian",
             "Tropic of Cancer",
             "Arctic Circle"
-          ]
+          ],
+          "whyRight": "The Equator is the line around the middle of the Earth, halfway between the North Pole and the South Pole. Its latitude is 0 degrees.",
+          "whyNot": "The Prime Meridian runs from pole to pole, not around the middle. The Tropic of Cancer goes round the Earth too, but further north. The Arctic Circle is further north still, near the North Pole."
         },
         {
           "ask": "Which line is glowing on the globe?",
@@ -263,7 +313,13 @@
             "highlight": "prime-meridian"
           },
           "answer": "Prime Meridian",
-          "wrongAnswers": ["Equator", "Tropic of Capricorn", "Antarctic Circle"]
+          "wrongAnswers": [
+            "Equator",
+            "Tropic of Capricorn",
+            "Antarctic Circle"
+          ],
+          "whyRight": "The Prime Meridian runs from the North Pole to the South Pole and passes through Greenwich in London. Its longitude is 0 degrees.",
+          "whyNot": "The Equator, the Tropic of Capricorn and the Antarctic Circle all go round the globe from east to west. None of them runs from pole to pole."
         },
         {
           "ask": "Which half of the Earth is glowing?",
@@ -275,7 +331,9 @@
             "Southern Hemisphere",
             "Eastern Hemisphere",
             "Western Hemisphere"
-          ]
+          ],
+          "whyRight": "The Northern Hemisphere is the half of the Earth north of the Equator. Hemisphere means half a ball. The UK is in this half.",
+          "whyNot": "The Southern Hemisphere is the half below the Equator. The Eastern and Western Hemispheres are made by splitting the globe the other way, along the Prime Meridian."
         },
         {
           "ask": "Which half of the Earth is glowing?",
@@ -287,7 +345,9 @@
             "Northern Hemisphere",
             "Eastern Hemisphere",
             "Western Hemisphere"
-          ]
+          ],
+          "whyRight": "The Southern Hemisphere is the half of the Earth south of the Equator. Australia and Antarctica are both in this half.",
+          "whyNot": "The Northern Hemisphere is the half above the Equator. The Eastern and Western Hemispheres are made by splitting the globe the other way, along the Prime Meridian."
         },
         {
           "ask": "Which half of the Earth is glowing?",
@@ -299,7 +359,9 @@
             "Western Hemisphere",
             "Northern Hemisphere",
             "Southern Hemisphere"
-          ]
+          ],
+          "whyRight": "The Eastern Hemisphere is the half of the Earth to the east of the Prime Meridian. Most of Asia and all of Australia are in it.",
+          "whyNot": "The Western Hemisphere is on the other side of the Prime Meridian and holds the Americas. The Northern and Southern Hemispheres are the halves above and below the Equator."
         },
         {
           "ask": "Which half of the Earth is glowing?",
@@ -311,7 +373,9 @@
             "Eastern Hemisphere",
             "Northern Hemisphere",
             "Southern Hemisphere"
-          ]
+          ],
+          "whyRight": "The Western Hemisphere is the half of the Earth to the west of the Prime Meridian. North and South America are both in it.",
+          "whyNot": "The Eastern Hemisphere is on the other side of the Prime Meridian and holds most of Asia. The Northern and Southern Hemispheres are the halves above and below the Equator."
         },
         {
           "ask": "The glowing line splits the Earth into which halves?",
@@ -319,7 +383,9 @@
             "highlight": "equator"
           },
           "answer": "North and south",
-          "wrongAnswers": ["East and west", "Land and sea", "Day and night"]
+          "wrongAnswers": ["East and west", "Land and sea", "Day and night"],
+          "whyRight": "The glowing line is the Equator. It goes round the middle of the Earth, with the Northern Hemisphere above it and the Southern Hemisphere below it.",
+          "whyNot": "East and west are split by the Prime Meridian. Land and sea are mixed together all over the globe. Day and night are made by the Earth spinning, so the line between them keeps moving."
         },
         {
           "ask": "The glowing line splits the Earth into which halves?",
@@ -327,7 +393,9 @@
             "highlight": "prime-meridian"
           },
           "answer": "East and west",
-          "wrongAnswers": ["North and south", "Land and sea", "Day and night"]
+          "wrongAnswers": ["North and south", "Land and sea", "Day and night"],
+          "whyRight": "The glowing line is the Prime Meridian. It runs from pole to pole, with the Western Hemisphere on one side and the Eastern Hemisphere on the other.",
+          "whyNot": "North and south are split by the Equator. Land and sea are mixed together all over the globe. Day and night are made by the Earth spinning, so the line between them keeps moving."
         },
         {
           "ask": "Which continent does the glowing line not cross?",
@@ -335,7 +403,9 @@
             "highlight": "equator"
           },
           "answer": "Europe",
-          "wrongAnswers": ["Africa", "South America", "Asia"]
+          "wrongAnswers": ["Africa", "South America", "Asia"],
+          "whyRight": "The glowing line is the Equator. All of Europe is well to the north of it, which is why Europe is cooler.",
+          "whyNot": "The Equator crosses Africa through countries like Kenya, and it crosses South America through Ecuador and Brazil. It crosses Asia too, through the islands of Indonesia."
         },
         {
           "ask": "Which continent lies wholly in the glowing half?",
@@ -343,7 +413,9 @@
             "highlight": "southern-hemisphere"
           },
           "answer": "Antarctica",
-          "wrongAnswers": ["Europe", "North America", "Asia"]
+          "wrongAnswers": ["Europe", "North America", "Asia"],
+          "whyRight": "The glowing half is the Southern Hemisphere. Antarctica surrounds the South Pole, so every part of it is far south of the Equator.",
+          "whyNot": "Europe and North America are entirely in the Northern Hemisphere. Almost all of Asia is in the north too, and only some of its islands reach south of the Equator."
         },
         {
           "ask": "The Equator runs through this country. Which is it?",
@@ -354,7 +426,9 @@
             }
           },
           "answer": "Ecuador",
-          "wrongAnswers": ["Egypt", "Norway", "Canada"]
+          "wrongAnswers": ["Egypt", "Norway", "Canada"],
+          "whyRight": "Ecuador is in the north-west of South America. Its name is the Spanish word for Equator, because the line runs right through it.",
+          "whyNot": "Egypt is in the north of Africa, a long way above the Equator. Norway is in northern Europe and Canada is in North America. Both reach up into the cold Arctic."
         },
         {
           "ask": "This country is in the Southern Hemisphere. Which is it?",
@@ -365,7 +439,9 @@
             }
           },
           "answer": "Australia",
-          "wrongAnswers": ["Canada", "Russia", "United Kingdom"]
+          "wrongAnswers": ["Canada", "Russia", "United Kingdom"],
+          "whyRight": "Australia is south of the Equator, so it is in the Southern Hemisphere. That is why it has summer in December.",
+          "whyNot": "Canada, Russia and the United Kingdom are all north of the Equator, in the Northern Hemisphere. They have winter in December."
         }
       ]
     },
@@ -385,7 +461,9 @@
             "y": 43
           },
           "answer": "2243",
-          "wrongAnswers": ["4322", "2343", "2244", "2142"]
+          "wrongAnswers": ["4322", "2343", "2244", "2142"],
+          "whyRight": "Go along the bottom to line 22, on the left edge of the pin's square. Then go up the side to line 43, on its bottom edge. Eastings come first, so it is 2243.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Always use the lines at the left and bottom of the square, not the right or top, and put the eastings first."
         },
         {
           "ask": "Which square is the pin in? Eastings first!",
@@ -395,7 +473,9 @@
             "y": 17
           },
           "answer": "3117",
-          "wrongAnswers": ["1731", "3217", "3118", "3016"]
+          "wrongAnswers": ["1731", "3217", "3118", "3016"],
+          "whyRight": "The left edge of the pin's square is easting 31 and the bottom edge is northing 17. Along the corridor, then up the stairs, gives 3117.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Starting with the northing gives 1731, which is a different square, and using the line to the right or above moves you one square too far."
         },
         {
           "ask": "Give the four-figure grid reference for the pin.",
@@ -405,7 +485,9 @@
             "y": 52
           },
           "answer": "4652",
-          "wrongAnswers": ["5246", "4752", "4653", "4551"]
+          "wrongAnswers": ["5246", "4752", "4653", "4551"],
+          "whyRight": "The left edge of the pin's square is easting 46 and the bottom edge is northing 52. Eastings come first, so the reference is 4652.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Reading up the side first would give 5246. Reading the right or top edge of the square makes a number one too big."
         },
         {
           "ask": "What is the four-figure grid reference of the pin?",
@@ -415,7 +497,9 @@
             "y": 28
           },
           "answer": "1328",
-          "wrongAnswers": ["2813", "1428", "1329", "1227"]
+          "wrongAnswers": ["2813", "1428", "1329", "1227"],
+          "whyRight": "Go along the bottom to line 13, then up the side to line 28. These lines meet at the bottom left corner of the pin's square, so it is 1328.",
+          "whyNot": "The other references point to different squares. It is easy to swap the two numbers, or to pick the line after the pin instead of the line just before it."
         },
         {
           "ask": "Which square is the pin in? Eastings first!",
@@ -425,7 +509,9 @@
             "y": 34
           },
           "answer": "5734",
-          "wrongAnswers": ["3457", "5834", "5735", "5633"]
+          "wrongAnswers": ["3457", "5834", "5735", "5633"],
+          "whyRight": "The left edge of the pin's square is easting 57 and the bottom edge is northing 34. Eastings go first, so the reference is 5734.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Putting the northing first gives 3457, a different square. Choosing a line one too far along or up lands you next door."
         },
         {
           "ask": "Give the four-figure grid reference for the pin.",
@@ -435,7 +521,9 @@
             "y": 71
           },
           "answer": "6471",
-          "wrongAnswers": ["7164", "6571", "6472", "6370"]
+          "wrongAnswers": ["7164", "6571", "6472", "6370"],
+          "whyRight": "Go along the bottom to line 64, then up the side to line 71. The lines meet at the bottom left corner of the pin's square, so it is 6471.",
+          "whyNot": "The other references point to different squares. They swap the eastings and northings, or use a line that is one too many or one too few."
         },
         {
           "ask": "What is the four-figure grid reference of the pin?",
@@ -445,7 +533,9 @@
             "y": 65
           },
           "answer": "2865",
-          "wrongAnswers": ["6528", "2965", "2866", "2764"]
+          "wrongAnswers": ["6528", "2965", "2866", "2764"],
+          "whyRight": "The left edge of the pin's square is easting 28 and the bottom edge is northing 65. Along the corridor, then up the stairs, gives 2865.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Going up first would give 6528. Using the right or top edge of the square makes a number one too big."
         },
         {
           "ask": "Which square is the pin in? Eastings first!",
@@ -455,7 +545,9 @@
             "y": 49
           },
           "answer": "7349",
-          "wrongAnswers": ["4973", "7449", "7350", "7248"]
+          "wrongAnswers": ["4973", "7449", "7350", "7248"],
+          "whyRight": "The left edge of the pin's square is easting 73 and the bottom edge is northing 49. Eastings come first, so the reference is 7349.",
+          "whyNot": "The other references point to different squares. It is easy to swap the two numbers, or to read the line at the top of the square, which here is 50 rather than 49."
         },
         {
           "ask": "Give the four-figure grid reference for the pin.",
@@ -465,7 +557,9 @@
             "y": 86
           },
           "answer": "3586",
-          "wrongAnswers": ["8635", "3686", "3587", "3485"]
+          "wrongAnswers": ["8635", "3686", "3587", "3485"],
+          "whyRight": "Go along the bottom to line 35, then up the side to line 86. The lines meet at the bottom left corner of the pin's square, so it is 3586.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Always start with the numbers along the bottom, and choose the last line you pass before you reach the pin."
         },
         {
           "ask": "What is the four-figure grid reference of the pin?",
@@ -475,7 +569,9 @@
             "y": 12
           },
           "answer": "4112",
-          "wrongAnswers": ["1241", "4212", "4113", "4011"]
+          "wrongAnswers": ["1241", "4212", "4113", "4011"],
+          "whyRight": "The left edge of the pin's square is easting 41 and the bottom edge is northing 12. Eastings go first, so the reference is 4112.",
+          "whyNot": "The other references point to different squares. They put the northing before the easting, or use a line that is one too far or one too near."
         },
         {
           "ask": "Which square is the pin in? Eastings first!",
@@ -485,7 +581,9 @@
             "y": 57
           },
           "answer": "8257",
-          "wrongAnswers": ["5782", "8357", "8258", "8156"]
+          "wrongAnswers": ["5782", "8357", "8258", "8156"],
+          "whyRight": "The left edge of the pin's square is easting 82 and the bottom edge is northing 57. Along the corridor, then up the stairs, gives 8257.",
+          "whyNot": "The other references use the wrong lines or the wrong order. Starting with the northing gives 5782. Using the right or top edge of the square makes a number one too big."
         },
         {
           "ask": "Give the four-figure grid reference for the pin.",
@@ -495,7 +593,9 @@
             "y": 36
           },
           "answer": "1936",
-          "wrongAnswers": ["3619", "2036", "1937", "1835"]
+          "wrongAnswers": ["3619", "2036", "1937", "1835"],
+          "whyRight": "Go along the bottom to line 19, then up the side to line 36. The lines meet at the bottom left corner of the pin's square, so it is 1936.",
+          "whyNot": "The other references point to different squares. It is easy to swap the two numbers, or to use line 20 on the right of the square instead of line 19 on its left."
         }
       ]
     },
@@ -513,7 +613,9 @@
             "highlight": "north-america"
           },
           "answer": "North America",
-          "wrongAnswers": ["South America", "Europe", "Africa"]
+          "wrongAnswers": ["South America", "Europe", "Africa"],
+          "whyRight": "North America is the northern of the two American continents. It includes Canada, the United States, Mexico and the islands of the Caribbean.",
+          "whyNot": "South America is joined on below it, at Panama. Europe and Africa are both on the other side of the Atlantic Ocean."
         },
         {
           "ask": "Which continent is glowing?",
@@ -521,7 +623,9 @@
             "highlight": "south-america"
           },
           "answer": "South America",
-          "wrongAnswers": ["North America", "Africa", "Oceania"]
+          "wrongAnswers": ["North America", "Africa", "Oceania"],
+          "whyRight": "South America is the southern of the two American continents. It is widest near the Equator and narrows to a point in the cold south.",
+          "whyNot": "North America is joined on above it, at Panama. Africa has a similar shape but lies across the Atlantic Ocean. Oceania is across the Pacific Ocean."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -532,7 +636,9 @@
             }
           },
           "answer": "Canada",
-          "wrongAnswers": ["Brazil", "Peru", "Mexico"]
+          "wrongAnswers": ["Brazil", "Peru", "Mexico"],
+          "whyRight": "Canada fills most of the north of North America, above the United States. It is the second largest country in the world.",
+          "whyNot": "Brazil and Peru are both in South America. Mexico is in North America too, but it is south of the United States."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -543,7 +649,9 @@
             }
           },
           "answer": "United States",
-          "wrongAnswers": ["Argentina", "Chile", "Colombia"]
+          "wrongAnswers": ["Argentina", "Chile", "Colombia"],
+          "whyRight": "The United States is in the middle of North America, between Canada and Mexico. It stretches from the Atlantic Ocean to the Pacific Ocean.",
+          "whyNot": "Argentina, Chile and Colombia are all in South America. Argentina and Chile are in the far south, and Colombia is at the northern end."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -554,7 +662,9 @@
             }
           },
           "answer": "Mexico",
-          "wrongAnswers": ["Canada", "Argentina", "Brazil"]
+          "wrongAnswers": ["Canada", "Argentina", "Brazil"],
+          "whyRight": "Mexico is in the south of North America, below the United States. The pin is on its capital, Mexico City.",
+          "whyNot": "Canada is in the north of North America, above the United States. Argentina and Brazil are both in South America, and Argentina is much further south."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -565,7 +675,9 @@
             }
           },
           "answer": "Brazil",
-          "wrongAnswers": ["Canada", "Mexico", "Chile"]
+          "wrongAnswers": ["Canada", "Mexico", "Chile"],
+          "whyRight": "Brazil is the largest country in South America and covers nearly half of the continent. Much of the Amazon Rainforest is there.",
+          "whyNot": "Canada and Mexico are both in North America. Chile is in South America too, but it is a long, thin country on the west coast."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -576,7 +688,9 @@
             }
           },
           "answer": "Argentina",
-          "wrongAnswers": ["Colombia", "United States", "Cuba"]
+          "wrongAnswers": ["Colombia", "United States", "Cuba"],
+          "whyRight": "Argentina is a large country in the south of South America. The Andes mountains run along its western side.",
+          "whyNot": "Colombia is at the northern end of South America. The United States is in North America. Cuba is an island in the Caribbean Sea."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -587,7 +701,9 @@
             }
           },
           "answer": "Peru",
-          "wrongAnswers": ["Canada", "Argentina", "Mexico"]
+          "wrongAnswers": ["Canada", "Argentina", "Mexico"],
+          "whyRight": "Peru is on the west coast of South America, beside the Pacific Ocean. The Andes run through it, and the Inca city of Machu Picchu is there.",
+          "whyNot": "Canada and Mexico are in North America. Argentina is in South America too, but it is much further south."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -598,7 +714,9 @@
             }
           },
           "answer": "Chile",
-          "wrongAnswers": ["Venezuela", "Cuba", "United States"]
+          "wrongAnswers": ["Venezuela", "Cuba", "United States"],
+          "whyRight": "Chile is a long, thin country squeezed between the Andes mountains and the Pacific Ocean. The pin is on its capital, Santiago.",
+          "whyNot": "Venezuela is on the north coast of South America. Cuba is an island in the Caribbean Sea. The United States is in North America."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -609,7 +727,9 @@
             }
           },
           "answer": "Colombia",
-          "wrongAnswers": ["Argentina", "Canada", "Chile"]
+          "wrongAnswers": ["Argentina", "Canada", "Chile"],
+          "whyRight": "Colombia is in the north-west corner of South America, where it joins on to Panama. The pin is on its capital, Bogotá.",
+          "whyNot": "Argentina and Chile are at the southern end of South America. Canada is far away in the north of North America."
         },
         {
           "ask": "This island country is in the Caribbean Sea. Which is it?",
@@ -620,7 +740,9 @@
             }
           },
           "answer": "Cuba",
-          "wrongAnswers": ["Chile", "Canada", "Bolivia"]
+          "wrongAnswers": ["Chile", "Canada", "Bolivia"],
+          "whyRight": "Cuba is the largest island in the Caribbean Sea, just south of Florida. The pin is on its capital, Havana.",
+          "whyNot": "Chile and Bolivia are both on the mainland of South America, and Bolivia has no coast at all. Canada is on the mainland in the north of North America."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -631,7 +753,9 @@
             }
           },
           "answer": "Venezuela",
-          "wrongAnswers": ["Chile", "Argentina", "Canada"]
+          "wrongAnswers": ["Chile", "Argentina", "Canada"],
+          "whyRight": "Venezuela is on the north coast of South America, facing the Caribbean Sea. It has the world's highest waterfall, Angel Falls.",
+          "whyNot": "Chile and Argentina are at the southern end of South America. Canada is far away in the north of North America."
         }
       ]
     },
@@ -656,7 +780,9 @@
             "Yr Wyddfa (Snowdon)",
             "Scafell Pike",
             "Slieve Donard"
-          ]
+          ],
+          "whyRight": "Ben Nevis is in the Scottish Highlands, near Fort William. It is 1,345 metres high, which makes it the highest mountain in the UK.",
+          "whyNot": "Yr Wyddfa is the highest in Wales, at 1,085 metres. Scafell Pike is the highest in England, at 978 metres. Slieve Donard is the highest in Northern Ireland, at about 850 metres."
         },
         {
           "ask": "The pin is on the highest mountain in Wales. Which is it?",
@@ -668,7 +794,9 @@
             }
           },
           "answer": "Yr Wyddfa (Snowdon)",
-          "wrongAnswers": ["Ben Nevis", "Scafell Pike", "Slieve Donard"]
+          "wrongAnswers": ["Ben Nevis", "Scafell Pike", "Slieve Donard"],
+          "whyRight": "Yr Wyddfa is in the mountains of north-west Wales. It is 1,085 metres high, and Snowdon is its English name.",
+          "whyNot": "Ben Nevis is the highest mountain in Scotland. Scafell Pike is the highest in England. Slieve Donard is the highest in Northern Ireland."
         },
         {
           "ask": "The pin is on England's highest mountain. Which is it?",
@@ -680,7 +808,9 @@
             }
           },
           "answer": "Scafell Pike",
-          "wrongAnswers": ["Ben Nevis", "Yr Wyddfa (Snowdon)", "Slieve Donard"]
+          "wrongAnswers": ["Ben Nevis", "Yr Wyddfa (Snowdon)", "Slieve Donard"],
+          "whyRight": "Scafell Pike is in the Lake District, in the north-west of England. It is 978 metres high.",
+          "whyNot": "Ben Nevis is the highest mountain in Scotland. Yr Wyddfa is the highest in Wales. Slieve Donard is the highest in Northern Ireland."
         },
         {
           "ask": "The pin is on Northern Ireland's highest mountain. Which?",
@@ -692,7 +822,9 @@
             }
           },
           "answer": "Slieve Donard",
-          "wrongAnswers": ["Ben Nevis", "Scafell Pike", "Yr Wyddfa (Snowdon)"]
+          "wrongAnswers": ["Ben Nevis", "Scafell Pike", "Yr Wyddfa (Snowdon)"],
+          "whyRight": "Slieve Donard is in the Mourne Mountains, close to the sea in the south-east of Northern Ireland. It is about 850 metres high.",
+          "whyNot": "Ben Nevis is the highest mountain in Scotland. Scafell Pike is the highest in England. Yr Wyddfa is the highest in Wales."
         },
         {
           "ask": "These hills are called the backbone of England. Which are they?",
@@ -707,7 +839,9 @@
             "The Cairngorms",
             "The Mourne Mountains",
             "The Cambrian Mountains"
-          ]
+          ],
+          "whyRight": "The Pennines are a long line of hills down the middle of northern England, just as a backbone runs down the middle of your body.",
+          "whyNot": "The Cairngorms are in Scotland. The Mourne Mountains are in Northern Ireland. The Cambrian Mountains run down the middle of Wales."
         },
         {
           "ask": "This mountain range is in the Scottish Highlands. Which is it?",
@@ -722,7 +856,9 @@
             "The Pennines",
             "The Mourne Mountains",
             "The Cambrian Mountains"
-          ]
+          ],
+          "whyRight": "The Cairngorms are in the eastern part of the Scottish Highlands. They are so high that snow can lie on them for much of the year.",
+          "whyNot": "The Pennines are in northern England. The Mourne Mountains are in Northern Ireland. The Cambrian Mountains are in Wales."
         },
         {
           "ask": "This river flows through London. Which is it?",
@@ -733,7 +869,9 @@
             }
           },
           "answer": "River Thames",
-          "wrongAnswers": ["River Clyde", "River Tyne", "River Mersey"]
+          "wrongAnswers": ["River Clyde", "River Tyne", "River Mersey"],
+          "whyRight": "The River Thames flows east through London and out into the North Sea. Tower Bridge crosses it.",
+          "whyNot": "The River Clyde flows through Glasgow. The River Tyne flows through Newcastle. The River Mersey reaches the sea at Liverpool."
         },
         {
           "ask": "The UK's longest river flows through here. Which is it?",
@@ -744,7 +882,9 @@
             }
           },
           "answer": "River Severn",
-          "wrongAnswers": ["River Thames", "River Tyne", "River Clyde"]
+          "wrongAnswers": ["River Thames", "River Tyne", "River Clyde"],
+          "whyRight": "The River Severn is about 354 kilometres long. It rises in the mountains of Wales, flows through Shrewsbury and reaches the sea near Bristol.",
+          "whyNot": "The River Thames is the second longest, just a little shorter, and it flows through London. The River Tyne is in north-east England. The River Clyde is in Scotland."
         },
         {
           "ask": "This river flows through Nottingham. Which is it?",
@@ -755,7 +895,9 @@
             }
           },
           "answer": "River Trent",
-          "wrongAnswers": ["River Clyde", "River Thames", "River Mersey"]
+          "wrongAnswers": ["River Clyde", "River Thames", "River Mersey"],
+          "whyRight": "The River Trent flows through the Midlands, past Stoke-on-Trent and Nottingham. It joins other water at the Humber estuary and then reaches the North Sea.",
+          "whyNot": "The River Clyde flows through Glasgow. The River Thames flows through London. The River Mersey reaches the sea at Liverpool."
         },
         {
           "ask": "This river flows through Newcastle. Which is it?",
@@ -766,7 +908,9 @@
             }
           },
           "answer": "River Tyne",
-          "wrongAnswers": ["River Severn", "River Thames", "River Mersey"]
+          "wrongAnswers": ["River Severn", "River Thames", "River Mersey"],
+          "whyRight": "The River Tyne flows east through Newcastle to the North Sea. The city's full name, Newcastle upon Tyne, gives you the clue.",
+          "whyNot": "The River Severn flows through Wales and the west of England. The River Thames flows through London. The River Mersey is on the opposite coast, at Liverpool."
         },
         {
           "ask": "This river flows through Glasgow. Which is it?",
@@ -777,7 +921,9 @@
             }
           },
           "answer": "River Clyde",
-          "wrongAnswers": ["River Thames", "River Trent", "River Severn"]
+          "wrongAnswers": ["River Thames", "River Trent", "River Severn"],
+          "whyRight": "The River Clyde flows north-west through Glasgow and out to the sea in the west of Scotland. It was famous for building ships.",
+          "whyNot": "The River Thames flows through London. The River Trent flows through Nottingham. The River Severn flows through Wales and the west of England."
         },
         {
           "ask": "This river meets the sea at Liverpool. Which is it?",
@@ -788,7 +934,9 @@
             }
           },
           "answer": "River Mersey",
-          "wrongAnswers": ["River Tyne", "River Thames", "River Clyde"]
+          "wrongAnswers": ["River Tyne", "River Thames", "River Clyde"],
+          "whyRight": "The River Mersey flows west to Liverpool, where it meets the Irish Sea. A famous ferry crosses it there.",
+          "whyNot": "The River Tyne meets the North Sea near Newcastle. The River Thames meets the North Sea east of London. The River Clyde flows through Glasgow, in Scotland."
         }
       ]
     },
@@ -806,7 +954,9 @@
             "tile": "isolated-dwelling"
           },
           "answer": "Isolated dwelling",
-          "wrongAnswers": ["Village", "Town", "City"]
+          "wrongAnswers": ["Village", "Town", "City"],
+          "whyRight": "Dwelling means a home, and isolated means far from others. This is a single home standing on its own.",
+          "whyNot": "A village has dozens or hundreds of homes, often with a shop or a church. A town has thousands of people. A city is bigger still."
         },
         {
           "ask": "What type of settlement is this?",
@@ -814,7 +964,9 @@
             "tile": "hamlet"
           },
           "answer": "Hamlet",
-          "wrongAnswers": ["Village", "Town", "City"]
+          "wrongAnswers": ["Village", "Town", "City"],
+          "whyRight": "A hamlet is a small group of homes. It is usually too small to have a shop or a school.",
+          "whyNot": "A village is larger, and often has a church, a shop or a school. A town has thousands of people and many shops. A city is the largest of all."
         },
         {
           "ask": "What type of settlement is this?",
@@ -822,7 +974,9 @@
             "tile": "village"
           },
           "answer": "Village",
-          "wrongAnswers": ["Hamlet", "Town", "City"]
+          "wrongAnswers": ["Hamlet", "Town", "City"],
+          "whyRight": "A village is larger than a hamlet but smaller than a town. It often has a few services, such as a church, a shop or a primary school.",
+          "whyNot": "A hamlet is just a small group of homes. A town has many more streets, shops and schools. A city is bigger again, with tall buildings and hundreds of thousands of people."
         },
         {
           "ask": "What type of settlement is this?",
@@ -830,7 +984,9 @@
             "tile": "town"
           },
           "answer": "Town",
-          "wrongAnswers": ["Isolated dwelling", "Hamlet", "Village"]
+          "wrongAnswers": ["Isolated dwelling", "Hamlet", "Village"],
+          "whyRight": "A town has many streets of homes, along with shops, schools and other services. Thousands of people live there.",
+          "whyNot": "An isolated dwelling is just one home. A hamlet is a small group of homes. A village has more homes than a hamlet, but only a few services."
         },
         {
           "ask": "What type of settlement is this?",
@@ -838,7 +994,9 @@
             "tile": "city"
           },
           "answer": "City",
-          "wrongAnswers": ["Isolated dwelling", "Hamlet", "Village"]
+          "wrongAnswers": ["Isolated dwelling", "Hamlet", "Village"],
+          "whyRight": "A city is a very large settlement with tall buildings and lots of services, such as hospitals and universities. Often hundreds of thousands of people live there.",
+          "whyNot": "An isolated dwelling is just one home. A hamlet is a small group of homes. A village has only a few services, such as a shop or a church."
         },
         {
           "ask": "Which settlement type is the next size up from this one?",
@@ -846,7 +1004,9 @@
             "tile": "isolated-dwelling"
           },
           "answer": "Hamlet",
-          "wrongAnswers": ["Town", "City", "Village"]
+          "wrongAnswers": ["Town", "City", "Village"],
+          "whyRight": "This is an isolated dwelling, a single home. The settlement sizes go up in order as isolated dwelling, hamlet, village, town and city, so a hamlet comes next.",
+          "whyNot": "A village is two sizes up, because a hamlet comes between them. A town is three sizes up. A city is the biggest of all."
         },
         {
           "ask": "Which settlement type is the next size up from this one?",
@@ -854,7 +1014,9 @@
             "tile": "hamlet"
           },
           "answer": "Village",
-          "wrongAnswers": ["City", "Isolated dwelling", "Town"]
+          "wrongAnswers": ["City", "Isolated dwelling", "Town"],
+          "whyRight": "This is a hamlet, a small group of homes. When a settlement grows and gains services like a shop or a church, it is called a village.",
+          "whyNot": "An isolated dwelling is one size down, because it is a single home. A town is two sizes up. A city is three sizes up."
         },
         {
           "ask": "Which settlement type is the next size up from this one?",
@@ -862,7 +1024,9 @@
             "tile": "village"
           },
           "answer": "Town",
-          "wrongAnswers": ["Hamlet", "Isolated dwelling", "City"]
+          "wrongAnswers": ["Hamlet", "Isolated dwelling", "City"],
+          "whyRight": "This is a village. The settlement sizes go up in order as isolated dwelling, hamlet, village, town and city, so a town comes next.",
+          "whyNot": "A hamlet is one size down, and an isolated dwelling is two sizes down. A city is bigger, but it is two sizes up, with a town in between."
         },
         {
           "ask": "Which settlement type is the next size up from this one?",
@@ -870,7 +1034,9 @@
             "tile": "town"
           },
           "answer": "City",
-          "wrongAnswers": ["Hamlet", "Village", "Isolated dwelling"]
+          "wrongAnswers": ["Hamlet", "Village", "Isolated dwelling"],
+          "whyRight": "This is a town. A city is the next size up, with more people and more services, such as large hospitals and universities.",
+          "whyNot": "A village is one size down from a town. A hamlet is two sizes down. An isolated dwelling is the smallest size of all, with just one home."
         },
         {
           "ask": "Which settlement type is the next size down from this one?",
@@ -878,7 +1044,9 @@
             "tile": "city"
           },
           "answer": "Town",
-          "wrongAnswers": ["Hamlet", "Isolated dwelling", "Village"]
+          "wrongAnswers": ["Hamlet", "Isolated dwelling", "Village"],
+          "whyRight": "This is a city, the largest settlement here. Going down in size, the order is city, town, village, hamlet and isolated dwelling, so a town comes next.",
+          "whyNot": "A village is two sizes down from a city. A hamlet is three sizes down. An isolated dwelling is the smallest size of all."
         },
         {
           "ask": "How many homes are in this settlement?",
@@ -886,7 +1054,9 @@
             "tile": "isolated-dwelling"
           },
           "answer": "Just one",
-          "wrongAnswers": ["About ten", "Hundreds", "Thousands"]
+          "wrongAnswers": ["About ten", "Hundreds", "Thousands"],
+          "whyRight": "The word isolated means far away from others, and a dwelling is a home. This settlement is one home on its own, such as a farmhouse.",
+          "whyNot": "About ten homes would make a hamlet. Hundreds of homes would make a village. Thousands of homes would make a town or a city."
         },
         {
           "ask": "Which type of settlement has the most people and services?",
@@ -894,7 +1064,9 @@
             "tile": "city"
           },
           "answer": "City",
-          "wrongAnswers": ["Town", "Village", "Hamlet"]
+          "wrongAnswers": ["Town", "Village", "Hamlet"],
+          "whyRight": "The more people live in a settlement, the more services it needs. A city is the largest, so it has things a small place does not, like big hospitals and universities.",
+          "whyNot": "A town has many services, but fewer than a city. A village may have one shop and a school. A hamlet often has no services at all."
         }
       ]
     },
@@ -912,7 +1084,9 @@
             "biome": "desert"
           },
           "answer": "Desert",
-          "wrongAnswers": ["Savanna", "Taiga", "Tundra"]
+          "wrongAnswers": ["Savanna", "Taiga", "Tundra"],
+          "whyRight": "A desert gets very little rain, less than 25 centimetres a year. Plants like cacti survive by storing water.",
+          "whyNot": "Savanna is hot too, but it gets enough rain for grass and scattered trees. Taiga is a cold forest of conifers. Tundra is cold land with frozen soil."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -920,7 +1094,9 @@
             "biome": "rainforest"
           },
           "answer": "Tropical rainforest",
-          "wrongAnswers": ["Temperate forest", "Grassland", "Mountain"]
+          "wrongAnswers": ["Temperate forest", "Grassland", "Mountain"],
+          "whyRight": "Tropical rainforest grows near the Equator, where it is hot and wet all year. That helps tall trees grow close together.",
+          "whyNot": "Temperate forest grows in milder places, such as the UK, and most of its trees lose their leaves in autumn. Grassland has few trees. A mountain biome is high and cold at the top."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -928,7 +1104,9 @@
             "biome": "polar"
           },
           "answer": "Polar",
-          "wrongAnswers": ["Taiga", "Coral reef", "Temperate forest"]
+          "wrongAnswers": ["Taiga", "Coral reef", "Temperate forest"],
+          "whyRight": "The polar biome is covered in ice and snow all year. It is too cold for trees, and penguins live there in the far south.",
+          "whyNot": "Taiga is cold too, but it has large forests of conifers. A coral reef is under warm sea. Temperate forest needs a milder climate."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -936,7 +1114,9 @@
             "biome": "savanna"
           },
           "answer": "Savanna",
-          "wrongAnswers": ["Mountain", "Desert", "Taiga"]
+          "wrongAnswers": ["Mountain", "Desert", "Taiga"],
+          "whyRight": "Savanna is hot, tropical grassland with scattered trees. The flat-topped acacias and the giraffe are good clues.",
+          "whyNot": "A mountain biome is high, rocky and cold at the top. A desert is too dry for so much grass. Taiga is a cold forest of conifers."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -944,7 +1124,9 @@
             "biome": "temperate-forest"
           },
           "answer": "Temperate forest",
-          "wrongAnswers": ["Tundra", "Coral reef", "Tropical rainforest"]
+          "wrongAnswers": ["Tundra", "Coral reef", "Tropical rainforest"],
+          "whyRight": "Temperate forest grows in mild places with four seasons, like the UK. Its trees, such as oak and beech, lose their leaves in autumn.",
+          "whyNot": "Tundra is too cold for trees to grow tall. A coral reef is under warm sea. Tropical rainforest is hot and wet all year, so its trees stay green."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -952,7 +1134,9 @@
             "biome": "taiga"
           },
           "answer": "Taiga",
-          "wrongAnswers": ["Mountain", "Desert", "Polar"]
+          "wrongAnswers": ["Mountain", "Desert", "Polar"],
+          "whyRight": "Taiga is a huge forest of conifers, such as pine and spruce, in cold northern lands. Its sloping branches let the snow slide off.",
+          "whyNot": "A mountain biome has trees low down, but bare rock and snow higher up. A desert is too dry for a forest. Polar places are too cold for any trees."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -960,7 +1144,9 @@
             "biome": "grassland"
           },
           "answer": "Grassland",
-          "wrongAnswers": ["Coral reef", "Tropical rainforest", "Mountain"]
+          "wrongAnswers": ["Coral reef", "Tropical rainforest", "Mountain"],
+          "whyRight": "Grassland is open land where grass is the main plant. It gets too little rain for a forest, but more rain than a desert.",
+          "whyNot": "A coral reef is under the sea. Tropical rainforest gets a lot of rain, so it is packed with trees. A mountain biome is steep, rocky and cold at the top."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -968,7 +1154,9 @@
             "biome": "tundra"
           },
           "answer": "Tundra",
-          "wrongAnswers": ["Desert", "Temperate forest", "Coral reef"]
+          "wrongAnswers": ["Desert", "Temperate forest", "Coral reef"],
+          "whyRight": "Tundra is cold, open land near the Arctic. The soil below the surface stays frozen, so only small plants like moss can grow.",
+          "whyNot": "A desert is dry and has sand, rock and cacti. Temperate forest needs milder weather for its tall trees. A coral reef is under warm sea."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -976,7 +1164,9 @@
             "biome": "mountain"
           },
           "answer": "Mountain",
-          "wrongAnswers": ["Tropical rainforest", "Savanna", "Taiga"]
+          "wrongAnswers": ["Tropical rainforest", "Savanna", "Taiga"],
+          "whyRight": "On a mountain it gets colder as you go higher. There may be trees at the bottom but only rock and snow at the top.",
+          "whyNot": "Tropical rainforest is hot, wet and packed with trees. Savanna is flat, hot grassland. Taiga is a cold forest that covers wide, low land."
         },
         {
           "ask": "Which biome is inside the dome?",
@@ -984,7 +1174,9 @@
             "biome": "coral-reef"
           },
           "answer": "Coral reef",
-          "wrongAnswers": ["Polar", "Temperate forest", "Grassland"]
+          "wrongAnswers": ["Polar", "Temperate forest", "Grassland"],
+          "whyRight": "A coral reef is built by tiny sea animals called coral polyps. It grows in warm, shallow, clear water, and many kinds of fish live there.",
+          "whyNot": "The polar biome is icy land and freezing sea. Temperate forest and grassland are both on dry land, with trees or grass instead of coral."
         },
         {
           "ask": "Which trees mostly grow in this biome?",
@@ -992,7 +1184,9 @@
             "biome": "taiga"
           },
           "answer": "Conifers",
-          "wrongAnswers": ["Palm trees", "Cacti", "Mangroves"]
+          "wrongAnswers": ["Palm trees", "Cacti", "Mangroves"],
+          "whyRight": "This is taiga. Conifers have thin, waxy needles and sloping branches, so they can cope with long, snowy winters.",
+          "whyNot": "Palm trees and mangroves need warm, tropical places. Cacti are plants of hot, dry deserts, where they store water in their stems."
         },
         {
           "ask": "Which continent has the most of this biome?",
@@ -1000,7 +1194,9 @@
             "biome": "savanna"
           },
           "answer": "Africa",
-          "wrongAnswers": ["Europe", "Antarctica", "North America"]
+          "wrongAnswers": ["Europe", "Antarctica", "North America"],
+          "whyRight": "This is savanna, which covers almost half of Africa. The Serengeti in Tanzania is a famous part of it.",
+          "whyNot": "Europe and most of North America are too cool, because savanna needs to be hot all year. Antarctica is covered in ice."
         }
       ]
     },
@@ -1018,7 +1214,9 @@
             "feature": "headland"
           },
           "answer": "Headland",
-          "wrongAnswers": ["Bay", "Stump", "Cave"]
+          "wrongAnswers": ["Bay", "Stump", "Cave"],
+          "whyRight": "A headland is a piece of high land that sticks out into the sea. It is made of hard rock, which wears away slowly.",
+          "whyNot": "A bay is the opposite, because it curves in towards the land. A stump is a small, low rock left in the sea. A cave is a hole worn into a cliff."
         },
         {
           "ask": "Which coastal landform is this?",
@@ -1026,7 +1224,9 @@
             "feature": "bay"
           },
           "answer": "Bay",
-          "wrongAnswers": ["Headland", "Stack", "Arch"]
+          "wrongAnswers": ["Headland", "Stack", "Arch"],
+          "whyRight": "A bay is a curved piece of coast where the sea reaches into the land. Its soft rock has worn away, and it often has a sandy beach.",
+          "whyNot": "A headland is the opposite, because it sticks out into the sea. A stack is a tall pillar of rock standing in the sea. An arch is a rock with a hole right through it."
         },
         {
           "ask": "Which coastal landform is this?",
@@ -1034,7 +1234,9 @@
             "feature": "sea-cave"
           },
           "answer": "Cave",
-          "wrongAnswers": ["Stump", "Bay", "Stack"]
+          "wrongAnswers": ["Stump", "Bay", "Stack"],
+          "whyRight": "Waves force their way into cracks in a cliff. Over many years the cracks widen into a hollow, which is a cave.",
+          "whyNot": "A stump is a low rock left in the sea. A bay is a wide curve in the coast, not a hole in a cliff. A stack is a tall pillar of rock standing in the sea."
         },
         {
           "ask": "Which coastal landform is this?",
@@ -1042,7 +1244,9 @@
             "feature": "sea-arch"
           },
           "answer": "Arch",
-          "wrongAnswers": ["Bay", "Stump", "Headland"]
+          "wrongAnswers": ["Bay", "Stump", "Headland"],
+          "whyRight": "An arch forms when waves wear a cave right through a headland. You can see the sea through the hole, and the rock makes a bridge over the top.",
+          "whyNot": "A bay is a wide curve in the coast. A stump is a low rock left in the sea. A headland is the piece of land sticking out, before a hole is worn through it."
         },
         {
           "ask": "Which coastal landform is this?",
@@ -1050,7 +1254,9 @@
             "feature": "sea-stack"
           },
           "answer": "Stack",
-          "wrongAnswers": ["Bay", "Cave", "Headland"]
+          "wrongAnswers": ["Bay", "Cave", "Headland"],
+          "whyRight": "A stack is a tall pillar of rock standing alone in the sea. It is left behind when the top of an arch falls in.",
+          "whyNot": "A bay is a wide curve in the coast. A cave is a hollow in a cliff. A headland is still joined to the land, but a stack is cut off by the sea."
         },
         {
           "ask": "Which coastal landform is this?",
@@ -1058,7 +1264,9 @@
             "feature": "sea-stump"
           },
           "answer": "Stump",
-          "wrongAnswers": ["Arch", "Headland", "Bay"]
+          "wrongAnswers": ["Arch", "Headland", "Bay"],
+          "whyRight": "A stump is a short piece of rock sticking up from the sea. It is what remains after a taller stack has been worn away and has fallen down.",
+          "whyNot": "An arch is a rock with a hole right through it. A headland is a large piece of land sticking out into the sea. A bay is a wide curve in the coast."
         },
         {
           "ask": "What will this landform be worn into next?",
@@ -1066,7 +1274,9 @@
             "feature": "sea-cave"
           },
           "answer": "Arch",
-          "wrongAnswers": ["Bay", "Stump", "Headland"]
+          "wrongAnswers": ["Bay", "Stump", "Headland"],
+          "whyRight": "This is a cave. The waves keep wearing away the back of it until they break right through the headland, and that makes an arch.",
+          "whyNot": "A stump comes much later, after a stack has fallen. A headland is what was there before the cave. A bay forms where a stretch of soft rock wears back, not from a cave."
         },
         {
           "ask": "What will this landform be worn into next?",
@@ -1074,7 +1284,9 @@
             "feature": "sea-arch"
           },
           "answer": "Stack",
-          "wrongAnswers": ["Cave", "Bay", "Headland"]
+          "wrongAnswers": ["Cave", "Bay", "Headland"],
+          "whyRight": "This is an arch. The waves widen it until the roof is too heavy and falls in. The outer side is left standing alone as a stack.",
+          "whyNot": "A cave is the stage before an arch. A bay is made where soft rock wears back along the coast. A headland is what was there at the very beginning."
         },
         {
           "ask": "What will this landform be worn into next?",
@@ -1082,7 +1294,9 @@
             "feature": "sea-stack"
           },
           "answer": "Stump",
-          "wrongAnswers": ["Arch", "Cave", "Bay"]
+          "wrongAnswers": ["Arch", "Cave", "Bay"],
+          "whyRight": "This is a stack. The waves wear away its bottom until it falls down, and only a low stump is left.",
+          "whyNot": "An arch and a cave are both earlier stages, before the stack was cut off from the land. A bay is a curve in the coast made from softer rock."
         },
         {
           "ask": "Which is the last stage of headland erosion?",
@@ -1090,7 +1304,9 @@
             "feature": "sea-stump"
           },
           "answer": "Stump",
-          "wrongAnswers": ["Cave", "Arch", "Bay"]
+          "wrongAnswers": ["Cave", "Arch", "Bay"],
+          "whyRight": "The stages go in order as crack, cave, arch, stack and stump. A stump is the last bit left before the sea wears it away completely.",
+          "whyNot": "A cave is an early stage, when the sea has only made a hollow. An arch comes next, when the hole goes right through. A bay is made of soft rock beside the headland, so it is not one of the stages."
         },
         {
           "ask": "What kind of rock was worn away to make this?",
@@ -1098,7 +1314,9 @@
             "feature": "bay"
           },
           "answer": "Soft rock",
-          "wrongAnswers": ["Hard rock", "Lava", "Ice"]
+          "wrongAnswers": ["Hard rock", "Lava", "Ice"],
+          "whyRight": "This is a bay. Soft rock, such as clay, is worn away by the waves more quickly than hard rock, so the coast curves inwards.",
+          "whyNot": "Hard rock wears away slowly, so it is left sticking out as headlands. Lava is melted rock from a volcano. Ice melts, so it is not what this coast is made from."
         },
         {
           "ask": "What kind of rock sticks out to form this?",
@@ -1106,7 +1324,9 @@
             "feature": "headland"
           },
           "answer": "Hard rock",
-          "wrongAnswers": ["Soft rock", "Loose sand", "Mud"]
+          "wrongAnswers": ["Soft rock", "Loose sand", "Mud"],
+          "whyRight": "This is a headland. Hard rock, such as chalk or granite, wears away slowly, so it is left sticking out after the softer rock beside it has gone.",
+          "whyNot": "Soft rock, loose sand and mud are all washed away much more easily. They wear back to make bays, not headlands."
         }
       ]
     },
@@ -1124,7 +1344,9 @@
             "highlight": "pacific-ocean"
           },
           "answer": "Pacific Ocean",
-          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+          "whyRight": "The Ring of Fire is a horseshoe shape of volcanoes around the edges of the Pacific Ocean. Huge pieces of the Earth's crust, called plates, meet there.",
+          "whyNot": "The Atlantic, Indian and Arctic Oceans have some volcanoes too, but they do not have a great ring of them round their edges."
         },
         {
           "ask": "The pin is on Mount Fuji. Which country is it in?",
@@ -1135,7 +1357,9 @@
             }
           },
           "answer": "Japan",
-          "wrongAnswers": ["Brazil", "Egypt", "Australia"]
+          "wrongAnswers": ["Brazil", "Egypt", "Australia"],
+          "whyRight": "Mount Fuji is Japan's highest mountain, and it is a volcano. Japan is on the Ring of Fire, on the west side of the Pacific.",
+          "whyNot": "Brazil is in South America, away from the edge of a plate. Egypt is in the north of Africa. Australia is further south and sits in the middle of its plate."
         },
         {
           "ask": "The pin is on Mount St Helens. Which country is it in?",
@@ -1146,7 +1370,9 @@
             }
           },
           "answer": "United States",
-          "wrongAnswers": ["Australia", "Brazil", "Egypt"]
+          "wrongAnswers": ["Australia", "Brazil", "Egypt"],
+          "whyRight": "Mount St Helens is in the north-west of the United States, near the Pacific coast. It had a famous eruption in 1980.",
+          "whyNot": "Australia is on the other side of the Pacific Ocean. Brazil is on the east side of South America. Egypt is in the north of Africa."
         },
         {
           "ask": "The pin is on Krakatoa. Which country is it in?",
@@ -1157,7 +1383,9 @@
             }
           },
           "answer": "Indonesia",
-          "wrongAnswers": ["Canada", "Egypt", "Brazil"]
+          "wrongAnswers": ["Canada", "Egypt", "Brazil"],
+          "whyRight": "Krakatoa is a volcanic island between Java and Sumatra, which are both islands in Indonesia. Its eruption in 1883 was heard thousands of kilometres away.",
+          "whyNot": "Canada is in North America, and Brazil is in South America. Egypt is in the north of Africa. All of them are thousands of kilometres from this pin."
         },
         {
           "ask": "This volcano is on the Ring of Fire. Which country is it in?",
@@ -1168,7 +1396,9 @@
             }
           },
           "answer": "Ecuador",
-          "wrongAnswers": ["Australia", "Egypt", "Russia"]
+          "wrongAnswers": ["Australia", "Egypt", "Russia"],
+          "whyRight": "This volcano is Cotopaxi, in the Andes mountains of Ecuador. It is close to the Equator, on the west side of South America.",
+          "whyNot": "Australia is across the Pacific Ocean, and Egypt is in Africa. Russia does have volcanoes on the Ring of Fire, but they are far away in the north-east of Asia."
         },
         {
           "ask": "This volcano is on the Ring of Fire. Which country is it in?",
@@ -1179,7 +1409,9 @@
             }
           },
           "answer": "Chile",
-          "wrongAnswers": ["Brazil", "Egypt", "India"]
+          "wrongAnswers": ["Brazil", "Egypt", "India"],
+          "whyRight": "This volcano is Villarrica, in Chile. The whole length of Chile lies along the edge of a plate, so it has many volcanoes.",
+          "whyNot": "Brazil is on the east side of South America, away from the edge of a plate. Egypt is in Africa and India is in Asia, so neither is near this pin."
         },
         {
           "ask": "This volcano is on the Ring of Fire. Which country is it in?",
@@ -1190,7 +1422,9 @@
             }
           },
           "answer": "New Zealand",
-          "wrongAnswers": ["Brazil", "Egypt", "Canada"]
+          "wrongAnswers": ["Brazil", "Egypt", "Canada"],
+          "whyRight": "This volcano is Mount Ruapehu, on the North Island of New Zealand. Two plates meet under the country, which gives it volcanoes and earthquakes.",
+          "whyNot": "Brazil is in South America, on the Atlantic side. Egypt is in Africa. Canada is on the Ring of Fire, but it is far away in the north of the Pacific."
         },
         {
           "ask": "The pin is on Mount Pinatubo. Which country is it in?",
@@ -1201,7 +1435,9 @@
             }
           },
           "answer": "Philippines",
-          "wrongAnswers": ["Brazil", "Egypt", "Australia"]
+          "wrongAnswers": ["Brazil", "Egypt", "Australia"],
+          "whyRight": "Mount Pinatubo is on Luzon, the largest island in the Philippines. Its huge eruption in 1991 sent ash right around the world.",
+          "whyNot": "Brazil is in South America and Egypt is in Africa, so both are far from this pin. Australia is further south and sits in the middle of its plate."
         },
         {
           "ask": "This volcano is on the Ring of Fire. Which country is it in?",
@@ -1212,7 +1448,9 @@
             }
           },
           "answer": "Mexico",
-          "wrongAnswers": ["Egypt", "Australia", "India"]
+          "wrongAnswers": ["Egypt", "Australia", "India"],
+          "whyRight": "This volcano is Popocatépetl, not far from Mexico City. Mexico is on the east side of the Pacific, along the Ring of Fire.",
+          "whyNot": "Egypt is in Africa and India is in Asia, and neither one touches the Pacific Ocean. Australia is on the other side of the Pacific."
         },
         {
           "ask": "This volcano is in the North Atlantic, far from the Pacific. Where?",
@@ -1223,7 +1461,9 @@
             }
           },
           "answer": "Iceland",
-          "wrongAnswers": ["Japan", "Indonesia", "New Zealand"]
+          "wrongAnswers": ["Japan", "Indonesia", "New Zealand"],
+          "whyRight": "Iceland is an island in the North Atlantic. Two plates are slowly pulling apart beneath it, so magma can rise and make volcanoes.",
+          "whyNot": "Japan, Indonesia and New Zealand all have volcanoes too, but they are around the Pacific Ocean, on the Ring of Fire."
         },
         {
           "ask": "The pin is on Mount Etna, a volcano in Europe. Which country?",
@@ -1234,7 +1474,9 @@
             }
           },
           "answer": "Italy",
-          "wrongAnswers": ["Norway", "France", "Germany"]
+          "wrongAnswers": ["Norway", "France", "Germany"],
+          "whyRight": "Mount Etna is on Sicily, a large island that belongs to Italy. It is one of the most active volcanoes in the world.",
+          "whyNot": "Norway is far to the north. France has old volcanoes that are no longer active, and so does Germany, but neither country is as far south as this pin."
         },
         {
           "ask": "Why does this country have so many earthquakes?",
@@ -1249,7 +1491,9 @@
             "Near the Equator",
             "Too much rain",
             "Near the North Pole"
-          ]
+          ],
+          "whyRight": "The pin is in Japan, where several plates meet. They push and grind against each other, and when they slip suddenly the ground shakes.",
+          "whyNot": "Being near the Equator or the North Pole changes how hot or cold a place is, but it does not make the ground move. Rain comes from clouds, while earthquakes start deep underground."
         }
       ]
     }

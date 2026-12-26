@@ -22,67 +22,89 @@
           "ask": "What stone did Old Stone Age people chip to make sharp tools?",
           "answer": "Flint",
           "wrong": ["Marble", "Chalk", "Slate"],
-          "fact": "Toolmakers knocked flakes off flint to make hand axes with sharp, strong edges."
+          "fact": "Toolmakers knocked flakes off flint to make hand axes with sharp, strong edges.",
+          "whyRight": "Flint is very hard, but it breaks in thin flakes with razor-sharp edges. That makes it perfect for cutting meat and scraping skins.",
+          "whyNot": "Chalk is far too soft and crumbles. Marble and slate do not break into strong, sharp cutting edges the way flint does."
         },
         {
           "ask": "Where in England have Ice Age cave carvings been found?",
           "answer": "Creswell Crags",
           "wrong": ["Hadrian's Wall", "Sutton Hoo", "Maiden Castle"],
-          "fact": "In 2003, carvings of animals such as a deer and birds were spotted on the cave walls there."
+          "fact": "In 2003, carvings of animals such as a deer and birds were spotted on the cave walls there.",
+          "whyRight": "Creswell Crags is a gorge, which is a narrow valley with rocky sides. Its caves gave Ice Age hunters shelter, and the walls kept their carvings safe.",
+          "whyNot": "Hadrian's Wall was built by Romans, Sutton Hoo is an Anglo-Saxon burial place, and Maiden Castle is an Iron Age hillfort. All are much later than the Ice Age."
         },
         {
           "ask": "Which famous cave in France is covered in Ice Age animal paintings?",
           "answer": "Lascaux",
           "wrong": ["Vindolanda", "Skara Brae", "Olympia"],
-          "fact": "Four teenagers and a dog found the Lascaux paintings in 1940."
+          "fact": "Four teenagers and a dog found the Lascaux paintings in 1940.",
+          "whyRight": "Lascaux is in south-west France. Its paintings of horses, bulls and deer lasted because the cave was sealed up and dark for thousands of years.",
+          "whyNot": "Vindolanda was a Roman fort and Skara Brae is a stone village in Scotland. Olympia is in Greece, where the first Olympics were held."
         },
         {
           "ask": "What coloured earth did cave artists use to make red and yellow paint?",
           "answer": "Ochre",
           "wrong": ["Ink", "Crushed glass", "Oil paint"],
-          "fact": "Black paint often came from charcoal, left over from their fires."
+          "fact": "Black paint often came from charcoal, left over from their fires.",
+          "whyRight": "Ochre is a soft, earthy rock with iron in it, and the iron gives it a rusty colour. Artists ground it to powder and mixed it with water or fat.",
+          "whyNot": "Ink, crushed glass and oil paint all had to be invented by later people. Cave artists could only use what they found in the ground or in their fires."
         },
         {
           "ask": "Why did Old Stone Age people move from place to place?",
           "answer": "To follow animals",
           "wrong": ["To visit towns", "To go to market", "To build castles"],
-          "fact": "People who move around like this are called nomads."
+          "fact": "People who move around like this are called nomads.",
+          "whyRight": "Herds of deer and horses moved with the seasons to find fresh grass. People depended on them for meat and skins, so they had to go too.",
+          "whyNot": "There were no towns, markets or castles in the Old Stone Age. Those came thousands of years later, once people had settled down to farm."
         },
         {
           "ask": "Which huge, hairy animal did Ice Age people hunt?",
           "answer": "Woolly mammoth",
           "wrong": ["Giraffe", "Tyrannosaurus", "Kangaroo"],
-          "fact": "Dinosaurs died out millions of years before any people lived."
+          "fact": "Dinosaurs died out millions of years before any people lived.",
+          "whyRight": "Mammoths lived in cold lands at the same time as Ice Age people. Their thick hair kept them warm, and one animal could feed a whole group.",
+          "whyNot": "Giraffes live in hot parts of Africa and kangaroos live in Australia. Tyrannosaurus was a dinosaur, so it was gone long before people existed."
         },
         {
           "ask": "What do we call people who hunt animals and gather wild plants?",
           "answer": "Hunter-gatherers",
           "wrong": ["Farmers", "Knights", "Merchants"],
-          "fact": "They gathered berries, nuts, roots and shellfish as well as hunting."
+          "fact": "They gathered berries, nuts, roots and shellfish as well as hunting.",
+          "whyRight": "The name tells you the two ways they got food. They hunted animals and gathered plants, because nobody had started farming yet.",
+          "whyNot": "Farmers grow crops and keep animals instead of finding wild food. Knights were soldiers on horseback, and merchants buy and sell things."
         },
         {
           "ask": "What did fire help Old Stone Age people to do?",
           "answer": "Cook and keep warm",
           "wrong": ["Melt iron", "Make glass", "Bake bricks"],
-          "fact": "Fire also lit up dark caves and helped keep wild animals away."
+          "fact": "Fire also lit up dark caves and helped keep wild animals away.",
+          "whyRight": "Cooking makes meat softer and safer to eat. The heat also helped people live through the bitter cold of the Ice Age.",
+          "whyNot": "Melting iron and making glass need far hotter fires, which came much later. Old Stone Age people moved about, so they did not build brick houses."
         },
         {
           "ask": "What was the weather like at the coldest times of the Ice Age?",
           "answer": "Freezing cold",
           "wrong": ["Boiling hot", "Warm and sunny", "Hot and steamy"],
-          "fact": "Thick sheets of ice covered much of Britain at the coldest times."
+          "fact": "Thick sheets of ice covered much of Britain at the coldest times.",
+          "whyRight": "An ice age is a long time when the Earth is much colder than now. So much water was frozen that huge ice sheets spread over the land.",
+          "whyNot": "Boiling, sunny or steamy weather would melt ice sheets. Animals with thick woolly coats lived then, which is a clue that it was cold."
         },
         {
           "ask": "How did cave artists make outlines of their hands on the walls?",
           "answer": "Blew paint over hand",
           "wrong": ["Used stickers", "Used a camera", "Printed them"],
-          "fact": "They may have blown paint through a hollow bone or reed onto the rock."
+          "fact": "They may have blown paint through a hollow bone or reed onto the rock.",
+          "whyRight": "The hand worked like a stencil. Paint landed on the rock all around it, so a clear hand shape was left when the artist moved away.",
+          "whyNot": "Stickers, cameras and printers are modern inventions. Cave artists only had their hands, their breath and simple paint."
         },
         {
           "ask": "What did Old Stone Age people make their clothes from?",
           "answer": "Animal skins",
           "wrong": ["Cotton", "Silk", "Plastic"],
-          "fact": "Needles made from bone were used to sew skins together."
+          "fact": "Needles made from bone were used to sew skins together.",
+          "whyRight": "People already hunted animals for meat, so they used the skins too. Fur is thick and warm, which mattered in the icy weather.",
+          "whyNot": "Cotton and silk have to be spun and woven, and they come from warmer lands far away. Plastic was only invented about 100 years ago."
         },
         {
           "ask": "These people did not write. How do we know how they lived?",
@@ -92,7 +114,9 @@
             "From newspapers",
             "From their letters"
           ],
-          "fact": "Archaeologists study tools, bones and art to piece together how people lived."
+          "fact": "Archaeologists study tools, bones and art to piece together how people lived.",
+          "whyRight": "Objects can be clues, even with no words. A scraped bone can show what people ate, and a worn tool can show what work they did.",
+          "whyNot": "Books, newspapers and letters all need writing. Nobody in Britain could write in the Stone Age, so there are none to read."
         }
       ]
     },
@@ -118,13 +142,17 @@
           "ask": "Where is the village of Skara Brae?",
           "answer": "Orkney, Scotland",
           "wrong": ["Cornwall, England", "Kent, England", "Anglesey, Wales"],
-          "fact": "Orkney is a group of islands off the north coast of Scotland."
+          "fact": "Orkney is a group of islands off the north coast of Scotland.",
+          "whyRight": "The village stands beside a sandy bay on Orkney's biggest island. The islands are windy and bare, which is why sand could bury the houses.",
+          "whyNot": "Cornwall and Kent are both in the south of England, and Anglesey is an island off Wales. All are hundreds of miles from Orkney."
         },
         {
           "ask": "What uncovered Skara Brae in 1850?",
           "answer": "A great storm",
           "wrong": ["An earthquake", "A volcano", "A digger"],
-          "fact": "Wind and huge waves stripped the grass and sand from a dune, showing the houses."
+          "fact": "Wind and huge waves stripped the grass and sand from a dune, showing the houses.",
+          "whyRight": "Sand had covered the village for thousands of years and kept it safe. It took very strong wind and waves to strip that sand away.",
+          "whyNot": "Britain has no active volcanoes, and its earthquakes are usually tiny. Mechanical diggers had not been invented in 1850."
         },
         {
           "ask": "About how long ago did people live at Skara Brae?",
@@ -134,31 +162,41 @@
             "About 50 years ago",
             "About 1,000 years ago"
           ],
-          "fact": "That makes the village even older than the Great Pyramid in Egypt."
+          "fact": "That makes the village even older than the Great Pyramid in Egypt.",
+          "whyRight": "People lived there from about 3100 BC. Add the 2,000 or so years since AD 1 and you get about 5,000 years.",
+          "whyNot": "500 years ago was Tudor times, and 1,000 years ago was the time of Vikings and Saxons. 50 years ago is close to our own time."
         },
         {
           "ask": "What was the furniture in the houses made from?",
           "answer": "Stone",
           "wrong": ["Wood", "Metal", "Plastic"],
-          "fact": "Orkney had few trees, so people built beds and shelves from flat stone slabs."
+          "fact": "Orkney had few trees, so people built beds and shelves from flat stone slabs.",
+          "whyRight": "People use what is around them. The beach had plenty of flat stone that splits into slabs, and stone lasts, so we can still see it.",
+          "whyNot": "Wood was hard to find on the islands. Metal tools had not reached Britain yet, and plastic is a modern invention."
         },
         {
           "ask": "What was in the middle of each house?",
           "answer": "A fireplace",
           "wrong": ["A bathtub", "A staircase", "A well"],
-          "fact": "The fire, or hearth, gave heat and light and was used for cooking."
+          "fact": "The fire, or hearth, gave heat and light and was used for cooking.",
+          "whyRight": "With the fire in the middle, its warmth reached every side of the room. The whole family could sit and work around it.",
+          "whyNot": "The houses had only one floor, so there was no staircase. There were no bathtubs, and a well would not be dug in the middle of a room."
         },
         {
           "ask": "Which stone furniture faced the door, maybe to show off special things?",
           "answer": "A dresser",
           "wrong": ["A wardrobe", "A sofa", "A bookcase"],
-          "fact": "A visitor would see the dresser first, so it may have held prized objects."
+          "fact": "A visitor would see the dresser first, so it may have held prized objects.",
+          "whyRight": "A dresser is a set of shelves for putting things on. It was right opposite the way in, so its place seems to have been chosen with care.",
+          "whyNot": "A wardrobe is for hanging clothes and a sofa is a soft seat. A bookcase holds books, but these people did not have writing."
         },
         {
           "ask": "What did the people of Skara Brae sleep in?",
           "answer": "Stone box beds",
           "wrong": ["Hammocks", "Wooden bunks", "Rope beds"],
-          "fact": "The beds were probably filled with heather or bracken and furs to keep cosy."
+          "fact": "The beds were probably filled with heather or bracken and furs to keep cosy.",
+          "whyRight": "Slabs were stood on edge to make a box shape on the floor. The sides kept out draughts and held the soft bedding in place.",
+          "whyNot": "Hammocks and rope beds hang from ropes, and wooden bunks need plenty of timber. The beds that were found there are built from slabs."
         },
         {
           "ask": "How did the villagers get most of their food?",
@@ -168,31 +206,41 @@
             "Hunting mammoths",
             "Trading with Romans"
           ],
-          "fact": "They kept cattle and sheep, grew barley and wheat, and gathered shellfish."
+          "fact": "They kept cattle and sheep, grew barley and wheat, and gathered shellfish.",
+          "whyRight": "The village was close to both fields and the sea. Bones, seeds and shells found in the rubbish tell us what people ate.",
+          "whyNot": "There were no markets to shop at. Mammoths had already died out in Britain, and the Romans would not arrive for about 3,000 years."
         },
         {
           "ask": "How were the houses joined to each other?",
           "answer": "Covered passages",
           "wrong": ["Wooden bridges", "Paved roads", "Rope ladders"],
-          "fact": "The houses were dug into mounds of old rubbish, called midden, to keep out the wind."
+          "fact": "The houses were dug into mounds of old rubbish, called midden, to keep out the wind.",
+          "whyRight": "The passages were low tunnels roofed with stone. People could visit their neighbours without stepping out into the wind and rain.",
+          "whyNot": "The houses were at the same level, so bridges and rope ladders were not needed. Paved roads would leave people out in the wild weather."
         },
         {
           "ask": "Which period of history is Skara Brae from?",
           "answer": "New Stone Age",
           "wrong": ["Iron Age", "Roman times", "Viking times"],
-          "fact": "The New Stone Age, or Neolithic, is when people in Britain began to farm."
+          "fact": "The New Stone Age, or Neolithic, is when people in Britain began to farm.",
+          "whyRight": "The clues are farming, pottery and tools with no metal in them. Together they point to the last part of the Stone Age.",
+          "whyNot": "Iron Age people had iron tools, and the Romans and Vikings came later still. Nothing made of metal was found from the time of the village."
         },
         {
           "ask": "What name is given to the patterned pots found at Skara Brae?",
           "answer": "Grooved Ware",
           "wrong": ["Willow Pattern", "Blue china", "Samian ware"],
-          "fact": "Grooved Ware pots have patterns of lines pressed or cut into the clay."
+          "fact": "Grooved Ware pots have patterns of lines pressed or cut into the clay.",
+          "whyRight": "A groove is a long, thin line cut into something. The pots are named after the grooves that decorate them.",
+          "whyNot": "Willow Pattern and blue china are much more modern plates and cups. Samian ware is shiny red pottery from Roman times."
         },
         {
           "ask": "What were the tools at Skara Brae made from?",
           "answer": "Stone and bone",
           "wrong": ["Iron and steel", "Bronze and gold", "Plastic and glass"],
-          "fact": "Beads and pins were carved from bone and even whale teeth."
+          "fact": "Beads and pins were carved from bone and even whale teeth.",
+          "whyRight": "People used what they had nearby: stones from the beach and bones from their animals. Both can be ground to a sharp point.",
+          "whyNot": "Bronze and iron came to Britain later, so no one at Skara Brae had metal tools. Glass and plastic tools are from later times too."
         }
       ]
     },
@@ -218,73 +266,97 @@
           "ask": "Where in England is Stonehenge?",
           "answer": "Salisbury Plain",
           "wrong": ["Dartmoor", "The Lake District", "The Fens"],
-          "fact": "Salisbury Plain is in Wiltshire, in the south of England."
+          "fact": "Salisbury Plain is in Wiltshire, in the south of England.",
+          "whyRight": "A plain is a wide, open area of fairly flat land. The stones stand out there and can be seen from far away.",
+          "whyNot": "Dartmoor is in Devon, and the Lake District is in the north-west. The Fens are low, wet lands in the east of England."
         },
         {
           "ask": "About when did people begin building Stonehenge?",
           "answer": "About 3000 BC",
           "wrong": ["About AD 1066", "About AD 43", "About 500 BC"],
-          "fact": "It began as a round ditch and bank, long before the big stones arrived."
+          "fact": "It began as a round ditch and bank, long before the big stones arrived.",
+          "whyRight": "This was in the New Stone Age, about 5,000 years ago. With BC dates, a bigger number means longer ago.",
+          "whyNot": "AD 1066 is the Norman Conquest and AD 43 is the Roman invasion. 500 BC was in the Iron Age, when Stonehenge was already very old."
         },
         {
           "ask": "What are the giant stones of Stonehenge called?",
           "answer": "Sarsens",
           "wrong": ["Marble", "Granite", "Slate"],
-          "fact": "The sarsens came from West Woods, about 15 miles (25 km) to the north."
+          "fact": "The sarsens came from West Woods, about 15 miles (25 km) to the north.",
+          "whyRight": "Sarsen is a very hard kind of sandstone. The biggest ones weigh more than 30 tonnes, which is why Stonehenge has lasted so long.",
+          "whyNot": "Marble, granite and slate are all real types of rock. None of them is the rock used for the huge upright stones."
         },
         {
           "ask": "Where did the smaller bluestones come from?",
           "answer": "Wales",
           "wrong": ["Scotland", "France", "Ireland"],
-          "fact": "They came from the Preseli Hills, around 150 miles (240 km) away!"
+          "fact": "They came from the Preseli Hills, around 150 miles (240 km) away!",
+          "whyRight": "Scientists compared the stones with rocks from different places. The match was found in the hills of west Wales.",
+          "whyNot": "Scotland, France and Ireland all have plenty of rock. But the bluestones in the circle match outcrops in the Preseli Hills in Wales."
         },
         {
           "ask": "Which sunrise does Stonehenge line up with?",
           "answer": "Midsummer sunrise",
           "wrong": ["New Year sunrise", "Easter sunrise", "Harvest sunrise"],
-          "fact": "It also lines up with the sunset on midwinter's day, the shortest day."
+          "fact": "It also lines up with the sunset on midwinter's day, the shortest day.",
+          "whyRight": "Midsummer is the longest day of the year. If you stand in the middle of the circle on that day, the sun rises near the Heel Stone.",
+          "whyNot": "New Year is in the middle of winter, and Easter is in spring. Harvest is in late summer or autumn, when the sun rises in a different place."
         },
         {
           "ask": "Do we know for certain why Stonehenge was built?",
           "answer": "No, it's a mystery",
           "wrong": ["Yes, as a castle", "Yes, as a market", "Yes, as a palace"],
-          "fact": "It may have been a temple, a calendar or a place to remember the dead."
+          "fact": "It may have been a temple, a calendar or a place to remember the dead.",
+          "whyRight": "The builders had no writing, so they left no message to explain it. Experts can only make careful guesses from what they dig up.",
+          "whyNot": "Castles, palaces and markets have clues such as strong walls, rooms or lots of shops. Stonehenge has none of these, and nobody can say yes for sure."
         },
         {
           "ask": "Stonehenge was built in stages. About how long did that take?",
           "answer": "About 1,500 years",
           "wrong": ["About a week", "About 10 years", "About 100 years"],
-          "fact": "Many generations of people added to it and changed its shape over time."
+          "fact": "Many generations of people added to it and changed its shape over time.",
+          "whyRight": "The earth ditch came first and the big stones came about 500 years later. Changes went on for many hundreds of years after that.",
+          "whyNot": "A week, 10 years or even 100 years is too short. The dates of objects found in different parts of the site are far more spread out."
         },
         {
           "ask": "What did the builders use as picks to dig the ditch?",
           "answer": "Deer antlers",
           "wrong": ["Iron spades", "Steel shovels", "Bronze diggers"],
-          "fact": "Archaeologists have found antler picks left in the bottom of the ditch."
+          "fact": "Archaeologists have found antler picks left in the bottom of the ditch.",
+          "whyRight": "Antlers are hard, pointed and shaped a bit like a pickaxe. Deer drop them every year, so people could collect them from the ground.",
+          "whyNot": "Iron and steel came to Britain much later. Bronze was not being used there either when the ditch was first dug."
         },
         {
           "ask": "How do many experts think the huge stones were moved?",
           "answer": "On wooden sledges",
           "wrong": ["By lorry", "By iron crane", "On horse carts"],
-          "fact": "No one knows for sure, but teams of people may have hauled sledges along wooden tracks."
+          "fact": "No one knows for sure, but teams of people may have hauled sledges along wooden tracks.",
+          "whyRight": "Dragging a heavy load is easier if it sits on something smooth that slides. With enough people pulling ropes, even a giant stone will move.",
+          "whyNot": "Lorries and iron cranes are much later inventions. People in Britain had no horse carts strong enough for this at that time."
         },
         {
           "ask": "Which nearby place may have been a village for Stonehenge's builders?",
           "answer": "Durrington Walls",
           "wrong": ["Skara Brae", "Maiden Castle", "Vindolanda"],
-          "fact": "Lots of pig bones found there suggest big midwinter feasts."
+          "fact": "Lots of pig bones found there suggest big midwinter feasts.",
+          "whyRight": "It is only about two miles away and was lived in at the same time as the big stones went up. Many houses were found there.",
+          "whyNot": "Skara Brae is far away in Scotland, and Vindolanda was a Roman fort in the north. Maiden Castle is a hillfort in Dorset from a later age."
         },
         {
           "ask": "What are the stones laid across the tops of the uprights called?",
           "answer": "Lintels",
           "wrong": ["Chimneys", "Roofs", "Pillars"],
-          "fact": "Lintels were fixed with joints like woodwork: a bump fitted into a hollow."
+          "fact": "Lintels were fixed with joints like woodwork: a bump fitted into a hollow.",
+          "whyRight": "A lintel is a beam that lies across the top of two uprights. You may have one over a door or window at home.",
+          "whyNot": "A chimney lets smoke out and a roof covers a whole building. A pillar stands upright, so it is the part that holds a lintel up."
         },
         {
           "ask": "In which period of history was Stonehenge begun?",
           "answer": "New Stone Age",
           "wrong": ["Iron Age", "Roman times", "Viking times"],
-          "fact": "Its first builders used tools of stone, wood, bone and antler, not metal."
+          "fact": "Its first builders used tools of stone, wood, bone and antler, not metal.",
+          "whyRight": "It was begun around 3000 BC, before people in Britain had metal. The time of the first farmers is called the New Stone Age.",
+          "whyNot": "The Iron Age began about 2,000 years after the first work at Stonehenge. The Romans and the Vikings came even later than that."
         }
       ]
     },
@@ -310,62 +382,86 @@
         {
           "ask": "A flint hand axe",
           "answer": "Stone Age",
-          "fact": "Hand axes were made by chipping flint into shape with another stone."
+          "fact": "Hand axes were made by chipping flint into shape with another stone.",
+          "whyRight": "The clue is the word flint, which is a kind of stone. The Stone Age is named after the stone that people used for their tools.",
+          "whyNot": "In the Bronze Age and Iron Age, people learned to make metal axes. A flint hand axe is a much older sort of tool."
         },
         {
           "ask": "Hunting woolly mammoths",
           "answer": "Stone Age",
-          "fact": "Woolly mammoths lived in Britain during the Ice Age."
+          "fact": "Woolly mammoths lived in Britain during the Ice Age.",
+          "whyRight": "Mammoths needed cold, open land. They died out as the weather warmed up, and that was still in the Stone Age.",
+          "whyNot": "By the Bronze Age and Iron Age, there were no mammoths left in Britain. People then got most of their meat from farm animals."
         },
         {
           "ask": "The first farmers in Britain",
           "answer": "Stone Age",
-          "fact": "Farming reached Britain around 4000 BC, in the New Stone Age."
+          "fact": "Farming reached Britain around 4000 BC, in the New Stone Age.",
+          "whyRight": "People learned to grow crops and keep animals before they learned to use metal. The first farmers worked with stone axes and wooden tools.",
+          "whyNot": "Bronze Age and Iron Age people farmed too, but they were not the first. Farming was already very old by then."
         },
         {
           "ask": "The stone village of Skara Brae",
           "answer": "Stone Age",
-          "fact": "Skara Brae was built around 3100 BC, before metal reached Britain."
+          "fact": "Skara Brae was built around 3100 BC, before metal reached Britain.",
+          "whyRight": "Everything found there was made of stone, bone, clay or shell. A village with no metal tools belongs to the Stone Age.",
+          "whyNot": "If it were from the Bronze Age or Iron Age, we would expect to find metal tools. None from that village has turned up."
         },
         {
           "ask": "A dagger made of bronze",
           "answer": "Bronze Age",
-          "fact": "Bronze is made by mixing copper with a little tin."
+          "fact": "Bronze is made by mixing copper with a little tin.",
+          "whyRight": "The name of the age tells you the new metal people had learned to use. Bronze could be melted and poured into a mould to make a blade.",
+          "whyNot": "Stone Age people did not know how to make metal. In the Iron Age, people usually chose iron for their blades instead."
         },
         {
           "ask": "The Amesbury Archer",
           "answer": "Bronze Age",
-          "fact": "He was buried around 2300 BC with some of the earliest metal objects found in Britain."
+          "fact": "He was buried around 2300 BC with some of the earliest metal objects found in Britain.",
+          "whyRight": "The clue is the metal buried with him. He had small copper knives and gold ornaments, from the time when metalworking was new to Britain.",
+          "whyNot": "Stone Age people did not have metal objects like his. Iron did not arrive in Britain until about 1,500 years after he died."
         },
         {
           "ask": "Bell-shaped beaker pots",
           "answer": "Bronze Age",
-          "fact": "Beakers were often buried with people, perhaps holding a special drink."
+          "fact": "Beakers were often buried with people, perhaps holding a special drink.",
+          "whyRight": "This style of pot spread across Europe at about the same time as metalworking. Finding a beaker helps experts give a date to a grave.",
+          "whyNot": "Stone Age people did make pots, but this bell shape came in later. By the Iron Age, the fashion for beakers was long over."
         },
         {
           "ask": "Mining tin in Cornwall",
           "answer": "Bronze Age",
-          "fact": "Tin was rare, so Cornwall's tin was valuable for making bronze."
+          "fact": "Tin was rare, so Cornwall's tin was valuable for making bronze.",
+          "whyRight": "Tin was needed to turn soft copper into strong bronze. That made it one of the most wanted metals of the time.",
+          "whyNot": "In the Stone Age, people had not learned to use tin. By the Iron Age, most tools were iron, which is made without tin."
         },
         {
           "ask": "A sword made of iron",
           "answer": "Iron Age",
-          "fact": "Iron was harder to work than bronze, but iron ore was easier to find."
+          "fact": "Iron was harder to work than bronze, but iron ore was easier to find.",
+          "whyRight": "The sword is made of the metal that gives the age its name. Smiths heated iron until it glowed and then hammered it into shape.",
+          "whyNot": "Stone cannot be made into a long sword, because it would snap. Bronze Age swords were poured into moulds from bronze."
         },
         {
           "ask": "Hillforts like Maiden Castle",
           "answer": "Iron Age",
-          "fact": "Maiden Castle in Dorset is one of the biggest hillforts in Europe."
+          "fact": "Maiden Castle in Dorset is one of the biggest hillforts in Europe.",
+          "whyRight": "Tribes sometimes fought over land and food. A high place with banks and ditches was easier to defend, and most big hillforts date from this time.",
+          "whyNot": "Some hilltops were used earlier, but the great age of hillforts came later than the Stone Age and Bronze Age."
         },
         {
           "ask": "The first coins made in Britain",
           "answer": "Iron Age",
-          "fact": "Some tribes made coins showing horses and the names of their leaders."
+          "fact": "Some tribes made coins showing horses and the names of their leaders.",
+          "whyRight": "Coins appeared near the end of the Iron Age. Tribes in the south copied the idea from people across the sea in Europe.",
+          "whyNot": "In the Stone Age and Bronze Age, people swapped goods instead of using coins. Swapping like this is called bartering."
         },
         {
           "ask": "Ploughs tipped with iron",
           "answer": "Iron Age",
-          "fact": "Strong iron tools helped farmers clear and plough more land."
+          "fact": "Strong iron tools helped farmers clear and plough more land.",
+          "whyRight": "The clue is the iron tip. It could cut through heavy soil that would wear down or break a wooden plough.",
+          "whyNot": "Stone Age and Bronze Age farmers had simpler ploughs made of wood. They did not have iron to put on the end."
         }
       ]
     },
@@ -391,73 +487,97 @@
           "ask": "What was a hillfort?",
           "answer": "A village on a hill",
           "wrong": ["A stone castle", "A Roman camp", "A cave home"],
-          "fact": "Hillforts were protected by huge earth banks and deep ditches."
+          "fact": "Hillforts were protected by huge earth banks and deep ditches.",
+          "whyRight": "Fort means a place that is easy to defend. From the top of a hill, people could see enemies coming, and many families lived inside.",
+          "whyNot": "Stone castles were built more than 1,000 years later by the Normans. Roman camps were for soldiers, and cave homes belong to the Stone Age."
         },
         {
           "ask": "What is the name of the giant hillfort in Dorset?",
           "answer": "Maiden Castle",
           "wrong": ["Windsor Castle", "Dover Castle", "Edinburgh Castle"],
-          "fact": "Its earth banks surround an area bigger than 20 football pitches."
+          "fact": "Its earth banks surround an area bigger than 20 football pitches.",
+          "whyRight": "It has castle in its name, but it was never a stone castle. The name is used for a hill with rings of high banks around it.",
+          "whyNot": "Windsor, Dover and Edinburgh are stone castles with towers, built long after the Iron Age. None of them is in Dorset."
         },
         {
           "ask": "What shape were most Iron Age houses in Britain?",
           "answer": "Round",
           "wrong": ["Square", "Triangular", "Star-shaped"],
-          "fact": "Roundhouses had a cone-shaped thatched roof and a fire in the middle."
+          "fact": "Roundhouses had a cone-shaped thatched roof and a fire in the middle.",
+          "whyRight": "A round house has no corners for the wind to push against, so it stands up well to storms. Heat from the fire also spreads evenly.",
+          "whyNot": "Square and rectangular houses became common after the Romans came. Triangles and stars would be hard to build and hard to cover with a roof."
         },
         {
           "ask": "What were roundhouse walls often made of?",
           "answer": "Wattle and daub",
           "wrong": ["Bricks", "Glass", "Concrete"],
-          "fact": "Wattle is woven sticks; daub is a sticky mix of mud, straw and dung."
+          "fact": "Wattle is woven sticks; daub is a sticky mix of mud, straw and dung.",
+          "whyRight": "Sticks, mud and straw were free and easy to find. When the sticky mix dried, it blocked draughts and kept the house warm.",
+          "whyNot": "The Romans brought bricks, glass windows and concrete to Britain later. Iron Age families used what grew or lay nearby."
         },
         {
           "ask": "Which metal gave the Iron Age its name?",
           "answer": "Iron",
           "wrong": ["Bronze", "Gold", "Copper"],
-          "fact": "Iron ore was easier to find than copper and tin, so more people had metal tools."
+          "fact": "Iron ore was easier to find than copper and tin, so more people had metal tools.",
+          "whyRight": "Ages are named after the main material used for tools and weapons. In this age, people learned how to get iron out of rock.",
+          "whyNot": "Bronze gave its name to the age before. Copper is used to make bronze, and gold was too soft and rare for everyday tools."
         },
         {
           "ask": "Who were the religious leaders in Iron Age Britain?",
           "answer": "Druids",
           "wrong": ["Pharaohs", "Vikings", "Knights"],
-          "fact": "Druids learned everything by heart, so much of what we know comes from Roman writers."
+          "fact": "Druids learned everything by heart, so much of what we know comes from Roman writers.",
+          "whyRight": "Druids led ceremonies for the gods. People also went to them to settle arguments and to learn, so they were very powerful.",
+          "whyNot": "Pharaohs ruled Ancient Egypt. Vikings were raiders and settlers from Scandinavia, and knights were soldiers in the Middle Ages."
         },
         {
           "ask": "What is a torc?",
           "answer": "A metal neck ring",
           "wrong": ["A type of sword", "A kind of hat", "A clay pot"],
-          "fact": "The Snettisham hoard in Norfolk held dozens of beautiful gold and silver torcs."
+          "fact": "The Snettisham hoard in Norfolk held dozens of beautiful gold and silver torcs.",
+          "whyRight": "The word comes from a Latin word for twist, because many torcs look like twisted rope. Wearing one showed that you were important.",
+          "whyNot": "A torc was not for fighting, wearing on your head or holding food. It was jewellery, shaped to fit around the neck."
         },
         {
           "ask": "What did some Iron Age warriors ride in?",
           "answer": "Chariots",
           "wrong": ["Camels", "Bicycles", "Elephants"],
-          "fact": "Light chariots pulled by two small horses could race across the land."
+          "fact": "Light chariots pulled by two small horses could race across the land.",
+          "whyRight": "A chariot is a light cart with two wheels. A driver steered while a warrior threw spears or jumped down to fight.",
+          "whyNot": "Camels and elephants do not live wild in Britain, although the Romans may have brought an elephant. Bicycles are only about 200 years old."
         },
         {
           "ask": "What were the large groups of Iron Age people called?",
           "answer": "Tribes",
           "wrong": ["Legions", "Empires", "Councils"],
-          "fact": "Tribes included the Iceni in East Anglia and the Brigantes in the north."
+          "fact": "Tribes included the Iceni in East Anglia and the Brigantes in the north.",
+          "whyRight": "A tribe is a large group of people who share land, customs and a leader. Britain was not one country then, but many tribal lands.",
+          "whyNot": "A legion was part of the Roman army. An empire is many lands under one ruler, and a council is a group that meets to make decisions."
         },
         {
           "ask": "What did some tribes start to make for buying and trading?",
           "answer": "Coins",
           "wrong": ["Banknotes", "Credit cards", "Cheques"],
-          "fact": "Some coins show the names of tribal leaders, such as Cunobelin."
+          "fact": "Some coins show the names of tribal leaders, such as Cunobelin.",
+          "whyRight": "Coins were small, easy to carry and worth an agreed amount. That made trading simpler than swapping a sheep for a pot.",
+          "whyNot": "Banknotes and cheques need paper and banks, which came much later. Credit cards are a modern invention made of plastic."
         },
         {
           "ask": "What kind of languages did many Iron Age Britons speak?",
           "answer": "Celtic languages",
           "wrong": ["Latin", "English", "Ancient Greek"],
-          "fact": "Welsh, Cornish and Gaelic all grew from old Celtic languages."
+          "fact": "Welsh, Cornish and Gaelic all grew from old Celtic languages.",
+          "whyRight": "The tribes shared a family of languages that we call Celtic. Some place names, such as the River Avon, still come from them.",
+          "whyNot": "The Romans brought Latin to Britain. English came later with the Anglo-Saxons, and Ancient Greek was spoken in Greece."
         },
         {
           "ask": "Where did Iron Age farmers often store their grain?",
           "answer": "Pits in the ground",
           "wrong": ["Fridges", "Supermarkets", "Treehouses"],
-          "fact": "Sealed pits kept grain dry and safe until it was time to sow it again."
+          "fact": "Sealed pits kept grain dry and safe until it was time to sow it again.",
+          "whyRight": "With a lid of clay, very little air could get in. That stopped the grain from rotting and kept mice and birds away.",
+          "whyNot": "Fridges need electricity, and supermarkets are modern shops. A treehouse would let in rain and hungry birds."
         }
       ]
     },
@@ -557,73 +677,97 @@
           "ask": "Who were the pyramids built for?",
           "answer": "Pharaohs",
           "wrong": ["Farmers", "Soldiers", "Scribes"],
-          "fact": "A pyramid was a tomb, built to protect the pharaoh's body and treasures."
+          "fact": "A pyramid was a tomb, built to protect the pharaoh's body and treasures.",
+          "whyRight": "The pharaoh was the king of Egypt, and people saw him as a god on Earth. Only someone that powerful could order such a giant tomb.",
+          "whyNot": "Farmers, soldiers and scribes were all important to Egypt. But they were buried in much simpler graves, not in giant pyramids."
         },
         {
           "ask": "Which pharaoh had the Great Pyramid built?",
           "answer": "Khufu",
           "wrong": ["Tutankhamun", "Cleopatra", "Ramesses"],
-          "fact": "It was finished around 2560 BC and stayed the world's tallest building for over 3,800 years."
+          "fact": "It was finished around 2560 BC and stayed the world's tallest building for over 3,800 years.",
+          "whyRight": "Khufu ruled Egypt about 4,500 years ago. Workers' marks with his name have been found painted on blocks inside the pyramid.",
+          "whyNot": "Tutankhamun and Ramesses ruled more than 1,000 years later and were buried in rock tombs. Cleopatra lived about 2,500 years after Khufu."
         },
         {
           "ask": "Where are the most famous pyramids in Egypt?",
           "answer": "Giza",
           "wrong": ["Rome", "Athens", "Babylon"],
-          "fact": "Giza is beside the River Nile, close to Egypt's capital city, Cairo."
+          "fact": "Giza is beside the River Nile, close to Egypt's capital city, Cairo.",
+          "whyRight": "Giza has high, rocky ground that is strong enough to hold the weight. It is also near the river, so stone could come by boat.",
+          "whyNot": "Rome is in Italy and Athens is in Greece. Babylon was in the land we now call Iraq, so none of them is in Egypt."
         },
         {
           "ask": "Which giant statue at Giza has a lion's body and a human head?",
           "answer": "The Sphinx",
           "wrong": ["The Minotaur", "A griffin", "A mummy"],
-          "fact": "The Great Sphinx was carved out of one huge lump of limestone rock."
+          "fact": "The Great Sphinx was carved out of one huge lump of limestone rock.",
+          "whyRight": "A sphinx is a creature from stories, part lion and part person. This one lies near the pyramids as if it is guarding them.",
+          "whyNot": "The Minotaur was half man and half bull in a Greek story. A griffin is part eagle and part lion, and a mummy is a wrapped body."
         },
         {
           "ask": "Who do archaeologists think built the pyramids?",
           "answer": "Skilled workers",
           "wrong": ["Slaves", "Roman soldiers", "Greek builders"],
-          "fact": "The workers' town has been found nearby, with bakeries and the workers' own tombs."
+          "fact": "The workers' town has been found nearby, with bakeries and the workers' own tombs.",
+          "whyRight": "The workers were given good food and medical care, and were buried near the king. That suggests they were respected, not owned.",
+          "whyNot": "The idea of slaves building them comes from old stories and films. Roman soldiers and Greek builders came thousands of years too late."
         },
         {
           "ask": "What stone was mostly used to build the Great Pyramid?",
           "answer": "Limestone",
           "wrong": ["Marble", "Glass", "Concrete"],
-          "fact": "Smooth white limestone once covered the outside so it shone in the sun."
+          "fact": "Smooth white limestone once covered the outside so it shone in the sun.",
+          "whyRight": "Limestone was dug up close by at Giza. It is softer than many rocks, so it could be cut with copper and stone tools.",
+          "whyNot": "Marble was not the main building stone here. A building of glass would break, and concrete was made famous by the Romans much later."
         },
         {
           "ask": "How were the heavy blocks probably raised up high?",
           "answer": "Up ramps",
           "wrong": ["By crane", "In lifts", "By catapult"],
-          "fact": "Experts still debate whether the ramps were straight, zigzag or spiralling."
+          "fact": "Experts still debate whether the ramps were straight, zigzag or spiralling.",
+          "whyRight": "A ramp is a slope. It takes less strength to drag a heavy block up a gentle slope than to lift it straight up.",
+          "whyNot": "The Egyptians did not have cranes or lifts. A catapult throws things, so it would smash a block and not place it neatly."
         },
         {
           "ask": "About how many stone blocks are in the Great Pyramid?",
           "answer": "Over 2 million",
           "wrong": ["About 100", "About 1,000", "About 10,000"],
-          "fact": "An average block weighs about 2.5 tonnes, as much as two cars."
+          "fact": "An average block weighs about 2.5 tonnes, as much as two cars.",
+          "whyRight": "The pyramid is almost solid stone all the way through and was about 146 metres tall. Filling that much space takes a huge number of blocks.",
+          "whyNot": "100 or 1,000 blocks would make only a small building. Even 10,000 is only a tiny part of the number really used."
         },
         {
           "ask": "What shape is the bottom (base) of a pyramid?",
           "answer": "A square",
           "wrong": ["A circle", "A triangle", "A hexagon"],
-          "fact": "The Great Pyramid's sides face almost exactly north, south, east and west."
+          "fact": "The Great Pyramid's sides face almost exactly north, south, east and west.",
+          "whyRight": "Four triangle-shaped sides rise from the four edges of the base. They lean in and meet at a point on top.",
+          "whyNot": "The sides look like triangles, so that is an easy mix-up. But the bottom has four equal edges, so it cannot be a triangle, circle or hexagon."
         },
         {
           "ask": "About how long did it take to build the Great Pyramid?",
           "answer": "About 20 years",
           "wrong": ["About 2 weeks", "About 2 months", "About 200 years"],
-          "fact": "Thousands of workers took turns, with many coming to help when the Nile flooded."
+          "fact": "Thousands of workers took turns, with many coming to help when the Nile flooded.",
+          "whyRight": "It had to be finished in time for the pharaoh's burial. Khufu ruled for at least 20 years or so, which fits the size of the job.",
+          "whyNot": "Moving that much stone in two weeks or two months would be impossible. In 200 years, the pharaoh would have died long before it was ready."
         },
         {
           "ask": "On which side of the Nile were the pyramids built?",
           "answer": "The west bank",
           "wrong": ["The east bank", "On islands", "Under the river"],
-          "fact": "The Egyptians linked the west, where the sun set, with the land of the dead."
+          "fact": "The Egyptians linked the west, where the sun set, with the land of the dead.",
+          "whyRight": "The sun seems to go down and disappear in the west each evening. To the Egyptians, that made it the right side for tombs.",
+          "whyNot": "The east is where the sun rises, so the Egyptians linked it with life and built many towns there. Islands and the river itself would flood."
         },
         {
           "ask": "How did workers make it easier to drag blocks across sand?",
           "answer": "Wet the sand",
           "wrong": ["Used lorries", "Used trains", "Used elephants"],
-          "fact": "An Egyptian painting shows a worker pouring water in front of a sledge."
+          "fact": "An Egyptian painting shows a worker pouring water in front of a sledge.",
+          "whyRight": "Damp sand grains stick together and make a firm surface. The sledge then slides along and does not sink in or push up a heap.",
+          "whyNot": "Lorries and trains were invented thousands of years later. Egyptian paintings show teams of people pulling, not elephants."
         }
       ]
     },
@@ -729,61 +873,81 @@
           "ask": "Who found Tutankhamun's tomb in 1922?",
           "answer": "Howard Carter",
           "wrong": ["Basil Brown", "Captain Cook", "Mary Anning"],
-          "fact": "Carter had searched for years before his team uncovered the first step."
+          "fact": "Carter had searched for years before his team uncovered the first step.",
+          "whyRight": "Howard Carter was a British archaeologist who had worked in Egypt for about 30 years. He was sure this tomb was still waiting to be found.",
+          "whyNot": "Basil Brown dug at Sutton Hoo in England. Captain Cook was an explorer at sea, and Mary Anning found fossils."
         },
         {
           "ask": "Where was Tutankhamun's tomb found?",
           "answer": "Valley of the Kings",
           "wrong": ["Sahara Desert", "Nile Delta", "Red Sea coast"],
-          "fact": "Over 60 tombs have been found there, cut deep into the rocky hills."
+          "fact": "Over 60 tombs have been found there, cut deep into the rocky hills.",
+          "whyRight": "Pharaohs of this time wanted hidden tombs, because robbers broke into pyramids. A lonely valley with cliffs seemed a safer place.",
+          "whyNot": "The Sahara is a huge desert, and the Nile Delta is wet farmland by the sea. The Red Sea coast is far away from the royal tombs."
         },
         {
           "ask": "About how old was Tutankhamun when he became pharaoh?",
           "answer": "About 9",
           "wrong": ["About 30", "About 50", "About 70"],
-          "fact": "He became king around 1332 BC, which is why he is called the boy king."
+          "fact": "He became king around 1332 BC, which is why he is called the boy king.",
+          "whyRight": "He became king after his father's time, when he was still a child. Grown-up advisers helped him to rule.",
+          "whyNot": "At 30, 50 or 70 he would have been a grown man. Then nobody would have called him the boy king."
         },
         {
           "ask": "About how old was Tutankhamun when he died?",
           "answer": "About 19",
           "wrong": ["About 45", "About 60", "About 90"],
-          "fact": "No one knows for certain why he died so young; experts are still studying it."
+          "fact": "No one knows for certain why he died so young; experts are still studying it.",
+          "whyRight": "Scientists looked at his bones and teeth, which change as we grow. They show a young man who had only just stopped growing.",
+          "whyNot": "He ruled for about ten years after becoming king as a child. That would not take him to 45, 60 or 90."
         },
         {
           "ask": "Who paid for Howard Carter's search?",
           "answer": "Lord Carnarvon",
           "wrong": ["Queen Victoria", "Henry VIII", "Julius Caesar"],
-          "fact": "Lord Carnarvon was an English lord who loved Ancient Egypt."
+          "fact": "Lord Carnarvon was an English lord who loved Ancient Egypt.",
+          "whyRight": "Digging for years cost a lot of money for workers and tools. Carter needed a rich person who believed in the search.",
+          "whyNot": "Queen Victoria died in 1901, before this search began. Henry VIII and Julius Caesar lived hundreds of years earlier."
         },
         {
           "ask": "Peering in by candlelight, what did Carter say he could see?",
           "answer": "Wonderful things",
           "wrong": ["Lots of sand", "Nothing at all", "Just old pots"],
-          "fact": "Gold glinted everywhere in the flickering light of his candle."
+          "fact": "Gold glinted everywhere in the flickering light of his candle.",
+          "whyRight": "He was the first person to look inside for about 3,000 years. He was so amazed that he could only find simple words.",
+          "whyNot": "The room was not empty or full of sand. There were pots in the tomb, but he saw statues, beds and chariots shining as well."
         },
         {
           "ask": "What is Tutankhamun's famous death mask mostly made of?",
           "answer": "Gold",
           "wrong": ["Wood", "Clay", "Plastic"],
-          "fact": "It weighs about 10 kg and is decorated with blue glass and precious stones."
+          "fact": "It weighs about 10 kg and is decorated with blue glass and precious stones.",
+          "whyRight": "Gold does not rust or fade, so it still shines today. The Egyptians thought the skin of the gods was made of gold.",
+          "whyNot": "Wood and clay were used for ordinary people's masks and coffins. Plastic had not been invented."
         },
         {
           "ask": "Why was finding this tomb so exciting?",
           "answer": "Treasure still inside",
           "wrong": ["It was empty", "It was underwater", "It was in Rome"],
-          "fact": "Robbers had broken in long ago, but most of the treasure was left behind."
+          "fact": "Robbers had broken in long ago, but most of the treasure was left behind.",
+          "whyRight": "Most royal tombs had been emptied by thieves. This one let people see what a pharaoh was really buried with.",
+          "whyNot": "An empty tomb would tell us much less. It was cut into dry rock, not under water, and it is in Egypt, not Rome."
         },
         {
           "ask": "About how many objects were found in the tomb?",
           "answer": "Over 5,000",
           "wrong": ["About 10", "About 50", "About 100"],
-          "fact": "It took Carter's team about ten years to record and clear them all."
+          "fact": "It took Carter's team about ten years to record and clear them all.",
+          "whyRight": "The tomb was small but packed to the ceiling. There were big things like chariots and tiny things like beads, rings and even food.",
+          "whyNot": "10, 50 or 100 objects could be cleared out in a few days. This job took years because there was so much to look after."
         },
         {
           "ask": "In which country are Tutankhamun's treasures kept today?",
           "answer": "Egypt",
           "wrong": ["England", "America", "France"],
-          "fact": "Museums in Egypt look after the treasures, and millions of visitors come to see them."
+          "fact": "Museums in Egypt look after the treasures, and millions of visitors come to see them.",
+          "whyRight": "The treasures belong to the country where they were made and found. They are an important part of Egypt's own history.",
+          "whyNot": "Some pieces have visited England, America and France for shows. They were only on loan and went home afterwards."
         },
         {
           "ask": "What did the Egyptians believe the tomb's treasures were for?",
@@ -793,13 +957,17 @@
             "Paying workers",
             "Decorating a palace"
           ],
-          "fact": "The tomb held chariots, beds, board games and food for his next life."
+          "fact": "The tomb held chariots, beds, board games and food for his next life.",
+          "whyRight": "The afterlife means a life after death. The Egyptians believed people would still need their belongings there, just as they did when alive.",
+          "whyNot": "The things were sealed up in the dark, so nobody could buy them, be paid with them or enjoy them in a palace."
         },
         {
           "ask": "What was Tutankhamun's innermost coffin made of?",
           "answer": "Solid gold",
           "wrong": ["Stone", "Glass", "Bronze"],
-          "fact": "He lay inside three coffins, one inside another, within a stone sarcophagus."
+          "fact": "He lay inside three coffins, one inside another, within a stone sarcophagus.",
+          "whyRight": "The best material was saved for the coffin closest to the king. It weighs about 110 kg, more than a big grown-up.",
+          "whyNot": "The outer box, called a sarcophagus, was the part made of stone. Glass was used as decoration, and bronze was not grand enough."
         }
       ]
     },
@@ -825,31 +993,41 @@
           "ask": "What did the Nile's yearly flood leave behind on the fields?",
           "answer": "Rich, dark mud",
           "wrong": ["Salt", "Sand dunes", "Pebbles"],
-          "fact": "The Egyptians called their land Kemet, 'the black land', after this rich soil."
+          "fact": "The Egyptians called their land Kemet, 'the black land', after this rich soil.",
+          "whyRight": "The river carried tiny bits of soil from far away and dropped them when it spread out. The mud was full of goodness that helps plants grow.",
+          "whyNot": "Salt harms crops, and sand and pebbles hold very little goodness for plants. Farmers would not have been glad to see those."
         },
         {
           "ask": "How many seasons were there in the Egyptian farming year?",
           "answer": "Three",
           "wrong": ["Two", "Four", "Twelve"],
-          "fact": "Each of the three seasons was about four months long."
+          "fact": "Each of the three seasons was about four months long.",
+          "whyRight": "The year followed the river. First came the flood, then the time for growing, and last the time for harvest.",
+          "whyNot": "We have four seasons because we go by the weather. Twelve is the number of months, and two would miss out part of the river's year."
         },
         {
           "ask": "What was the season of the Nile flood called?",
           "answer": "Akhet",
           "wrong": ["Peret", "Shemu", "Kemet"],
-          "fact": "Peret was the growing season and Shemu was harvest time."
+          "fact": "Peret was the growing season and Shemu was harvest time.",
+          "whyRight": "Akhet came first in the year, when the river rose over the fields. Farmers could not work the land, so many helped with building.",
+          "whyNot": "Peret and Shemu are real seasons, but they came after the flood. Kemet was the Egyptians' name for their land."
         },
         {
           "ask": "What plant did the Egyptians use to make paper?",
           "answer": "Papyrus",
           "wrong": ["Bamboo", "Cotton", "Oak bark"],
-          "fact": "Papyrus reeds grew along the Nile; our word 'paper' comes from 'papyrus'."
+          "fact": "Papyrus reeds grew along the Nile; our word 'paper' comes from 'papyrus'.",
+          "whyRight": "Strips of the stem were laid in two layers, one across the other. They were pressed and dried to make a smooth sheet.",
+          "whyNot": "Bamboo grows in Asia, and cotton was not used for paper in Ancient Egypt. Oak trees do not grow well in hot, dry places."
         },
         {
           "ask": "What is Egyptian picture writing called?",
           "answer": "Hieroglyphs",
           "wrong": ["Runes", "Latin", "Numerals"],
-          "fact": "There were hundreds of signs; some stood for sounds and some for whole words."
+          "fact": "There were hundreds of signs; some stood for sounds and some for whole words.",
+          "whyRight": "The name comes from Greek words meaning holy carving. The signs were often cut into temple and tomb walls.",
+          "whyNot": "Runes were used by Vikings and Anglo-Saxons. Latin was the language of the Romans, and numerals are signs for numbers."
         },
         {
           "ask": "Which stone helped experts learn to read hieroglyphs?",
@@ -859,43 +1037,57 @@
             "A sarsen stone",
             "The Stone of Scone"
           ],
-          "fact": "It has one message in three scripts; Jean-François Champollion cracked it in 1822."
+          "fact": "It has one message in three scripts; Jean-François Champollion cracked it in 1822.",
+          "whyRight": "Experts could already read the Greek writing on the stone. They matched it with the Egyptian signs, like using a key to crack a code.",
+          "whyNot": "People kiss the Blarney Stone in Ireland for luck. Sarsens are at Stonehenge, and the Stone of Scone was used for crowning Scottish kings."
         },
         {
           "ask": "Who trained for years to read and write in Ancient Egypt?",
           "answer": "Scribes",
           "wrong": ["Farmers", "Sailors", "Bakers"],
-          "fact": "Few Egyptians could write, so scribes were important and respected."
+          "fact": "Few Egyptians could write, so scribes were important and respected.",
+          "whyRight": "A scribe's job was to write things down: taxes, letters, laws and stories. There were hundreds of signs to learn, so it took years.",
+          "whyNot": "Farmers, sailors and bakers had useful skills of their own. But their work did not need writing, so most never learned."
         },
         {
           "ask": "Who did the Egyptians believe was the god of the sun?",
           "answer": "Ra",
           "wrong": ["Anubis", "Osiris", "Isis"],
-          "fact": "The Egyptians believed Ra sailed across the sky in a boat each day."
+          "fact": "The Egyptians believed Ra sailed across the sky in a boat each day.",
+          "whyRight": "The sun gave light and helped crops to grow, so its god was one of the most important. Ra was often shown with a sun disc on his head.",
+          "whyNot": "Anubis was linked with mummies, and Osiris with the afterlife. Isis was a goddess of magic and protection."
         },
         {
           "ask": "Which god with a jackal's head did Egyptians link with mummies?",
           "answer": "Anubis",
           "wrong": ["Ra", "Bastet", "Thoth"],
-          "fact": "The Egyptians believed Anubis guided the dead on their journey to the afterlife."
+          "fact": "The Egyptians believed Anubis guided the dead on their journey to the afterlife.",
+          "whyRight": "A jackal is a wild dog. People saw jackals near graves, so they may have hoped a jackal god would guard the dead.",
+          "whyNot": "Ra had the head of a falcon, and Bastet had the head of a cat. Thoth, the god of writing, had the head of a bird called an ibis."
         },
         {
           "ask": "Which god did the Egyptians believe ruled the afterlife?",
           "answer": "Osiris",
           "wrong": ["Ra", "Bastet", "Thoth"],
-          "fact": "Osiris's wife, the goddess Isis, was known for her magic and protection."
+          "fact": "Osiris's wife, the goddess Isis, was known for her magic and protection.",
+          "whyRight": "In the myth, Osiris was killed and then brought back to life. That is why people believed he was king of the land of the dead.",
+          "whyNot": "Ra was the sun god, and Bastet was a goddess with a cat's head. Thoth was the god of writing and wisdom."
         },
         {
           "ask": "What did Egyptian farmers grow to make bread and beer?",
           "answer": "Wheat and barley",
           "wrong": ["Rice and maize", "Potatoes", "Oats and rye"],
-          "fact": "Workers were often paid in bread and beer instead of money."
+          "fact": "Workers were often paid in bread and beer instead of money.",
+          "whyRight": "Both are kinds of cereal, which are grasses with seeds we can eat. They grew well in the rich mud beside the river.",
+          "whyNot": "Maize and potatoes came from the Americas, which Egyptians did not know. Rice, oats and rye were not the main crops along the Nile then."
         },
         {
           "ask": "What was the easiest way to travel a long way in Ancient Egypt?",
           "answer": "By boat on the Nile",
           "wrong": ["Along stone roads", "On horseback", "By camel train"],
-          "fact": "Winds blew south, so boats could sail upstream and drift back north."
+          "fact": "Winds blew south, so boats could sail upstream and drift back north.",
+          "whyRight": "The river ran through the whole country, and most towns were beside it. A boat could also carry heavy loads that would be hard to move by land.",
+          "whyNot": "Egypt had few built roads because the flood would cover them. Horses came later and mostly pulled chariots, and camels were not commonly used then."
         }
       ]
     }

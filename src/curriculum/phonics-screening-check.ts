@@ -1,3 +1,4 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import { buildCheckQuestion } from "./check-questions.js";
 import { checkFormats, type CheckPaper, type CheckQuestion } from "./checks.js";
 import {
@@ -38,6 +39,13 @@ export const fewestWordsOfEachKind = 40;
 
 const phonicsWordShape = /^[a-z]{2,6}$/;
 
+const phonicsWordFileFields = [
+  "realWords",
+  "alienWords",
+  "realWordMeanings",
+  "sounds",
+];
+
 export interface PhonicsCheckWords {
   realWords: string[];
   alienWords: string[];
@@ -68,7 +76,7 @@ const parseWordList = (value: unknown, describedAs: string): string[] => {
 export const parsePhonicsCheckWords = (file: unknown): PhonicsCheckWords => {
   const fields = readFields(
     file,
-    ["realWords", "alienWords"],
+    phonicsWordFileFields,
     "The Phonics check words file",
   );
   const realWords = parseWordList(fields.get("realWords"), "real words");
@@ -86,6 +94,158 @@ export const phonicsCheckWords = parsePhonicsCheckWords(
   phonicsScreeningCheckWordFile,
 );
 
+const phonicsSoundsShape = /^[a-z]+(?:-e)?(?: [a-z]+(?:-e)?)*$/;
+const splitDigraphMark = "-";
+
+const spellSounds = (sounds: readonly string[]): string =>
+  sounds.map((sound) => sound.replace("-e", "")).join("") +
+  (sounds.some((sound) => sound.endsWith("-e")) ? "e" : "");
+
+const readWordTexts = (
+  value: unknown,
+  describedAs: string,
+): Map<string, unknown> => {
+  if (typeof value !== "object" || value === null) {
+    throw new InvalidCurriculumFileError(
+      `The Phonics check needs ${describedAs}`,
+    );
+  }
+  return new Map<string, unknown>(Object.entries(value));
+};
+
+const listWordSounds = (word: string, sounds: unknown): string[] => {
+  const wordSounds =
+    typeof sounds === "string" && phonicsSoundsShape.test(sounds)
+      ? sounds.split(" ")
+      : [];
+  if (spellSounds(wordSounds) !== word) {
+    throw new InvalidCurriculumFileError(
+      `The Phonics check needs the sounds of "${word}" in order, like "sh e d"`,
+    );
+  }
+  return wordSounds;
+};
+
+const vowelLetters = /[aeiou]/;
+
+const describeSoundSlip = (word: string, sounds: readonly string[]): string => {
+  const splitDigraph = sounds.find((sound) => sound.includes(splitDigraphMark));
+  if (splitDigraph !== undefined) {
+    const [vowel] = splitDigraph;
+    return `It is easy to miss the e at the end. The ${vowel} and the e work as a team and make one sound.`;
+  }
+  const teamSound = sounds.find((sound) => sound.length > 1);
+  if (teamSound === "qu") {
+    return "It is easy to say q and u on their own. They always work as a team, just as they do in queen.";
+  }
+  if (teamSound !== undefined) {
+    const [firstLetter, ...otherLetters] = Array.from(teamSound);
+    const teamLetters = otherLetters.includes(firstLetter)
+      ? teamSound
+      : [firstLetter, ...otherLetters].join(" and ");
+    return `It is easy to say each letter on its own. The letters ${teamLetters} work as a team and make one sound.`;
+  }
+  const blendAt = sounds.findIndex(
+    (sound, position) =>
+      position > 0 &&
+      !vowelLetters.test(sound) &&
+      !vowelLetters.test(sounds[position - 1]),
+  );
+  return blendAt === -1
+    ? `It is easy to guess a word that looks like ${word}. Say all ${String(sounds.length)} sounds in order.`
+    : `It is easy to miss a sound here. Say ${sounds[blendAt - 1]} and then ${sounds[blendAt]}, close together.`;
+};
+
+interface PhonicsWordExplanation {
+  whyRight: string;
+  whyNotReadAloud: string;
+  whyNotOtherKind: string;
+}
+
+const explainPhonicsWord = (
+  word: string,
+  sounds: readonly string[],
+  meaning: string | undefined,
+): PhonicsWordExplanation => {
+  const blended = `The sounds are ${sounds.join(", ")}. Blend them to read ${word}.`;
+  return {
+    whyRight:
+      meaning === undefined
+        ? `${blended} It is an alien word, so it is made up.`
+        : `${blended} It is a real word. ${meaning}`,
+    whyNotReadAloud: describeSoundSlip(word, sounds),
+    whyNotOtherKind:
+      meaning === undefined
+        ? `A real word means something. You can sound out ${word}, but it doesn't mean anything.`
+        : `An alien word is made up and means nothing. We use the word ${word}, and it means something.`,
+  };
+};
+
+const parsePhonicsWordExplanations = (
+  file: unknown,
+  { realWords, alienWords }: PhonicsCheckWords,
+): Map<string, PhonicsWordExplanation> => {
+  const fields = readFields(
+    file,
+    phonicsWordFileFields,
+    "The Phonics check words file",
+  );
+  const sounds = readWordTexts(fields.get("sounds"), "sounds for its words");
+  const meanings = readWordTexts(
+    fields.get("realWordMeanings"),
+    "meanings for its real words",
+  );
+  const findMeaning = (word: string): string => {
+    const meaning = meanings.get(word);
+    if (typeof meaning !== "string" || meaning.trim() === "") {
+      throw new InvalidCurriculumFileError(
+        `The Phonics check needs a sentence that shows what "${word}" means`,
+      );
+    }
+    return meaning;
+  };
+  return new Map([
+    ...realWords.map((word): [string, PhonicsWordExplanation] => [
+      word,
+      explainPhonicsWord(
+        word,
+        listWordSounds(word, sounds.get(word)),
+        findMeaning(word),
+      ),
+    ]),
+    ...alienWords.map((word): [string, PhonicsWordExplanation] => [
+      word,
+      explainPhonicsWord(
+        word,
+        listWordSounds(word, sounds.get(word)),
+        undefined,
+      ),
+    ]),
+  ]);
+};
+
+const phonicsWordExplanations = parsePhonicsWordExplanations(
+  phonicsScreeningCheckWordFile,
+  phonicsCheckWords,
+);
+
+const findPhonicsWordExplanation = (
+  word: string,
+  answerShape: "read-aloud" | "choice",
+): AnswerExplanation => {
+  const explanation = phonicsWordExplanations.get(word);
+  if (explanation === undefined) {
+    throw new RangeError(`"${word}" isn't on the Phonics check`);
+  }
+  return {
+    whyRight: explanation.whyRight,
+    whyNot:
+      answerShape === "read-aloud"
+        ? explanation.whyNotReadAloud
+        : explanation.whyNotOtherKind,
+  };
+};
+
 export interface PhonicsWordSounds {
   graphemes: string[];
   stageTerm: string;
@@ -102,8 +262,6 @@ interface SoundedPart {
   splitVowelAt: number | undefined;
   stageIndex: number;
 }
-
-const splitDigraphMark = "-";
 
 const listProgrammeGraphemes = ({
   soundOrder,
@@ -281,6 +439,7 @@ export const buildPhonicsScreeningCheckPaper = (
         prompt: word,
         answerShape: "read-aloud",
         acceptedAnswers: [word],
+        ...findPhonicsWordExplanation(word, "read-aloud"),
       }),
       soundNote: findSoundNote(word, phonicsProgramme),
     })),
@@ -299,6 +458,7 @@ const buildRealOrAlienQuestion = ({
     answerShape: "choice",
     choices: [realWordChoice, alienWordChoice],
     acceptedAnswers: [choiceByQuestionType[questionType]],
+    ...findPhonicsWordExplanation(word, "choice"),
   });
 
 export const buildPhonicsCheckPracticePaper = (

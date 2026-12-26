@@ -22,6 +22,12 @@ const buildSeededRandom = (seed: number) => {
 
 const wordListSkillId = "english.word-list-upper-key-stage-2";
 
+const explained = {
+  tip: "Learn the tricky part of the word first.",
+  misspelling: "wurd",
+  misspellingNote: "That is how it sounds, not how it is written.",
+};
+
 describe("the Spelling paper", () => {
   it("has at least 60 words, most of them from the Years 5 and 6 word list", () => {
     const listWords = spellingCheckWords.filter(
@@ -76,7 +82,12 @@ describe("the Spelling paper", () => {
   it.each([
     [
       "a sentence without the word",
-      { word: "yacht", sentence: "A boat sailed.", skillId: wordListSkillId },
+      {
+        word: "yacht",
+        sentence: "A boat sailed.",
+        skillId: wordListSkillId,
+        ...explained,
+      },
     ],
     [
       "a sentence with the word twice",
@@ -84,6 +95,7 @@ describe("the Spelling paper", () => {
         word: "queue",
         sentence: "The queue was a long queue.",
         skillId: wordListSkillId,
+        ...explained,
       },
     ],
     [
@@ -92,11 +104,17 @@ describe("the Spelling paper", () => {
         word: "queue",
         sentence: "We joined the queue.",
         skillId: "maths.durations",
+        ...explained,
       },
     ],
     [
       "a word with capital letters",
-      { word: "Queue", sentence: "Queue here.", skillId: wordListSkillId },
+      {
+        word: "Queue",
+        sentence: "Queue here.",
+        skillId: wordListSkillId,
+        ...explained,
+      },
     ],
     [
       "a sentence with no full stop",
@@ -104,6 +122,7 @@ describe("the Spelling paper", () => {
         word: "queue",
         sentence: "We joined the queue",
         skillId: wordListSkillId,
+        ...explained,
       },
     ],
   ])("refuses %s", (_, entry) => {
@@ -117,6 +136,7 @@ describe("the Spelling paper", () => {
       word: "queue",
       sentence: "We joined the queue.",
       skillId: wordListSkillId,
+      ...explained,
     };
 
     expect(() => parseSpellingCheckWords([entry, entry])).toThrow(

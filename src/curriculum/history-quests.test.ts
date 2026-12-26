@@ -18,11 +18,17 @@ const greatFireSkill = {
 
 const knownSkills = parseSkills([greatFireSkill]);
 
+const explanation = {
+  whyRight: "It is the only one that fits.",
+  whyNot: "The others do not fit here.",
+};
+
 const quizQuestion = (index: number) => ({
   ask: `Question ${String(index)}?`,
   answer: "A bakery",
   wrong: ["A church", "A ship", "A palace"],
   fact: "It began on Pudding Lane.",
+  ...explanation,
 });
 
 const quizQuest = {
@@ -48,6 +54,7 @@ const sortQuest = {
     ask: `Thing ${String(index)}`,
     answer: index % 2 === 0 ? "In 1666" : "Today",
     fact: "A fact.",
+    ...explanation,
   })),
 };
 
@@ -205,7 +212,7 @@ describe("parseHistoryQuests", () => {
       {
         ...sortQuest,
         questions: [
-          { ask: "X", answer: "Tomorrow", fact: "A fact." },
+          { ...sortQuest.questions[0], answer: "Tomorrow" },
           ...sortQuest.questions.slice(1),
         ],
       },

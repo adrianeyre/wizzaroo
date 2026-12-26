@@ -16,48 +16,66 @@
         {
           "ask": "Which joins two card strips but still lets them move?",
           "answer": "Split pin",
-          "distractors": ["Glue stick", "Staple", "Sticky tape"]
+          "distractors": ["Glue stick", "Staple", "Sticky tape"],
+          "whyRight": "A split pin goes through a hole in both strips and opens out at the back. The strips stay joined, but they can still turn around the pin.",
+          "whyNot": "A glue stick, a staple and sticky tape all hold card still. They make fixed joins, so the strips could not swing."
         },
         {
           "ask": "Which is the best way to join fabric for a hand puppet?",
           "answer": "Sewing",
           "distractors": ["Glue stick", "Paper clip", "Split pin"],
-          "model": "hand-puppet"
+          "model": "hand-puppet",
+          "whyRight": "Stitches go right through the fabric and hold it firmly. They bend with the puppet when your hand moves inside.",
+          "whyNot": "A glue stick is made for paper and peels off fabric. A paper clip slips off easily. A split pin only holds at one point, so there would be gaps."
         },
         {
           "ask": "Which holds sheets of paper for a short time?",
           "answer": "Paper clip",
-          "distractors": ["PVA glue", "Sewing", "Nails"]
+          "distractors": ["PVA glue", "Sewing", "Nails"],
+          "whyRight": "A paper clip grips the sheets together, then slides off when you have finished. It leaves the paper unharmed.",
+          "whyNot": "PVA glue and sewing are meant to last, so the sheets would not come apart easily. Nails join wood and would leave holes in the paper."
         },
         {
           "ask": "Which glue is best for sticking wood?",
           "answer": "PVA glue",
-          "distractors": ["Glue stick", "Water", "Paint"]
+          "distractors": ["Glue stick", "Water", "Paint"],
+          "whyRight": "PVA is a strong white glue that soaks into the wood a little. When it dries, it holds the pieces tightly together.",
+          "whyNot": "A glue stick is only strong enough for paper and thin card. Water is not sticky when it dries. Paint adds colour, but it does not join wood."
         },
         {
           "ask": "Which tool cuts fabric best?",
           "answer": "Fabric scissors",
-          "distractors": ["Hole punch", "Ruler", "Glue stick"]
+          "distractors": ["Hole punch", "Ruler", "Glue stick"],
+          "whyRight": "Fabric scissors have long, very sharp blades. They cut cloth cleanly without pulling or tearing it.",
+          "whyNot": "A hole punch only makes small holes. A ruler measures but cannot cut. A glue stick joins things together."
         },
         {
           "ask": "What can you use to smooth a rough wooden edge?",
           "answer": "Sandpaper",
-          "distractors": ["Glue stick", "Ruler", "Paper clip"]
+          "distractors": ["Glue stick", "Ruler", "Paper clip"],
+          "whyRight": "Sandpaper has a gritty side. When you rub it on wood, the grit wears away the rough bits and splinters.",
+          "whyNot": "A glue stick would only make the edge sticky. A ruler measures the wood. A paper clip holds paper together. None of them can rub the wood smooth."
         },
         {
           "ask": "Which tool makes a hole in card for an axle?",
           "answer": "Hole punch",
-          "distractors": ["Ruler", "Sandpaper", "Glue stick"]
+          "distractors": ["Ruler", "Sandpaper", "Glue stick"],
+          "whyRight": "A hole punch cuts a neat, round hole. A round axle can fit through it and turn.",
+          "whyNot": "A ruler can help you mark where the hole goes, but it cannot cut it. Sandpaper smooths things. A glue stick joins things."
         },
         {
           "ask": "How could you finish a model to add colour?",
           "answer": "Paint it",
-          "distractors": ["Soak it", "Rip it", "Freeze it"]
+          "distractors": ["Soak it", "Rip it", "Freeze it"],
+          "whyRight": "Paint covers the outside of the model with colour. Adding the last touches like this is called finishing.",
+          "whyNot": "Soaking would make a card model soggy. Ripping would break it. Freezing would not change its colour at all."
         },
         {
           "ask": "Which joins two boxes quickly and strongly?",
           "answer": "Masking tape",
-          "distractors": ["Glue stick", "Paper clip", "Thread"]
+          "distractors": ["Glue stick", "Paper clip", "Thread"],
+          "whyRight": "Masking tape sticks straight away, with no waiting for it to dry. It goes across the join and holds both boxes firmly.",
+          "whyNot": "A glue stick is too weak for heavy boxes. A paper clip only grips thin sheets. Thread is for sewing fabric, not for joining boxes."
         }
       ]
     },
@@ -75,47 +93,65 @@
         {
           "ask": "Odd one out: which is NOT waterproof?",
           "answer": "Paper",
-          "distractors": ["Plastic", "Rubber", "Metal"]
+          "distractors": ["Plastic", "Rubber", "Metal"],
+          "whyRight": "Waterproof means that water cannot soak in. Paper soaks up water and goes soggy, so it is the odd one out.",
+          "whyNot": "Plastic, rubber and metal all keep water out. That is why we use plastic for bottles, rubber for wellies and metal for cans."
         },
         {
           "ask": "Odd one out: which is NOT a fabric?",
           "answer": "Cardboard",
-          "distractors": ["Cotton", "Wool", "Felt"]
+          "distractors": ["Cotton", "Wool", "Felt"],
+          "whyRight": "Fabric is soft cloth made from threads or fibres. Cardboard is stiff and is made like thick paper, so it is not a fabric.",
+          "whyNot": "Cotton, wool and felt are all fabrics. We can use cotton for T-shirts, wool for jumpers and felt for puppets."
         },
         {
           "ask": "Odd one out: which is NOT bendy?",
           "answer": "Wooden block",
-          "distractors": ["Rubber band", "Pipe cleaner", "Fabric"]
+          "distractors": ["Rubber band", "Pipe cleaner", "Fabric"],
+          "whyRight": "A thick wooden block stays the same shape when you push it. Materials that do not bend are called rigid.",
+          "whyNot": "A rubber band stretches and bends. A pipe cleaner has thin wire inside, so it bends into shapes. Fabric folds easily."
         },
         {
           "ask": "Odd one out: which is NOT see-through?",
           "answer": "Wood",
-          "distractors": ["Glass", "Clear plastic", "Cling film"]
+          "distractors": ["Glass", "Clear plastic", "Cling film"],
+          "whyRight": "Light cannot pass through wood, so you cannot see what is behind it. The word for this is opaque.",
+          "whyNot": "Glass, clear plastic and cling film all let light through. You can see what is on the other side of them."
         },
         {
           "ask": "Odd one out: which is NOT a cooking ingredient?",
           "answer": "Glue",
-          "distractors": ["Flour", "Butter", "Sugar"]
+          "distractors": ["Flour", "Butter", "Sugar"],
+          "whyRight": "An ingredient is a food that we use in a recipe. Glue is for sticking things together and is not safe to eat.",
+          "whyNot": "Flour, butter and sugar are all foods. You can mix them together to make biscuits."
         },
         {
           "ask": "Odd one out: which is NOT a construction material?",
           "answer": "Lettuce",
-          "distractors": ["Lolly sticks", "Card tubes", "Straws"]
+          "distractors": ["Lolly sticks", "Card tubes", "Straws"],
+          "whyRight": "Construction means building. Lettuce is a floppy leaf that we eat, and it could not hold a model up.",
+          "whyNot": "Lolly sticks, card tubes and straws are light and keep their shape. That makes them good for building models."
         },
         {
           "ask": "Odd one out: which would NOT be soft for a teddy?",
           "answer": "Metal sheet",
-          "distractors": ["Fleece", "Felt", "Cotton wool"]
+          "distractors": ["Fleece", "Felt", "Cotton wool"],
+          "whyRight": "A sheet of metal is hard and cold, and its edges can be sharp. It would not be nice to cuddle.",
+          "whyNot": "Fleece and felt are soft fabrics for the outside of a teddy. Cotton wool is soft and fluffy, so it could go inside."
         },
         {
           "ask": "Odd one out: which would NOT make a strong bridge?",
           "answer": "Tissue paper",
-          "distractors": ["Lolly sticks", "Thick card", "Wooden strip"]
+          "distractors": ["Lolly sticks", "Thick card", "Wooden strip"],
+          "whyRight": "Tissue paper is very thin and tears easily. A bridge has to hold weight without breaking.",
+          "whyNot": "Lolly sticks, thick card and a wooden strip are all much stiffer than tissue. They can hold some weight."
         },
         {
           "ask": "Odd one out: which would NOT keep rain off?",
           "answer": "Cotton wool",
-          "distractors": ["Plastic", "Rubber", "Nylon"]
+          "distractors": ["Plastic", "Rubber", "Nylon"],
+          "whyRight": "Cotton wool soaks up water like a sponge. The rain would go in and make you wet.",
+          "whyNot": "Plastic and rubber do not let water through. Nylon is a strong fabric used for many raincoats and umbrellas."
         }
       ]
     },
@@ -133,50 +169,68 @@
         {
           "ask": "A design criterion is a rule your product must meet.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Before you make something, you decide what it must do. Each of those rules is called a design criterion. You use them to check your product at the end.",
+          "whyNot": "It might sound like a rule is only for games or for school. In design, a rule can also say what a product must do, such as hold water."
         },
         {
           "ask": "If a bag must hold three books, test it with three books.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "school-bag"
+          "model": "school-bag",
+          "whyRight": "The best test matches the job the bag has to do. If it holds three books without tearing, it meets its rule.",
+          "whyNot": "Testing with one book, or with none, would not show if the bag can do its job. It has to be tried with all three."
         },
         {
           "ask": "A pencil pot for a desk does not need to stand up.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "pencil-pot"
+          "model": "pencil-pot",
+          "whyRight": "Pencils go into a pot from the top. If the pot falls over, they all roll out, so it does need to stand up.",
+          "whyNot": "A pot that tips over might still look nice. It would not do its job, though, because the pencils would spill on the desk."
         },
         {
           "ask": "Knowing who will use a product helps you design it.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The person who will use a product is called the user. When you know the user, you can choose the right size, colours and materials.",
+          "whyNot": "A baby and a grown-up need very different things. If you do not think about the user, the product may not suit them."
         },
         {
           "ask": "A toy for a toddler should have tiny parts that come off.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Toddlers often put things in their mouths. A tiny part could make them choke, so toys for them have no small loose parts.",
+          "whyNot": "Little pieces can be fun for older children. For a toddler they are dangerous, so they should not come off."
         },
         {
           "ask": "A good product should work well and look appealing.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Working well means it does its job. Appealing means people like it and want to use it. A good product does both.",
+          "whyNot": "It is not enough to do just one of these. A lovely cup that leaks is no use, and people may not want one that looks horrid."
         },
         {
           "ask": "A design only needs to look nice, not work.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A product is made to do a job. A pretty umbrella with holes in it would still let you get wet.",
+          "whyNot": "Looking nice does matter, but it is only one part of a good design. The product must do its job as well."
         },
         {
           "ask": "A puppet for a small hand should be huge.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "hand-puppet"
+          "model": "hand-puppet",
+          "whyRight": "A puppet needs to fit the hand inside it. A huge puppet would be loose and hard for a small hand to move.",
+          "whyNot": "Bigger is not always better. The right size is the one that fits the person who will use it."
         },
         {
           "ask": "Asking the user what they like can help your design.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The user is the person the product is for. They can tell you what they like and need, so you can make it right for them.",
+          "whyNot": "You might think a designer should decide everything alone. A guess can be wrong, and asking helps you find out."
         }
       ]
     },
@@ -194,17 +248,23 @@
         {
           "ask": "Design it, then make it, then...?",
           "answer": "Evaluate it",
-          "distractors": ["Design it", "Throw it away", "Forget it"]
+          "distractors": ["Design it", "Throw it away", "Forget it"],
+          "whyRight": "To evaluate means to check how well something works. Once it is made, you can test it and think about what to make better.",
+          "whyNot": "You have already done the design step. Throwing it away or forgetting it would mean you never find out if it works."
         },
         {
           "ask": "Think who it is for, think what it must do, then...?",
           "answer": "Draw ideas",
-          "distractors": ["Test it", "Evaluate it", "Paint it"]
+          "distractors": ["Test it", "Evaluate it", "Paint it"],
+          "whyRight": "Now you know who it is for and what it must do. Drawing helps you turn those thoughts into ideas you can see.",
+          "whyNot": "You cannot test, evaluate or paint something yet, because nothing has been made. Those steps come later."
         },
         {
           "ask": "Put the template on the card, draw round it, then...?",
           "answer": "Cut it out",
-          "distractors": ["Throw it away", "Paint the template", "Lose it"]
+          "distractors": ["Throw it away", "Paint the template", "Lose it"],
+          "whyRight": "The pencil line shows you the shape. Cutting along it gives you a piece that matches the template.",
+          "whyNot": "Keep the template safe, because you may need it again. Throwing it away, painting it or losing it would not give you a card shape."
         },
         {
           "ask": "Make a paper mock-up, test it, then...?",
@@ -213,17 +273,27 @@
             "Hide the mock-up",
             "Stop designing",
             "Forget the test"
-          ]
+          ],
+          "whyRight": "A mock-up is a quick model for trying things out. The test shows what does not work yet, so you can change the design.",
+          "whyNot": "Hiding the mock-up, stopping or forgetting the test would waste what you found out. The test is there to help you make it better."
         },
         {
           "ask": "Sketch three ideas, then...?",
           "answer": "Choose the best one",
-          "distractors": ["Throw all away", "Sketch nothing", "Paint the table"]
+          "distractors": [
+            "Throw all away",
+            "Sketch nothing",
+            "Paint the table"
+          ],
+          "whyRight": "When you have three ideas, you can compare them. Pick the one that suits the user and does the job best.",
+          "whyNot": "Throwing them all away leaves you with no idea to make. You have already sketched, so sketching nothing does not help. Painting the table is not part of your design."
         },
         {
           "ask": "Share your drawing, listen to ideas, then...?",
           "answer": "Change your design",
-          "distractors": ["Stop listening", "Rip the drawing", "Go home"]
+          "distractors": ["Stop listening", "Rip the drawing", "Go home"],
+          "whyRight": "Other people may notice things you missed. You can use their ideas to make your drawing better.",
+          "whyNot": "If you stop listening, you miss good ideas. If you rip the drawing or go home, you have nothing to improve."
         },
         {
           "ask": "Measure the card, mark it with a pencil, then...?",
@@ -232,12 +302,16 @@
             "Rub out the line",
             "Paint the pencil",
             "Fold it in four"
-          ]
+          ],
+          "whyRight": "You measured and marked so you would know where to cut. Following the line makes the card the right size.",
+          "whyNot": "Rubbing out the line would lose your measuring. Painting the pencil does not shape the card. Folding it in four would not follow your mark."
         },
         {
           "ask": "Draw your idea, then add...?",
           "answer": "Labels",
-          "distractors": ["Crumbs", "Water", "Mud"]
+          "distractors": ["Crumbs", "Water", "Mud"],
+          "whyRight": "Labels are words with lines that point to parts of the drawing. They tell people what each part is and what it is made from.",
+          "whyNot": "Crumbs, water and mud would only spoil the paper. They do not tell anyone about your idea."
         }
       ]
     },
@@ -255,43 +329,59 @@
         {
           "ask": "A card bird's wing flaps as you push a strip on a pivot. Which group?",
           "answer": "Lever",
-          "distractors": ["Slider", "Wheel and axle", "Spring"]
+          "distractors": ["Slider", "Wheel and axle", "Spring"],
+          "whyRight": "A lever is an arm that turns around a fixed point called a pivot. When you push the strip, the wing turns on its pivot and flaps.",
+          "whyNot": "A slider only goes along a straight line. A wheel and axle spins round and round. A spring squashes and bounces back. A flapping wing does none of these."
         },
         {
           "ask": "A rocket picture moves straight up a slot. Which group?",
           "answer": "Slider",
-          "distractors": ["Lever", "Wheel and axle", "Spring"]
+          "distractors": ["Lever", "Wheel and axle", "Spring"],
+          "whyRight": "A slider moves in a straight line. The slot guides the rocket so that it can only go up and down.",
+          "whyNot": "A lever would make the rocket swing around a pivot. A wheel and axle would make it spin. A spring would make it bounce."
         },
         {
           "ask": "A toy lorry rolls across the floor. Which group?",
           "answer": "Wheel and axle",
-          "distractors": ["Lever", "Slider", "Spring"]
+          "distractors": ["Lever", "Slider", "Spring"],
+          "whyRight": "The lorry has wheels fixed to rods called axles. They turn round and round, so the lorry can roll.",
+          "whyNot": "A lever turns around a pivot like a seesaw. A slider moves along a slot. A spring bounces. None of these lets a lorry roll across the floor."
         },
         {
           "ask": "A pull tab in a book moves in a straight line. Which group?",
           "answer": "Slider",
-          "distractors": ["Lever", "Wheel and axle", "Spring"]
+          "distractors": ["Lever", "Wheel and axle", "Spring"],
+          "whyRight": "When you pull the tab, the strip slides straight out. Moving along a straight line is what makes it a slider.",
+          "whyNot": "A lever swings around a pivot. A wheel and axle turns round and round. A spring would jump back by itself."
         },
         {
           "ask": "A shopping trolley rolls along. Which group?",
           "answer": "Wheel and axle",
-          "distractors": ["Lever", "Slider", "Spring"]
+          "distractors": ["Lever", "Slider", "Spring"],
+          "whyRight": "A trolley has small wheels underneath that turn as you push. Wheels make it easy to move heavy shopping.",
+          "whyNot": "A lever tips around a pivot. A slider moves along a slot. A spring squashes and stretches. The trolley rolls, so it needs wheels."
         },
         {
           "ask": "A card crane arm tips up and down on a split pin. Which group?",
           "answer": "Lever",
-          "distractors": ["Slider", "Wheel and axle", "Spring"]
+          "distractors": ["Slider", "Wheel and axle", "Spring"],
+          "whyRight": "The split pin is the pivot, which is the point that stays still. The crane arm tips up and down around it, so it is a lever.",
+          "whyNot": "A slider would move in a straight line, not tip. A wheel and axle would spin all the way round. A spring would bounce."
         },
         {
           "ask": "A door handle that you push down to open the door. Which group?",
           "answer": "Lever",
           "distractors": ["Slider", "Wheel and axle", "Spring"],
-          "model": "door-handle"
+          "model": "door-handle",
+          "whyRight": "The handle turns around a pivot at one end. You push the other end down, and that moves the catch so the door can open.",
+          "whyNot": "A slider moves in a straight line, but the handle swings down. It is a long arm, not a wheel that rolls. A spring inside may push it back up, but the part you push is a lever."
         },
         {
           "ask": "A picture of a fish swims along a straight slot. Which group?",
           "answer": "Slider",
-          "distractors": ["Lever", "Wheel and axle", "Spring"]
+          "distractors": ["Lever", "Wheel and axle", "Spring"],
+          "whyRight": "The slot is a straight gap in the card. The fish moves along it from side to side, so it is a slider.",
+          "whyNot": "A lever would swing the fish around a pivot. A wheel and axle would spin it round. A spring would make it bounce."
         }
       ]
     },
@@ -309,43 +399,59 @@
         {
           "ask": "The axle goes through the centre of the wheel.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The centre is the very middle of the wheel. With the axle there, every part of the edge is the same distance away, so the wheel rolls smoothly.",
+          "whyNot": "If the axle went anywhere else, one side of the wheel would be further from it. The car would bump up and down."
         },
         {
           "ask": "The frame of a vehicle that holds the axles is called the chassis.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The chassis is the base of a car, a bit like its skeleton. It holds the axles in place, and the body sits on top.",
+          "whyNot": "Chassis is a tricky word that we say like \"shassy\". It does not mean the wheels or the body. It really does mean the frame."
         },
         {
           "ask": "A wheel with its hole near the edge rolls smoothly.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "When the hole is near the edge, one side of the wheel sticks out further. The wheel goes up and down, so it bumps along.",
+          "whyNot": "The wheel may be perfectly round, but that is not enough. The hole must be in the centre for it to roll smoothly."
         },
         {
           "ask": "If an axle holder is too tight, the wheels might not turn.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The axle needs a little space to spin. A tight holder rubs and grips it, so the wheels get stuck.",
+          "whyNot": "Holding the axle tightly might sound safer. But a grip that is too tight stops it from turning, and then the car cannot roll."
         },
         {
           "ask": "Square wheels roll more smoothly than round wheels.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Square wheels have corners. The car would bump up and down on each corner, but a round wheel has none and rolls smoothly.",
+          "whyNot": "The flat sides of a square sit still on the floor. That is good for a box, but not for a wheel that has to keep turning."
         },
         {
           "ask": "A drinking straw can be used as an axle holder.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "drinking-straw"
+          "model": "drinking-straw",
+          "whyRight": "A straw is a hollow tube. The axle fits inside it and can spin, while the straw is stuck to the car.",
+          "whyNot": "Straws are not just for drinks. The hole down the middle makes a straw a good holder for a thin axle."
         },
         {
           "ask": "Wheels on one axle should match in size for a car to roll straight.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The two wheels turn together on the axle. If they match, they roll the same distance and the car goes straight.",
+          "whyNot": "If one wheel were bigger, it would roll further on each turn. The car would curve towards the smaller wheel."
         },
         {
           "ask": "Wheels turn best when they rub hard against the car body.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Rubbing makes a force called friction, which slows things down. Wheels need a small gap so they can turn freely.",
+          "whyNot": "Pressing hard on the car does not help the wheels along. The rubbing works like a brake and slows them down."
         }
       ]
     },
@@ -363,12 +469,16 @@
         {
           "ask": "Which shape makes a frame most rigid?",
           "answer": "Triangle",
-          "distractors": ["Square", "Circle", "Rectangle"]
+          "distractors": ["Square", "Circle", "Rectangle"],
+          "whyRight": "Rigid means it does not change shape when you push it. A triangle's three sides lock each other in place.",
+          "whyNot": "A square and a rectangle can be pushed over into a slanted shape. A circle can be squashed into an oval."
         },
         {
           "ask": "How can you make a paper bridge stiffer?",
           "answer": "Fold it",
-          "distractors": ["Wet it", "Tear it", "Flatten it"]
+          "distractors": ["Wet it", "Tear it", "Flatten it"],
+          "whyRight": "Folds make ridges in the paper. The ridges stand up and stop the paper from bending so easily.",
+          "whyNot": "Wet paper goes soft and soggy. Torn paper is weaker. Flat paper droops in the middle."
         },
         {
           "ask": "Which tower is most stable?",
@@ -377,32 +487,44 @@
             "One on one leg",
             "One with a tiny base",
             "A top-heavy one"
-          ]
+          ],
+          "whyRight": "Stable means it does not fall over easily. A wide base spreads out on the ground, so the tower is hard to tip.",
+          "whyNot": "One leg or a tiny base gives the tower very little to stand on. A top-heavy tower has too much weight up high, so it tips."
         },
         {
           "ask": "How do you stop a square frame wobbling?",
           "answer": "Add a diagonal",
-          "distractors": ["Remove a side", "Make it bigger", "Paint it"]
+          "distractors": ["Remove a side", "Make it bigger", "Paint it"],
+          "whyRight": "A diagonal is a strip that goes from corner to corner. It turns the square into two triangles, and triangles are very rigid.",
+          "whyNot": "Taking a side away makes the frame weaker. A bigger square still wobbles. Paint changes the colour but not the strength."
         },
         {
           "ask": "Where should heavy blocks go in a tower?",
           "answer": "At the bottom",
-          "distractors": ["At the top", "Only on one side", "Nowhere"]
+          "distractors": ["At the top", "Only on one side", "Nowhere"],
+          "whyRight": "Weight at the bottom keeps the tower steady. The heavy blocks also give the lighter ones something firm to stand on.",
+          "whyNot": "Heavy blocks at the top make a tower tip easily. Putting them on one side pulls it over that way. You can still use them, so nowhere is not the best place."
         },
         {
           "ask": "Which is stiffer?",
           "answer": "A rolled paper tube",
-          "distractors": ["A flat sheet", "A tissue", "Wet paper"]
+          "distractors": ["A flat sheet", "A tissue", "Wet paper"],
+          "whyRight": "Stiff means hard to bend. A tube curves all the way round, and that shape helps it stay straight.",
+          "whyNot": "A flat sheet droops when you hold one end. A tissue is thin and floppy. Wet paper is soft and tears easily."
         },
         {
           "ask": "Which would hold more weight as a bridge?",
           "answer": "Folded zigzag card",
-          "distractors": ["Flat card", "Tissue paper", "Wet card"]
+          "distractors": ["Flat card", "Tissue paper", "Wet card"],
+          "whyRight": "The zigzag folds make lots of ridges. The ridges share the weight and stop the card from bending.",
+          "whyNot": "Flat card sags in the middle. Tissue paper is thin and tears. Wet card goes soft and gives way."
         },
         {
           "ask": "Which of these is a structure?",
           "answer": "A bridge",
-          "distractors": ["A song", "A smell", "A puddle"]
+          "distractors": ["A song", "A smell", "A puddle"],
+          "whyRight": "A structure is something built to hold weight or stand up. A bridge holds up the people and cars that cross it.",
+          "whyNot": "You can hear a song and smell a smell, but nobody can build with them. A puddle is just water lying on the ground."
         }
       ]
     },
@@ -421,45 +543,61 @@
           "ask": "A bag must hold 3 books. It tore with 2. What next?",
           "answer": "Make it stronger",
           "distractors": ["Make it smaller", "Paint it", "Say it is fine"],
-          "model": "school-bag"
+          "model": "school-bag",
+          "whyRight": "The bag tore before it reached its rule of 3 books. Stronger material or better joins would help it hold them all.",
+          "whyNot": "A smaller bag would hold even less. Paint does not make it stronger. It is not fine yet, because it did not hold 3 books."
         },
         {
           "ask": "A puppet must fit a hand but it is too small. What next?",
           "answer": "Make it bigger",
           "distractors": ["Make it smaller", "Add glitter", "Give up"],
-          "model": "hand-puppet"
+          "model": "hand-puppet",
+          "whyRight": "The puppet has to fit a hand. It is too small now, so it needs more room inside.",
+          "whyNot": "Making it smaller would make the problem worse. Glitter looks fun but does not change the size. You need not give up, because this can be fixed."
         },
         {
           "ask": "A car must roll 1 metre. It rolled 2 metres. Did it pass?",
           "answer": "Yes",
           "distractors": ["No", "Not tested", "Cannot tell"],
-          "model": "toy-car"
+          "model": "toy-car",
+          "whyRight": "The rule was 1 metre. The car went 2 metres, which is more than 1, so it passed.",
+          "whyNot": "It did not fail, because it went further than it had to. It was tested, and we know how far it rolled, so we can tell."
         },
         {
           "ask": "A boat must float. It sank. Did it meet the criteria?",
           "answer": "No",
           "distractors": ["Yes", "Nearly", "Not tested"],
-          "model": "boat"
+          "model": "boat",
+          "whyRight": "The criteria are the rules the product must meet. The rule was to float, and the boat sank, so it did not meet it.",
+          "whyNot": "Yes would mean that the boat floated. Nearly floating is still sinking. The boat was tested, because we saw what happened."
         },
         {
           "ask": "Which question checks a pencil pot works?",
           "answer": "Does it hold pens?",
-          "distractors": ["Is it blue?", "Is it old?", "Is it Monday?"]
+          "distractors": ["Is it blue?", "Is it old?", "Is it Monday?"],
+          "whyRight": "A pencil pot is made to hold pens and pencils. This question checks if it can do its job.",
+          "whyNot": "Its colour and its age do not tell you if it works. The day of the week has nothing to do with the pot."
         },
         {
           "ask": "Why do we test products?",
           "answer": "To check they work",
-          "distractors": ["To break them all", "To waste time", "To hide them"]
+          "distractors": ["To break them all", "To waste time", "To hide them"],
+          "whyRight": "A test shows if a product does its job. If something is wrong, you find out and can fix it.",
+          "whyNot": "Tests are not for breaking everything, though a weak part may break. They save time later, so they do not waste it. We test to show how things work, not to hide them."
         },
         {
           "ask": "A hat must keep rain off. Which test is best?",
           "answer": "Pour water on it",
-          "distractors": ["Sit on it", "Paint it", "Smell it"]
+          "distractors": ["Sit on it", "Paint it", "Smell it"],
+          "whyRight": "A good test is like the real job. Pouring water is like rain, so you can see if any gets through.",
+          "whyNot": "Sitting on the hat checks if it squashes. Painting it changes how it looks. Smelling it tells you nothing about rain."
         },
         {
           "ask": "Whose opinion matters most about a product?",
           "answer": "The user",
-          "distractors": ["Nobody", "A dog", "A passing bird"]
+          "distractors": ["Nobody", "A dog", "A passing bird"],
+          "whyRight": "The user is the person who the product is made for. They know best if it is easy to use and does what they need.",
+          "whyNot": "Someone's opinion does matter, so nobody is not right. A dog or a bird cannot tell you how well a product works for the user."
         }
       ]
     },
@@ -477,42 +615,58 @@
         {
           "ask": "How many portions of fruit and veg should we aim for each day?",
           "answer": "At least 5",
-          "distractors": ["1", "2", "None"]
+          "distractors": ["1", "2", "None"],
+          "whyRight": "Fruit and vegetables give us vitamins and fibre, which keep us well. Eating at least 5 portions a day gives us a good mix.",
+          "whyNot": "One or 2 portions is a start, but it is not enough. Having none would mean missing lots of good vitamins."
         },
         {
           "ask": "Which is the healthiest drink for a lunchbox?",
           "answer": "Water",
-          "distractors": ["Cola", "Milkshake", "Fizzy orange"]
+          "distractors": ["Cola", "Milkshake", "Fizzy orange"],
+          "whyRight": "Your body needs water to work well. Water has no sugar in it, so it is kind to your teeth.",
+          "whyNot": "Cola and fizzy orange usually have lots of sugar or are hard on your teeth. A milkshake has milk in it, but it often has a lot of sugar too."
         },
         {
           "ask": "Which snack is healthiest?",
           "answer": "Apple slices",
-          "distractors": ["Crisps", "Chocolate bar", "Sweets"]
+          "distractors": ["Crisps", "Chocolate bar", "Sweets"],
+          "whyRight": "Apple slices are fruit. They give you vitamins and fibre, and they count towards your 5 a day.",
+          "whyNot": "Crisps have a lot of salt and fat. A chocolate bar has a lot of sugar and fat. Sweets are nearly all sugar."
         },
         {
           "ask": "Which sandwich filling adds protein?",
           "answer": "Egg",
-          "distractors": ["Jam", "Chocolate spread", "Sugar"]
+          "distractors": ["Jam", "Chocolate spread", "Sugar"],
+          "whyRight": "Protein helps your body grow and mend itself. Eggs have lots of it, and so do fish, meat and beans.",
+          "whyNot": "Jam and sugar are sweet and have almost no protein. Chocolate spread is mostly sugar and fat."
         },
         {
           "ask": "Which food helps build strong bones and teeth?",
           "answer": "Milk",
-          "distractors": ["Cola", "Sweets", "Crisps"]
+          "distractors": ["Cola", "Sweets", "Crisps"],
+          "whyRight": "Milk has calcium in it. Calcium is what your body uses to build strong bones and teeth.",
+          "whyNot": "Cola and sweets can harm your teeth. Crisps are salty and fatty. None of them has much calcium."
         },
         {
           "ask": "Which should we eat less often?",
           "answer": "Cake",
-          "distractors": ["Carrots", "Water", "Apples"]
+          "distractors": ["Carrots", "Water", "Apples"],
+          "whyRight": "Cake has a lot of sugar and fat. It is fine as a treat, but not for every meal.",
+          "whyNot": "Carrots and apples are full of vitamins, so we can eat them every day. Our bodies need water every day too."
         },
         {
           "ask": "A varied diet means eating...",
           "answer": "Lots of foods",
-          "distractors": ["Only one food", "Only treats", "Only bread"]
+          "distractors": ["Only one food", "Only treats", "Only bread"],
+          "whyRight": "Varied means having many different kinds. Different foods help your body in different ways, so a mix is best.",
+          "whyNot": "No single food has everything you need, so only one food or only bread is not enough. Only treats would give you too much sugar."
         },
         {
           "ask": "Which bread is the healthier choice?",
           "answer": "Wholemeal bread",
-          "distractors": ["Doughnut", "Iced bun", "Cake"]
+          "distractors": ["Doughnut", "Iced bun", "Cake"],
+          "whyRight": "Wholemeal bread is made using the whole wheat grain. It has more fibre, which helps food move through your tummy.",
+          "whyNot": "A doughnut, an iced bun and cake all have a lot of added sugar. They are treats, not everyday bread."
         }
       ]
     },
@@ -531,19 +685,25 @@
           "ask": "Which group does a potato belong in?",
           "answer": "Grows underground",
           "distractors": ["Grows on a tree", "Farm animal", "The sea"],
-          "model": "potato"
+          "model": "potato",
+          "whyRight": "A potato is a part of the plant that swells up under the soil. Farmers dig potatoes out of the ground.",
+          "whyNot": "You will not find potatoes on tree branches. They are plants, so they do not come from a farm animal or from the sea."
         },
         {
           "ask": "Which group does an apple belong in?",
           "answer": "Grows on a tree",
           "distractors": ["Grows underground", "Farm animal", "The sea"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Apples grow on the branches of apple trees. A field of fruit trees is called an orchard.",
+          "whyNot": "Things that grow underground are dug up, but apples are picked. An apple is a fruit, so it does not come from an animal or the sea."
         },
         {
           "ask": "Which group does bacon belong in?",
           "answer": "Farm animal",
           "distractors": ["Grows on a tree", "Grows underground", "The sea"],
-          "model": "bacon"
+          "model": "bacon",
+          "whyRight": "Bacon is a kind of meat. It comes from pigs, which are kept on farms.",
+          "whyNot": "Bacon is not a plant, so it cannot grow on a tree or under the ground. Pigs live on land, not in the sea."
         },
         {
           "ask": "Which group does a cod belong in?",
@@ -553,25 +713,33 @@
             "Grows underground",
             "Farm animal"
           ],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "A cod is a fish that lives in cold, salty sea water. Fishing boats catch it in nets or on lines.",
+          "whyNot": "A fish is an animal, so it does not grow on a tree or in the soil. Farm animals like cows and pigs live on land."
         },
         {
           "ask": "Which group does a carrot belong in?",
           "answer": "Grows underground",
           "distractors": ["Grows on a tree", "Farm animal", "The sea"],
-          "model": "carrot"
+          "model": "carrot",
+          "whyRight": "A carrot is the root of a plant. It grows down into the soil, with green leaves above the ground.",
+          "whyNot": "Only the leaves show above the soil, so it is not picked from a tree. A carrot is a plant, so it is not from an animal or the sea."
         },
         {
           "ask": "Which group does a cherry belong in?",
           "answer": "Grows on a tree",
           "distractors": ["Grows underground", "Farm animal", "The sea"],
-          "model": "cherry"
+          "model": "cherry",
+          "whyRight": "Cherries are small fruits that hang from the branches of cherry trees. People pick them in summer.",
+          "whyNot": "You do not dig up cherries like potatoes. They are fruit from a plant, so they do not come from a farm animal or the sea."
         },
         {
           "ask": "Which group does milk belong in?",
           "answer": "Farm animal",
           "distractors": ["Grows on a tree", "Grows underground", "The sea"],
-          "model": "milk"
+          "model": "milk",
+          "whyRight": "Milk comes from animals such as cows and goats. Farmers milk them, and then the milk goes to the shops.",
+          "whyNot": "Milk does not grow on a tree or in the soil, because it is made inside an animal's body. Cows live on land, not in the sea."
         },
         {
           "ask": "Which group do prawns belong in?",
@@ -581,13 +749,17 @@
             "Grows underground",
             "Farm animal"
           ],
-          "model": "prawn"
+          "model": "prawn",
+          "whyRight": "Prawns are small animals with shells that live in the sea. Fishing boats catch them in nets.",
+          "whyNot": "Prawns are not plants, so they do not grow on trees or in the soil. Farm animals such as cows and sheep live on land."
         },
         {
           "ask": "Which group does an onion belong in?",
           "answer": "Grows underground",
           "distractors": ["Grows on a tree", "Farm animal", "The sea"],
-          "model": "onion"
+          "model": "onion",
+          "whyRight": "The onion we eat is called a bulb. It swells up in the soil, with green leaves growing out of the top.",
+          "whyNot": "Onions do not hang from tree branches. They are plants, so they do not come from a farm animal or from the sea."
         }
       ]
     }

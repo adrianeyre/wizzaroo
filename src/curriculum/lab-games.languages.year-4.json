@@ -16,42 +16,58 @@
         {
           "ask": "What does \"la mère\" mean?",
           "answer": "mother",
-          "distractors": ["father", "sister", "aunt"]
+          "distractors": ["father", "sister", "aunt"],
+          "whyRight": "La mère is the French for mother. The word la shows that it is a feminine noun, and children often say maman, which means mum.",
+          "whyNot": "Father is le père, which differs from mère by just one letter. Sister is la sœur and aunt is la tante."
         },
         {
           "ask": "What does \"le père\" mean?",
           "answer": "father",
-          "distractors": ["brother", "uncle", "grandfather"]
+          "distractors": ["brother", "uncle", "grandfather"],
+          "whyRight": "Le père means father. The word le shows that it is a masculine noun, and children often say papa, which means dad.",
+          "whyNot": "Brother is le frère, which rhymes with père. Uncle is l'oncle, and grandfather is le grand-père, with grand added at the front."
         },
         {
           "ask": "What does \"le frère\" mean?",
           "answer": "brother",
-          "distractors": ["sister", "father", "cousin"]
+          "distractors": ["sister", "father", "cousin"],
+          "whyRight": "Le frère means brother. You may know it from the song Frère Jacques, which is about Brother Jacques.",
+          "whyNot": "Sister is la sœur, and father is le père. A cousin is le cousin for a boy or la cousine for a girl."
         },
         {
           "ask": "What does \"la sœur\" mean?",
           "answer": "sister",
-          "distractors": ["brother", "mother", "aunt"]
+          "distractors": ["brother", "mother", "aunt"],
+          "whyRight": "La sœur means sister. The letters œ are joined together, and the word sounds a bit like \"sur\".",
+          "whyNot": "Brother is le frère and mother is la mère. Aunt is la tante, which is a sister of your mum or dad."
         },
         {
           "ask": "What does \"la grand-mère\" mean?",
           "answer": "grandmother",
-          "distractors": ["aunt", "mother", "sister"]
+          "distractors": ["aunt", "mother", "sister"],
+          "whyRight": "Mère means mother, and grand-mère is the mother of your mum or dad. French builds the word just like English does: grand and mother.",
+          "whyNot": "Aunt is la tante and sister is la sœur. Mother is la mère, without the word grand at the front."
         },
         {
           "ask": "What does \"le grand-père\" mean?",
           "answer": "grandfather",
-          "distractors": ["uncle", "father", "brother"]
+          "distractors": ["uncle", "father", "brother"],
+          "whyRight": "Père means father, and grand-père is the father of your mum or dad. It is built just like the English word: grand and father.",
+          "whyNot": "Uncle is l'oncle and brother is le frère. Father is le père, without the word grand at the front."
         },
         {
           "ask": "What does \"l'oncle\" mean?",
           "answer": "uncle",
-          "distractors": ["aunt", "cousin", "grandfather"]
+          "distractors": ["aunt", "cousin", "grandfather"],
+          "whyRight": "L'oncle looks and sounds rather like uncle, because both words come from Latin. Le becomes l' because oncle starts with a vowel.",
+          "whyNot": "Aunt is la tante. A cousin is le cousin or la cousine, and grandfather is le grand-père."
         },
         {
           "ask": "What does \"la tante\" mean?",
           "answer": "aunt",
-          "distractors": ["uncle", "mother", "grandmother"]
+          "distractors": ["uncle", "mother", "grandmother"],
+          "whyRight": "La tante means aunt. If you take off the first t, you are left with ante, which looks a little like aunt.",
+          "whyNot": "Uncle is l'oncle. Mother is la mère, and grandmother is la grand-mère, so both of those contain the word mère."
         },
         {
           "ask": "Read: \"Voici ma mère et mon père.\" Who is it about?",
@@ -60,12 +76,16 @@
             "Brother and sister",
             "Aunt and uncle",
             "Grandparents"
-          ]
+          ],
+          "whyRight": "Voici means \"here is\" or \"here are\". Ma mère is my mother, et means and, and mon père is my father.",
+          "whyNot": "Brother and sister would be mon frère et ma sœur. Aunt and uncle would be ma tante et mon oncle, and grandparents are les grands-parents."
         },
         {
           "ask": "Read: \"Mon frère s'appelle Max.\" Who is Max?",
           "answer": "My brother",
-          "distractors": ["My father", "My sister", "My uncle"]
+          "distractors": ["My father", "My sister", "My uncle"],
+          "whyRight": "Mon frère means my brother, and s'appelle means \"is called\". So the sentence says \"My brother is called Max\".",
+          "whyNot": "My father would be mon père and my uncle would be mon oncle. My sister would be ma sœur, and ma shows that a noun is feminine."
         }
       ]
     },
@@ -83,47 +103,65 @@
         {
           "ask": "dix, onze, douze … what comes next?",
           "answer": "treize",
-          "distractors": ["quatorze", "seize", "trois"]
+          "distractors": ["quatorze", "seize", "trois"],
+          "whyRight": "The numbers are 10, 11, 12, counting up in ones. After twelve comes thirteen, which is treize.",
+          "whyNot": "Quatorze is 14 and seize is 16, so both come later. Trois is 3, which looks a little like the start of treize."
         },
         {
           "ask": "treize, quatorze, quinze … what comes next?",
           "answer": "seize",
-          "distractors": ["dix-sept", "six", "treize"]
+          "distractors": ["dix-sept", "six", "treize"],
+          "whyRight": "The numbers are 13, 14, 15. The next one is 16, which is seize, the last French number to end in -ze.",
+          "whyNot": "Dix-sept is 17, so it skips a number. Six is 6, which is linked to seize but is ten less, and treize is 13, where the list started."
         },
         {
           "ask": "seize, dix-sept, dix-huit … what comes next?",
           "answer": "dix-neuf",
-          "distractors": ["vingt", "dix-sept", "neuf"]
+          "distractors": ["vingt", "dix-sept", "neuf"],
+          "whyRight": "The numbers are 16, 17, 18. Nineteen is built from ten and nine, dix and neuf, so it is dix-neuf.",
+          "whyNot": "Vingt is 20, so it skips a number. Dix-sept is 17, which has already been counted, and neuf on its own is just 9."
         },
         {
           "ask": "dix-sept, dix-huit, dix-neuf … what comes next?",
           "answer": "vingt",
-          "distractors": ["dix", "seize", "douze"]
+          "distractors": ["dix", "seize", "douze"],
+          "whyRight": "The numbers are 17, 18, 19. After nineteen comes twenty, which is vingt, and its last letters g and t are silent.",
+          "whyNot": "Dix is 10, so it is only half of twenty. Seize is 16 and douze is 12, and both come earlier in the count."
         },
         {
           "ask": "deux, quatre, six, huit … what comes next?",
           "answer": "dix",
-          "distractors": ["neuf", "douze", "onze"]
+          "distractors": ["neuf", "douze", "onze"],
+          "whyRight": "The numbers are 2, 4, 6, 8, so they are even numbers going up in twos. 8 + 2 = 10, which is dix.",
+          "whyNot": "Neuf is 9, which goes up by only one. Onze is 11, which is odd, and douze is 12, which skips over ten."
         },
         {
           "ask": "dix, douze, quatorze … what comes next?",
           "answer": "seize",
-          "distractors": ["quinze", "treize", "dix-huit"]
+          "distractors": ["quinze", "treize", "dix-huit"],
+          "whyRight": "The numbers are 10, 12, 14, going up in twos. 14 + 2 = 16, which is seize.",
+          "whyNot": "Quinze is 15, which goes up by only one. Treize is 13, which goes backwards, and dix-huit is 18, the one after seize in this pattern."
         },
         {
           "ask": "cinq, dix, quinze … what comes next?",
           "answer": "vingt",
-          "distractors": ["seize", "onze", "douze"]
+          "distractors": ["seize", "onze", "douze"],
+          "whyRight": "The numbers are 5, 10, 15, which is the five times table. 15 + 5 = 20, and that is vingt.",
+          "whyNot": "Seize is 16, which adds one instead of five. Onze is 11 and douze is 12, and both are smaller than fifteen."
         },
         {
           "ask": "Going backwards: vingt, dix-neuf, dix-huit … what comes next?",
           "answer": "dix-sept",
-          "distractors": ["seize", "dix-neuf", "vingt"]
+          "distractors": ["seize", "dix-neuf", "vingt"],
+          "whyRight": "The numbers are 20, 19, 18, counting down. One less than eighteen is seventeen, which is dix-sept, or ten-seven.",
+          "whyNot": "Seize is 16, which is one step too far. Dix-neuf is 19 and vingt is 20, and both have already been said."
         },
         {
           "ask": "onze, treize, quinze … what comes next?",
           "answer": "dix-sept",
-          "distractors": ["seize", "quatorze", "dix-huit"]
+          "distractors": ["seize", "quatorze", "dix-huit"],
+          "whyRight": "The numbers are 11, 13, 15, which are odd numbers going up in twos. 15 + 2 = 17, and that is dix-sept.",
+          "whyNot": "Seize is 16, which goes up by only one. Quatorze is 14, which goes backwards, and dix-huit is 18, which goes up by three."
         }
       ]
     },
@@ -141,47 +179,65 @@
         {
           "ask": "janvier, février, mars … what comes next?",
           "answer": "avril",
-          "distractors": ["mai", "juin", "mardi"]
+          "distractors": ["mai", "juin", "mardi"],
+          "whyRight": "These are January, February and March. April comes next, and that is avril, which looks a lot like the English word.",
+          "whyNot": "Mai is May and juin is June, so both come later. Mardi looks like mars, but it is a day of the week, Tuesday."
         },
         {
           "ask": "mai, juin, juillet … what comes next?",
           "answer": "août",
-          "distractors": ["avril", "septembre", "mars"]
+          "distractors": ["avril", "septembre", "mars"],
+          "whyRight": "These are May, June and July. August comes next, and that is août, which sounds like \"oot\" or just \"oo\".",
+          "whyNot": "Avril is April and mars is March, and both come before mai. Septembre is September, the month after août."
         },
         {
           "ask": "août, septembre, octobre … what comes next?",
           "answer": "novembre",
-          "distractors": ["décembre", "juillet", "mars"]
+          "distractors": ["décembre", "juillet", "mars"],
+          "whyRight": "These are August, September and October. The next month is novembre, which is almost the same word as November.",
+          "whyNot": "Décembre is December, so it skips a month. Juillet is July, the month before août, and mars is March."
         },
         {
           "ask": "octobre, novembre … what comes next?",
           "answer": "décembre",
-          "distractors": ["janvier", "septembre", "mai"]
+          "distractors": ["janvier", "septembre", "mai"],
+          "whyRight": "These are October and November. The last month of the year comes next, which is décembre, or December.",
+          "whyNot": "Janvier is January, which comes after décembre. Septembre is September, the month before octobre, and mai is May."
         },
         {
           "ask": "décembre … which month comes next?",
           "answer": "janvier",
-          "distractors": ["novembre", "février", "juin"]
+          "distractors": ["novembre", "février", "juin"],
+          "whyRight": "Décembre is the last month of the year. After it a new year begins with janvier, which is January.",
+          "whyNot": "Novembre is November, the month before décembre. Février is February, the second month of the year, and juin is June."
         },
         {
           "ask": "mars, avril … what comes next?",
           "answer": "mai",
-          "distractors": ["juin", "mars", "mardi"]
+          "distractors": ["juin", "mars", "mardi"],
+          "whyRight": "These are March and April. May comes next, which is mai in French.",
+          "whyNot": "Juin is June, so it skips a month. Mars is March, which is already in the list, and mardi is not a month but a day, Tuesday."
         },
         {
           "ask": "juillet, août … what comes next?",
           "answer": "septembre",
-          "distractors": ["octobre", "juin", "novembre"]
+          "distractors": ["octobre", "juin", "novembre"],
+          "whyRight": "These are July and August. September comes next, which is septembre, and it is when French children go back to school.",
+          "whyNot": "Octobre is October and novembre is November, so both come later. Juin is June, the month before juillet."
         },
         {
           "ask": "février, mars … what comes next?",
           "answer": "avril",
-          "distractors": ["mai", "janvier", "août"]
+          "distractors": ["mai", "janvier", "août"],
+          "whyRight": "These are February and March. April comes next, which is avril in French.",
+          "whyNot": "Mai is May, so it skips a month. Janvier is January, which comes before février, and août is August."
         },
         {
           "ask": "Which month comes first in the year?",
           "answer": "janvier",
-          "distractors": ["décembre", "juin", "février"]
+          "distractors": ["décembre", "juin", "février"],
+          "whyRight": "Janvier means January, the month that starts the year. New Year's Day is le premier janvier, the first of January.",
+          "whyNot": "Décembre is December, the last month of the year. Février is February, the second month, and juin is June, in the middle."
         }
       ]
     },
@@ -203,7 +259,9 @@
             "She has blue eyes.",
             "He has blue hair.",
             "He is blue."
-          ]
+          ],
+          "whyRight": "Il means he, and a means has. Les yeux are the eyes and bleus means blue, so French says \"he has the eyes blue\".",
+          "whyNot": "She would be elle, not il. Blue hair would be les cheveux bleus, and \"he is blue\" would be Il est bleu."
         },
         {
           "ask": "What does \"Elle a les cheveux longs.\" mean?",
@@ -212,17 +270,23 @@
             "He has long hair.",
             "She has short hair.",
             "She is tall."
-          ]
+          ],
+          "whyRight": "Elle means she, and a means has. Les cheveux means hair and longs means long, with the adjective after the noun.",
+          "whyNot": "He would be il, not elle. Short is courts, and \"she is tall\" would be Elle est grande."
         },
         {
           "ask": "What does \"Il est grand.\" mean?",
           "answer": "He is tall.",
-          "distractors": ["He is small.", "She is tall.", "He is old."]
+          "distractors": ["He is small.", "She is tall.", "He is old."],
+          "whyRight": "Il est means \"he is\". Grand is an adjective that means tall when it describes a person, or big when it describes a thing.",
+          "whyNot": "He is small would be Il est petit. She is tall would be Elle est grande, with an extra e, and old is vieux."
         },
         {
           "ask": "What does \"Elle est petite.\" mean?",
           "answer": "She is small.",
-          "distractors": ["She is tall.", "He is small.", "She is pretty."]
+          "distractors": ["She is tall.", "He is small.", "She is pretty."],
+          "whyRight": "Elle est means \"she is\", and petite means small. The adjective ends in e because it describes a girl or woman, so it is feminine.",
+          "whyNot": "She is tall would be Elle est grande, and he is small would be Il est petit. Pretty is jolie, although petite and pretty do look alike."
         },
         {
           "ask": "What does \"Il a les cheveux courts.\" mean?",
@@ -231,7 +295,9 @@
             "He has long hair.",
             "He has curly hair.",
             "She has short hair."
-          ]
+          ],
+          "whyRight": "Il a means \"he has\", and les cheveux means hair. Courts means short, and it has an s because cheveux is a plural noun in French.",
+          "whyNot": "Long is longs and curly is frisés or bouclés. She has short hair would start with elle instead of il."
         },
         {
           "ask": "What does \"J'ai les yeux marron.\" mean?",
@@ -240,27 +306,37 @@
             "I have green eyes.",
             "You have brown eyes",
             "I have brown hair."
-          ]
+          ],
+          "whyRight": "J'ai means \"I have\", les yeux are the eyes, and marron means brown. Marron is unusual because it does not add an s in the plural.",
+          "whyNot": "Green eyes would be les yeux verts. You have would be tu as, and hair is les cheveux, not les yeux."
         },
         {
           "ask": "What is \"le nez\"?",
           "answer": "the nose",
-          "distractors": ["the ear", "the mouth", "the neck"]
+          "distractors": ["the ear", "the mouth", "the neck"],
+          "whyRight": "Le nez means the nose. It looks a bit like nose, and the z at the end is silent, so it sounds like \"nay\".",
+          "whyNot": "The ear is l'oreille and the mouth is la bouche. The neck is le cou."
         },
         {
           "ask": "What is \"la bouche\"?",
           "answer": "the mouth",
-          "distractors": ["the nose", "the eye", "the cheek"]
+          "distractors": ["the nose", "the eye", "the cheek"],
+          "whyRight": "La bouche means the mouth. The ou says \"oo\" and the ch says \"sh\", so it sounds like \"boosh\".",
+          "whyNot": "The nose is le nez and the eye is l'œil. The cheek is la joue, which has the same \"oo\" sound in it."
         },
         {
           "ask": "What are \"les oreilles\"?",
           "answer": "the ears",
-          "distractors": ["the eyes", "the arms", "the legs"]
+          "distractors": ["the eyes", "the arms", "the legs"],
+          "whyRight": "Les oreilles means the ears. Les tells you there is more than one, and the word is part of oreiller, a pillow where you rest your ear.",
+          "whyNot": "The eyes are les yeux. The arms are les bras and the legs are les jambes."
         },
         {
           "ask": "What is \"la tête\"?",
           "answer": "the head",
-          "distractors": ["the hand", "the tail", "the face"]
+          "distractors": ["the hand", "the tail", "the face"],
+          "whyRight": "La tête means the head. The hat-shaped accent on the ê, called a circumflex, often marks where an old French word had an s.",
+          "whyNot": "The hand is la main and the tail is la queue. The face is le visage, which is only the front of the head."
         }
       ]
     },
@@ -278,47 +354,65 @@
         {
           "ask": "Which word does NOT have the \"ou\" sound?",
           "answer": "chat",
-          "distractors": ["rouge", "poule", "jour"]
+          "distractors": ["rouge", "poule", "jour"],
+          "whyRight": "In French, the letters ou together say \"oo\". Chat has no ou in it, as it is said \"sha\".",
+          "whyNot": "Rouge (red), poule (hen) and jour (day) all contain the letters ou. Each one has the \"oo\" sound in the middle."
         },
         {
           "ask": "Which word does NOT have the \"oi\" sound?",
           "answer": "lune",
-          "distractors": ["trois", "noir", "poisson"]
+          "distractors": ["trois", "noir", "poisson"],
+          "whyRight": "In French, the letters oi together say \"wa\". Lune, which means moon, has a u sound instead, made with rounded lips.",
+          "whyNot": "Trois (three), noir (black) and poisson (fish) all contain the letters oi. You can hear \"wa\" in every one."
         },
         {
           "ask": "Which word does NOT have the \"eau\" sound?",
           "answer": "bleu",
-          "distractors": ["gâteau", "château", "bateau"]
+          "distractors": ["gâteau", "château", "bateau"],
+          "whyRight": "In French, eau says \"oh\". Bleu ends in eu, which is a different sound, a bit like the \"ur\" in fur.",
+          "whyNot": "Gâteau (cake), château (castle) and bateau (boat) all end in eau. Each one finishes with the \"oh\" sound."
         },
         {
           "ask": "Which word does NOT have the \"on\" sound?",
           "answer": "lapin",
-          "distractors": ["maison", "bonjour", "poisson"]
+          "distractors": ["maison", "bonjour", "poisson"],
+          "whyRight": "The sound on is nasal, which means some of the air goes through your nose. Lapin (rabbit) ends in a different nasal sound, in.",
+          "whyNot": "Maison (house), bonjour (hello) and poisson (fish) all contain the letters on. They all have the same nasal \"on\" sound."
         },
         {
           "ask": "Which word does NOT have the \"an\" sound (spelt an or en)?",
           "answer": "rouge",
-          "distractors": ["enfant", "grand", "dimanche"]
+          "distractors": ["enfant", "grand", "dimanche"],
+          "whyRight": "The an sound is nasal, which means some of the air goes through your nose. Rouge has no an or en, as its sound is ou, or \"oo\".",
+          "whyNot": "Enfant (child) has the sound twice, spelt en and then an. Grand (big) and dimanche (Sunday) both have it spelt an."
         },
         {
           "ask": "Which word does NOT have the \"ch\" sound, like \"sh\" in \"shop\"?",
           "answer": "garçon",
-          "distractors": ["chat", "chien", "dimanche"]
+          "distractors": ["chat", "chien", "dimanche"],
+          "whyRight": "In French, ch says \"sh\". Garçon has a ç instead, and that mark under the c, called a cedilla, makes it sound like s.",
+          "whyNot": "Chat (cat) and chien (dog) both start with ch. Dimanche (Sunday) has it near the end, and all three make the \"sh\" sound."
         },
         {
           "ask": "Which word does NOT rhyme with \"chat\"?",
           "answer": "chien",
-          "distractors": ["rat", "plat", "chocolat"]
+          "distractors": ["rat", "plat", "chocolat"],
+          "whyRight": "Chat sounds like \"sha\", with a silent t. Chien starts in the same way but ends with a nasal sound, \"shee-an\", so it does not rhyme.",
+          "whyNot": "Rat (rat), plat (dish) and chocolat (chocolate) all end in -at with a silent t. They finish with the same \"a\" sound as chat."
         },
         {
           "ask": "Which word does NOT rhyme with \"deux\"?",
           "answer": "dix",
-          "distractors": ["bleu", "feu", "jeu"]
+          "distractors": ["bleu", "feu", "jeu"],
+          "whyRight": "Deux has a silent x and ends with the eu sound. Dix also ends in x, but it sounds like \"deess\", so it does not rhyme.",
+          "whyNot": "Bleu (blue), feu (fire) and jeu (game) all end with the eu sound. That is the same sound you hear at the end of deux."
         },
         {
           "ask": "Which word does NOT have the \"-tion\" sound?",
           "answer": "maison",
-          "distractors": ["natation", "addition", "attention"]
+          "distractors": ["natation", "addition", "attention"],
+          "whyRight": "In French, -tion sounds like \"see-on\". Maison ends in -son, with a z sound, so it is said \"meh-zon\".",
+          "whyNot": "Natation (swimming), addition (adding) and attention (attention, or watch out) all end in -tion. You hear \"see-on\" at the end of each one."
         }
       ]
     },
@@ -340,7 +434,9 @@
             "cueillir des cerises",
             "dans mon panier neuf",
             "toutes rouges"
-          ]
+          ],
+          "whyRight": "The first line counts one, two, three, and then says \"we will go to the woods\". Bois rhymes with trois, which helps you remember it.",
+          "whyNot": "Cueillir des cerises follows quatre, cinq, six. Dans mon panier neuf follows sept, huit, neuf, and toutes rouges comes at the very end."
         },
         {
           "ask": "\"Quatre, cinq, six, …\" What comes next in the rhyme?",
@@ -349,7 +445,9 @@
             "nous irons au bois",
             "dans mon panier neuf",
             "toutes rouges"
-          ]
+          ],
+          "whyRight": "After four, five, six, the rhyme says \"to pick cherries\". That tells you why the children are going to the woods.",
+          "whyNot": "Nous irons au bois follows un, deux, trois. Dans mon panier neuf follows sept, huit, neuf, and toutes rouges ends the rhyme."
         },
         {
           "ask": "\"Sept, huit, neuf, …\" What comes next in the rhyme?",
@@ -358,37 +456,51 @@
             "cueillir des cerises",
             "nous irons au bois",
             "toutes rouges"
-          ]
+          ],
+          "whyRight": "After seven, eight, nine, the rhyme says \"in my new basket\". It is a joke with words, because neuf means both nine and new.",
+          "whyNot": "Cueillir des cerises comes one line earlier, and nous irons au bois comes after trois. Toutes rouges follows dix, onze, douze."
         },
         {
           "ask": "Finish the last line: \"Dix, onze, douze, elles seront toutes …\"",
           "answer": "rouges",
-          "distractors": ["bleues", "vertes", "noires"]
+          "distractors": ["bleues", "vertes", "noires"],
+          "whyRight": "The last line says \"they will all be red\". Elles means the cherries, and ripe cherries are red, or rouges.",
+          "whyNot": "Bleues means blue, vertes means green and noires means black. Green cherries would not be ripe enough to pick."
         },
         {
           "ask": "In this rhyme, what does \"bois\" mean?",
           "answer": "woods",
-          "distractors": ["school", "garden", "sea"]
+          "distractors": ["school", "garden", "sea"],
+          "whyRight": "Nous irons au bois means \"we will go to the woods\". Le bois can mean a small forest, and it also means the wood that comes from trees.",
+          "whyNot": "School is l'école and garden is le jardin. The sea is la mer, where you would not find cherry trees."
         },
         {
           "ask": "In the rhyme, what are \"cerises\"?",
           "answer": "cherries",
-          "distractors": ["apples", "strawberries", "grapes"]
+          "distractors": ["apples", "strawberries", "grapes"],
+          "whyRight": "Cerises are cherries, the small round fruit that the children pick. The two words are related, and both begin with c.",
+          "whyNot": "Apples are des pommes and strawberries are des fraises. Grapes are des raisins, which looks like our word for dried grapes."
         },
         {
           "ask": "In the rhyme, what is a \"panier\"?",
           "answer": "basket",
-          "distractors": ["box", "plate", "bread"]
+          "distractors": ["box", "plate", "bread"],
+          "whyRight": "Un panier is a basket for carrying things. In the rhyme the cherries go dans mon panier neuf, into my new basket.",
+          "whyNot": "A box is une boîte and a plate is une assiette. Bread is du pain, and panier does come from an old word for a bread basket."
         },
         {
           "ask": "Which word in the rhyme rhymes with \"trois\"?",
           "answer": "bois",
-          "distractors": ["six", "cerises", "panier"]
+          "distractors": ["six", "cerises", "panier"],
+          "whyRight": "Trois and bois both end in ois, which sounds like \"wa\". You do not say the s at the end of either word.",
+          "whyNot": "Six ends with an \"eess\" sound, and cerises ends with an \"eez\" sound. Panier ends with an \"ay\" sound."
         },
         {
           "ask": "Which word in the rhyme rhymes with \"six\"?",
           "answer": "cerises",
-          "distractors": ["bois", "neuf", "rouges"]
+          "distractors": ["bois", "neuf", "rouges"],
+          "whyRight": "Six sounds like \"seess\" and cerises ends like \"reez\". Both have the long \"ee\" sound followed by a hissing or buzzing sound, so they go together in the rhyme.",
+          "whyNot": "Bois ends in \"wa\", which goes with trois. Neuf ends in an f sound, and rouges has an \"oo\" sound in it."
         }
       ]
     },
@@ -410,12 +522,16 @@
             "How old are you?",
             "What's your name?",
             "How are you?"
-          ]
+          ],
+          "whyRight": "Où means where, and habites-tu means \"do you live\". The accent on où matters, because ou without it means or.",
+          "whyNot": "How old are you is Quel âge as-tu ? What's your name is Comment t'appelles-tu ? and how are you is Comment ça va ?"
         },
         {
           "ask": "Which is the best answer to \"Où habites-tu ?\"",
           "answer": "J'habite à Leeds.",
-          "distractors": ["J'ai neuf ans.", "Je m'appelle Ali.", "Ça va bien."]
+          "distractors": ["J'ai neuf ans.", "Je m'appelle Ali.", "Ça va bien."],
+          "whyRight": "The question asks where you live. J'habite à means \"I live in\", and it is followed by the name of a town or city.",
+          "whyNot": "J'ai neuf ans gives an age, nine. Je m'appelle Ali gives a name, and Ça va bien means \"I'm well\"."
         },
         {
           "ask": "What does \"Quel âge as-tu ?\" mean?",
@@ -424,7 +540,9 @@
             "Where do you live?",
             "What's your name?",
             "Who is it?"
-          ]
+          ],
+          "whyRight": "Quel âge means \"what age\", and as-tu means \"do you have\". French people ask what age you have, not how old you are.",
+          "whyNot": "Where do you live is Où habites-tu ? What's your name is Comment t'appelles-tu ? and who is it is Qui est-ce ?"
         },
         {
           "ask": "The answer is \"J'habite à York.\" What was the question?",
@@ -433,7 +551,9 @@
             "Quel âge as-tu ?",
             "Comment ça va ?",
             "Tu as un chien ?"
-          ]
+          ],
+          "whyRight": "J'habite à York means \"I live in York\". That tells you a place, so the question must have asked where: Où habites-tu ?",
+          "whyNot": "Quel âge as-tu ? asks your age, and Comment ça va ? asks how you are. Tu as un chien ? asks if you have a dog."
         },
         {
           "ask": "The answer is \"J'ai dix ans.\" What was the question?",
@@ -442,7 +562,9 @@
             "Où habites-tu ?",
             "Comment ça va ?",
             "Tu as un frère ?"
-          ]
+          ],
+          "whyRight": "J'ai dix ans means \"I am ten years old\". That is an age, so the question must have been Quel âge as-tu ?",
+          "whyNot": "Où habites-tu ? asks where you live, and Comment ça va ? asks how you are. Tu as un frère ? asks if you have a brother."
         },
         {
           "ask": "What does \"As-tu un animal ?\" mean?",
@@ -451,7 +573,9 @@
             "Are you an animal?",
             "Do you like animals?",
             "Where is the animal?"
-          ]
+          ],
+          "whyRight": "As-tu means \"do you have\", and it comes from avoir, to have. Un animal here means a pet, short for un animal domestique.",
+          "whyNot": "Are you an animal would use es-tu, from être, to be. Do you like would use aimes-tu, and where is would use où est."
         },
         {
           "ask": "Which is the best answer to \"As-tu un animal ?\"",
@@ -460,17 +584,23 @@
             "Oui, je suis chat.",
             "J'ai neuf ans.",
             "J'habite à Nice."
-          ]
+          ],
+          "whyRight": "The question asks if you have a pet. Oui, j'ai un chat means \"Yes, I have a cat\", so it answers it with the verb have.",
+          "whyNot": "Oui, je suis chat means \"Yes, I am cat\", which uses the wrong verb. J'ai neuf ans gives an age, and J'habite à Nice says where you live."
         },
         {
           "ask": "Which is the best answer to \"Tu as des frères ou des sœurs ?\"",
           "answer": "J'ai une sœur.",
-          "distractors": ["J'ai un chat.", "J'habite à Lyon.", "Ça va bien."]
+          "distractors": ["J'ai un chat.", "J'habite à Lyon.", "Ça va bien."],
+          "whyRight": "The question asks if you have any brothers or sisters. J'ai une sœur means \"I have a sister\", so it fits.",
+          "whyNot": "J'ai un chat means \"I have a cat\", which is a pet. J'habite à Lyon says where you live, and Ça va bien says that you are well."
         },
         {
           "ask": "You did not understand a question. What can you say?",
           "answer": "Pardon ?",
-          "distractors": ["Merci !", "Bonjour !", "Oui !"]
+          "distractors": ["Merci !", "Bonjour !", "Oui !"],
+          "whyRight": "Pardon ? is a polite way to say \"Sorry?\" or \"Pardon?\" It lets the other person know that you need to hear it again.",
+          "whyNot": "Merci means thank you and bonjour means hello. Oui means yes, which could be confusing if you did not understand the question."
         }
       ]
     },
@@ -489,52 +619,70 @@
           "ask": "Which is right for \"a dog\"?",
           "answer": "un chien",
           "distractors": ["une chien", "des chien", "un chiens"],
-          "model": "dog"
+          "model": "dog",
+          "whyRight": "Un means \"a\" for a masculine noun, and chien is masculine. There is only one dog, so there is no s at the end.",
+          "whyNot": "Une is for feminine nouns, so it does not match chien. Des means \"some\" and needs a plural noun, and un chiens has a plural s on just one dog."
         },
         {
           "ask": "Which is right for \"a cat\"?",
           "answer": "un chat",
           "distractors": ["une chat", "des chat", "un chats"],
-          "model": "cat"
+          "model": "cat",
+          "whyRight": "Un means \"a\" for a masculine noun, and chat is masculine. It is just one cat, so chat has no s.",
+          "whyNot": "Une is for feminine nouns, so it does not match chat. Des means \"some\" and needs the plural chats, and un chats mixes one with a plural noun."
         },
         {
           "ask": "Which is right for \"an apple\"?",
           "answer": "une pomme",
           "distractors": ["un pomme", "des pomme", "une pommes"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Une means \"a\" or \"an\" for a feminine noun, and pomme is feminine. There is only one apple, so it has no s.",
+          "whyNot": "Un is for masculine nouns, so it does not match pomme. Des means \"some\" and needs the plural pommes, and une pommes mixes one with a plural noun."
         },
         {
           "ask": "Which is right for \"some books\"?",
           "answer": "des livres",
-          "distractors": ["des livre", "un livres", "une livres"]
+          "distractors": ["des livre", "un livres", "une livres"],
+          "whyRight": "Des means \"some\", so it is used for more than one thing. The noun must be plural too, so livre gains an s.",
+          "whyNot": "Des livre is missing the plural s. Un and une both mean \"a\", so they cannot go with the plural noun livres, and livre is masculine anyway."
         },
         {
           "ask": "Which is right for \"a house\"?",
           "answer": "une maison",
           "distractors": ["un maison", "une maisons", "des maison"],
-          "model": "house"
+          "model": "house",
+          "whyRight": "Une means \"a\" for a feminine noun, and maison is feminine. There is one house, so no s is needed.",
+          "whyNot": "Un is for masculine nouns, so it does not match maison. Une maisons puts a plural s on one house, and des maison means \"some\" but is missing the s."
         },
         {
           "ask": "Which is right for \"some pencils\"?",
           "answer": "des crayons",
-          "distractors": ["des crayon", "un crayons", "une crayon"]
+          "distractors": ["des crayon", "un crayons", "une crayon"],
+          "whyRight": "Des means \"some\", which is more than one. The noun must be plural to match, so crayon gains an s.",
+          "whyNot": "Des crayon is missing the plural s. Un crayons mixes one with a plural noun, and une crayon uses the feminine word with a masculine noun."
         },
         {
           "ask": "Which is right for \"a table\"?",
           "answer": "une table",
           "distractors": ["un table", "des table", "une tables"],
-          "model": "table"
+          "model": "table",
+          "whyRight": "Une means \"a\" for a feminine noun, and table is feminine in French. There is only one, so it has no s.",
+          "whyNot": "Un is for masculine nouns, so it does not match table. Des means \"some\" and needs the plural tables, and une tables mixes one with a plural noun."
         },
         {
           "ask": "Which is right for \"a bike\"?",
           "answer": "un vélo",
           "distractors": ["une vélo", "des vélo", "un vélos"],
-          "model": "bicycle"
+          "model": "bicycle",
+          "whyRight": "Un means \"a\" for a masculine noun, and vélo is masculine. There is only one bike, so vélo has no s.",
+          "whyNot": "Une is for feminine nouns, so it does not match vélo. Des means \"some\" and needs the plural vélos, and un vélos mixes one with a plural noun."
         },
         {
           "ask": "Which is right for \"some cats\"?",
           "answer": "des chats",
-          "distractors": ["des chat", "un chats", "une chats"]
+          "distractors": ["des chat", "un chats", "une chats"],
+          "whyRight": "Des means \"some\", so there is more than one cat. The noun must be plural too, so chat gains an s.",
+          "whyNot": "Des chat is missing the plural s. Un and une both mean \"a\", so they cannot go with the plural noun chats."
         }
       ]
     },
@@ -552,47 +700,65 @@
         {
           "ask": "To make most French nouns plural, you add -s.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "French is like English here, because most nouns add an s for more than one. For example, un livre becomes des livres.",
+          "whyNot": "A few nouns do follow other rules, such as gâteau and cheval, so it is easy to doubt this one. They are the exceptions, and most nouns simply add an s."
         },
         {
           "ask": "\"le chat\" becomes \"les chats\" in the plural.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Two things change in the plural. Le becomes les, and the noun chat gains an s.",
+          "whyNot": "This would be false if one part had been forgotten, as in le chats or les chat. Here both the article and the noun are plural."
         },
         {
           "ask": "\"la pomme\" becomes \"la pommes\" in the plural.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "In the plural, la must change as well as the noun. The correct plural is les pommes.",
+          "whyNot": "The s on pommes is right, so this looks nearly correct. However, la is only for one thing, and the plural word for \"the\" is always les."
         },
         {
           "ask": "\"le gâteau\" becomes \"les gâteaux\" in the plural.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Nouns that end in -eau add an x in the plural instead of an s. So le gâteau becomes les gâteaux, and the x is silent.",
+          "whyNot": "An x may look odd if you expected an s. That is the rule for words ending in -eau, such as bateaux (boats) and châteaux (castles)."
         },
         {
           "ask": "\"l'oiseau\" becomes \"les oiseaus\" in the plural.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Oiseau ends in -eau, so it adds an x in the plural, not an s. The correct spelling is les oiseaux.",
+          "whyNot": "Adding an s works for most nouns, so this is an easy mix-up. Words that end in -eau follow their own rule and take an x."
         },
         {
           "ask": "The -s at the end of \"chats\" is usually silent.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "You write the plural s but do not normally say it, so chat and chats sound the same. You listen for le or les to know how many there are.",
+          "whyNot": "In English we do say the s in cats, so it is easy to expect it in French. French speakers only write it here."
         },
         {
           "ask": "\"les\" is used for both masculine and feminine plural nouns.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "There is just one plural word for \"the\" in French. You say les garçons for boys, which is masculine, and les filles for girls, which is feminine.",
+          "whyNot": "Le and la are different for masculine and feminine, so you might expect two plural words as well. In the plural, both of them change to les."
         },
         {
           "ask": "\"un cheval\" becomes \"des chevals\" in the plural.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Most nouns that end in -al change to -aux in the plural. So un cheval becomes des chevaux.",
+          "whyNot": "Adding an s is the usual rule, but cheval is one of the exceptions. Animal is another, because it becomes animaux."
         },
         {
           "ask": "\"le nez\" stays \"les nez\" in the plural, because it ends in z.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Nouns that already end in s, x or z do not change in the plural. Only the article changes, so le nez becomes les nez.",
+          "whyNot": "You might expect an extra letter for more than one nose. French does not add an s after z, so les is the only clue that it is plural."
         }
       ]
     },
@@ -615,7 +781,9 @@
             "Je mange une pain.",
             "Tu manges une pomme."
           ],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Je mange means \"I eat\". Pomme is a feminine noun, so an apple is une pomme.",
+          "whyNot": "Je mange un pomme uses the masculine un by mistake. Pain means bread, not apple, and Tu manges means \"you eat\"."
         },
         {
           "ask": "Which means \"I would like some bread\"?",
@@ -625,7 +793,9 @@
             "Je voudrais de pain",
             "Tu voudrais du pain"
           ],
-          "model": "bread"
+          "model": "bread",
+          "whyRight": "Je voudrais is a polite way to say \"I would like\". Du means \"some\" before a masculine noun, and pain (bread) is masculine.",
+          "whyNot": "Je suis du pain means \"I am some bread\"! De pain is missing the le that turns de into du, and tu means you, not I."
         },
         {
           "ask": "Which means \"I drink milk\"?",
@@ -635,7 +805,9 @@
             "Je mange du lait.",
             "Il boit du lait."
           ],
-          "model": "milk"
+          "model": "milk",
+          "whyRight": "Je bois means \"I drink\", from the verb boire. Lait is masculine, so \"some milk\" is du lait.",
+          "whyNot": "De la is for feminine nouns, so it does not match lait. Je mange means \"I eat\", and Il boit means \"he drinks\"."
         },
         {
           "ask": "Change \"Je mange une pomme.\" so it means \"I eat a banana\".",
@@ -645,7 +817,9 @@
             "Je mange une pomme.",
             "Je bois une banane."
           ],
-          "model": "banana"
+          "model": "banana",
+          "whyRight": "The sentence still starts with Je mange, \"I eat\". Only the food changes, and banane is feminine, just like pomme, so une stays the same.",
+          "whyNot": "Un banane uses the masculine word by mistake. Je mange une pomme still says apple, and Je bois means \"I drink\"."
         },
         {
           "ask": "Which means \"I eat a cake\"?",
@@ -655,17 +829,23 @@
             "Je bois un gâteau.",
             "Je mange des gâteau"
           ],
-          "model": "cake"
+          "model": "cake",
+          "whyRight": "Je mange means \"I eat\". Gâteau is a masculine noun, so a cake is un gâteau.",
+          "whyNot": "Une gâteau uses the feminine word by mistake. Je bois means \"I drink\", and des means \"some\", which would need the plural gâteaux."
         },
         {
           "ask": "Which means \"I'm hungry\"?",
           "answer": "J'ai faim.",
-          "distractors": ["Je suis faim.", "J'ai soif.", "Je suis froid."]
+          "distractors": ["Je suis faim.", "J'ai soif.", "Je suis froid."],
+          "whyRight": "French says \"I have hunger\", so it uses avoir, to have. J'ai means \"I have\" and faim means hunger.",
+          "whyNot": "Je suis means \"I am\", which copies English word for word. J'ai soif means \"I'm thirsty\", and froid means cold, not hungry."
         },
         {
           "ask": "Which means \"I'm thirsty\"?",
           "answer": "J'ai soif.",
-          "distractors": ["Je suis soif.", "J'ai faim.", "J'ai chaud."]
+          "distractors": ["Je suis soif.", "J'ai faim.", "J'ai chaud."],
+          "whyRight": "French says \"I have thirst\", so it uses avoir, to have. J'ai means \"I have\" and soif means thirst.",
+          "whyNot": "Je suis means \"I am\", which copies English word for word. J'ai faim means \"I'm hungry\", and J'ai chaud means \"I'm hot\"."
         },
         {
           "ask": "Which means \"I like cheese\"?",
@@ -675,7 +855,9 @@
             "J'aime la fromage.",
             "Je mange fromage."
           ],
-          "model": "cheese"
+          "model": "cheese",
+          "whyRight": "After j'aime, French keeps the word for \"the\", even though English leaves it out. Fromage is masculine, so it is le fromage.",
+          "whyNot": "J'aime fromage is missing le. La is for feminine nouns, so it does not match fromage, and Je mange means \"I eat\", not \"I like\"."
         },
         {
           "ask": "Which means \"I eat some soup\"?",
@@ -685,7 +867,9 @@
             "Je mange la soupes",
             "Je bois du soupe."
           ],
-          "model": "soup"
+          "model": "soup",
+          "whyRight": "Je mange means \"I eat\". Soupe is a feminine noun, so \"some soup\" is de la soupe.",
+          "whyNot": "Du is for masculine nouns, so it does not match soupe. La soupes mixes a singular article with a plural noun, and Je bois means \"I drink\"."
         }
       ]
     }

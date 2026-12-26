@@ -16,52 +16,72 @@
         {
           "ask": "Which number is the largest?",
           "answer": "4,705",
-          "distractors": ["4,507", "4,570", "4,075"]
+          "distractors": ["4,507", "4,570", "4,075"],
+          "whyRight": "All four numbers have 4 thousands, so compare the hundreds. 4,705 has 7 hundreds, which is more than any of the others.",
+          "whyNot": "4,507 and 4,570 have only 5 hundreds, and 4,075 has no hundreds at all. A big digit in the tens or ones place, like the 7 in 4,570, is worth less than a hundred."
         },
         {
           "ask": "Which number is the smallest?",
           "answer": "6,213",
-          "distractors": ["6,321", "6,231", "6,312"]
+          "distractors": ["6,321", "6,231", "6,312"],
+          "whyRight": "All four numbers have 6 thousands, so compare the hundreds. 6,213 and 6,231 both have 2 hundreds, but 6,213 has 1 ten and 6,231 has 3 tens.",
+          "whyNot": "6,321 and 6,312 have 3 hundreds, so they are larger. 6,231 matches in the thousands and hundreds, but its 3 tens make it 18 more than 6,213."
         },
         {
           "ask": "Round 3,486 to the nearest 10.",
           "answer": "3,490",
-          "distractors": ["3,480", "3,500", "3,000"]
+          "distractors": ["3,480", "3,500", "3,000"],
+          "whyRight": "3,486 lies between 3,480 and 3,490. The ones digit is 6, which is 5 or more, so it rounds up to 3,490.",
+          "whyNot": "3,480 rounds down, but 3,486 is 6 away from it and only 4 away from 3,490. 3,500 is rounded to the nearest 100. 3,000 is rounded to the nearest 1000."
         },
         {
           "ask": "Round 3,486 to the nearest 100.",
           "answer": "3,500",
-          "distractors": ["3,400", "3,490", "4,000"]
+          "distractors": ["3,400", "3,490", "4,000"],
+          "whyRight": "3,486 lies between 3,400 and 3,500. The tens digit is 8, which is 5 or more, so it rounds up to 3,500.",
+          "whyNot": "3,400 rounds down, but 3,486 is 86 away from it and only 14 away from 3,500. 3,490 is rounded to the nearest 10. 4,000 is a multiple of 1000, and it is much further away."
         },
         {
           "ask": "Round 7,650 to the nearest 1000.",
           "answer": "8,000",
-          "distractors": ["7,000", "7,700", "7,600"]
+          "distractors": ["7,000", "7,700", "7,600"],
+          "whyRight": "7,650 lies between 7,000 and 8,000. The hundreds digit is 6, which is 5 or more, so it rounds up to 8,000.",
+          "whyNot": "7,000 rounds down, but 7,650 has passed the halfway point of 7,500. 7,700 and 7,600 are multiples of 100, so they are not rounded to the nearest 1000."
         },
         {
           "ask": "Round 2,449 to the nearest 100.",
           "answer": "2,400",
-          "distractors": ["2,500", "2,450", "2,000"]
+          "distractors": ["2,500", "2,450", "2,000"],
+          "whyRight": "2,449 lies between 2,400 and 2,500. The tens digit is 4, which is less than 5, so it rounds down to 2,400.",
+          "whyNot": "2,500 often comes from rounding twice, first to 2,450 and then up, but 2,449 is just below halfway. 2,450 is rounded to the nearest 10. 2,000 is rounded to the nearest 1000."
         },
         {
           "ask": "Round 9,995 to the nearest 10.",
           "answer": "10,000",
-          "distractors": ["9,990", "9,900", "9,000"]
+          "distractors": ["9,990", "9,900", "9,000"],
+          "whyRight": "9,995 is exactly halfway between 9,990 and 10,000. The rule is that a 5 rounds up, so it becomes 10,000.",
+          "whyNot": "9,990 rounds down, but a 5 in the ones place rounds up. 9,900 and 9,000 just swap digits for zeros, and both are much further away than 10,000."
         },
         {
           "ask": "Round 1,500 to the nearest 1000.",
           "answer": "2,000",
-          "distractors": ["1,000", "1,500", "1,600"]
+          "distractors": ["1,000", "1,500", "1,600"],
+          "whyRight": "1,500 is exactly halfway between 1,000 and 2,000. The rule is that halfway rounds up, so it becomes 2,000.",
+          "whyNot": "1,000 rounds down, but a 5 in the hundreds place rounds up. 1,500 has not been rounded at all. 1,600 is a multiple of 100, not of 1000."
         },
         {
           "ask": "Which number is greater than 5,090?",
           "answer": "5,100",
-          "distractors": ["5,009", "5,089", "4,999"]
+          "distractors": ["5,009", "5,089", "4,999"],
+          "whyRight": "Both numbers have 5 thousands, so compare the hundreds. 5,100 has 1 hundred and 5,090 has none, so 5,100 is greater.",
+          "whyNot": "5,009 has no tens, while 5,090 has 9 tens. 5,089 is exactly 1 less than 5,090. 4,999 has lots of 9s, but it has only 4 thousands."
         },
         {
           "ask": "Which number is between 3,200 and 3,300?",
           "answer": "3,250",
-          "distractors": ["3,025", "3,520", "3,305"]
+          "distractors": ["3,025", "3,520", "3,305"],
+          "whyRight": "Numbers between 3,200 and 3,300 have 3 thousands and 2 hundreds. 3,250 fits, and it is exactly halfway between them.",
+          "whyNot": "3,025 has no hundreds, so it is below 3,200. 3,520 has 5 hundreds, so it is far above 3,300. 3,305 is just 5 too big."
         }
       ]
     },
@@ -79,52 +99,72 @@
         {
           "ask": "What number is XIV?",
           "answer": "14",
-          "distractors": ["16", "6", "114"]
+          "distractors": ["16", "6", "114"],
+          "whyRight": "X is 10. In IV the smaller numeral comes before the larger one, so we subtract: 5 − 1 = 4. Then 10 + 4 = 14.",
+          "whyNot": "16 would be XVI, with the I after the V so that it adds. 6 would be VI, with no X. 114 would be CXIV, with a C for the extra hundred."
         },
         {
           "ask": "Which Roman numeral means 40?",
           "answer": "XL",
-          "distractors": ["LX", "XXX", "XLI"]
+          "distractors": ["LX", "XXX", "XLI"],
+          "whyRight": "L is 50 and X is 10. When the smaller numeral comes first we subtract it, so XL is 50 − 10 = 40.",
+          "whyNot": "LX has the X after the L, so it adds to make 60. XXX is three tens, which is 30. XLI has an extra I, so it is 41."
         },
         {
           "ask": "What number is XC?",
           "answer": "90",
-          "distractors": ["110", "10", "60"]
+          "distractors": ["110", "10", "60"],
+          "whyRight": "C is 100 and X is 10. The smaller numeral comes first, so we subtract it: 100 − 10 = 90.",
+          "whyNot": "110 would be CX, with the X after the C so that it adds. 10 is only the X. 60 would be LX, which uses L for 50 instead of C."
         },
         {
           "ask": "What number is LXXVII?",
           "answer": "77",
-          "distractors": ["72", "57", "82"]
+          "distractors": ["72", "57", "82"],
+          "whyRight": "L is 50, XX is 20, V is 5 and II is 2. The numerals go from large to small, so add them all: 50 + 20 + 5 + 2 = 77.",
+          "whyNot": "72 would be LXXII, which has no V. 57 would be LVII, which has no Xs. 82 would be LXXXII, with three Xs and no V."
         },
         {
           "ask": "Which Roman numeral means 99?",
           "answer": "XCIX",
-          "distractors": ["XCVIII", "CIX", "LXXXIX"]
+          "distractors": ["XCVIII", "CIX", "LXXXIX"],
+          "whyRight": "Build it in two parts. XC is 100 − 10 = 90 and IX is 10 − 1 = 9. Together XCIX makes 99.",
+          "whyNot": "XCVIII is 90 + 8 = 98. CIX is 100 + 9 = 109. LXXXIX is 80 + 9 = 89."
         },
         {
           "ask": "What number is C?",
           "answer": "100",
-          "distractors": ["50", "1000", "500"]
+          "distractors": ["50", "1000", "500"],
+          "whyRight": "C stands for 100. It is easy to remember because the Latin word for a hundred is \"centum\", as in century and centimetre.",
+          "whyNot": "50 is L. 500 is D. 1000 is M, from the Latin word \"mille\"."
         },
         {
           "ask": "Which Roman numeral means 49?",
           "answer": "XLIX",
-          "distractors": ["LIX", "XLI", "XXXIX"]
+          "distractors": ["LIX", "XLI", "XXXIX"],
+          "whyRight": "Build it in two parts. XL is 50 − 10 = 40 and IX is 10 − 1 = 9. Together XLIX makes 49.",
+          "whyNot": "LIX is 50 + 9 = 59. XLI is 40 + 1 = 41. XXXIX is 30 + 9 = 39."
         },
         {
           "ask": "What number is XXXIX?",
           "answer": "39",
-          "distractors": ["41", "31", "49"]
+          "distractors": ["41", "31", "49"],
+          "whyRight": "XXX is three tens, which is 30. IX has the smaller numeral first, so it is 10 − 1 = 9. Then 30 + 9 = 39.",
+          "whyNot": "41 would be XLI. 31 would be XXXI, with no X after the I. 49 would be XLIX, because 40 is written XL."
         },
         {
           "ask": "Which Roman numeral means 64?",
           "answer": "LXIV",
-          "distractors": ["XLIV", "LXVI", "LXXIV"]
+          "distractors": ["XLIV", "LXVI", "LXXIV"],
+          "whyRight": "LX is 50 + 10 = 60. IV has the smaller numeral first, so it is 5 − 1 = 4. Then 60 + 4 = 64.",
+          "whyNot": "XLIV is 40 + 4 = 44, because the X comes before the L. LXVI is 60 + 6 = 66, because the I comes after the V. LXXIV is 70 + 4 = 74."
         },
         {
           "ask": "Which number did the Romans have no numeral for?",
           "answer": "0",
-          "distractors": ["1", "10", "100"]
+          "distractors": ["1", "10", "100"],
+          "whyRight": "Roman numerals were letters for amounts you could count, and there was no letter for nothing. The idea of zero as a number came to us later, from India.",
+          "whyNot": "The Romans did write the other three. 1 was I, 10 was X and 100 was C."
         }
       ]
     },
@@ -142,52 +182,72 @@
         {
           "ask": "37 × 0 = ?",
           "answer": "0",
-          "distractors": ["37", "1", "370"]
+          "distractors": ["37", "1", "370"],
+          "whyRight": "Multiplying by 0 means having zero lots of something. Zero lots of 37 is nothing, so the product is 0.",
+          "whyNot": "37 is the answer to 37 × 1. 370 is the answer to 37 × 10. 1 cannot be right, because no groups at all cannot leave you with one."
         },
         {
           "ask": "58 × 1 = ?",
           "answer": "58",
-          "distractors": ["1", "0", "59"]
+          "distractors": ["1", "0", "59"],
+          "whyRight": "Multiplying by 1 means having one lot of something. One lot of 58 is just 58, so the number stays the same.",
+          "whyNot": "1 is what you multiply by, not the product. 0 would be 58 × 0. 59 comes from adding 1 instead of multiplying."
         },
         {
           "ask": "46 ÷ 1 = ?",
           "answer": "46",
-          "distractors": ["1", "0", "47"]
+          "distractors": ["1", "0", "47"],
+          "whyRight": "Dividing by 1 means putting everything into one group. All 46 are in that group, so the number stays the same.",
+          "whyNot": "1 is the answer to 46 ÷ 46. 0 would mean the group was empty. 47 comes from adding 1 instead of dividing."
         },
         {
           "ask": "2 × 3 × 5 = ?",
           "answer": "30",
-          "distractors": ["10", "25", "35"]
+          "distractors": ["10", "25", "35"],
+          "whyRight": "You can multiply in any order. 2 × 5 = 10 is an easy start, and then 10 × 3 = 30.",
+          "whyNot": "10 adds the three numbers, or leaves out the 3. 25 adds 2 + 3 to make 5 and then multiplies by 5. 35 is one 5 too many, because 6 × 5 = 30."
         },
         {
           "ask": "4 × 5 × 3 = ?",
           "answer": "60",
-          "distractors": ["12", "45", "50"]
+          "distractors": ["12", "45", "50"],
+          "whyRight": "You can multiply in any order. 4 × 5 = 20 is an easy start, and then 20 × 3 = 60.",
+          "whyNot": "12 adds the three numbers, or leaves out the 5. 45 is 5 × 3 × 3, so it uses 3 instead of 4. 50 is ten too small, because three 20s make 60."
         },
         {
           "ask": "0 × 9 × 7 = ?",
           "answer": "0",
-          "distractors": ["63", "16", "1"]
+          "distractors": ["63", "16", "1"],
+          "whyRight": "If any number in a multiplication is 0, the whole product is 0. 0 × 9 = 0, and then 0 × 7 = 0.",
+          "whyNot": "63 is 9 × 7, which ignores the 0. 16 is 9 + 7, which adds instead. 1 cannot be right, because zero lots of anything is nothing."
         },
         {
           "ask": "Which is a factor pair of 24?",
           "answer": "3 and 8",
-          "distractors": ["4 and 5", "3 and 7", "2 and 14"]
+          "distractors": ["4 and 5", "3 and 7", "2 and 14"],
+          "whyRight": "A factor pair is two whole numbers that multiply to make the number. 3 × 8 = 24, so 3 and 8 are a factor pair.",
+          "whyNot": "4 × 5 = 20, 3 × 7 = 21 and 2 × 14 = 28. They are near 24, but a factor pair must multiply to make it exactly."
         },
         {
           "ask": "Which is a factor pair of 36?",
           "answer": "4 and 9",
-          "distractors": ["6 and 7", "3 and 11", "5 and 7"]
+          "distractors": ["6 and 7", "3 and 11", "5 and 7"],
+          "whyRight": "A factor pair is two whole numbers that multiply to make the number. 4 × 9 = 36, so 4 and 9 are a factor pair.",
+          "whyNot": "6 × 7 = 42, 3 × 11 = 33 and 5 × 7 = 35. They are near 36, but a factor pair must multiply to make it exactly."
         },
         {
           "ask": "Which number is NOT a factor of 18?",
           "answer": "4",
-          "distractors": ["3", "6", "9"]
+          "distractors": ["3", "6", "9"],
+          "whyRight": "A factor divides into a number with nothing left over. 18 ÷ 4 is 4 remainder 2, so 4 is not a factor of 18.",
+          "whyNot": "3, 6 and 9 are all factors of 18, because 3 × 6 = 18 and 2 × 9 = 18. The question asks for the one that does not fit."
         },
         {
           "ask": "Which number has the factor pair 6 and 7?",
           "answer": "42",
-          "distractors": ["13", "48", "36"]
+          "distractors": ["13", "48", "36"],
+          "whyRight": "A factor pair multiplies to make the number. 6 × 7 = 42, so 6 and 7 are a factor pair of 42.",
+          "whyNot": "13 is 6 + 7, but factors are multiplied, not added. 48 is 6 × 8. 36 is 6 × 6."
         }
       ]
     },
@@ -205,52 +265,72 @@
         {
           "ask": "23 × 4 = ?",
           "answer": "92",
-          "distractors": ["82", "27", "96"]
+          "distractors": ["82", "27", "96"],
+          "whyRight": "Multiply the ones: 3 × 4 = 12. Multiply the tens: 20 × 4 = 80. Then 80 + 12 = 92.",
+          "whyNot": "82 forgets the ten carried over from 12. 27 adds 4 instead of multiplying. 96 is 24 × 4, one lot of 4 too many."
         },
         {
           "ask": "34 × 6 = ?",
           "answer": "204",
-          "distractors": ["184", "40", "214"]
+          "distractors": ["184", "40", "214"],
+          "whyRight": "Multiply the ones: 4 × 6 = 24. Multiply the tens: 30 × 6 = 180. Then 180 + 24 = 204.",
+          "whyNot": "184 forgets the 2 tens carried over from 24. 214 adds 3 tens instead of 2. 40 adds 6 instead of multiplying."
         },
         {
           "ask": "47 × 3 = ?",
           "answer": "141",
-          "distractors": ["121", "50", "147"]
+          "distractors": ["121", "50", "147"],
+          "whyRight": "Multiply the ones: 7 × 3 = 21. Multiply the tens: 40 × 3 = 120. Then 120 + 21 = 141.",
+          "whyNot": "121 forgets the 2 tens carried over from 21. 50 adds 3 instead of multiplying. 147 is 49 × 3, which is two lots of 3 too many."
         },
         {
           "ask": "125 × 4 = ?",
           "answer": "500",
-          "distractors": ["480", "129", "520"]
+          "distractors": ["480", "129", "520"],
+          "whyRight": "Multiply each part: 100 × 4 = 400, 20 × 4 = 80 and 5 × 4 = 20. Then 400 + 80 + 20 = 500.",
+          "whyNot": "480 forgets the 20 that comes from 5 × 4. 520 is 130 × 4, so it uses too many ones. 129 adds 4 instead of multiplying."
         },
         {
           "ask": "216 × 3 = ?",
           "answer": "648",
-          "distractors": ["618", "219", "658"]
+          "distractors": ["618", "219", "658"],
+          "whyRight": "Multiply each part: 200 × 3 = 600, 10 × 3 = 30 and 6 × 3 = 18. Then 600 + 30 + 18 = 648.",
+          "whyNot": "618 leaves out the 30 from the tens. 658 carries one ten too many. 219 adds 3 instead of multiplying."
         },
         {
           "ask": "308 × 5 = ?",
           "answer": "1,540",
-          "distractors": ["1,504", "1,500", "1,550"]
+          "distractors": ["1,504", "1,500", "1,550"],
+          "whyRight": "Multiply each part: 300 × 5 = 1,500 and 8 × 5 = 40. There are no tens, so 1,500 + 40 = 1,540.",
+          "whyNot": "1,504 puts the 4 tens from 40 in the ones place. 1,500 leaves out the 8 ones. 1,550 is one ten too many, because 8 × 5 is 40, not 50."
         },
         {
           "ask": "142 × 7 = ?",
           "answer": "994",
-          "distractors": ["984", "149", "894"]
+          "distractors": ["984", "149", "894"],
+          "whyRight": "Multiply each part: 100 × 7 = 700, 40 × 7 = 280 and 2 × 7 = 14. Then 700 + 280 + 14 = 994.",
+          "whyNot": "984 forgets the ten carried over from 14. 894 loses one of the hundreds carried over from 280. 149 adds 7 instead of multiplying."
         },
         {
           "ask": "509 × 6 = ?",
           "answer": "3,054",
-          "distractors": ["3,004", "3,064", "354"]
+          "distractors": ["3,004", "3,064", "354"],
+          "whyRight": "Multiply each part: 500 × 6 = 3,000 and 9 × 6 = 54. There are no tens, so 3,000 + 54 = 3,054.",
+          "whyNot": "3,004 forgets the 5 tens carried over from 54. 3,064 carries one ten too many. 354 treats the 5 as 5 tens instead of 5 hundreds."
         },
         {
           "ask": "64 × 9 = ?",
           "answer": "576",
-          "distractors": ["546", "73", "566"]
+          "distractors": ["546", "73", "566"],
+          "whyRight": "Multiply the ones: 4 × 9 = 36. Multiply the tens: 60 × 9 = 540. Then 540 + 36 = 576.",
+          "whyNot": "546 forgets the 3 tens carried over from 36. 566 adds only 2 of those tens. 73 adds 9 instead of multiplying."
         },
         {
           "ask": "99 × 8 = ?",
           "answer": "792",
-          "distractors": ["712", "107", "782"]
+          "distractors": ["712", "107", "782"],
+          "whyRight": "99 is one less than 100, so work out 100 × 8 = 800 and take away one lot of 8. 800 − 8 = 792.",
+          "whyNot": "712 is 89 × 8, so it is ten lots of 8 too small. 782 is one ten too small. 107 adds 8 instead of multiplying."
         }
       ]
     },
@@ -268,52 +348,72 @@
         {
           "ask": "What is 1/4 of 20?",
           "answer": "5",
-          "distractors": ["4", "80", "10"]
+          "distractors": ["4", "80", "10"],
+          "whyRight": "The denominator is 4, so share 20 into 4 equal parts. 20 ÷ 4 = 5, and one quarter is one of those parts.",
+          "whyNot": "4 is the number of parts, not the size of one. 80 multiplies by 4 instead of dividing. 10 is one half of 20."
         },
         {
           "ask": "What is 3/4 of 20?",
           "answer": "15",
-          "distractors": ["5", "60", "12"]
+          "distractors": ["5", "60", "12"],
+          "whyRight": "Divide by the denominator to find one quarter: 20 ÷ 4 = 5. Then multiply by the numerator to find three quarters: 5 × 3 = 15.",
+          "whyNot": "5 is only one quarter. 60 multiplies by 3 but forgets to divide by 4. 12 is 3 × 4, which uses the numbers in the fraction but not the 20."
         },
         {
           "ask": "What is 2/5 of 35?",
           "answer": "14",
-          "distractors": ["7", "70", "10"]
+          "distractors": ["7", "70", "10"],
+          "whyRight": "Divide by the denominator to find one fifth: 35 ÷ 5 = 7. Then multiply by the numerator to find two fifths: 7 × 2 = 14.",
+          "whyNot": "7 is only one fifth. 70 multiplies by 2 but forgets to divide by 5. 10 is 2 × 5, which uses the numbers in the fraction but not the 35."
         },
         {
           "ask": "What is 3/8 of 40?",
           "answer": "15",
-          "distractors": ["5", "120", "24"]
+          "distractors": ["5", "120", "24"],
+          "whyRight": "Divide by the denominator to find one eighth: 40 ÷ 8 = 5. Then multiply by the numerator to find three eighths: 5 × 3 = 15.",
+          "whyNot": "5 is only one eighth. 120 multiplies by 3 but forgets to divide by 8. 24 is 3 × 8, which uses the numbers in the fraction but not the 40."
         },
         {
           "ask": "2/7 + 3/7 = ?",
           "answer": "5/7",
-          "distractors": ["5/14", "6/7", "1/7"]
+          "distractors": ["5/14", "6/7", "1/7"],
+          "whyRight": "The denominators match, so every piece is a seventh. Add the numerators: 2 + 3 = 5, which gives five sevenths.",
+          "whyNot": "5/14 adds the denominators too, but the size of the pieces does not change. 6/7 multiplies the numerators instead of adding. 1/7 subtracts them."
         },
         {
           "ask": "5/8 + 2/8 = ?",
           "answer": "7/8",
-          "distractors": ["7/16", "3/8", "10/8"]
+          "distractors": ["7/16", "3/8", "10/8"],
+          "whyRight": "The denominators match, so every piece is an eighth. Add the numerators: 5 + 2 = 7, which gives seven eighths.",
+          "whyNot": "7/16 adds the denominators too, but the size of the pieces does not change. 3/8 subtracts instead of adding. 10/8 multiplies the numerators."
         },
         {
           "ask": "7/9 − 4/9 = ?",
           "answer": "3/9",
-          "distractors": ["11/9", "3/18", "4/9"]
+          "distractors": ["11/9", "3/18", "4/9"],
+          "whyRight": "The denominators match, so every piece is a ninth. Subtract the numerators: 7 − 4 = 3, which gives three ninths.",
+          "whyNot": "11/9 adds instead of subtracting. 3/18 adds the denominators, but the size of the pieces does not change. 4/9 is the part taken away, not the part that is left."
         },
         {
           "ask": "Count up in hundredths: 0.35, 0.36, 0.37. What comes next?",
           "answer": "0.38",
-          "distractors": ["0.47", "1.37", "0.4"]
+          "distractors": ["0.47", "1.37", "0.4"],
+          "whyRight": "The second decimal place counts hundredths. 0.37 has 7 hundredths in that place, so one more hundredth makes 0.38.",
+          "whyNot": "0.47 goes up by a tenth, because the first decimal place changed. 1.37 goes up by a whole one. 0.4 is the same as 0.40, which jumps on 3 hundredths."
         },
         {
           "ask": "Count down in hundredths: 0.50, 0.49, 0.48. What comes next?",
           "answer": "0.47",
-          "distractors": ["0.38", "0.40", "0.57"]
+          "distractors": ["0.38", "0.40", "0.57"],
+          "whyRight": "The second decimal place counts hundredths. 0.48 has 8 hundredths in that place, so one less hundredth makes 0.47.",
+          "whyNot": "0.38 goes down by a whole tenth. 0.40 drops all 8 hundredths at once. 0.57 goes up instead of down."
         },
         {
           "ask": "One tenth divided by 10 makes what?",
           "answer": "1/100",
-          "distractors": ["1/10", "1", "1/1000"]
+          "distractors": ["1/10", "1", "1/1000"],
+          "whyRight": "Cut a whole into 10 to get tenths. Cut each tenth into 10 again and there are 10 × 10 = 100 pieces, so each one is a hundredth.",
+          "whyNot": "1/10 is where we started, before dividing. 1 is what you get if you multiply a tenth by 10. 1/1000 is what you get if you divide by 10 once more."
         }
       ]
     },
@@ -331,52 +431,72 @@
         {
           "ask": "Round 3.7 to the nearest whole number.",
           "answer": "4",
-          "distractors": ["3", "3.8", "37"]
+          "distractors": ["3", "3.8", "37"],
+          "whyRight": "3.7 lies between 3 and 4. The tenths digit is 7, which is 5 or more, so it rounds up to 4.",
+          "whyNot": "3 is 0.7 away, but 4 is only 0.3 away. 3.8 still has a decimal part, so it is not a whole number. 37 leaves out the decimal point."
         },
         {
           "ask": "Round 6.2 to the nearest whole number.",
           "answer": "6",
-          "distractors": ["7", "5", "62"]
+          "distractors": ["7", "5", "62"],
+          "whyRight": "6.2 lies between 6 and 7. The tenths digit is 2, which is less than 5, so it rounds down to 6.",
+          "whyNot": "7 is 0.8 away, but 6 is only 0.2 away. 5 goes down too far, because 6.2 is already more than 6. 62 leaves out the decimal point."
         },
         {
           "ask": "Round 8.5 to the nearest whole number.",
           "answer": "9",
-          "distractors": ["8", "8.6", "85"]
+          "distractors": ["8", "8.6", "85"],
+          "whyRight": "8.5 is exactly halfway between 8 and 9. The rule is that a 5 in the tenths place rounds up, so it becomes 9.",
+          "whyNot": "8 rounds down, but halfway rounds up. 8.6 still has a decimal part, so it is not a whole number. 85 leaves out the decimal point."
         },
         {
           "ask": "Round 12.4 to the nearest whole number.",
           "answer": "12",
-          "distractors": ["13", "12.5", "124"]
+          "distractors": ["13", "12.5", "124"],
+          "whyRight": "12.4 lies between 12 and 13. The tenths digit is 4, which is less than 5, so it rounds down to 12.",
+          "whyNot": "13 is 0.6 away, but 12 is only 0.4 away. 12.5 still has a decimal part, so it is not a whole number. 124 leaves out the decimal point."
         },
         {
           "ask": "Round 0.6 to the nearest whole number.",
           "answer": "1",
-          "distractors": ["0", "0.7", "6"]
+          "distractors": ["0", "0.7", "6"],
+          "whyRight": "0.6 lies between 0 and 1. The tenths digit is 6, which is 5 or more, so it rounds up to 1.",
+          "whyNot": "0 is 0.6 away, but 1 is only 0.4 away. 0.7 still has a decimal part, so it is not a whole number. 6 leaves out the decimal point."
         },
         {
           "ask": "Round 9.5 to the nearest whole number.",
           "answer": "10",
-          "distractors": ["9", "9.6", "95"]
+          "distractors": ["9", "9.6", "95"],
+          "whyRight": "9.5 is exactly halfway between 9 and 10. The rule is that a 5 in the tenths place rounds up, so it becomes 10.",
+          "whyNot": "9 rounds down, but halfway rounds up. 9.6 still has a decimal part, so it is not a whole number. 95 leaves out the decimal point."
         },
         {
           "ask": "Which decimal is the largest?",
           "answer": "0.54",
-          "distractors": ["0.45", "0.44", "0.15"]
+          "distractors": ["0.45", "0.44", "0.15"],
+          "whyRight": "There are no ones in any of them, so compare the tenths. 0.54 has 5 tenths, and the others have 4 tenths or fewer.",
+          "whyNot": "0.45 has the same digits as 0.54, but its 5 is only hundredths. 0.44 also has 4 tenths. 0.15 has only 1 tenth."
         },
         {
           "ask": "Which decimal is the smallest?",
           "answer": "2.03",
-          "distractors": ["2.31", "2.13", "2.30"]
+          "distractors": ["2.31", "2.13", "2.30"],
+          "whyRight": "They all have 2 ones, so compare the tenths. 2.03 has 0 tenths, so it is the smallest.",
+          "whyNot": "2.13 has 1 tenth, while 2.30 and 2.31 both have 3 tenths. The 3 in 2.03 is only 3 hundredths, so 2.03 is still the smallest."
         },
         {
           "ask": "Which decimal is the largest of these?",
           "answer": "7.9",
-          "distractors": ["7.6", "6.9", "7.1"]
+          "distractors": ["7.6", "6.9", "7.1"],
+          "whyRight": "Compare the ones first: 7.9, 7.6 and 7.1 all have 7 ones. Then compare the tenths: 9 tenths is the most, so 7.9 is the largest.",
+          "whyNot": "7.6 has 6 tenths and 7.1 has 1 tenth, so both are smaller than 7.9. 6.9 also has 9 tenths, but it has only 6 ones."
         },
         {
           "ask": "Which decimal is less than 4.5?",
           "answer": "4.4",
-          "distractors": ["4.6", "5.4", "4.9"]
+          "distractors": ["4.6", "5.4", "4.9"],
+          "whyRight": "Both numbers have 4 ones, so compare the tenths. 4 tenths is less than 5 tenths, so 4.4 is less than 4.5.",
+          "whyNot": "4.6 is one tenth more than 4.5, and 4.9 is four tenths more. 5.4 has the digits swapped, and its 5 ones make it greater."
         }
       ]
     },
@@ -394,52 +514,72 @@
         {
           "ask": "How many metres are in 3 km?",
           "answer": "3,000 m",
-          "distractors": ["300 m", "30 m", "30,000 m"]
+          "distractors": ["300 m", "30 m", "30,000 m"],
+          "whyRight": "\"Kilo\" means one thousand, so 1 km = 1,000 m. Multiply by 3: 3 × 1,000 = 3,000 m.",
+          "whyNot": "300 m uses 100 m for each kilometre, and 30 m uses only 10 m. 30,000 m uses 10,000 m, so it is ten times too far."
         },
         {
           "ask": "How many minutes are in 4 hours?",
           "answer": "240 minutes",
-          "distractors": ["400 minutes", "40 minutes", "160 minutes"]
+          "distractors": ["400 minutes", "40 minutes", "160 minutes"],
+          "whyRight": "There are 60 minutes in an hour. Multiply by 4: 4 × 60 = 240 minutes.",
+          "whyNot": "400 minutes treats an hour as 100 minutes, and 40 minutes treats it as 10. 160 minutes treats it as 40, but every hour has 60."
         },
         {
           "ask": "How many seconds are in 5 minutes?",
           "answer": "300 seconds",
-          "distractors": ["500 seconds", "50 seconds", "360 seconds"]
+          "distractors": ["500 seconds", "50 seconds", "360 seconds"],
+          "whyRight": "There are 60 seconds in a minute. Multiply by 5: 5 × 60 = 300 seconds.",
+          "whyNot": "500 seconds treats a minute as 100 seconds, and 50 seconds treats it as 10. 360 seconds is 6 minutes, which is one minute too many."
         },
         {
           "ask": "How many months are in 2 years?",
           "answer": "24 months",
-          "distractors": ["20 months", "12 months", "52 months"]
+          "distractors": ["20 months", "12 months", "52 months"],
+          "whyRight": "There are 12 months in a year. Multiply by 2: 2 × 12 = 24 months.",
+          "whyNot": "20 months treats a year as 10 months. 12 months is only one year. 52 is about the number of weeks in a year, not months."
         },
         {
           "ask": "How many days are in 6 weeks?",
           "answer": "42 days",
-          "distractors": ["36 days", "60 days", "48 days"]
+          "distractors": ["36 days", "60 days", "48 days"],
+          "whyRight": "There are 7 days in a week. Multiply by 6: 6 × 7 = 42 days.",
+          "whyNot": "36 days is 6 × 6, which gives each week only 6 days. 48 days is 6 × 8, and 60 days is 6 × 10, but a week always has 7 days."
         },
         {
           "ask": "How many minutes are in one and a half hours?",
           "answer": "90 minutes",
-          "distractors": ["150 minutes", "130 minutes", "65 minutes"]
+          "distractors": ["150 minutes", "130 minutes", "65 minutes"],
+          "whyRight": "One hour is 60 minutes and half an hour is 30 minutes. 60 + 30 = 90 minutes.",
+          "whyNot": "150 minutes treats an hour as 100 minutes and half an hour as 50. 130 minutes gets the half hour right but still uses 100 for the hour. 65 minutes adds only 5 minutes for the half hour."
         },
         {
           "ask": "How many pence is £3.45?",
           "answer": "345p",
-          "distractors": ["3,450p", "34.5p", "3.45p"]
+          "distractors": ["3,450p", "34.5p", "3.45p"],
+          "whyRight": "There are 100 pence in £1. £3 is 300p, and 300p + 45p = 345p.",
+          "whyNot": "3,450p multiplies by 1,000 instead of 100. 34.5p multiplies by only 10. 3.45p changes the unit but not the number, and that is less than a 4p sweet."
         },
         {
           "ask": "What is 250p in pounds?",
           "answer": "£2.50",
-          "distractors": ["£25.00", "£0.25", "£2.05"]
+          "distractors": ["£25.00", "£0.25", "£2.05"],
+          "whyRight": "There are 100 pence in £1, so divide by 100. 250p is 2 lots of 100p with 50p left over, which is £2.50.",
+          "whyNot": "£25.00 divides by only 10. £0.25 divides by 1,000. £2.05 is £2 and 5p, because the 5 is in the hundredths place instead of the tenths place."
         },
         {
           "ask": "How many millimetres are in 7 cm?",
           "answer": "70 mm",
-          "distractors": ["700 mm", "7 mm", "17 mm"]
+          "distractors": ["700 mm", "7 mm", "17 mm"],
+          "whyRight": "There are 10 millimetres in 1 centimetre. Multiply by 10: 7 × 10 = 70 mm.",
+          "whyNot": "700 mm multiplies by 100, which is for changing metres to centimetres. 7 mm changes the unit but not the number. 17 mm adds 10 instead of multiplying."
         },
         {
           "ask": "How many grams are in 2 kg?",
           "answer": "2,000 g",
-          "distractors": ["200 g", "20 g", "20,000 g"]
+          "distractors": ["200 g", "20 g", "20,000 g"],
+          "whyRight": "\"Kilo\" means one thousand, so 1 kg = 1,000 g. Multiply by 2: 2 × 1,000 = 2,000 g.",
+          "whyNot": "200 g uses 100 g for each kilogram, and 20 g uses only 10 g. 20,000 g uses 10,000 g, so it is ten times too heavy."
         }
       ]
     },
@@ -457,52 +597,72 @@
         {
           "ask": "What type of angle is 35°?",
           "answer": "Acute",
-          "distractors": ["Obtuse", "Right angle", "Straight line"]
+          "distractors": ["Obtuse", "Right angle", "Straight line"],
+          "whyRight": "An acute angle is less than 90°. 35° is much less than 90°, so it is a narrow, sharp angle.",
+          "whyNot": "Obtuse angles are between 90° and 180°. A right angle is exactly 90°. A straight line is exactly 180°."
         },
         {
           "ask": "What type of angle is 120°?",
           "answer": "Obtuse",
-          "distractors": ["Acute", "Right angle", "Straight line"]
+          "distractors": ["Acute", "Right angle", "Straight line"],
+          "whyRight": "An obtuse angle is more than 90° but less than 180°. 120° lies between them, so it is obtuse.",
+          "whyNot": "Acute angles are less than 90°. A right angle is exactly 90°. A straight line is exactly 180°, so 120° is not wide enough."
         },
         {
           "ask": "What type of angle is 89°?",
           "answer": "Acute",
-          "distractors": ["Obtuse", "Right angle", "Straight line"]
+          "distractors": ["Obtuse", "Right angle", "Straight line"],
+          "whyRight": "An acute angle is any angle less than 90°. 89° is just 1° less, so it is still acute.",
+          "whyNot": "89° looks very like a right angle, but a right angle is exactly 90°. Obtuse angles are more than 90°. A straight line is 180°."
         },
         {
           "ask": "What type of angle is 90°?",
           "answer": "Right angle",
-          "distractors": ["Acute", "Obtuse", "Straight line"]
+          "distractors": ["Acute", "Obtuse", "Straight line"],
+          "whyRight": "A right angle is a quarter turn. A full turn is 360°, and 360° ÷ 4 = 90°, so a right angle is exactly 90°.",
+          "whyNot": "Acute angles are less than 90° and obtuse angles are more than 90°, so 90° itself is neither. A straight line is 180°, which is two right angles."
         },
         {
           "ask": "Which angle is the largest?",
           "answer": "150°",
-          "distractors": ["95°", "60°", "120°"]
+          "distractors": ["95°", "60°", "120°"],
+          "whyRight": "The larger the number of degrees, the wider the angle is open. 150 is the greatest number here, so 150° is the largest.",
+          "whyNot": "60° is acute, so it is the smallest of these. 95° and 120° are both obtuse, like 150°, but they are not open as wide."
         },
         {
           "ask": "Which angle is the smallest?",
           "answer": "15°",
-          "distractors": ["50°", "85°", "100°"]
+          "distractors": ["50°", "85°", "100°"],
+          "whyRight": "The smaller the number of degrees, the narrower the angle. 15 is the least number here, so 15° is the smallest.",
+          "whyNot": "50° has the 5 in the tens place, so it is more than three times as big as 15°. 85° is nearly a right angle. 100° is obtuse."
         },
         {
           "ask": "How many lines of symmetry does a square have?",
           "answer": "4",
-          "distractors": ["2", "1", "0"]
+          "distractors": ["2", "1", "0"],
+          "whyRight": "A line of symmetry splits a shape into two matching halves. A square has one going up and down, one going across and two diagonal ones: 4 altogether.",
+          "whyNot": "2 is easy to say if you miss the diagonals. 1 counts just one of the folds. 0 would mean the square never folds into matching halves, but it does."
         },
         {
           "ask": "How many lines of symmetry does a rectangle that is not a square have?",
           "answer": "2",
-          "distractors": ["4", "1", "0"]
+          "distractors": ["4", "1", "0"],
+          "whyRight": "A rectangle folds into matching halves in two ways, down the middle and across the middle. That makes 2 lines of symmetry.",
+          "whyNot": "4 counts the diagonals, but fold a rectangle along a diagonal and the corners do not meet. 1 misses one of the two folds. 0 misses both of them."
         },
         {
           "ask": "How many lines of symmetry does an equilateral triangle have?",
           "answer": "3",
-          "distractors": ["1", "0", "6"]
+          "distractors": ["1", "0", "6"],
+          "whyRight": "All three sides and angles are equal. A line of symmetry runs from each corner to the middle of the opposite side, which makes 3.",
+          "whyNot": "1 counts only one corner, as in an isosceles triangle. 0 is for a triangle with three different sides. 6 counts both ends of each line, but each line counts once."
         },
         {
           "ask": "How many lines of symmetry does a regular hexagon have?",
           "answer": "6",
-          "distractors": ["3", "2", "12"]
+          "distractors": ["3", "2", "12"],
+          "whyRight": "A regular hexagon has 6 equal sides. 3 lines of symmetry join opposite corners and 3 join the middles of opposite sides: 3 + 3 = 6.",
+          "whyNot": "3 counts only one kind of line, through the corners or through the sides. 2 counts just an upright fold and a level one. 12 counts both ends of each line, but each line counts once."
         }
       ]
     }

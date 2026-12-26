@@ -3,6 +3,7 @@ import {
   listAdditionSlips,
   type AdditionQuestion,
 } from "../../curriculum/adding-to-20.js";
+import type { AnswerExplanation } from "../../curriculum/answer-explanations.js";
 import {
   buildBlockMeasureQuestions,
   describeBlockMeasure,
@@ -105,7 +106,13 @@ import {
   type WrittenCalculationYear,
 } from "../../curriculum/written-calculations.js";
 import {
+  describeWrongNumbers,
+  explainMaths,
+  type MathsPrompt,
+} from "./maths-explanations.js";
+import {
   buildChoices,
+  listWrongChoices,
   questionsPerActivity,
   shuffle,
   type Mission,
@@ -247,27 +254,60 @@ const planActivities = <Source, Difficulty>(
 
 const everyDifficulty = [1, 2, 3] as const;
 
-const buildNumberQuestion = (
-  prompt: QuestionPrompt,
-  answer: number,
-  slips: readonly number[],
-  random: () => number,
-): MissionQuestion => ({
-  prompt,
-  choices: buildChoices(formatNumber(answer), slips.map(formatNumber), random),
-  answer: formatNumber(answer),
-});
-
 const buildWordQuestion = (
-  prompt: QuestionPrompt,
+  prompt: MathsPrompt,
   answer: string,
   distractors: readonly string[],
   random: () => number,
-): MissionQuestion => ({
-  prompt,
-  choices: buildChoices(answer, distractors, random),
-  answer,
-});
+): MissionQuestion => {
+  const choices = buildChoices(answer, distractors, random);
+  return {
+    prompt,
+    choices,
+    answer,
+    explanation: explainMaths(
+      prompt,
+      answer,
+      listWrongChoices({ choices, answer }),
+    ),
+  };
+};
+
+const buildNumberQuestion = (
+  prompt: MathsPrompt,
+  answer: number,
+  slips: readonly number[],
+  random: () => number,
+): MissionQuestion =>
+  buildWordQuestion(
+    prompt,
+    formatNumber(answer),
+    slips.map(formatNumber),
+    random,
+  );
+
+/** A question whose generator explains it, with how far out each wrong number is. */
+const buildExplainedQuestion = (
+  prompt: QuestionPrompt,
+  answer: string,
+  distractors: readonly string[],
+  { whyRight, whyNot }: AnswerExplanation,
+  random: () => number,
+): MissionQuestion => {
+  const choices = buildChoices(answer, distractors, random);
+  // Odd or even is no matter of how far out a number is.
+  const isOddOrEven =
+    prompt.kind === "fair-share" && prompt.picture.kind === "pairs";
+  const wrongNumbers = isOddOrEven
+    ? ""
+    : describeWrongNumbers(answer, listWrongChoices({ choices, answer }));
+  return {
+    prompt,
+    choices,
+    answer,
+    explanation: { whyRight, whyNot: `${wrongNumbers} ${whyNot}`.trim() },
+  };
+};
 
 const planNumberBonds = (bondTotal: BondTotal) =>
   planActivities(
@@ -286,11 +326,12 @@ const planNumberFacts = (year: NumberFactYear) =>
   planActivities(
     everyDifficulty,
     (difficulty) => buildNumberFactQuestions(year, difficulty),
-    ({ sentence, answer, slips }, random) =>
-      buildNumberQuestion(
+    ({ sentence, answer, slips, whyRight, whyNot }, random) =>
+      buildExplainedQuestion(
         { kind: "missing-number", sentence },
-        answer,
-        slips,
+        formatNumber(answer),
+        slips.map(formatNumber),
+        { whyRight, whyNot },
         random,
       ),
   );
@@ -586,11 +627,13 @@ const planGame: Record<MathsGameType, (year: YearGroup) => ActivityPlan[]> = {
       return planActivities(
         [1, 2, 2] as const,
         buildComparingHeightsQuestions,
-        ({ extreme, heights, answer }, random) => ({
-          prompt: { kind: "height-extreme", extreme },
-          choices: shuffle(heights.map(String), random),
-          answer: String(answer),
-        }),
+        ({ extreme, heights, answer }, random) =>
+          buildWordQuestion(
+            { kind: "height-extreme", extreme },
+            String(answer),
+            heights.map(String),
+            random,
+          ),
       );
     }
     if (year === 2) {
@@ -670,10 +713,11 @@ const planPictureLevel = <Picture>(
   skillId,
   planActivities: () =>
     planActivities(everyDifficulty, listQuestions, (question, random) =>
-      buildWordQuestion(
+      buildExplainedQuestion(
         buildPrompt(question),
         question.answer,
         question.slips,
+        question,
         random,
       ),
     ),

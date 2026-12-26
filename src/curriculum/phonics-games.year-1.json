@@ -17,92 +17,128 @@
         {
           "prompt": "ch|i|p",
           "answer": "chip",
-          "distractors": ["chop", "chin", "ship"]
+          "distractors": ["chop", "chin", "ship"],
+          "whyRight": "Say the sounds quickly: ch, i, p. They join up to make chip.",
+          "whyNot": "Chop has o in the middle. Chin ends with n. Ship starts with sh."
         },
         {
           "prompt": "sh|o|p",
           "answer": "shop",
-          "distractors": ["ship", "chop", "shot"]
+          "distractors": ["ship", "chop", "shot"],
+          "whyRight": "Push the sounds together: sh, o, p. You get shop.",
+          "whyNot": "Ship has i in the middle. Chop starts with ch. Shot ends with t."
         },
         {
           "prompt": "th|i|n",
           "answer": "thin",
-          "distractors": ["chin", "tin", "thing"]
+          "distractors": ["chin", "tin", "thing"],
+          "whyRight": "Blend the sounds: th, i, n. The letters t and h work as a team.",
+          "whyNot": "Chin starts with ch. Tin starts with just t. Thing ends with ng."
         },
         {
           "prompt": "l|igh|t",
           "answer": "light",
-          "distractors": ["night", "lit", "fight"]
+          "distractors": ["night", "lit", "fight"],
+          "whyRight": "The letters igh make one long sound. Blend l, igh, t.",
+          "whyNot": "Night starts with n. Lit has a short i. Fight starts with f."
         },
         {
           "prompt": "s|t|r|ee|t",
           "answer": "street",
-          "distractors": ["sweet", "steep", "treat"]
+          "distractors": ["sweet", "steep", "treat"],
+          "whyRight": "Blend all five sounds: s, t, r, ee, t. You can hear every one.",
+          "whyNot": "Sweet has w, not t and r. Steep has no r and ends with p. Treat has no s at the start."
         },
         {
           "prompt": "r|ai|n",
           "answer": "rain",
-          "distractors": ["ran", "train", "rail"]
+          "distractors": ["ran", "train", "rail"],
+          "whyRight": "The letters ai make one sound. Blend r, ai, n.",
+          "whyNot": "Ran has a short a. Train starts with t. Rail ends with l."
         },
         {
           "prompt": "b|oa|t",
           "answer": "boat",
-          "distractors": ["bat", "coat", "boot"]
+          "distractors": ["bat", "coat", "boot"],
+          "whyRight": "The letters oa make one long sound. Blend b, oa, t.",
+          "whyNot": "Bat has a short a. Coat starts with c. Boot has oo in the middle."
         },
         {
           "prompt": "m|oo|n",
           "answer": "moon",
-          "distractors": ["man", "soon", "moan"]
+          "distractors": ["man", "soon", "moan"],
+          "whyRight": "The letters oo make one long sound. Blend m, oo, n.",
+          "whyNot": "Man has a short a. Soon starts with s. Moan has oa in the middle."
         },
         {
           "prompt": "f|ar|m",
           "answer": "farm",
-          "distractors": ["firm", "form", "harm"]
+          "distractors": ["firm", "form", "harm"],
+          "whyRight": "The letters ar make one sound. Blend f, ar, m.",
+          "whyNot": "Firm has ir in the middle. Form has or. Harm starts with h."
         },
         {
           "prompt": "f|or|k",
           "answer": "fork",
-          "distractors": ["fox", "park", "cork"]
+          "distractors": ["fox", "park", "cork"],
+          "whyRight": "The letters or make one sound. Blend f, or, k.",
+          "whyNot": "Fox has a short o and ends with x. Park starts with p and has ar. Cork starts with c."
         },
         {
           "prompt": "c|oi|n",
           "answer": "coin",
-          "distractors": ["con", "corn", "join"]
+          "distractors": ["con", "corn", "join"],
+          "whyRight": "The letters oi make one sound. Blend c, oi, n.",
+          "whyNot": "Con has a short o. Corn has or in the middle. Join starts with j."
         },
         {
           "prompt": "r|i|ng",
           "answer": "ring",
-          "distractors": ["rig", "wing", "rang"]
+          "distractors": ["rig", "wing", "rang"],
+          "whyRight": "The letters ng make one sound at the end. Blend r, i, ng.",
+          "whyNot": "Rig ends with just g. Wing starts with w. Rang has a in the middle."
         },
         {
           "prompt": "t|r|ai|n",
           "answer": "train",
-          "distractors": ["rain", "tray", "brain"]
+          "distractors": ["rain", "tray", "brain"],
+          "whyRight": "Blend four sounds: t, r, ai, n. The letters ai work as a team.",
+          "whyNot": "Rain has no t. Tray has no n at the end. Brain starts with b."
         },
         {
           "prompt": "f|r|o|g",
           "answer": "frog",
-          "distractors": ["fog", "from", "flag"]
+          "distractors": ["fog", "from", "flag"],
+          "whyRight": "Blend four sounds: f, r, o, g. The f and r come one after the other.",
+          "whyNot": "Fog has no r. From ends with m. Flag has l and a in it."
         },
         {
           "prompt": "s|p|l|a|sh",
           "answer": "splash",
-          "distractors": ["slash", "splat", "flash"]
+          "distractors": ["slash", "splat", "flash"],
+          "whyRight": "Blend five sounds: s, p, l, a, sh. The end is sh, like a quiet shush.",
+          "whyNot": "Slash has no p. Splat ends with t. Flash starts with f."
         },
         {
           "prompt": "ch|ur|ch",
           "answer": "church",
-          "distractors": ["chick", "lunch", "chart"]
+          "distractors": ["chick", "lunch", "chart"],
+          "whyRight": "The ch sound comes at the start and at the end. The letters ur go in the middle.",
+          "whyNot": "Chick ends with ck. Lunch starts with l. Chart has ar and ends with t."
         },
         {
           "prompt": "h|ear",
           "answer": "hear",
-          "distractors": ["her", "hair", "near"]
+          "distractors": ["her", "hair", "near"],
+          "whyRight": "The letters ear make one sound here. Blend h, ear.",
+          "whyNot": "Her has er, not ear. Hair has air, not ear. Near starts with n."
         },
         {
           "prompt": "ch|air",
           "answer": "chair",
-          "distractors": ["hair", "chain", "cheer"]
+          "distractors": ["hair", "chain", "cheer"],
+          "whyRight": "The letters air make one sound. Blend ch, air.",
+          "whyNot": "Hair starts with h. Chain has ai and then n. Cheer has eer at the end."
         }
       ]
     },
@@ -122,82 +158,114 @@
         {
           "prompt": "frog",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "A frog is a little animal that hops. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. You could draw a frog, because it is a real animal."
         },
         {
           "prompt": "vap",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: v, a, p. But a vap is not a thing we know. It has no meaning.",
+          "whyNot": "A real word means something. Nobody can show you a vap."
         },
         {
           "prompt": "shop",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "A shop is a place where you buy things. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. You can walk into a shop, so it is real."
         },
         {
           "prompt": "thrund",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: th, r, u, n, d. But it does not mean anything.",
+          "whyNot": "A real word means something. Thrund sounds a bit like thunder, but it is made up."
         },
         {
           "prompt": "rain",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "Rain is water that falls from the clouds. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. Rain makes you wet, so you know it is real."
         },
         {
           "prompt": "zort",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: z, or, t. But it does not mean anything.",
+          "whyNot": "A real word means something. Zort sounds a bit like sort, but it is made up."
         },
         {
           "prompt": "jump",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "You jump when both feet leave the ground. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. You can do a jump, so it is real."
         },
         {
           "prompt": "chim",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: ch, i, m. But it does not mean anything.",
+          "whyNot": "A real word means something. Chim is close to chin, but it is made up."
         },
         {
           "prompt": "night",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "Night is the time when the sky is dark. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. The letters igh look odd, but night is a real word."
         },
         {
           "prompt": "terg",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: t, er, g. But it does not mean anything.",
+          "whyNot": "A real word means something. Nobody can show you a terg."
         },
         {
           "prompt": "coin",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "A coin is a round piece of money. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. You can hold a coin, so it is real."
         },
         {
           "prompt": "spron",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: s, p, r, o, n. But it does not mean anything.",
+          "whyNot": "A real word means something. Spron is close to spoon, but it is made up."
         },
         {
           "prompt": "sheep",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "A sheep is a woolly farm animal. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. You can see sheep on a farm, so it is real."
         },
         {
           "prompt": "quemp",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: qu, e, m, p. But it does not mean anything.",
+          "whyNot": "A real word means something. Nobody can show you a quemp."
         },
         {
           "prompt": "storm",
           "answer": "real word",
-          "distractors": ["alien word"]
+          "distractors": ["alien word"],
+          "whyRight": "A storm is wild weather with wind and rain. The word means something, so it is real.",
+          "whyNot": "Alien words have no meaning. You can hear a storm outside, so it is real."
         },
         {
           "prompt": "nusk",
           "answer": "alien word",
-          "distractors": ["real word"]
+          "distractors": ["real word"],
+          "whyRight": "You can sound it out: n, u, s, k. But it does not mean anything.",
+          "whyNot": "A real word means something. Nusk sounds a bit like dusk, but it is made up."
         }
       ]
     },
@@ -217,82 +285,114 @@
         {
           "prompt": "ship",
           "answer": "3",
-          "distractors": ["2", "4", "5"]
+          "distractors": ["2", "4", "5"],
+          "whyRight": "Say it slowly: sh, i, p. The letters sh make just one sound.",
+          "whyNot": "2 misses a sound. 4 counts s and h as two sounds. 5 is more than there are letters."
         },
         {
           "prompt": "night",
           "answer": "3",
-          "distractors": ["2", "4", "5"]
+          "distractors": ["2", "4", "5"],
+          "whyRight": "Say it slowly: n, igh, t. The three letters igh make just one sound.",
+          "whyNot": "2 misses a sound. 4 splits up igh. 5 counts every letter, but igh is one sound."
         },
         {
           "prompt": "frog",
           "answer": "4",
-          "distractors": ["3", "5", "2"]
+          "distractors": ["3", "5", "2"],
+          "whyRight": "Say it slowly: f, r, o, g. Each letter makes its own sound.",
+          "whyNot": "3 joins f and r, but you can hear both. 2 misses even more. 5 is too many for four letters."
         },
         {
           "prompt": "splash",
           "answer": "5",
-          "distractors": ["3", "4", "6"]
+          "distractors": ["3", "4", "6"],
+          "whyRight": "Say it slowly: s, p, l, a, sh. The letters sh make just one sound.",
+          "whyNot": "3 and 4 miss some of the sounds at the start. 6 counts s and h as two sounds."
         },
         {
           "prompt": "at",
           "answer": "2",
-          "distractors": ["3", "4", "5"]
+          "distractors": ["3", "4", "5"],
+          "whyRight": "Say it slowly: a, t. There are two letters and two sounds.",
+          "whyNot": "3, 4 and 5 are too many. The word only has two letters."
         },
         {
           "prompt": "chip",
           "answer": "3",
-          "distractors": ["2", "4", "5"]
+          "distractors": ["2", "4", "5"],
+          "whyRight": "Say it slowly: ch, i, p. The letters ch make just one sound.",
+          "whyNot": "2 misses a sound. 4 counts c and h as two sounds. 5 is more than there are letters."
         },
         {
           "prompt": "moon",
           "answer": "3",
-          "distractors": ["2", "4", "5"]
+          "distractors": ["2", "4", "5"],
+          "whyRight": "Say it slowly: m, oo, n. The letters oo make just one sound.",
+          "whyNot": "2 misses a sound. 4 counts each o, but oo is one sound. 5 is more than there are letters."
         },
         {
           "prompt": "jump",
           "answer": "4",
-          "distractors": ["3", "5", "2"]
+          "distractors": ["3", "5", "2"],
+          "whyRight": "Say it slowly: j, u, m, p. Each letter makes its own sound.",
+          "whyNot": "3 and 2 miss some sounds. The m and p at the end are two sounds. 5 is too many for four letters."
         },
         {
           "prompt": "train",
           "answer": "4",
-          "distractors": ["3", "5", "2"]
+          "distractors": ["3", "5", "2"],
+          "whyRight": "Say it slowly: t, r, ai, n. The letters ai make just one sound.",
+          "whyNot": "3 and 2 miss some sounds. The t and r are two sounds. 5 counts a and i as two sounds."
         },
         {
           "prompt": "strong",
           "answer": "5",
-          "distractors": ["3", "4", "6"]
+          "distractors": ["3", "4", "6"],
+          "whyRight": "Say it slowly: s, t, r, o, ng. The letters ng make just one sound.",
+          "whyNot": "3 and 4 miss some of the sounds at the start. 6 counts n and g as two sounds."
         },
         {
           "prompt": "sheep",
           "answer": "3",
-          "distractors": ["2", "4", "5"]
+          "distractors": ["2", "4", "5"],
+          "whyRight": "Say it slowly: sh, ee, p. The letters sh make one sound, and so do ee.",
+          "whyNot": "2 misses a sound. 4 splits up sh or ee. 5 counts every letter."
         },
         {
           "prompt": "stamp",
           "answer": "5",
-          "distractors": ["3", "4", "6"]
+          "distractors": ["3", "4", "6"],
+          "whyRight": "Say it slowly: s, t, a, m, p. Each letter makes its own sound.",
+          "whyNot": "3 and 4 miss some sounds. The m and p at the end are two sounds. 6 is too many for five letters."
         },
         {
           "prompt": "in",
           "answer": "2",
-          "distractors": ["3", "4", "5"]
+          "distractors": ["3", "4", "5"],
+          "whyRight": "Say it slowly: i, n. There are two letters and two sounds.",
+          "whyNot": "3, 4 and 5 are too many. The word only has two letters."
         },
         {
           "prompt": "tent",
           "answer": "4",
-          "distractors": ["3", "5", "2"]
+          "distractors": ["3", "5", "2"],
+          "whyRight": "Say it slowly: t, e, n, t. Each letter makes its own sound.",
+          "whyNot": "3 and 2 miss some sounds. The n and t at the end are two sounds. 5 is too many for four letters."
         },
         {
           "prompt": "sprint",
           "answer": "6",
-          "distractors": ["4", "5", "3"]
+          "distractors": ["4", "5", "3"],
+          "whyRight": "Say it slowly: s, p, r, i, n, t. Each letter makes its own sound.",
+          "whyNot": "3, 4 and 5 miss some sounds. There are three sounds before the i, and two after it."
         },
         {
           "prompt": "light",
           "answer": "3",
-          "distractors": ["2", "4", "5"]
+          "distractors": ["2", "4", "5"],
+          "whyRight": "Say it slowly: l, igh, t. The three letters igh make just one sound.",
+          "whyNot": "2 misses a sound. 4 splits up igh. 5 counts every letter, but igh is one sound."
         }
       ]
     },
@@ -312,92 +412,128 @@
         {
           "prompt": "chop",
           "answer": "ch",
-          "distractors": ["sh", "th", "ng"]
+          "distractors": ["sh", "th", "ng"],
+          "whyRight": "Chop starts with c and h. Together they make one sound, like a train: ch, ch, ch.",
+          "whyNot": "The letters sh start shop. The letters th start thin. The letters ng end ring."
         },
         {
           "prompt": "moon",
           "answer": "oo",
-          "distractors": ["oa", "ee", "ai"]
+          "distractors": ["oa", "ee", "ai"],
+          "whyRight": "Look in the middle of moon. Two letter o's make one long sound.",
+          "whyNot": "The letters oa are in boat. The letters ee are in sheep. The letters ai are in rain."
         },
         {
           "prompt": "light",
           "answer": "igh",
-          "distractors": ["ai", "oo", "ar"]
+          "distractors": ["ai", "oo", "ar"],
+          "whyRight": "Look in the middle of light. Three letters, i, g and h, make one long sound.",
+          "whyNot": "The letters ai are in rain. The letters oo are in moon. The letters ar are in farm."
         },
         {
           "prompt": "rain",
           "answer": "ai",
-          "distractors": ["ee", "oa", "or"]
+          "distractors": ["ee", "oa", "or"],
+          "whyRight": "Look in the middle of rain. The letters a and i make one sound.",
+          "whyNot": "The letters ee are in sheep. The letters oa are in boat. The letters or are in fork."
         },
         {
           "prompt": "ship",
           "answer": "sh",
-          "distractors": ["ch", "th", "ck"]
+          "distractors": ["ch", "th", "ck"],
+          "whyRight": "Ship starts with s and h. Together they make one sound, like a quiet shush.",
+          "whyNot": "The letters ch start chip. The letters th start thin. The letters ck end duck."
         },
         {
           "prompt": "thin",
           "answer": "th",
-          "distractors": ["sh", "ch", "ng"]
+          "distractors": ["sh", "ch", "ng"],
+          "whyRight": "Thin starts with t and h. Your tongue pokes out a little to make that one sound.",
+          "whyNot": "The letters sh start ship. The letters ch start chin. The letters ng end ring."
         },
         {
           "prompt": "ring",
           "answer": "ng",
-          "distractors": ["ck", "sh", "th"]
+          "distractors": ["ck", "sh", "th"],
+          "whyRight": "Ring ends with n and g. Together they make one humming sound.",
+          "whyNot": "The letters ck end duck. The letters sh end fish. The letters th end bath."
         },
         {
           "prompt": "duck",
           "answer": "ck",
-          "distractors": ["ng", "ch", "qu"]
+          "distractors": ["ng", "ch", "qu"],
+          "whyRight": "Duck ends with c and k. Together they make one short sound.",
+          "whyNot": "The letters ng end ring. The letters ch start chop. The letters qu start queen."
         },
         {
           "prompt": "queen",
           "answer": "qu",
-          "distractors": ["ch", "sh", "ck"]
+          "distractors": ["ch", "sh", "ck"],
+          "whyRight": "Queen starts with q and u. The letter q nearly always has u beside it.",
+          "whyNot": "The letters ch start chop. The letters sh start ship. The letters ck end duck."
         },
         {
           "prompt": "boat",
           "answer": "oa",
-          "distractors": ["ai", "oo", "ee"]
+          "distractors": ["ai", "oo", "ee"],
+          "whyRight": "Look in the middle of boat. The letters o and a make one long sound.",
+          "whyNot": "The letters ai are in rain. The letters oo are in moon. The letters ee are in sheep."
         },
         {
           "prompt": "farm",
           "answer": "ar",
-          "distractors": ["or", "ur", "er"]
+          "distractors": ["or", "ur", "er"],
+          "whyRight": "Look after the f in farm. The letters a and r make one sound.",
+          "whyNot": "The letters or are in fork. The letters ur are in burn. The letters er are in her."
         },
         {
           "prompt": "fork",
           "answer": "or",
-          "distractors": ["ar", "ur", "oa"]
+          "distractors": ["ar", "ur", "oa"],
+          "whyRight": "Look after the f in fork. The letters o and r make one sound.",
+          "whyNot": "The letters ar are in farm. The letters ur are in burn. The letters oa are in boat."
         },
         {
           "prompt": "burn",
           "answer": "ur",
-          "distractors": ["ar", "or", "ee"]
+          "distractors": ["ar", "or", "ee"],
+          "whyRight": "Look after the b in burn. The letters u and r make one sound.",
+          "whyNot": "The letters ar are in farm. The letters or are in fork. The letters ee are in sheep."
         },
         {
           "prompt": "cow",
           "answer": "ow",
-          "distractors": ["oi", "oa", "ar"]
+          "distractors": ["oi", "oa", "ar"],
+          "whyRight": "Look at the end of cow. The letters o and w make one sound, like when you say ow!",
+          "whyNot": "The letters oi are in coin. The letters oa are in boat. The letters ar are in farm."
         },
         {
           "prompt": "coin",
           "answer": "oi",
-          "distractors": ["ow", "oa", "ai"]
+          "distractors": ["ow", "oa", "ai"],
+          "whyRight": "Look in the middle of coin. The letters o and i make one sound.",
+          "whyNot": "The letters ow are in cow. The letters oa are in boat. The letters ai are in rain."
         },
         {
           "prompt": "hear",
           "answer": "ear",
-          "distractors": ["air", "oa", "igh"]
+          "distractors": ["air", "oa", "igh"],
+          "whyRight": "Look after the h in hear. Three letters, e, a and r, make one sound.",
+          "whyNot": "The letters air are in chair. The letters oa are in boat. The letters igh are in light."
         },
         {
           "prompt": "chair",
           "answer": "air",
-          "distractors": ["ear", "oa", "igh"]
+          "distractors": ["ear", "oa", "igh"],
+          "whyRight": "Look after the ch in chair. Three letters, a, i and r, make one sound.",
+          "whyNot": "The letters ear are in hear. The letters oa are in boat. The letters igh are in light."
         },
         {
           "prompt": "sheep",
           "answer": "ee",
-          "distractors": ["ai", "oa", "oo"]
+          "distractors": ["ai", "oa", "oo"],
+          "whyRight": "Look in the middle of sheep. Two letter e's make one long sound.",
+          "whyNot": "The letters ai are in rain. The letters oa are in boat. The letters oo are in moon."
         }
       ]
     },
@@ -417,77 +553,107 @@
         {
           "prompt": "cap + e",
           "answer": "cape",
-          "distractors": ["cap", "caep", "kape"]
+          "distractors": ["cap", "caep", "kape"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the a say its name, so cap turns into cape.",
+          "whyNot": "Cap has no magic e. Caep has the e in the wrong place. Kape starts with k, but cap starts with c."
         },
         {
           "prompt": "tap + e",
           "answer": "tape",
-          "distractors": ["tap", "taep", "tayp"]
+          "distractors": ["tap", "taep", "tayp"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the a say its name, so tap turns into tape.",
+          "whyNot": "Tap has no magic e. Taep has the e before the p. Tayp uses y, not magic e."
         },
         {
           "prompt": "mad + e",
           "answer": "made",
-          "distractors": ["mad", "maed", "mayd"]
+          "distractors": ["mad", "maed", "mayd"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the a say its name, so mad turns into made.",
+          "whyNot": "Mad has no magic e. Maed has the e before the d. Mayd uses y, not magic e."
         },
         {
           "prompt": "can + e",
           "answer": "cane",
-          "distractors": ["can", "caen", "kane"]
+          "distractors": ["can", "caen", "kane"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the a say its name. A cane is a kind of stick.",
+          "whyNot": "Can has no magic e. Caen has the e before the n. Kane starts with k, but can starts with c."
         },
         {
           "prompt": "them + e",
           "answer": "theme",
-          "distractors": ["them", "theem", "theam"]
+          "distractors": ["them", "theem", "theam"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the first e say its name, so them turns into theme.",
+          "whyNot": "Them has no magic e. Theem and theam sound right, but they do not have e on the end."
         },
         {
           "prompt": "pin + e",
           "answer": "pine",
-          "distractors": ["pin", "pien", "pyne"]
+          "distractors": ["pin", "pien", "pyne"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the i say its name. A pine is a kind of tree.",
+          "whyNot": "Pin has no magic e. Pien has the e before the n. Pyne has y where the i should be."
         },
         {
           "prompt": "kit + e",
           "answer": "kite",
-          "distractors": ["kit", "kiet", "kyte"]
+          "distractors": ["kit", "kiet", "kyte"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the i say its name, so kit turns into kite.",
+          "whyNot": "Kit has no magic e. Kiet has the e before the t. Kyte has y where the i should be."
         },
         {
           "prompt": "fin + e",
           "answer": "fine",
-          "distractors": ["fin", "fien", "fyne"]
+          "distractors": ["fin", "fien", "fyne"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the i say its name, so fin turns into fine.",
+          "whyNot": "Fin has no magic e. Fien has the e before the n. Fyne has y where the i should be."
         },
         {
           "prompt": "hop + e",
           "answer": "hope",
-          "distractors": ["hop", "hoep", "hoap"]
+          "distractors": ["hop", "hoep", "hoap"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the o say its name, so hop turns into hope.",
+          "whyNot": "Hop has no magic e. Hoep has the e before the p. Hoap uses oa, not magic e."
         },
         {
           "prompt": "not + e",
           "answer": "note",
-          "distractors": ["not", "noet", "noat"]
+          "distractors": ["not", "noet", "noat"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the o say its name, so not turns into note.",
+          "whyNot": "Not has no magic e. Noet has the e before the t. Noat uses oa, not magic e."
         },
         {
           "prompt": "rod + e",
           "answer": "rode",
-          "distractors": ["rod", "roed", "roade"]
+          "distractors": ["rod", "roed", "roade"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the o say its name, so rod turns into rode.",
+          "whyNot": "Rod has no magic e. Roed has the e before the d. Roade has an extra a in it."
         },
         {
           "prompt": "cub + e",
           "answer": "cube",
-          "distractors": ["cub", "cueb", "kube"]
+          "distractors": ["cub", "cueb", "kube"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the u long. A cube is a box shape.",
+          "whyNot": "Cub has no magic e. Cueb has the e before the b. Kube starts with k, but cub starts with c."
         },
         {
           "prompt": "tub + e",
           "answer": "tube",
-          "distractors": ["tub", "tueb", "toob"]
+          "distractors": ["tub", "tueb", "toob"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the u long, so tub turns into tube.",
+          "whyNot": "Tub has no magic e. Tueb has the e before the b. Toob uses oo, not magic e."
         },
         {
           "prompt": "cut + e",
           "answer": "cute",
-          "distractors": ["cut", "cuet", "kute"]
+          "distractors": ["cut", "cuet", "kute"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the u long, so cut turns into cute.",
+          "whyNot": "Cut has no magic e. Cuet has the e before the t. Kute starts with k, but cut starts with c."
         },
         {
           "prompt": "slid + e",
           "answer": "slide",
-          "distractors": ["slid", "slied", "slyde"]
+          "distractors": ["slid", "slied", "slyde"],
+          "whyRight": "Magic e goes on the end and stays quiet. It makes the i say its name, so slid turns into slide.",
+          "whyNot": "Slid has no magic e. Slied has the e before the d. Slyde has y where the i should be."
         }
       ]
     },
@@ -507,92 +673,128 @@
         {
           "prompt": "I went ___ school.",
           "answer": "to",
-          "distractors": ["do", "of", "he"]
+          "distractors": ["do", "of", "he"],
+          "whyRight": "To tells us where somebody is going. It is tricky because the o sounds like oo.",
+          "whyNot": "You do a job, so do does not fit. Of goes in a cup of milk. He means a boy or a man."
         },
         {
           "prompt": "___ dog is big.",
           "answer": "The",
-          "distractors": ["Was", "Of", "Said"]
+          "distractors": ["Was", "Of", "Said"],
+          "whyRight": "The points to one dog we know about. It is tricky because the e does not sound like the e in egg.",
+          "whyNot": "Was dog, of dog and said dog do not make sense. We need a little word that goes before a thing."
         },
         {
           "prompt": "She ___ hello to me.",
           "answer": "said",
-          "distractors": ["was", "are", "of"]
+          "distractors": ["was", "are", "of"],
+          "whyRight": "Said means spoke. It is tricky because the ai sounds like the e in bed.",
+          "whyNot": "Was and are do not tell us that she spoke. Of goes in a cup of milk."
         },
         {
           "prompt": "We ___ going to the park.",
           "answer": "are",
-          "distractors": ["is", "has", "his"]
+          "distractors": ["is", "has", "his"],
+          "whyRight": "We say we are. It is tricky because the e at the end is quiet.",
+          "whyNot": "Is goes with he or she. Has means got. His means it belongs to him."
         },
         {
           "prompt": "I have ___ cat and a dog.",
           "answer": "a",
-          "distractors": ["of", "to", "is"]
+          "distractors": ["of", "to", "is"],
+          "whyRight": "A means one of something. Here it means one cat.",
+          "whyNot": "I have of cat, to cat and is cat do not make sense. We need a little word that means one."
         },
         {
           "prompt": "Where ___ you?",
           "answer": "are",
-          "distractors": ["is", "was", "of"]
+          "distractors": ["is", "was", "of"],
+          "whyRight": "We say you are, so we ask where are you. The e at the end is quiet.",
+          "whyNot": "Is goes with he or she. Was goes with he or she too. Of goes in a cup of milk."
         },
         {
           "prompt": "Push the door, do not ___ it.",
           "answer": "pull",
-          "distractors": ["full", "of", "said"]
+          "distractors": ["full", "of", "said"],
+          "whyRight": "To pull is to bring something to you. It is what you do if you don't push. The u does not sound like the u in cup.",
+          "whyNot": "Full means there is no more room. Of goes in a cup of milk. Said means spoke."
         },
         {
           "prompt": "My cup is ___ of milk.",
           "answer": "full",
-          "distractors": ["pull", "push", "put"]
+          "distractors": ["pull", "push", "put"],
+          "whyRight": "Full means there is no more room inside. It is tricky because the u does not sound like the u in cup.",
+          "whyNot": "Pull and push are things you do to a door. Put means to place something."
         },
         {
           "prompt": "He is my best ___.",
           "answer": "friend",
-          "distractors": ["said", "come", "once"]
+          "distractors": ["said", "come", "once"],
+          "whyRight": "A friend is somebody you like to play with. It is tricky because the i hides before the e.",
+          "whyNot": "Said means spoke. Come means move this way. Once means one time."
         },
         {
           "prompt": "I ___ my mum.",
           "answer": "love",
-          "distractors": ["was", "of", "the"]
+          "distractors": ["was", "of", "the"],
+          "whyRight": "Love means you care about somebody a lot. It is tricky because the o sounds like the u in cup.",
+          "whyNot": "I was my mum, I of my mum and I the my mum do not make sense. We need a feeling word."
         },
         {
           "prompt": "Come and sit ___ me.",
           "answer": "by",
-          "distractors": ["my", "no", "so"]
+          "distractors": ["my", "no", "so"],
+          "whyRight": "By means next to. It is tricky because the y sounds like the igh in night.",
+          "whyNot": "My means it belongs to me. No is the opposite of yes. So does not tell us where to sit."
         },
         {
           "prompt": "There is ___ cake left.",
           "answer": "one",
-          "distractors": ["once", "are", "said"]
+          "distractors": ["once", "are", "said"],
+          "whyRight": "One is the number 1. It is tricky because it sounds as if it starts with w.",
+          "whyNot": "Once means one time, so it does not count cakes. Are goes with we or you. Said means spoke."
         },
         {
           "prompt": "We go to ___ every day.",
           "answer": "school",
-          "distractors": ["once", "were", "said"]
+          "distractors": ["once", "were", "said"],
+          "whyRight": "School is the place where you learn. It is tricky because the letters ch sound like k.",
+          "whyNot": "Once means one time. Were goes with they. Said means spoke. None of them is a place."
         },
         {
           "prompt": "___ is Monday.",
           "answer": "Today",
-          "distractors": ["Said", "Were", "Of"]
+          "distractors": ["Said", "Were", "Of"],
+          "whyRight": "Today means this day. The first o is tricky, because it is the same as in the word to.",
+          "whyNot": "Said means spoke. Were goes with they. Of goes in a cup of milk. None of them is a day."
         },
         {
           "prompt": "___ is your coat?",
           "answer": "Where",
-          "distractors": ["Said", "Of", "Once"]
+          "distractors": ["Said", "Of", "Once"],
+          "whyRight": "Where asks about a place. The word here is hiding inside it, and that helps you spell it.",
+          "whyNot": "Said means spoke. Of goes in a cup of milk. Once means one time. None of them asks about a place."
         },
         {
           "prompt": "The ___ has a red door.",
           "answer": "house",
-          "distractors": ["said", "are", "put"]
+          "distractors": ["said", "are", "put"],
+          "whyRight": "A house is a place to live, and it has a door. The e at the end is quiet.",
+          "whyNot": "Said means spoke. Are goes with we or you. Put means to place something. None of them has a door."
         },
         {
           "prompt": "Please ___ your hat on.",
           "answer": "put",
-          "distractors": ["of", "are", "said"]
+          "distractors": ["of", "are", "said"],
+          "whyRight": "To put a hat on is to place it on your head. The u does not sound like the u in cup.",
+          "whyNot": "Of goes in a cup of milk. Are goes with we or you. Said means spoke."
         },
         {
           "prompt": "They ___ in the garden.",
           "answer": "were",
-          "distractors": ["is", "has", "his"]
+          "distractors": ["is", "has", "his"],
+          "whyRight": "Were tells us about more than one person in the past. We say they were.",
+          "whyNot": "Is and has go with just one person. His means it belongs to him."
         }
       ]
     },
@@ -612,82 +814,114 @@
         {
           "prompt": "one fox, two ___",
           "answer": "foxes",
-          "distractors": ["foxs", "fox", "foxis"]
+          "distractors": ["foxs", "fox", "foxis"],
+          "whyRight": "Fox ends with x. We add es, and you can hear an extra beat: fox, es.",
+          "whyNot": "Foxs is hard to say with just s. Fox means only one. Foxis has i where the e should be."
         },
         {
           "prompt": "one cat, two ___",
           "answer": "cats",
-          "distractors": ["cates", "cat", "catz"]
+          "distractors": ["cates", "cat", "catz"],
+          "whyRight": "For most words we just add s. The word cat does not need an e.",
+          "whyNot": "Cates has an e it does not need. Cat means only one. Catz has z, but we add s."
         },
         {
           "prompt": "one dog, two ___",
           "answer": "dogs",
-          "distractors": ["doges", "dog", "dogz"]
+          "distractors": ["doges", "dog", "dogz"],
+          "whyRight": "For most words we just add s. It sounds like z here, but we still write s.",
+          "whyNot": "Doges has an e it does not need. Dog means only one. Dogz has z, but we add s."
         },
         {
           "prompt": "one bus, two ___",
           "answer": "buses",
-          "distractors": ["buss", "bus", "busis"]
+          "distractors": ["buss", "bus", "busis"],
+          "whyRight": "Bus ends with s. We add es, and you can hear an extra beat: bus, es.",
+          "whyNot": "Buss has no e. Bus means only one. Busis has i where the e should be."
         },
         {
           "prompt": "one dish, two ___",
           "answer": "dishes",
-          "distractors": ["dishs", "dish", "dishis"]
+          "distractors": ["dishs", "dish", "dishis"],
+          "whyRight": "Dish ends with sh. We add es, and you can hear an extra beat: dish, es.",
+          "whyNot": "Dishs is hard to say with just s. Dish means only one. Dishis has i where the e should be."
         },
         {
           "prompt": "one box, two ___",
           "answer": "boxes",
-          "distractors": ["boxs", "box", "boxis"]
+          "distractors": ["boxs", "box", "boxis"],
+          "whyRight": "Box ends with x. We add es, and you can hear an extra beat: box, es.",
+          "whyNot": "Boxs is hard to say with just s. Box means only one. Boxis has i where the e should be."
         },
         {
           "prompt": "one hat, two ___",
           "answer": "hats",
-          "distractors": ["hatz", "hat", "hatses"]
+          "distractors": ["hatz", "hat", "hatses"],
+          "whyRight": "For most words we just add s. The word hat does not need an e.",
+          "whyNot": "Hatz has z, but we add s. Hat means only one. Hatses adds too many letters."
         },
         {
           "prompt": "one church, two ___",
           "answer": "churches",
-          "distractors": ["churchs", "church", "churchis"]
+          "distractors": ["churchs", "church", "churchis"],
+          "whyRight": "Church ends with ch. We add es, and you can hear an extra beat: church, es.",
+          "whyNot": "Churchs is hard to say with just s. Church means only one. Churchis has i where the e should be."
         },
         {
           "prompt": "one brush, two ___",
           "answer": "brushes",
-          "distractors": ["brushs", "brush", "brushis"]
+          "distractors": ["brushs", "brush", "brushis"],
+          "whyRight": "Brush ends with sh. We add es, and you can hear an extra beat: brush, es.",
+          "whyNot": "Brushs is hard to say with just s. Brush means only one. Brushis has i where the e should be."
         },
         {
           "prompt": "one wish, two ___",
           "answer": "wishes",
-          "distractors": ["wishs", "wish", "wishis"]
+          "distractors": ["wishs", "wish", "wishis"],
+          "whyRight": "Wish ends with sh. We add es, and you can hear an extra beat: wish, es.",
+          "whyNot": "Wishs is hard to say with just s. Wish means only one. Wishis has i where the e should be."
         },
         {
           "prompt": "one frog, two ___",
           "answer": "frogs",
-          "distractors": ["froges", "frog", "frogz"]
+          "distractors": ["froges", "frog", "frogz"],
+          "whyRight": "For most words we just add s. It sounds like z here, but we still write s.",
+          "whyNot": "Froges has an e it does not need. Frog means only one. Frogz has z, but we add s."
         },
         {
           "prompt": "one bench, two ___",
           "answer": "benches",
-          "distractors": ["benchs", "bench", "benchis"]
+          "distractors": ["benchs", "bench", "benchis"],
+          "whyRight": "Bench ends with ch. We add es, and you can hear an extra beat: bench, es.",
+          "whyNot": "Benchs is hard to say with just s. Bench means only one. Benchis has i where the e should be."
         },
         {
           "prompt": "one egg, two ___",
           "answer": "eggs",
-          "distractors": ["egges", "egg", "eggz"]
+          "distractors": ["egges", "egg", "eggz"],
+          "whyRight": "For most words we just add s. It sounds like z here, but we still write s.",
+          "whyNot": "Egges has an e it does not need. Egg means only one. Eggz has z, but we add s."
         },
         {
           "prompt": "one pen, two ___",
           "answer": "pens",
-          "distractors": ["pen", "penz", "pennes"]
+          "distractors": ["pen", "penz", "pennes"],
+          "whyRight": "For most words we just add s. It sounds like z here, but we still write s.",
+          "whyNot": "Pen means only one. Penz has z, but we add s. Pennes has extra letters it does not need."
         },
         {
           "prompt": "one kiss, two ___",
           "answer": "kisses",
-          "distractors": ["kisss", "kiss", "kissis"]
+          "distractors": ["kisss", "kiss", "kissis"],
+          "whyRight": "Kiss ends with ss. We add es, and you can hear an extra beat: kiss, es.",
+          "whyNot": "Kisss has three s's in a row. Kiss means only one. Kissis has i where the e should be."
         },
         {
           "prompt": "one match, two ___",
           "answer": "matches",
-          "distractors": ["matchs", "match", "matchis"]
+          "distractors": ["matchs", "match", "matchis"],
+          "whyRight": "Match ends with tch. We add es, and you can hear an extra beat: match, es.",
+          "whyNot": "Matchs is hard to say with just s. Match means only one. Matchis has i where the e should be."
         }
       ]
     },
@@ -707,82 +941,114 @@
         {
           "prompt": "jump + ed",
           "answer": "jumped",
-          "distractors": ["jumpt", "jumpd", "jumpid"]
+          "distractors": ["jumpt", "jumpd", "jumpid"],
+          "whyRight": "Write jump, then add ed. The ed sounds like t here, but we still write ed.",
+          "whyNot": "Jumpt is how it sounds, not how we write it. Jumpd has no e. Jumpid has i where the e should be."
         },
         {
           "prompt": "jump + ing",
           "answer": "jumping",
-          "distractors": ["jumpin", "jumpeng", "jumpping"]
+          "distractors": ["jumpin", "jumpeng", "jumpping"],
+          "whyRight": "Write jump, then add ing. The word jump stays just the same.",
+          "whyNot": "Jumpin has no g. Jumpeng has e where the i should be. Jumpping has an extra p."
         },
         {
           "prompt": "jump + er",
           "answer": "jumper",
-          "distractors": ["jumpa", "jumpr", "jumpur"]
+          "distractors": ["jumpa", "jumpr", "jumpur"],
+          "whyRight": "Write jump, then add er. The word jump stays just the same.",
+          "whyNot": "Jumpa ends with a, but we need er. Jumpr has no e. Jumpur has u where the e should be."
         },
         {
           "prompt": "hunt + ed",
           "answer": "hunted",
-          "distractors": ["huntd", "huntid", "huntted"]
+          "distractors": ["huntd", "huntid", "huntted"],
+          "whyRight": "Write hunt, then add ed. You can hear an extra beat: hunt, ed.",
+          "whyNot": "Huntd has no e. Huntid has i where the e should be. Huntted has an extra t."
         },
         {
           "prompt": "hunt + er",
           "answer": "hunter",
-          "distractors": ["huntr", "huntar", "hunta"]
+          "distractors": ["huntr", "huntar", "hunta"],
+          "whyRight": "Write hunt, then add er. A hunter is somebody who hunts.",
+          "whyNot": "Huntr has no e. Huntar has a where the e should be. Hunta ends with a, but we need er."
         },
         {
           "prompt": "buzz + er",
           "answer": "buzzer",
-          "distractors": ["buzza", "buzzr", "buzer"]
+          "distractors": ["buzza", "buzzr", "buzer"],
+          "whyRight": "Write buzz, then add er. Keep both z's. A buzzer is a thing that buzzes.",
+          "whyNot": "Buzza ends with a, but we need er. Buzzr has no e. Buzer has lost a z."
         },
         {
           "prompt": "quick + er",
           "answer": "quicker",
-          "distractors": ["quickr", "quicka", "quiker"]
+          "distractors": ["quickr", "quicka", "quiker"],
+          "whyRight": "Write quick, then add er. Quicker means more quick.",
+          "whyNot": "Quickr has no e. Quicka ends with a, but we need er. Quiker has lost its c."
         },
         {
           "prompt": "quick + est",
           "answer": "quickest",
-          "distractors": ["quickist", "quikest", "quickst"]
+          "distractors": ["quickist", "quikest", "quickst"],
+          "whyRight": "Write quick, then add est. Quickest means the most quick of all.",
+          "whyNot": "Quickist has i where the e should be. Quikest has lost its c. Quickst has no e."
         },
         {
           "prompt": "grand + est",
           "answer": "grandest",
-          "distractors": ["grandist", "grandst", "grandust"]
+          "distractors": ["grandist", "grandst", "grandust"],
+          "whyRight": "Write grand, then add est. Grandest means the most grand of all.",
+          "whyNot": "Grandist has i where the e should be. Grandst has no e. Grandust has u where the e should be."
         },
         {
           "prompt": "fast + er",
           "answer": "faster",
-          "distractors": ["fastr", "fasta", "fastur"]
+          "distractors": ["fastr", "fasta", "fastur"],
+          "whyRight": "Write fast, then add er. Faster means more fast.",
+          "whyNot": "Fastr has no e. Fasta ends with a, but we need er. Fastur has u where the e should be."
         },
         {
           "prompt": "help + ing",
           "answer": "helping",
-          "distractors": ["helpin", "helpeng", "helpping"]
+          "distractors": ["helpin", "helpeng", "helpping"],
+          "whyRight": "Write help, then add ing. The word help stays just the same.",
+          "whyNot": "Helpin has no g. Helpeng has e where the i should be. Helpping has an extra p."
         },
         {
           "prompt": "play + ed",
           "answer": "played",
-          "distractors": ["playd", "playt", "plaied"]
+          "distractors": ["playd", "playt", "plaied"],
+          "whyRight": "Write play, then add ed. The ed sounds like d here, but we still write ed.",
+          "whyNot": "Playd has no e. Playt has t, but we need ed. Plaied has lost its y."
         },
         {
           "prompt": "sing + er",
           "answer": "singer",
-          "distractors": ["singa", "singr", "singur"]
+          "distractors": ["singa", "singr", "singur"],
+          "whyRight": "Write sing, then add er. A singer is somebody who sings.",
+          "whyNot": "Singa ends with a, but we need er. Singr has no e. Singur has u where the e should be."
         },
         {
           "prompt": "long + est",
           "answer": "longest",
-          "distractors": ["longist", "longst", "longust"]
+          "distractors": ["longist", "longst", "longust"],
+          "whyRight": "Write long, then add est. Longest means the most long of all.",
+          "whyNot": "Longist has i where the e should be. Longst has no e. Longust has u where the e should be."
         },
         {
           "prompt": "cook + ing",
           "answer": "cooking",
-          "distractors": ["cookin", "cookeng", "cookking"]
+          "distractors": ["cookin", "cookeng", "cookking"],
+          "whyRight": "Write cook, then add ing. The word cook stays just the same.",
+          "whyNot": "Cookin has no g. Cookeng has e where the i should be. Cookking has an extra k."
         },
         {
           "prompt": "kick + ed",
           "answer": "kicked",
-          "distractors": ["kickt", "kickd", "kickid"]
+          "distractors": ["kickt", "kickd", "kickid"],
+          "whyRight": "Write kick, then add ed. The ed sounds like t here, but we still write ed.",
+          "whyNot": "Kickt is how it sounds, not how we write it. Kickd has no e. Kickid has i where the e should be."
         }
       ]
     },
@@ -802,72 +1068,100 @@
         {
           "prompt": "not kind",
           "answer": "unkind",
-          "distractors": ["inkind", "dekind", "kindun"]
+          "distractors": ["inkind", "dekind", "kindun"],
+          "whyRight": "Un at the start of a word can mean not. Un and kind make unkind.",
+          "whyNot": "Inkind and dekind have the wrong start. Kindun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not happy",
           "answer": "unhappy",
-          "distractors": ["inhappy", "dehappy", "happyun"]
+          "distractors": ["inhappy", "dehappy", "happyun"],
+          "whyRight": "Un at the start of a word can mean not. Somebody unhappy is sad.",
+          "whyNot": "Inhappy and dehappy have the wrong start. Happyun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not fair",
           "answer": "unfair",
-          "distractors": ["infair", "defair", "fairun"]
+          "distractors": ["infair", "defair", "fairun"],
+          "whyRight": "Un at the start of a word can mean not. Un and fair make unfair.",
+          "whyNot": "Infair and defair have the wrong start. Fairun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not well",
           "answer": "unwell",
-          "distractors": ["inwell", "dewell", "wellun"]
+          "distractors": ["inwell", "dewell", "wellun"],
+          "whyRight": "Un at the start of a word can mean not. Somebody unwell feels poorly.",
+          "whyNot": "Inwell and dewell have the wrong start. Wellun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not safe",
           "answer": "unsafe",
-          "distractors": ["insafe", "desafe", "safeun"]
+          "distractors": ["insafe", "desafe", "safeun"],
+          "whyRight": "Un at the start of a word can mean not. Something unsafe could hurt you.",
+          "whyNot": "Insafe and desafe have the wrong start. Safeun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not tidy",
           "answer": "untidy",
-          "distractors": ["intidy", "detidy", "tidyun"]
+          "distractors": ["intidy", "detidy", "tidyun"],
+          "whyRight": "Un at the start of a word can mean not. An untidy room is in a mess.",
+          "whyNot": "Intidy and detidy have the wrong start. Tidyun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not lucky",
           "answer": "unlucky",
-          "distractors": ["inlucky", "delucky", "luckyun"]
+          "distractors": ["inlucky", "delucky", "luckyun"],
+          "whyRight": "Un at the start of a word can mean not. Un and lucky make unlucky.",
+          "whyNot": "Inlucky and delucky have the wrong start. Luckyun has un at the end, but it goes at the front."
         },
         {
           "prompt": "not fit",
           "answer": "unfit",
-          "distractors": ["infit", "defit", "fitun"]
+          "distractors": ["infit", "defit", "fitun"],
+          "whyRight": "Un at the start of a word can mean not. Un and fit make unfit.",
+          "whyNot": "Infit and defit have the wrong start. Fitun has un at the end, but it goes at the front."
         },
         {
           "prompt": "opposite of do",
           "answer": "undo",
-          "distractors": ["indo", "dedo", "doun"]
+          "distractors": ["indo", "dedo", "doun"],
+          "whyRight": "Un can also mean to turn something back. When you undo a button, it comes open again.",
+          "whyNot": "Indo and dedo have the wrong start. Doun has un at the end, but it goes at the front."
         },
         {
           "prompt": "opposite of lock",
           "answer": "unlock",
-          "distractors": ["inlock", "delock", "lockun"]
+          "distractors": ["inlock", "delock", "lockun"],
+          "whyRight": "Un can also mean to turn something back. When you unlock a door, you can open it again.",
+          "whyNot": "Inlock and delock have the wrong start. Lockun has un at the end, but it goes at the front."
         },
         {
           "prompt": "opposite of load",
           "answer": "unload",
-          "distractors": ["inload", "deload", "loadun"]
+          "distractors": ["inload", "deload", "loadun"],
+          "whyRight": "Un can also mean to turn something back. You load a van, then unload it to take things out.",
+          "whyNot": "Inload and deload have the wrong start. Loadun has un at the end, but it goes at the front."
         },
         {
           "prompt": "opposite of zip",
           "answer": "unzip",
-          "distractors": ["inzip", "dezip", "zipun"]
+          "distractors": ["inzip", "dezip", "zipun"],
+          "whyRight": "Un can also mean to turn something back. You zip up a coat, then unzip it to take it off.",
+          "whyNot": "Inzip and dezip have the wrong start. Zipun has un at the end, but it goes at the front."
         },
         {
           "prompt": "opposite of pack",
           "answer": "unpack",
-          "distractors": ["inpack", "depack", "packun"]
+          "distractors": ["inpack", "depack", "packun"],
+          "whyRight": "Un can also mean to turn something back. You pack a bag, then unpack it to take things out.",
+          "whyNot": "Inpack and depack have the wrong start. Packun has un at the end, but it goes at the front."
         },
         {
           "prompt": "opposite of tie",
           "answer": "untie",
-          "distractors": ["intie", "detie", "tieun"]
+          "distractors": ["intie", "detie", "tieun"],
+          "whyRight": "Un can also mean to turn something back. You tie a bow, then untie it to make it loose.",
+          "whyNot": "Intie and detie have the wrong start. Tieun has un at the end, but it goes at the front."
         }
       ]
     },
@@ -887,102 +1181,142 @@
         {
           "prompt": "the ai sound, as in rain",
           "answer": "play",
-          "distractors": ["boat", "tree", "night"]
+          "distractors": ["boat", "tree", "night"],
+          "whyRight": "Say rain, then play. Both have the ai sound. In play it is spelt ay.",
+          "whyNot": "Boat has the oa sound. Tree has the ee sound. Night has the igh sound."
         },
         {
           "prompt": "the ai sound, as in day",
           "answer": "cake",
-          "distractors": ["moon", "bird", "coin"]
+          "distractors": ["moon", "bird", "coin"],
+          "whyRight": "Say day, then cake. Both have the ai sound. In cake, magic e helps the a to make it.",
+          "whyNot": "Moon has the oo sound. Bird has the ur sound. Coin has the oi sound."
         },
         {
           "prompt": "the ee sound, as in tree",
           "answer": "seat",
-          "distractors": ["boat", "shirt", "cow"]
+          "distractors": ["boat", "shirt", "cow"],
+          "whyRight": "Say tree, then seat. Both have the ee sound. In seat it is spelt ea.",
+          "whyNot": "Boat has the oa sound. Shirt has the ur sound. Cow has the ow sound."
         },
         {
           "prompt": "the ee sound, as in sea",
           "answer": "these",
-          "distractors": ["this", "hot", "fork"]
+          "distractors": ["this", "hot", "fork"],
+          "whyRight": "Say sea, then these. Both have the ee sound. In these, magic e helps to make it.",
+          "whyNot": "This has a short i. Hot has a short o. Fork has the or sound."
         },
         {
           "prompt": "the igh sound, as in night",
           "answer": "pie",
-          "distractors": ["play", "toe", "moon"]
+          "distractors": ["play", "toe", "moon"],
+          "whyRight": "Say night, then pie. Both have the igh sound. In pie it is spelt ie.",
+          "whyNot": "Play has the ai sound. Toe has the oa sound. Moon has the oo sound."
         },
         {
           "prompt": "the igh sound, as in tie",
           "answer": "bike",
-          "distractors": ["back", "boat", "beak"]
+          "distractors": ["back", "boat", "beak"],
+          "whyRight": "Say tie, then bike. Both have the igh sound. In bike, magic e helps the i to make it.",
+          "whyNot": "Back has a short a. Boat has the oa sound. Beak has the ee sound."
         },
         {
           "prompt": "the igh sound, as in light",
           "answer": "fly",
-          "distractors": ["flew", "flow", "flea"]
+          "distractors": ["flew", "flow", "flea"],
+          "whyRight": "Say light, then fly. Both have the igh sound. In fly it is spelt with just y.",
+          "whyNot": "Flew has the oo sound. Flow has the oa sound. Flea has the ee sound."
         },
         {
           "prompt": "the oa sound, as in boat",
           "answer": "snow",
-          "distractors": ["cow", "sun", "seed"]
+          "distractors": ["cow", "sun", "seed"],
+          "whyRight": "Say boat, then snow. Both have the oa sound. In snow it is spelt ow.",
+          "whyNot": "Cow has ow too, but it sounds like ouch. Sun has a short u. Seed has the ee sound."
         },
         {
           "prompt": "the oa sound, as in snow",
           "answer": "home",
-          "distractors": ["hut", "hair", "her"]
+          "distractors": ["hut", "hair", "her"],
+          "whyRight": "Say snow, then home. Both have the oa sound. In home, magic e helps the o to make it.",
+          "whyNot": "Hut has a short u. Hair has the air sound. Her has the ur sound."
         },
         {
           "prompt": "the oo sound, as in moon",
           "answer": "blue",
-          "distractors": ["blow", "bell", "black"]
+          "distractors": ["blow", "bell", "black"],
+          "whyRight": "Say moon, then blue. Both have the oo sound. In blue it is spelt ue.",
+          "whyNot": "Blow has the oa sound. Bell has a short e. Black has a short a."
         },
         {
           "prompt": "the oo sound, as in zoo",
           "answer": "new",
-          "distractors": ["now", "nap", "near"]
+          "distractors": ["now", "nap", "near"],
+          "whyRight": "Say zoo, then new. Both have the oo sound. In new it is spelt ew.",
+          "whyNot": "Now has the ow sound. Nap has a short a. Near has the ear sound."
         },
         {
           "prompt": "the oo sound, as in food",
           "answer": "flute",
-          "distractors": ["flat", "flit", "float"]
+          "distractors": ["flat", "flit", "float"],
+          "whyRight": "Say food, then flute. Both have the oo sound. In flute, magic e helps the u to make it.",
+          "whyNot": "Flat has a short a. Flit has a short i. Float has the oa sound."
         },
         {
           "prompt": "the ur sound, as in burn",
           "answer": "bird",
-          "distractors": ["bed", "bad", "boat"]
+          "distractors": ["bed", "bad", "boat"],
+          "whyRight": "Say burn, then bird. Both have the ur sound. In bird it is spelt ir.",
+          "whyNot": "Bed has a short e. Bad has a short a. Boat has the oa sound."
         },
         {
           "prompt": "the ur sound, as in turn",
           "answer": "her",
-          "distractors": ["hat", "hot", "hay"]
+          "distractors": ["hat", "hot", "hay"],
+          "whyRight": "Say turn, then her. Both have the ur sound. In her it is spelt er.",
+          "whyNot": "Hat has a short a. Hot has a short o. Hay has the ai sound."
         },
         {
           "prompt": "the or sound, as in fork",
           "answer": "saw",
-          "distractors": ["sat", "sea", "sun"]
+          "distractors": ["sat", "sea", "sun"],
+          "whyRight": "Say fork, then saw. Both have the or sound. In saw it is spelt aw.",
+          "whyNot": "Sat has a short a. Sea has the ee sound. Sun has a short u."
         },
         {
           "prompt": "the or sound, as in short",
           "answer": "claw",
-          "distractors": ["clay", "clue", "clap"]
+          "distractors": ["clay", "clue", "clap"],
+          "whyRight": "Say short, then claw. Both have the or sound. In claw it is spelt aw.",
+          "whyNot": "Clay has the ai sound. Clue has the oo sound. Clap has a short a."
         },
         {
           "prompt": "the ow sound, as in cow",
           "answer": "out",
-          "distractors": ["oat", "eat", "it"]
+          "distractors": ["oat", "eat", "it"],
+          "whyRight": "Say cow, then out. Both have the ow sound. In out it is spelt ou.",
+          "whyNot": "Oat has the oa sound. Eat has the ee sound. It has a short i."
         },
         {
           "prompt": "the ow sound, as in owl",
           "answer": "loud",
-          "distractors": ["load", "lid", "led"]
+          "distractors": ["load", "lid", "led"],
+          "whyRight": "Say owl, then loud. Both have the ow sound. In loud it is spelt ou.",
+          "whyNot": "Load has the oa sound. Lid has a short i. Led has a short e."
         },
         {
           "prompt": "the oi sound, as in coin",
           "answer": "boy",
-          "distractors": ["bay", "bee", "by"]
+          "distractors": ["bay", "bee", "by"],
+          "whyRight": "Say coin, then boy. Both have the oi sound. In boy it is spelt oy.",
+          "whyNot": "Bay has the ai sound. Bee has the ee sound. By has the igh sound."
         },
         {
           "prompt": "the oi sound, as in toy",
           "answer": "soil",
-          "distractors": ["sail", "seal", "sell"]
+          "distractors": ["sail", "seal", "sell"],
+          "whyRight": "Say toy, then soil. Both have the oi sound. In soil it is spelt oi.",
+          "whyNot": "Sail has the ai sound. Seal has the ee sound. Sell has a short e."
         }
       ]
     }

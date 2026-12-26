@@ -16,42 +16,58 @@
         {
           "ask": "What do you dip in paint to make a painting?",
           "answer": "Paintbrush",
-          "distractors": ["Ruler", "Scissors", "Glue stick"]
+          "distractors": ["Ruler", "Scissors", "Glue stick"],
+          "whyRight": "A paintbrush has soft hairs. The hairs hold the paint so you can spread it.",
+          "whyNot": "A ruler measures and helps draw straight lines. Scissors cut. A glue stick sticks things down."
         },
         {
           "ask": "What do you use to draw thin grey lines?",
           "answer": "Pencil",
-          "distractors": ["Paintbrush", "Sponge", "Glue stick"]
+          "distractors": ["Paintbrush", "Sponge", "Glue stick"],
+          "whyRight": "A pencil has a thin grey point. It leaves a thin grey line on paper.",
+          "whyNot": "A paintbrush and a sponge spread wet paint. A glue stick is for sticking."
         },
         {
           "ask": "What do you use to rub out a pencil mistake?",
           "answer": "Rubber",
-          "distractors": ["Crayon", "Paintbrush", "Scissors"]
+          "distractors": ["Crayon", "Paintbrush", "Scissors"],
+          "whyRight": "A rubber lifts the grey pencil marks off the paper.",
+          "whyNot": "A crayon adds more colour. A paintbrush adds paint. Scissors cut the paper."
         },
         {
           "ask": "Which soft material can you squeeze and shape into a model?",
           "answer": "Clay",
-          "distractors": ["Paper", "Chalk", "Crayon"]
+          "distractors": ["Paper", "Chalk", "Crayon"],
+          "whyRight": "Clay is soft when it is damp. You can squash it, roll it and pinch it.",
+          "whyNot": "Paper is thin and flat. Chalk and crayons are hard sticks for drawing."
         },
         {
           "ask": "Where do artists mix their paints?",
           "answer": "Palette",
-          "distractors": ["Easel", "Sketchbook", "Bucket"]
+          "distractors": ["Easel", "Sketchbook", "Bucket"],
+          "whyRight": "A palette is a flat board or tray. It has room to mix lots of colours.",
+          "whyNot": "An easel holds the painting up. A sketchbook is for drawing in. A bucket is too deep for mixing little blobs."
         },
         {
           "ask": "What stands up to hold a painting while the artist works?",
           "answer": "Easel",
-          "distractors": ["Palette", "Rubber", "Ruler"]
+          "distractors": ["Palette", "Rubber", "Ruler"],
+          "whyRight": "An easel is a stand with legs. It keeps the painting still and upright.",
+          "whyNot": "A palette is for mixing paint. A rubber rubs out pencil. A ruler measures."
         },
         {
           "ask": "What is a 3D artwork you can walk all round called?",
           "answer": "Sculpture",
-          "distractors": ["Painting", "Drawing", "Collage"]
+          "distractors": ["Painting", "Drawing", "Collage"],
+          "whyRight": "A sculpture is solid, not flat. It has a front, a back and sides to look at.",
+          "whyNot": "Paintings and drawings are flat pictures. A collage is made by sticking bits onto a flat page."
         },
         {
           "ask": "Which is best for drawing on the playground outside?",
           "answer": "Chalk",
-          "distractors": ["Watercolour", "Glue stick", "Pencil"]
+          "distractors": ["Watercolour", "Glue stick", "Pencil"],
+          "whyRight": "Chalk makes big, bright marks on rough ground. The rain washes it away.",
+          "whyNot": "Watercolour paint is too runny. A glue stick makes no colour. A pencil line is too thin and pale to see."
         }
       ]
     },
@@ -69,42 +85,58 @@
         {
           "ask": "I have 3 straight sides and 3 corners. What am I?",
           "answer": "Triangle",
-          "distractors": ["Square", "Circle", "Rectangle"]
+          "distractors": ["Square", "Circle", "Rectangle"],
+          "whyRight": "Tri means three. A triangle has three sides and three corners.",
+          "whyNot": "A square and a rectangle have four sides. A circle has no straight sides at all."
         },
         {
           "ask": "I am perfectly round and have no corners. What am I?",
           "answer": "Circle",
-          "distractors": ["Oval", "Square", "Triangle"]
+          "distractors": ["Oval", "Square", "Triangle"],
+          "whyRight": "A circle is one curved line. It is the same distance across every way.",
+          "whyNot": "An oval is stretched, so it is not perfectly round. A square and a triangle have corners."
         },
         {
           "ask": "I have 4 equal sides and 4 corners. What am I?",
           "answer": "Square",
-          "distractors": ["Pentagon", "Triangle", "Hexagon"]
+          "distractors": ["Pentagon", "Triangle", "Hexagon"],
+          "whyRight": "All four sides of a square are the same length. It has four corners too.",
+          "whyNot": "A triangle has three sides. A pentagon has five sides. A hexagon has six sides."
         },
         {
           "ask": "I have 4 sides: 2 long sides and 2 short sides. What am I?",
           "answer": "Rectangle",
-          "distractors": ["Square", "Triangle", "Circle"]
+          "distractors": ["Square", "Triangle", "Circle"],
+          "whyRight": "A rectangle has two long sides and two short sides. A door is this shape.",
+          "whyNot": "A square has four sides all the same. A triangle has three sides. A circle has no straight sides."
         },
         {
           "ask": "I have 5 points and twinkle in the night sky in pictures. What am I?",
           "answer": "Star",
-          "distractors": ["Heart", "Oval", "Diamond"]
+          "distractors": ["Heart", "Oval", "Diamond"],
+          "whyRight": "We often draw stars with five sharp points. The points look like twinkling light.",
+          "whyNot": "A heart has one point and two bumps. An oval has no points. A diamond has four points."
         },
         {
           "ask": "I am like a stretched circle, the shape of an egg. What am I?",
           "answer": "Oval",
-          "distractors": ["Square", "Star", "Triangle"]
+          "distractors": ["Square", "Star", "Triangle"],
+          "whyRight": "An oval is round but longer one way. An egg looks like that too.",
+          "whyNot": "A square, a star and a triangle all have corners. An egg has no corners."
         },
         {
           "ask": "I have 6 sides, like a cell in a honeycomb. What am I?",
           "answer": "Hexagon",
-          "distractors": ["Square", "Pentagon", "Circle"]
+          "distractors": ["Square", "Pentagon", "Circle"],
+          "whyRight": "A hexagon has six sides. Bees make wax cells with six sides.",
+          "whyNot": "A square has four sides. A pentagon has five sides. A circle has no straight sides."
         },
         {
           "ask": "I am drawn on cards to show love. What am I?",
           "answer": "Heart",
-          "distractors": ["Star", "Hexagon", "Rectangle"]
+          "distractors": ["Star", "Hexagon", "Rectangle"],
+          "whyRight": "A heart shape means love. That is why we see it on Valentine cards.",
+          "whyNot": "A star makes us think of the night sky. A hexagon and a rectangle are shapes with straight sides."
         }
       ]
     },
@@ -122,42 +154,58 @@
         {
           "ask": "Which line goes up and down gently like waves?",
           "answer": "Wavy line",
-          "distractors": ["Straight line", "Zigzag line", "Dotted line"]
+          "distractors": ["Straight line", "Zigzag line", "Dotted line"],
+          "whyRight": "A wavy line curves up and down. It is smooth, like waves on the sea.",
+          "whyNot": "A straight line does not bend. A zigzag line has sharp points. A dotted line is made of spots."
         },
         {
           "ask": "Which line has sharp points like a crocodile's teeth?",
           "answer": "Zigzag line",
-          "distractors": ["Wavy line", "Spiral", "Dotted line"]
+          "distractors": ["Wavy line", "Spiral", "Dotted line"],
+          "whyRight": "A zigzag line goes up and down with sharp corners. It looks like pointy teeth.",
+          "whyNot": "A wavy line is smooth and curvy. A spiral goes round and round. A dotted line is made of spots."
         },
         {
           "ask": "Which line is made of lots of tiny spots?",
           "answer": "Dotted line",
-          "distractors": ["Wavy line", "Zigzag line", "Spiral"]
+          "distractors": ["Wavy line", "Zigzag line", "Spiral"],
+          "whyRight": "Dot is another word for a tiny spot. Lots of dots in a row make a dotted line.",
+          "whyNot": "Wavy lines, zigzag lines and spirals have no gaps. You draw them without lifting your pencil."
         },
         {
           "ask": "Which line goes round and round like a snail's shell?",
           "answer": "Spiral",
-          "distractors": ["Zigzag line", "Straight line", "Dotted line"]
+          "distractors": ["Zigzag line", "Straight line", "Dotted line"],
+          "whyRight": "A spiral starts in the middle and curls round. A snail's shell does the same.",
+          "whyNot": "A zigzag line has sharp points. A straight line does not curl. A dotted line is made of spots."
         },
         {
           "ask": "Which line would you draw with a ruler?",
           "answer": "Straight line",
-          "distractors": ["Wavy line", "Spiral", "Zigzag line"]
+          "distractors": ["Wavy line", "Spiral", "Zigzag line"],
+          "whyRight": "A ruler has a straight edge. Your pencil slides along it and cannot bend.",
+          "whyNot": "Wavy lines and spirals are curvy, so a ruler does not fit. A zigzag line keeps changing direction."
         },
         {
           "ask": "Which line could show a flash of lightning?",
           "answer": "Zigzag line",
-          "distractors": ["Spiral", "Wavy line", "Dotted line"]
+          "distractors": ["Spiral", "Wavy line", "Dotted line"],
+          "whyRight": "Lightning looks jagged and sharp. A zigzag line has sharp corners just like it.",
+          "whyNot": "Spirals and wavy lines are smooth and curvy. A dotted line is broken into spots."
         },
         {
           "ask": "Which line goes straight across, like the edge of the sea?",
           "answer": "Horizontal line",
-          "distractors": ["Vertical line", "Spiral", "Zigzag line"]
+          "distractors": ["Vertical line", "Spiral", "Zigzag line"],
+          "whyRight": "A horizontal line goes from side to side. It lies flat, like the sea far away.",
+          "whyNot": "A vertical line goes up and down. A spiral curls round. A zigzag line has sharp points."
         },
         {
           "ask": "Which line stands up tall, like a tree trunk?",
           "answer": "Vertical line",
-          "distractors": ["Horizontal line", "Wavy line", "Spiral"]
+          "distractors": ["Horizontal line", "Wavy line", "Spiral"],
+          "whyRight": "A vertical line goes straight up and down. Tree trunks grow up like that.",
+          "whyNot": "A horizontal line lies flat. A wavy line bends. A spiral curls round and round."
         }
       ]
     },
@@ -175,37 +223,51 @@
         {
           "ask": "Which of these is a primary colour?",
           "answer": "Red",
-          "distractors": ["Green", "Purple", "Orange"]
+          "distractors": ["Green", "Purple", "Orange"],
+          "whyRight": "Red is a primary colour. That means you cannot make it by mixing other paints.",
+          "whyNot": "You can mix all the others. Blue and yellow make green. Red and blue make purple. Red and yellow make orange."
         },
         {
           "ask": "Which of these is also a primary colour?",
           "answer": "Blue",
-          "distractors": ["Pink", "Brown", "Green"]
+          "distractors": ["Pink", "Brown", "Green"],
+          "whyRight": "Blue is a primary colour. You cannot mix other paints to make it.",
+          "whyNot": "Pink is red with white. Green is blue with yellow. Brown is lots of colours mixed up."
         },
         {
           "ask": "How many primary colours are there?",
           "answer": "3",
-          "distractors": ["2", "4", "7"]
+          "distractors": ["2", "4", "7"],
+          "whyRight": "Count them: red, yellow, blue. That makes three.",
+          "whyNot": "Two is too few, as one colour is left out. Four is too many. Seven is how many colours we say are in a rainbow."
         },
         {
           "ask": "What do red and yellow make when you mix them?",
           "answer": "Orange",
-          "distractors": ["Green", "Purple", "Brown"]
+          "distractors": ["Green", "Purple", "Brown"],
+          "whyRight": "Red and yellow mix together to make orange. Orange looks a bit like both of them.",
+          "whyNot": "Green needs blue and yellow. Purple needs red and blue. Brown needs all three primary colours."
         },
         {
           "ask": "What do blue and yellow make when you mix them?",
           "answer": "Green",
-          "distractors": ["Orange", "Purple", "Pink"]
+          "distractors": ["Orange", "Purple", "Pink"],
+          "whyRight": "Blue and yellow mix together to make green. Think of green grass.",
+          "whyNot": "Orange needs red and yellow. Purple needs red and blue. Pink needs red and white."
         },
         {
           "ask": "What do red and blue make when you mix them?",
           "answer": "Purple",
-          "distractors": ["Green", "Orange", "Yellow"]
+          "distractors": ["Green", "Orange", "Yellow"],
+          "whyRight": "Red and blue mix together to make purple. Think of purple grapes.",
+          "whyNot": "Green needs blue and yellow. Orange needs red and yellow. Yellow is a primary colour, so you cannot mix it."
         },
         {
           "ask": "What colour do you get if you mix white into red?",
           "answer": "Pink",
-          "distractors": ["Brown", "Orange", "Purple"]
+          "distractors": ["Brown", "Orange", "Purple"],
+          "whyRight": "White makes red much paler. Pale red is called pink.",
+          "whyNot": "Orange needs yellow with the red. Purple needs blue with the red. Brown is dark, but white makes colours paler."
         },
         {
           "ask": "What happens to a colour when you add a little black?",
@@ -214,7 +276,9 @@
             "It gets lighter",
             "It turns white",
             "It turns yellow"
-          ]
+          ],
+          "whyRight": "Black is the darkest paint. A little bit makes any colour darker.",
+          "whyNot": "White paint makes a colour lighter, not black. Black cannot turn a colour white or yellow."
         }
       ]
     },
@@ -233,55 +297,73 @@
           "ask": "Tree bark: which texture group?",
           "answer": "Rough",
           "distractors": ["Smooth", "Soft", "Sticky"],
-          "model": "log"
+          "model": "log",
+          "whyRight": "Bark is bumpy and full of cracks. It feels rough when you rub it.",
+          "whyNot": "Smooth things have no bumps. Soft things squash gently. Sticky things cling to your fingers."
         },
         {
           "ask": "A glass marble: which texture group?",
           "answer": "Smooth",
           "distractors": ["Rough", "Spiky", "Soft"],
-          "model": "marble"
+          "model": "marble",
+          "whyRight": "A marble is round and has no bumps. Your finger slides over it easily.",
+          "whyNot": "Rough things feel bumpy. Spiky things have sharp points. Soft things squash, but glass is hard."
         },
         {
           "ask": "A kitten's fur: which texture group?",
           "answer": "Soft",
           "distractors": ["Spiky", "Rough", "Sticky"],
-          "model": "kitten"
+          "model": "kitten",
+          "whyRight": "A kitten's fur is made of fine, fluffy hairs. It feels soft to stroke.",
+          "whyNot": "Spiky things have sharp points. Rough things feel scratchy. Sticky things cling to your hand."
         },
         {
           "ask": "A cactus: which texture group?",
           "answer": "Spiky",
           "distractors": ["Soft", "Smooth", "Sticky"],
-          "model": "cactus"
+          "model": "cactus",
+          "whyRight": "A cactus is covered in sharp spines. They can prick you, so it is spiky.",
+          "whyNot": "Soft things are nice to stroke. Smooth things have no points. Sticky things feel like glue."
         },
         {
           "ask": "Sandpaper: which texture group?",
           "answer": "Rough",
           "distractors": ["Soft", "Smooth", "Spiky"],
-          "model": "sandpaper"
+          "model": "sandpaper",
+          "whyRight": "Sandpaper is covered in tiny, hard grains. They feel rough and scratchy.",
+          "whyNot": "Soft things feel gentle. Smooth things have no bumps. Spiky things have long, sharp points, but these grains are tiny."
         },
         {
           "ask": "A holly leaf's edge: which texture group?",
           "answer": "Spiky",
           "distractors": ["Soft", "Sticky", "Smooth"],
-          "model": "holly-leaf"
+          "model": "holly-leaf",
+          "whyRight": "A holly leaf has sharp points round its edge. They can prick your finger.",
+          "whyNot": "Soft things do not prick. Sticky things cling to you. A smooth edge has no points."
         },
         {
           "ask": "Wet glue: which texture group?",
           "answer": "Sticky",
           "distractors": ["Spiky", "Rough", "Soft"],
-          "model": "glue-bottle"
+          "model": "glue-bottle",
+          "whyRight": "Wet glue clings to your fingers. That is how it sticks things together.",
+          "whyNot": "Spiky things have sharp points. Rough things are bumpy. Soft things are fluffy or squashy, but glue is runny."
         },
         {
           "ask": "A cotton wool ball: which texture group?",
           "answer": "Soft",
           "distractors": ["Rough", "Spiky", "Sticky"],
-          "model": "cotton-wool-ball"
+          "model": "cotton-wool-ball",
+          "whyRight": "Cotton wool is light and fluffy. It squashes gently in your hand.",
+          "whyNot": "Rough things feel scratchy. Spiky things prick you. Sticky things cling to your fingers."
         },
         {
           "ask": "A shiny mirror: which texture group?",
           "answer": "Smooth",
           "distractors": ["Rough", "Sticky", "Spiky"],
-          "model": "mirror"
+          "model": "mirror",
+          "whyRight": "A mirror is flat glass with no bumps. Your finger slides across it.",
+          "whyNot": "Rough things are bumpy. Sticky things cling to you. Spiky things have sharp points."
         }
       ]
     },
@@ -300,46 +382,62 @@
           "ask": "Which would make a good tower for a model castle?",
           "answer": "Cardboard tube",
           "distractors": ["Tissue paper", "Cotton wool", "Ribbon"],
-          "model": "castle"
+          "model": "castle",
+          "whyRight": "A cardboard tube is tall and strong. It is round, like a castle tower.",
+          "whyNot": "Tissue paper is thin and floppy. Cotton wool is too squashy. Ribbon flops over, so it cannot stand up."
         },
         {
           "ask": "Which is best for a fluffy sheep's coat?",
           "answer": "Cotton wool",
           "distractors": ["Kitchen foil", "Card", "Sandpaper"],
-          "model": "sheep"
+          "model": "sheep",
+          "whyRight": "Cotton wool is white, soft and fluffy. It looks and feels like a sheep's wool.",
+          "whyNot": "Kitchen foil is shiny. Card is flat and stiff. Sandpaper is rough and scratchy."
         },
         {
           "ask": "Which is best for joining two cardboard boxes?",
           "answer": "Masking tape",
           "distractors": ["Water", "Crayon", "Paintbrush"],
-          "model": "cardboard-box"
+          "model": "cardboard-box",
+          "whyRight": "Masking tape is sticky on one side. It holds the boxes tightly together.",
+          "whyNot": "Water makes card soggy. A crayon draws colours. A paintbrush spreads paint. None of them are sticky."
         },
         {
           "ask": "Which is best for making a shiny crown?",
           "answer": "Kitchen foil",
           "distractors": ["Sandpaper", "Newspaper", "Cotton wool"],
-          "model": "crown"
+          "model": "crown",
+          "whyRight": "Kitchen foil is shiny like silver metal. It bends easily round a crown.",
+          "whyNot": "Sandpaper is rough and dull. Newspaper is grey with words on. Cotton wool is fluffy, not shiny."
         },
         {
           "ask": "Which is best for long hair on a puppet?",
           "answer": "Wool",
           "distractors": ["Kitchen foil", "Card", "Clay"],
-          "model": "puppet"
+          "model": "puppet",
+          "whyRight": "Wool comes in long, soft strands. The strands hang down just like hair.",
+          "whyNot": "Kitchen foil is shiny and crinkly. Card is stiff and flat. Clay is heavy and hard when dry."
         },
         {
           "ask": "Which is best for sticking paper onto paper?",
           "answer": "Glue stick",
-          "distractors": ["Water", "Chalk", "Pencil"]
+          "distractors": ["Water", "Chalk", "Pencil"],
+          "whyRight": "A glue stick rubs on a thin layer of glue. The paper sticks and stays flat.",
+          "whyNot": "Water makes paper wet and wrinkly. Chalk and pencils make marks. They do not stick things."
         },
         {
           "ask": "Which is best for cutting out a card shape?",
           "answer": "Scissors",
-          "distractors": ["Rubber", "Glue stick", "Paintbrush"]
+          "distractors": ["Rubber", "Glue stick", "Paintbrush"],
+          "whyRight": "Scissors have two sharp blades. The blades close together and cut the card.",
+          "whyNot": "A rubber rubs out pencil. A glue stick sticks things. A paintbrush spreads paint. None of them have blades."
         },
         {
           "ask": "Which is best for a see-through window on a model house?",
           "answer": "Clear plastic",
-          "distractors": ["Card", "Felt", "Clay"]
+          "distractors": ["Card", "Felt", "Clay"],
+          "whyRight": "You can see right through clear plastic. It looks like glass in a real window.",
+          "whyNot": "Card, felt and clay all block the light. You cannot see through any of them."
         }
       ]
     },
@@ -357,44 +455,60 @@
         {
           "ask": "A collage is a picture made by sticking things down.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "In a collage you stick bits onto a page. Paper and fabric are good bits to use.",
+          "whyNot": "It is not false, because sticking is how every collage is made."
         },
         {
           "ask": "You can use torn paper in a collage.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Torn paper has fuzzy edges. It looks great as grass, hills or clouds.",
+          "whyNot": "It is not false, because a collage can use any paper. Torn bits are just as good as cut bits."
         },
         {
           "ask": "A collage can only be made with paint.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A collage is made by sticking things down. You can use paper, fabric or leaves.",
+          "whyNot": "It is not true, because you do not need paint at all. Glue and scraps are enough."
         },
         {
           "ask": "Leaves and scraps of fabric can go in a collage.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Leaves and fabric can be stuck down with glue. They make a collage bumpy and fun to touch.",
+          "whyNot": "It is not false, because a collage is not only paper. Lots of flat, light things can go in."
         },
         {
           "ask": "Clay goes hard when it dries out.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "clay"
+          "model": "clay",
+          "whyRight": "Wet clay has water in it. When the water dries up, the clay goes hard.",
+          "whyNot": "It is not false, because dry clay does not stay soft. That is why we wrap clay to keep it damp."
         },
         {
           "ask": "Thin paper is stronger than thick card.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Thick card is hard to bend or rip. Thin paper tears easily.",
+          "whyNot": "It is not true, because thin paper is weaker. Think how easy it is to tear."
         },
         {
           "ask": "You should wash your brush before using a new colour.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "paintbrush"
+          "model": "paintbrush",
+          "whyRight": "Old paint hides in the hairs of the brush. Water washes it out, so new colours stay bright.",
+          "whyNot": "It is not false, because a dirty brush mixes the colours. Then your yellow could turn green or brown."
         },
         {
           "ask": "Wool and buttons can never be used in art.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Wool can be hair and buttons can be eyes. Artists use all sorts of things.",
+          "whyNot": "It is not true, because never is too strong. Art can be made from almost anything."
         }
       ]
     },
@@ -412,42 +526,62 @@
         {
           "ask": "Which colours could show a happy, sunny day?",
           "answer": "Bright yellows",
-          "distractors": ["Dark greys", "All black", "Dull browns"]
+          "distractors": ["Dark greys", "All black", "Dull browns"],
+          "whyRight": "Yellow is the colour we use for sunshine. Bright colours can feel happy.",
+          "whyNot": "Dark greys, black and dull browns look gloomy. They are better for a dark or stormy day."
         },
         {
           "ask": "Which colours could show a sad, rainy day?",
           "answer": "Greys and blues",
-          "distractors": ["Bright pinks", "Sunny yellows", "Hot oranges"]
+          "distractors": ["Bright pinks", "Sunny yellows", "Hot oranges"],
+          "whyRight": "Rain clouds are grey and rain looks blue. These colours can feel sad and quiet.",
+          "whyNot": "Bright pinks, sunny yellows and hot oranges feel cheerful and warm. They do not look like rain."
         },
         {
           "ask": "Which colours look warm, like a fire?",
           "answer": "Red and orange",
-          "distractors": ["Blue and green", "Grey and white", "Blue and purple"]
+          "distractors": [
+            "Blue and green",
+            "Grey and white",
+            "Blue and purple"
+          ],
+          "whyRight": "Flames are red and orange. So these colours make us think of heat.",
+          "whyNot": "Blue looks cold, like water. Green, grey and white do not look like flames, and purple is often a cool colour."
         },
         {
           "ask": "Which lines could show a wild storm?",
           "answer": "Zigzag lines",
-          "distractors": ["Gentle curves", "Neat dots", "Soft circles"]
+          "distractors": ["Gentle curves", "Neat dots", "Soft circles"],
+          "whyRight": "Zigzag lines are sharp and jagged. They look like lightning and wild wind.",
+          "whyNot": "Gentle curves and soft circles look calm. Neat dots look tidy, but a storm is wild."
         },
         {
           "ask": "Which lines could show a calm, quiet sea?",
           "answer": "Gentle wavy lines",
-          "distractors": ["Sharp zigzags", "Spiky stars", "Thick black blobs"]
+          "distractors": ["Sharp zigzags", "Spiky stars", "Thick black blobs"],
+          "whyRight": "Gentle wavy lines go softly up and down. Small, calm waves move like that.",
+          "whyNot": "Sharp zigzags look like a storm. Spiky stars look sharp. Thick black blobs look heavy and dark."
         },
         {
           "ask": "What could you use to make a model of your pet?",
           "answer": "Clay",
-          "distractors": ["Paint water", "A rubber", "A ruler"]
+          "distractors": ["Paint water", "A rubber", "A ruler"],
+          "whyRight": "Clay is soft, so you can shape legs, ears and a tail. Then it dries hard.",
+          "whyNot": "Paint water is too runny to shape. A rubber rubs out pencil. A ruler is for measuring."
         },
         {
           "ask": "What is a picture of yourself called?",
           "answer": "Self-portrait",
-          "distractors": ["Landscape", "Still life", "Seascape"]
+          "distractors": ["Landscape", "Still life", "Seascape"],
+          "whyRight": "Self means you. A portrait is a picture of a person. So a self-portrait shows you.",
+          "whyNot": "A landscape shows the countryside. A still life shows things like fruit. A seascape shows the sea."
         },
         {
           "ask": "What is a picture of the countryside called?",
           "answer": "Landscape",
-          "distractors": ["Portrait", "Self-portrait", "Still life"]
+          "distractors": ["Portrait", "Self-portrait", "Still life"],
+          "whyRight": "A landscape shows the land. It can have hills, fields and trees.",
+          "whyNot": "A portrait shows a person. A self-portrait shows the artist. A still life shows things like fruit or flowers."
         }
       ]
     },
@@ -466,43 +600,59 @@
           "ask": "Who makes pots and bowls from clay?",
           "answer": "Potter",
           "distractors": ["Painter", "Weaver", "Architect"],
-          "model": "clay-pot"
+          "model": "clay-pot",
+          "whyRight": "A potter shapes soft clay into pots. That is why they are called a potter.",
+          "whyNot": "A painter uses paint. A weaver makes cloth from threads. An architect designs buildings."
         },
         {
           "ask": "Who designs buildings?",
           "answer": "Architect",
-          "distractors": ["Potter", "Painter", "Weaver"]
+          "distractors": ["Potter", "Painter", "Weaver"],
+          "whyRight": "An architect draws plans for houses and schools. Then builders follow the plans.",
+          "whyNot": "A potter makes clay pots. A painter paints pictures. A weaver makes cloth."
         },
         {
           "ask": "Who makes cloth by weaving threads?",
           "answer": "Weaver",
-          "distractors": ["Sculptor", "Potter", "Photographer"]
+          "distractors": ["Sculptor", "Potter", "Photographer"],
+          "whyRight": "A weaver passes threads over and under each other. The threads join up to make cloth.",
+          "whyNot": "A sculptor makes 3D art. A potter makes clay pots. A photographer takes photos."
         },
         {
           "ask": "Who carves or models 3D artworks?",
           "answer": "Sculptor",
-          "distractors": ["Weaver", "Painter", "Photographer"]
+          "distractors": ["Weaver", "Painter", "Photographer"],
+          "whyRight": "A sculptor makes sculptures. They carve wood or stone, or they shape clay.",
+          "whyNot": "A weaver makes cloth. A painter and a photographer make flat pictures."
         },
         {
           "ask": "Who paints pictures on paper or canvas?",
           "answer": "Painter",
-          "distractors": ["Architect", "Sculptor", "Jeweller"]
+          "distractors": ["Architect", "Sculptor", "Jeweller"],
+          "whyRight": "A painter uses brushes and paint. Canvas is strong cloth to paint on.",
+          "whyNot": "An architect designs buildings. A sculptor makes 3D art. A jeweller makes rings and necklaces."
         },
         {
           "ask": "Who makes pictures with a camera?",
           "answer": "Photographer",
           "distractors": ["Potter", "Sculptor", "Weaver"],
-          "model": "camera"
+          "model": "camera",
+          "whyRight": "A photographer takes photos. Photos are pictures made with a camera.",
+          "whyNot": "A potter uses clay. A sculptor carves or shapes 3D art. A weaver uses threads."
         },
         {
           "ask": "Who designs new clothes?",
           "answer": "Fashion designer",
-          "distractors": ["Architect", "Potter", "Sculptor"]
+          "distractors": ["Architect", "Potter", "Sculptor"],
+          "whyRight": "Fashion means the clothes people like to wear. A fashion designer thinks up new ones.",
+          "whyNot": "An architect designs buildings. A potter makes clay pots. A sculptor makes 3D art."
         },
         {
           "ask": "Who makes rings and necklaces?",
           "answer": "Jeweller",
-          "distractors": ["Weaver", "Architect", "Painter"]
+          "distractors": ["Weaver", "Architect", "Painter"],
+          "whyRight": "Rings and necklaces are called jewellery. So the maker is called a jeweller.",
+          "whyNot": "A weaver makes cloth. An architect designs buildings. A painter paints pictures."
         }
       ]
     },
@@ -520,42 +670,58 @@
         {
           "ask": "I painted 'Sunflowers' and 'The Starry Night'. Who am I?",
           "answer": "Vincent van Gogh",
-          "distractors": ["Claude Monet", "Henri Matisse", "L.S. Lowry"]
+          "distractors": ["Claude Monet", "Henri Matisse", "L.S. Lowry"],
+          "whyRight": "Vincent van Gogh used thick, swirly paint. He loved bright yellow sunflowers and starry skies.",
+          "whyNot": "Monet painted water lilies. Matisse cut out paper shapes. Lowry painted busy towns."
         },
         {
           "ask": "I painted the water lilies in my garden pond in France. Who am I?",
           "answer": "Claude Monet",
-          "distractors": ["Vincent van Gogh", "Frida Kahlo", "Hokusai"]
+          "distractors": ["Vincent van Gogh", "Frida Kahlo", "Hokusai"],
+          "whyRight": "Claude Monet had a big garden with a pond. He painted its water lilies again and again.",
+          "whyNot": "Van Gogh painted sunflowers. Frida Kahlo painted herself. Hokusai made a picture of a huge wave."
         },
         {
           "ask": "When I was old, I cut out bright paper shapes to make pictures. Who am I?",
           "answer": "Henri Matisse",
-          "distractors": ["Claude Monet", "L.S. Lowry", "Yayoi Kusama"]
+          "distractors": ["Claude Monet", "L.S. Lowry", "Yayoi Kusama"],
+          "whyRight": "Henri Matisse found it hard to stand and paint when he was old. So he cut shapes from painted paper.",
+          "whyNot": "Monet painted water lilies. Lowry painted busy towns. Yayoi Kusama loves dots."
         },
         {
           "ask": "I am a Mexican artist famous for self-portraits with flowers. Who am I?",
           "answer": "Frida Kahlo",
-          "distractors": ["Yayoi Kusama", "Claude Monet", "Henri Matisse"]
+          "distractors": ["Yayoi Kusama", "Claude Monet", "Henri Matisse"],
+          "whyRight": "Frida Kahlo came from Mexico. She painted herself with flowers in her hair.",
+          "whyNot": "Yayoi Kusama is from Japan. Monet and Matisse were from France."
         },
         {
           "ask": "I make art outdoors from leaves, sticks and stones. Who am I?",
           "answer": "Andy Goldsworthy",
-          "distractors": ["Henri Matisse", "Hokusai", "Frida Kahlo"]
+          "distractors": ["Henri Matisse", "Hokusai", "Frida Kahlo"],
+          "whyRight": "Andy Goldsworthy makes art from things he finds outside. He uses leaves, sticks and stones.",
+          "whyNot": "Matisse cut out paper. Hokusai made prints. Frida Kahlo painted pictures of herself."
         },
         {
           "ask": "I love polka dots and cover whole rooms in them. Who am I?",
           "answer": "Yayoi Kusama",
-          "distractors": ["L.S. Lowry", "Claude Monet", "Andy Goldsworthy"]
+          "distractors": ["L.S. Lowry", "Claude Monet", "Andy Goldsworthy"],
+          "whyRight": "Yayoi Kusama is from Japan. She puts dots on walls, floors and even pumpkins.",
+          "whyNot": "Lowry painted busy towns. Monet painted water lilies. Goldsworthy uses leaves and stones."
         },
         {
           "ask": "I painted busy northern towns full of 'matchstick' people. Who am I?",
           "answer": "L.S. Lowry",
-          "distractors": ["Hokusai", "Frida Kahlo", "Vincent van Gogh"]
+          "distractors": ["Hokusai", "Frida Kahlo", "Vincent van Gogh"],
+          "whyRight": "L.S. Lowry painted towns with factories. His people are thin, like little matchsticks.",
+          "whyNot": "Hokusai made a picture of a huge wave. Frida Kahlo painted herself. Van Gogh painted sunflowers."
         },
         {
           "ask": "I made 'The Great Wave', a famous Japanese print. Who am I?",
           "answer": "Hokusai",
-          "distractors": ["Yayoi Kusama", "Claude Monet", "L.S. Lowry"]
+          "distractors": ["Yayoi Kusama", "Claude Monet", "L.S. Lowry"],
+          "whyRight": "Hokusai lived in Japan long ago. His print shows a giant blue wave and small boats.",
+          "whyNot": "Yayoi Kusama is from Japan too, but she loves dots. Monet painted water lilies. Lowry painted busy towns."
         }
       ]
     }

@@ -16,49 +16,65 @@
           "ask": "A ladybird: no backbone, 6 legs, 3 body parts",
           "answer": "Insect",
           "distractors": ["Arachnid", "Mollusc", "Reptile"],
-          "model": "ladybird"
+          "model": "ladybird",
+          "whyRight": "All insects have six legs and a body in three parts: the head, thorax and abdomen. A ladybird matches both clues.",
+          "whyNot": "Arachnids, such as spiders, have eight legs and two body parts. Molluscs, such as snails, have soft bodies and no legs like these. Reptiles have a backbone."
         },
         {
           "ask": "A garden spider: no backbone, 8 legs, 2 body parts",
           "answer": "Arachnid",
           "distractors": ["Insect", "Mollusc", "Worm"],
-          "model": "spider"
+          "model": "spider",
+          "whyRight": "Arachnids have eight legs and two body parts. Spiders and scorpions both belong to this group.",
+          "whyNot": "Spiders are often mixed up with insects, but insects have six legs and three body parts. Molluscs have soft bodies without jointed legs, and worms have no legs at all."
         },
         {
           "ask": "A snail: no backbone, no legs, soft body and a shell",
           "answer": "Mollusc",
           "distractors": ["Insect", "Worm", "Arachnid"],
-          "model": "snail"
+          "model": "snail",
+          "whyRight": "Molluscs are invertebrates with soft bodies, and many have a shell. Snails, slugs and mussels are all molluscs.",
+          "whyNot": "Insects have six legs and arachnids have eight, but a snail has none. A worm has a soft body without legs too, but it is long and thin and has no shell on its back."
         },
         {
           "ask": "An earthworm: no backbone, no legs, long body made of segments",
           "answer": "Worm",
           "distractors": ["Mollusc", "Insect", "Arachnid"],
-          "model": "earthworm"
+          "model": "earthworm",
+          "whyRight": "An earthworm has a long, soft body made of rings called segments. It has no backbone and no legs, which puts it in the worm group.",
+          "whyNot": "Molluscs have soft bodies too, but they are not made of segments. Insects have six legs and arachnids have eight, so neither of those fits."
         },
         {
           "ask": "A robin: has a backbone, feathers and lays eggs",
           "answer": "Bird",
           "distractors": ["Mammal", "Reptile", "Amphibian"],
-          "model": "robin"
+          "model": "robin",
+          "whyRight": "Birds are the only animals alive today with feathers. They have a backbone, a beak and wings, and they lay eggs with hard shells.",
+          "whyNot": "Mammals have hair or fur. Most reptiles lay eggs too, but they have dry scales. Amphibians have damp skin and lay soft eggs, usually in water."
         },
         {
           "ask": "A fox: has a backbone, fur and feeds its babies milk",
           "answer": "Mammal",
           "distractors": ["Bird", "Reptile", "Fish"],
-          "model": "fox"
+          "model": "fox",
+          "whyRight": "Mammals are vertebrates with hair or fur, and mothers feed their babies milk. A fox does both of these things.",
+          "whyNot": "Birds have feathers, reptiles have dry scales and fish have fins and gills. None of them has fur."
         },
         {
           "ask": "A newt: has a backbone, smooth damp skin and lays eggs in water",
           "answer": "Amphibian",
           "distractors": ["Reptile", "Fish", "Mammal"],
-          "model": "newt"
+          "model": "newt",
+          "whyRight": "Amphibians have smooth, damp skin and lay soft eggs in water. Newts, frogs and toads all belong to this group.",
+          "whyNot": "A newt looks like a lizard, but reptiles have dry, scaly skin and most lay eggs on land. Fish have fins and scales. Mammals have hair or fur, and nearly all of them give birth to live young."
         },
         {
           "ask": "A daisy: makes its own food and grows flowers",
           "answer": "Flowering plant",
           "distractors": ["Non-flowering plant", "Animal", "Fungus"],
-          "model": "daisy"
+          "model": "daisy",
+          "whyRight": "A daisy uses sunlight to make its own food, so it is a plant. It grows flowers to make seeds, so it is a flowering plant.",
+          "whyNot": "Non-flowering plants, such as ferns and mosses, never grow flowers. Animals and fungi cannot make their own food, so a daisy does not fit in either of those groups."
         }
       ]
     },
@@ -76,42 +92,58 @@
         {
           "ask": "Which one does NOT run on electricity?",
           "answer": "Kite",
-          "distractors": ["Toaster", "Fridge", "Television"]
+          "distractors": ["Toaster", "Fridge", "Television"],
+          "whyRight": "A kite is moved by the wind pushing against it. It has no plug, no battery and no circuit.",
+          "whyNot": "A toaster uses electricity to make heat. A fridge uses it to keep food cold. A television uses it to make pictures and sound. All three have to be plugged in."
         },
         {
           "ask": "Which one does NOT need electricity to work?",
           "answer": "Skipping rope",
-          "distractors": ["Hairdryer", "Washing machine", "Computer"]
+          "distractors": ["Hairdryer", "Washing machine", "Computer"],
+          "whyRight": "You turn a skipping rope with your own arms, so the energy comes from your muscles and not from electricity.",
+          "whyNot": "A hairdryer uses electricity to heat and blow air. A washing machine uses it to turn the drum. A computer needs it too, from a plug or a battery."
         },
         {
           "ask": "Which material is NOT a good conductor of electricity?",
           "answer": "Plastic",
-          "distractors": ["Copper", "Iron", "Aluminium"]
+          "distractors": ["Copper", "Iron", "Aluminium"],
+          "whyRight": "Plastic does not let electricity flow through it easily, so it is an insulator. That is why wires and plugs are covered in plastic to keep us safe.",
+          "whyNot": "Copper, iron and aluminium are all metals. Metals are good conductors, which means that electricity flows through them easily. Most wires have copper inside."
         },
         {
           "ask": "Which material is NOT an electrical insulator?",
           "answer": "Steel",
-          "distractors": ["Rubber", "Wood", "Glass"]
+          "distractors": ["Rubber", "Wood", "Glass"],
+          "whyRight": "An insulator does not let electricity flow through it easily. Steel is a metal, so it is a conductor and lets electricity through.",
+          "whyNot": "Rubber, wood and glass are all insulators. Electricity does not flow through them easily, so they can be used to keep people safe from it."
         },
         {
           "ask": "Which object would NOT let electricity flow through it?",
           "answer": "Rubber band",
-          "distractors": ["Steel key", "Copper wire", "Aluminium foil"]
+          "distractors": ["Steel key", "Copper wire", "Aluminium foil"],
+          "whyRight": "Rubber is an insulator, so electricity cannot flow through it easily. A rubber band in a circuit would act like a gap.",
+          "whyNot": "The key, the wire and the foil are all metal. Steel, copper and aluminium are conductors, so they would let electricity flow and a bulb could light."
         },
         {
           "ask": "Which object WOULD let electricity flow through it?",
           "answer": "Steel paper clip",
-          "distractors": ["Plastic ruler", "Wooden peg", "Glass marble"]
+          "distractors": ["Plastic ruler", "Wooden peg", "Glass marble"],
+          "whyRight": "Steel is a metal, and metals conduct electricity. If you put the paper clip in a gap in a circuit, the bulb would light.",
+          "whyNot": "Plastic, wood and glass are all insulators. If the ruler, the peg or the marble filled the gap, electricity could not flow and the bulb would stay off."
         },
         {
           "ask": "Which one is NOT a part you would use to build a simple circuit?",
           "answer": "Magnet",
-          "distractors": ["Cell", "Wire", "Buzzer"]
+          "distractors": ["Cell", "Wire", "Buzzer"],
+          "whyRight": "A simple circuit needs a cell to push the electricity and wires to carry it, but it does not need a magnet.",
+          "whyNot": "A cell pushes electricity around the circuit. A wire joins the parts together. A buzzer uses the electricity to make a sound. All three can be parts of a simple circuit."
         },
         {
           "ask": "Three of these are metals that conduct electricity. Which is the odd one out?",
           "answer": "Cork",
-          "distractors": ["Gold", "Iron", "Copper"]
+          "distractors": ["Gold", "Iron", "Copper"],
+          "whyRight": "Cork comes from the bark of a tree, so it is not a metal. It is an insulator and does not conduct electricity well.",
+          "whyNot": "Gold, iron and copper look different from each other, but all of them are metals. Metals conduct electricity, so those three belong together."
         }
       ]
     },
@@ -129,45 +161,61 @@
         {
           "ask": "All sounds are made by something vibrating.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Vibrating means moving quickly backwards and forwards. The vibrations travel through the air to your ears, and you hear them as sound.",
+          "whyNot": "You cannot always see the vibration, because it may be tiny or very fast. It is still there. Hum with your fingers on your throat and you can feel it."
         },
         {
           "ask": "Sound can travel through solids, liquids and gases.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Sound is passed along by tiny particles bumping into each other. Solids, liquids and gases all contain particles, so sound can travel through each one.",
+          "whyNot": "We mostly hear sound through air, which is a gas, so it is easy to forget the others. Whales hear each other through water, and you can hear a tap on a table if you put your ear against it."
         },
         {
           "ask": "Plucking a guitar string gently makes a louder sound than plucking it hard.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "guitar"
+          "model": "guitar",
+          "whyRight": "A gentle pluck makes small vibrations, and small vibrations make a quiet sound. A hard pluck makes bigger vibrations, so it is louder.",
+          "whyNot": "The strength of the pluck controls the volume. Less force gives smaller vibrations, so a gentle pluck has to be quieter, not louder."
         },
         {
           "ask": "A shorter guitar string makes a lower pitch than a longer one.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "guitar"
+          "model": "guitar",
+          "whyRight": "A shorter string vibrates faster, and faster vibrations make a higher pitch. That is why pressing a guitar string down to shorten it raises the note.",
+          "whyNot": "It is easy to swap these round. Longer strings vibrate more slowly and make lower notes. Shorter strings vibrate faster, so their notes are higher."
         },
         {
           "ask": "Hitting a drum harder makes bigger vibrations.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "drum"
+          "model": "drum",
+          "whyRight": "A harder hit gives the drum skin more energy, so it moves up and down further. Bigger vibrations make a louder sound.",
+          "whyNot": "If you put rice on a drum, you can see that it jumps higher after a hard hit. So the strength of the hit does change the size of the vibrations."
         },
         {
           "ask": "Sound can travel through empty space where there is no air or anything else.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Sound needs particles to pass the vibrations along. Empty space has almost none, so sound cannot travel there. Astronauts have to talk by radio.",
+          "whyNot": "Films often have loud explosions in space, but that is made up. With no air, liquid or solid to vibrate, there is nothing to carry the sound."
         },
         {
           "ask": "A sound gets fainter as you move further away from it.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Vibrations spread out and lose energy as they travel. Far from the source, only weak vibrations reach your ears, so the sound is fainter.",
+          "whyNot": "Think of a friend calling as you walk across a field. The voice gets harder to hear, because the vibrations are weaker by the time they reach you."
         },
         {
           "ask": "Pitch means how loud or quiet a sound is.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Pitch means how high or low a sound is. A whistle has a high pitch and a big drum has a low pitch. Volume is the word for how loud or quiet a sound is.",
+          "whyNot": "Pitch and volume are easy to mix up. You can sing a high note loudly or quietly, which shows that they are two different things."
         }
       ]
     },
@@ -185,43 +233,59 @@
         {
           "ask": "A bulb will only light if the circuit is a complete ___.",
           "answer": "Loop",
-          "distractors": ["Line", "Bulb", "Gap"]
+          "distractors": ["Line", "Bulb", "Gap"],
+          "whyRight": "Electricity has to flow from the cell, through the bulb and back to the cell. It can only do this if the path is a complete loop.",
+          "whyNot": "A line has two loose ends, so electricity cannot get back to the cell. A gap breaks the path and stops the flow. A bulb is one part of the circuit, not its shape."
         },
         {
           "ask": "When a switch is open, there is a ___ in the circuit.",
           "answer": "Gap",
-          "distractors": ["Bulb", "Cell", "Buzzer"]
+          "distractors": ["Bulb", "Cell", "Buzzer"],
+          "whyRight": "Opening a switch moves its metal parts away from each other. This leaves a gap, so electricity cannot flow around the circuit.",
+          "whyNot": "A bulb, a cell and a buzzer are all parts that you can connect into a circuit. Opening a switch does not add a part. It only breaks the path."
         },
         {
           "ask": "When the switch in a complete circuit is closed, the bulb turns ___.",
           "answer": "On",
           "distractors": ["Off", "Blue", "Cold"],
-          "model": "bulb"
+          "model": "bulb",
+          "whyRight": "A closed switch fills the gap in the circuit. The loop is complete, so electricity flows through the bulb and it lights up.",
+          "whyNot": "The bulb goes off when the switch is open, not closed. Closing the switch does not turn the bulb blue. A bulb that is lit gets warmer, not colder."
         },
         {
           "ask": "A ___ pushes electricity around a circuit.",
           "answer": "Cell",
-          "distractors": ["Bulb", "Buzzer", "Switch"]
+          "distractors": ["Bulb", "Buzzer", "Switch"],
+          "whyRight": "A cell stores the energy that pushes electricity around the circuit. People often call it a battery, but a battery is really two or more cells joined together.",
+          "whyNot": "A bulb and a buzzer use electricity to make light or sound. A switch opens and closes the circuit. None of these three pushes the electricity."
         },
         {
           "ask": "The ___ join all the parts of a circuit together.",
           "answer": "Wires",
-          "distractors": ["Bulbs", "Buzzers", "Switches"]
+          "distractors": ["Bulbs", "Buzzers", "Switches"],
+          "whyRight": "Wires have metal inside that conducts electricity. They link one part to the next so that there is a complete path.",
+          "whyNot": "Bulbs give light, buzzers make a sound and switches open or close the circuit. They are the parts that need joining, and wires do the joining."
         },
         {
           "ask": "A ___ makes a sound when the circuit is complete.",
           "answer": "Buzzer",
-          "distractors": ["Bulb", "Cell", "Wire"]
+          "distractors": ["Bulb", "Cell", "Wire"],
+          "whyRight": "Electricity makes a part inside the buzzer vibrate very quickly. Those vibrations are the buzzing sound that you hear.",
+          "whyNot": "A bulb gives out light, not sound. A cell pushes the electricity around the circuit. A wire carries it silently from part to part."
         },
         {
           "ask": "A ___ is used to open or close a circuit.",
           "answer": "Switch",
-          "distractors": ["Bulb", "Buzzer", "Cell"]
+          "distractors": ["Bulb", "Buzzer", "Cell"],
+          "whyRight": "A switch can make a gap or close it. When it is open the electricity stops, and when it is closed the electricity can flow.",
+          "whyNot": "A bulb gives light and a buzzer makes a sound. A cell pushes electricity around. They all need the circuit to be closed, but it is the switch that closes it."
         },
         {
           "ask": "Electricity flows well through metals, so they are good ___.",
           "answer": "Conductors",
-          "distractors": ["Insulators", "Magnets", "Batteries"]
+          "distractors": ["Insulators", "Magnets", "Batteries"],
+          "whyRight": "A conductor is a material that lets electricity flow through it easily. Metals do this well, so the wires in a circuit are made of metal.",
+          "whyNot": "Insulators, such as plastic, do not let electricity through easily, so they are the opposite. Only some metals can be magnets. A battery pushes electricity, but it is an object and not a type of material."
         }
       ]
     },
@@ -239,37 +303,51 @@
         {
           "ask": "Sea water warms in the sun → Water evaporates → Water vapour rises → ?",
           "answer": "Vapour condenses",
-          "distractors": ["Rain falls", "Sea freezes", "Water evaporates"]
+          "distractors": ["Rain falls", "Sea freezes", "Water evaporates"],
+          "whyRight": "Air is colder higher up. As the water vapour rises it cools and condenses, which means that it turns from a gas back into tiny drops of liquid water.",
+          "whyNot": "Rain falls later, after the drops have made clouds. The sea does not freeze, because the Sun is warming it. The water has already evaporated, so that step is finished."
         },
         {
           "ask": "Water evaporates → Water vapour rises → Vapour cools and condenses → ?",
           "answer": "Clouds form",
-          "distractors": ["Water evaporates", "Puddles grow", "Ice melts"]
+          "distractors": ["Water evaporates", "Puddles grow", "Ice melts"],
+          "whyRight": "When water vapour condenses, it makes millions of tiny water droplets. Together, these floating droplets make a cloud.",
+          "whyNot": "The water evaporated at the start, so that step is over. Puddles grow after rain has fallen, which comes later. Ice melts when it warms up, but the vapour here is cooling."
         },
         {
           "ask": "Vapour condenses → Clouds form → Water droplets get heavy → ?",
           "answer": "Rain falls",
-          "distractors": ["Clouds rise", "Water evaporates", "Sea warms up"]
+          "distractors": ["Clouds rise", "Water evaporates", "Sea warms up"],
+          "whyRight": "The tiny droplets in a cloud join together and grow. When they are too heavy to stay up in the air, they fall as rain.",
+          "whyNot": "Heavy droplets fall, so the cloud does not carry them higher. Water evaporating and the sea warming up both happen at the start of the cycle, not after clouds have formed."
         },
         {
           "ask": "Rain falls → Water flows into rivers → Rivers flow to the sea → ?",
           "answer": "Water evaporates",
-          "distractors": ["Clouds form", "Rain falls", "Ice forms"]
+          "distractors": ["Clouds form", "Rain falls", "Ice forms"],
+          "whyRight": "The water is back in the sea, where the Sun warms it. It evaporates and rises as water vapour, and the whole cycle starts again.",
+          "whyNot": "Clouds can only form after the water has evaporated and then condensed, and rain comes after that. Ice forms when water gets very cold, but the cycle carries on because the Sun warms the sea."
         },
         {
           "ask": "Ice → Heat it → Liquid water → Heat it more → ?",
           "answer": "Water vapour",
-          "distractors": ["Ice", "Snow", "Rock"]
+          "distractors": ["Ice", "Snow", "Rock"],
+          "whyRight": "Heating ice melts it into liquid water. Heating the water more makes it evaporate or boil, so it becomes a gas called water vapour.",
+          "whyNot": "Ice and snow are both frozen water. Water has to be cooled to make them, not heated. Rock is a completely different material, so water cannot turn into it."
         },
         {
           "ask": "Steam from a kettle rises → It hits a cold window → ?",
           "answer": "Water droplets form",
-          "distractors": ["Ice cubes form", "Glass melts", "Steam gets hotter"]
+          "distractors": ["Ice cubes form", "Glass melts", "Steam gets hotter"],
+          "whyRight": "The steam cools quickly when it meets the cold glass. It condenses, which means that the gas turns back into drops of liquid water.",
+          "whyNot": "The glass is cold but not freezing enough to make ice cubes. Steam is not nearly hot enough to melt glass. The steam gives its heat to the window, so it cools down."
         },
         {
           "ask": "Liquid water → Put it in a freezer → ?",
           "answer": "Ice",
-          "distractors": ["Steam", "Rain", "Water vapour"]
+          "distractors": ["Steam", "Rain", "Water vapour"],
+          "whyRight": "A freezer is colder than 0°C, the temperature at which water freezes. The liquid water turns into solid ice.",
+          "whyNot": "Steam and water vapour are gases, and water needs heating to make those. Rain is liquid water, so it has not frozen."
         },
         {
           "ask": "Solid chocolate bar → Hold it in a warm hand → ?",
@@ -279,7 +357,9 @@
             "Chocolate condenses",
             "Chocolate evaporates"
           ],
-          "model": "chocolate-bar"
+          "model": "chocolate-bar",
+          "whyRight": "Your hand is warmer than the chocolate. Heat passes into the bar, and it changes from a solid to a liquid. This is called melting.",
+          "whyNot": "Freezing turns a liquid into a solid, which needs cooling. Condensing turns a gas into a liquid. Evaporating turns a liquid into a gas. The bar is a solid turning into a liquid."
         }
       ]
     },
@@ -297,42 +377,58 @@
         {
           "ask": "I am a sharp-edged tooth at the front of your mouth. I cut and bite food. What am I?",
           "answer": "Incisor",
-          "distractors": ["Canine", "Molar", "Tongue"]
+          "distractors": ["Canine", "Molar", "Tongue"],
+          "whyRight": "Incisors are the flat teeth at the front of your mouth. Their sharp edges work like scissors to slice through food such as an apple.",
+          "whyNot": "Canines are the pointed teeth beside the incisors, and they tear food. Molars are at the back and grind it. The tongue moves food around, but it is not a tooth."
         },
         {
           "ask": "I am a pointed, sharp tooth. I tear and rip food such as meat. What am I?",
           "answer": "Canine",
-          "distractors": ["Incisor", "Molar", "Stomach"]
+          "distractors": ["Incisor", "Molar", "Stomach"],
+          "whyRight": "Canines are the pointed teeth on each side of your incisors. Their sharp tips grip and tear tough food. Meat-eaters such as dogs have very long ones.",
+          "whyNot": "Incisors have a straight, sharp edge for cutting. Molars are wide and bumpy for grinding. The stomach is not a tooth, and it churns food after you have swallowed it."
         },
         {
           "ask": "I am a big, wide tooth at the back of your mouth. I grind and crush food. What am I?",
           "answer": "Molar",
-          "distractors": ["Incisor", "Canine", "Oesophagus"]
+          "distractors": ["Incisor", "Canine", "Oesophagus"],
+          "whyRight": "Molars have wide, bumpy tops. When you chew, they press together and grind food into small pieces that are easy to swallow.",
+          "whyNot": "Incisors are at the front and cut food. Canines are pointed and tear it. The oesophagus is a tube that carries food down to the stomach, so it is not a tooth."
         },
         {
           "ask": "I am a tube that carries food from your mouth down to your stomach. What am I?",
           "answer": "Oesophagus",
-          "distractors": ["Small intestine", "Large intestine", "Windpipe"]
+          "distractors": ["Small intestine", "Large intestine", "Windpipe"],
+          "whyRight": "The oesophagus is a tube with muscles in its walls. The muscles squeeze to push each mouthful of food down to your stomach.",
+          "whyNot": "The small and large intestines come after the stomach, not before it. The windpipe is also in your throat, but it carries air to your lungs, not food."
         },
         {
           "ask": "I am a stretchy bag. I churn your food and mix it with acid. What am I?",
           "answer": "Stomach",
-          "distractors": ["Small intestine", "Oesophagus", "Large intestine"]
+          "distractors": ["Small intestine", "Oesophagus", "Large intestine"],
+          "whyRight": "The stomach stretches when you eat. Its strong muscles churn the food, and its acid helps to break it down and kill germs.",
+          "whyNot": "The small intestine takes in goodness from food, and the large intestine takes out water. Both are tubes. The oesophagus is a tube as well, and it only carries food down."
         },
         {
           "ask": "I am a long, coiled tube. Goodness from food passes through my walls into the blood. What am I?",
           "answer": "Small intestine",
-          "distractors": ["Large intestine", "Stomach", "Oesophagus"]
+          "distractors": ["Large intestine", "Stomach", "Oesophagus"],
+          "whyRight": "The small intestine finishes breaking down food. Its walls are thin, so the nutrients, which are the goodness in food, can pass through into the blood.",
+          "whyNot": "The large intestine is wider and mostly takes water out of waste. The stomach is a bag that churns food. The oesophagus carries food down to the stomach."
         },
         {
           "ask": "I take water out of the waste that is left over after digestion. What am I?",
           "answer": "Large intestine",
-          "distractors": ["Small intestine", "Stomach", "Mouth"]
+          "distractors": ["Small intestine", "Stomach", "Mouth"],
+          "whyRight": "By the time food reaches the large intestine, most of the nutrients have gone. It takes back water, and the waste that is left becomes poo.",
+          "whyNot": "The small intestine comes first and takes nutrients into the blood. The stomach churns food with acid. The mouth is where digestion starts, so there is no waste there yet."
         },
         {
           "ask": "Digestion starts here. Teeth chew and saliva makes food soft and wet. What am I?",
           "answer": "Mouth",
-          "distractors": ["Stomach", "Oesophagus", "Small intestine"]
+          "distractors": ["Stomach", "Oesophagus", "Small intestine"],
+          "whyRight": "In your mouth, your teeth break food into small pieces. Saliva, which is spit, makes it soft and starts to digest it before you swallow.",
+          "whyNot": "Food only reaches the oesophagus, the stomach and the small intestine after you swallow it. None of those has any teeth for chewing."
         }
       ]
     },
@@ -354,7 +450,9 @@
             "They find more food",
             "They grow bigger",
             "Nothing changes"
-          ]
+          ],
+          "whyRight": "Woodland birds nest and shelter in trees. If all the trees go, their habitat is destroyed and they have to leave or may die.",
+          "whyNot": "Many birds feed on insects, berries and seeds from trees, so they would find less food, not more. Losing their home cannot make them grow bigger, and it is a very big change for them."
         },
         {
           "ask": "What will happen to the fish if oil spills into their river?",
@@ -364,7 +462,9 @@
             "More fish hatch",
             "Fish are safer"
           ],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "Oil is harmful to living things. It can poison fish, clog their gills and keep oxygen from getting into the water.",
+          "whyNot": "Oil is pollution, not food, so it does not help fish to grow. It harms their eggs, so fewer young hatch. A polluted river is more dangerous for fish, not safer."
         },
         {
           "ask": "What will happen to frogs if their pond dries up?",
@@ -374,7 +474,9 @@
             "They grow gills",
             "They become fish"
           ],
-          "model": "frog"
+          "model": "frog",
+          "whyRight": "Frogs lay their eggs, called frogspawn, in water. If the pond dries up, they must find another one or they cannot have young there.",
+          "whyNot": "Frogs need water for their spawn, so they would lay less of it there. Adult frogs breathe with lungs and through their skin, and they do not grow gills. An animal cannot change into a different kind of animal."
         },
         {
           "ask": "What will happen if people plant a wildflower meadow?",
@@ -383,7 +485,9 @@
             "Bees go away",
             "Fewer insects come",
             "Birds lose homes"
-          ]
+          ],
+          "whyRight": "Wildflowers make nectar and pollen, which bees eat. A new meadow gives them lots of food, so more bees visit. People can change a habitat for the better.",
+          "whyNot": "Flowers attract bees and other insects, so they would not go away. Many birds eat insects and seeds, so a meadow helps them to find food and does not take away their homes."
         },
         {
           "ask": "What happens to animals if a busy new road cuts through their wood?",
@@ -392,7 +496,9 @@
             "More space to live",
             "Food gets easier",
             "Nothing changes"
-          ]
+          ],
+          "whyRight": "The road cuts the wood into two parts. Animals have to cross busy traffic to find food, a mate or a new home, and that is dangerous.",
+          "whyNot": "The road takes away part of the wood, so there is less space. Some of the animals' food is now on the other side, so it is harder to reach. The road changes their habitat a lot."
         },
         {
           "ask": "What will happen if a hedgehog eats slugs killed with poison?",
@@ -402,7 +508,9 @@
             "It sleeps less",
             "Nothing happens"
           ],
-          "model": "hedgehog"
+          "model": "hedgehog",
+          "whyRight": "The poison is still inside the slugs. When the hedgehog eats them, the poison goes into its body too. Harm can pass along a food chain.",
+          "whyNot": "Healthy slugs are good food for a hedgehog, but poisoned ones cannot make it stronger. Poison harms the body, so it is likely that something will happen. The main danger is illness, not a shorter sleep."
         },
         {
           "ask": "What happens to animals when litter is dropped in their habitat?",
@@ -411,7 +519,9 @@
             "They grow faster",
             "They get more food",
             "They are safer"
-          ]
+          ],
+          "whyRight": "Animals can cut themselves on cans and glass, get stuck in plastic or swallow rubbish by mistake. Litter makes their habitat dangerous.",
+          "whyNot": "Litter may smell of food, but eating it can make an animal ill. It does not help animals to grow, and it adds dangers, so they are less safe."
         },
         {
           "ask": "What will happen to polar bears if the Arctic sea ice melts?",
@@ -421,7 +531,9 @@
             "More ice to walk on",
             "They grow more fur"
           ],
-          "model": "polar-bear"
+          "model": "polar-bear",
+          "whyRight": "Polar bears stand on the sea ice to catch seals. If it melts, they cannot reach the seals easily and may go hungry.",
+          "whyNot": "Melting means that there is less ice to walk on, not more, and that makes hunting harder. Ice melts because it is warmer, so the bears would not need extra fur."
         }
       ]
     },
@@ -439,42 +551,58 @@
         {
           "ask": "A living thing that makes its own food, such as a green plant",
           "answer": "Producer",
-          "distractors": ["Predator", "Prey", "Consumer"]
+          "distractors": ["Predator", "Prey", "Consumer"],
+          "whyRight": "A producer makes, or produces, its own food using sunlight. Green plants do this, so nearly every food chain starts with one.",
+          "whyNot": "Predators, prey and other consumers cannot make food. A predator hunts animals, prey is hunted and a consumer has to eat other living things."
         },
         {
           "ask": "An animal that hunts and eats other animals",
           "answer": "Predator",
-          "distractors": ["Prey", "Producer", "Herbivore"]
+          "distractors": ["Prey", "Producer", "Herbivore"],
+          "whyRight": "A predator hunts other animals for food. A fox hunting a rabbit is a predator.",
+          "whyNot": "Prey is the animal that gets hunted, so it is the other way round. A producer makes its own food. A herbivore eats plants, so it does not hunt."
         },
         {
           "ask": "An animal that is hunted and eaten by another animal",
           "answer": "Prey",
-          "distractors": ["Predator", "Producer", "Carnivore"]
+          "distractors": ["Predator", "Producer", "Carnivore"],
+          "whyRight": "Prey is an animal that a predator hunts and eats. When an owl catches a mouse, the mouse is the prey.",
+          "whyNot": "The predator is the one that does the hunting. A producer is a plant that makes its own food. A carnivore is an animal that eats other animals."
         },
         {
           "ask": "A diagram with arrows that shows what eats what",
           "answer": "Food chain",
-          "distractors": ["Habitat", "Life cycle", "Circuit"]
+          "distractors": ["Habitat", "Life cycle", "Circuit"],
+          "whyRight": "A food chain lists living things in order. Each arrow points to the one that does the eating, so it shows where the energy goes.",
+          "whyNot": "A habitat is a place where living things live. A life cycle shows how one living thing grows and has young. A circuit is a path for electricity."
         },
         {
           "ask": "An animal that eats only plants",
           "answer": "Herbivore",
-          "distractors": ["Carnivore", "Omnivore", "Producer"]
+          "distractors": ["Carnivore", "Omnivore", "Producer"],
+          "whyRight": "Herbivores eat only plants. Rabbits, cows and many snails are herbivores.",
+          "whyNot": "A carnivore eats other animals. An omnivore eats both plants and animals. A producer does not eat, because it is a plant that makes its own food."
         },
         {
           "ask": "An animal that eats only other animals",
           "answer": "Carnivore",
-          "distractors": ["Herbivore", "Omnivore", "Producer"]
+          "distractors": ["Herbivore", "Omnivore", "Producer"],
+          "whyRight": "Carnivores eat only other animals. Lions, sharks and owls are carnivores.",
+          "whyNot": "A herbivore eats only plants. An omnivore eats both plants and animals. A producer is a plant that makes its own food."
         },
         {
           "ask": "An animal that eats both plants and other animals",
           "answer": "Omnivore",
-          "distractors": ["Herbivore", "Carnivore", "Producer"]
+          "distractors": ["Herbivore", "Carnivore", "Producer"],
+          "whyRight": "Omnivores eat both plants and animals. Badgers and many people are omnivores. The start of the word, omni, means all.",
+          "whyNot": "A herbivore eats only plants and a carnivore eats only animals, so each has just half of this diet. A producer makes its own food and does not eat other living things."
         },
         {
           "ask": "A living thing that gets its energy by eating other living things",
           "answer": "Consumer",
-          "distractors": ["Producer", "Food chain", "Habitat"]
+          "distractors": ["Producer", "Food chain", "Habitat"],
+          "whyRight": "To consume means to eat or use up. A consumer cannot make its own food, so it gets its energy by eating plants or animals.",
+          "whyNot": "A producer is the opposite, because it makes its own food. A food chain is the diagram that shows what eats what. A habitat is the place where living things live."
         }
       ]
     },
@@ -492,42 +620,58 @@
         {
           "ask": "Which puddle will dry up the fastest?",
           "answer": "Hot sunny day",
-          "distractors": ["Cold cloudy day", "Frosty morning", "Chilly night"]
+          "distractors": ["Cold cloudy day", "Frosty morning", "Chilly night"],
+          "whyRight": "Heat gives water energy, so it evaporates faster. On a hot sunny day, the puddle quickly turns into water vapour in the air.",
+          "whyNot": "A cloudy day, a frosty morning and a chilly night are all cold. Water evaporates slowly when it is cold, and on a frosty morning the puddle may even freeze."
         },
         {
           "ask": "Which wet washing will dry the quickest?",
           "answer": "Warm windy day",
-          "distractors": ["Cold still day", "Damp foggy day", "Frosty night"]
+          "distractors": ["Cold still day", "Damp foggy day", "Frosty night"],
+          "whyRight": "Warmth speeds up evaporation. Wind helps as well, because it blows the damp air away so that more water can evaporate from the clothes.",
+          "whyNot": "Cold still air makes evaporation slow. Foggy air is already full of water, so the clothes can hardly dry. On a frosty night the water in the washing may freeze."
         },
         {
           "ask": "Which of these melts at the lowest temperature?",
           "answer": "Ice",
-          "distractors": ["Candle wax", "Iron", "Glass"]
+          "distractors": ["Candle wax", "Iron", "Glass"],
+          "whyRight": "Ice melts at 0°C, which is colder than a normal room. That is why an ice cube melts if you just leave it out.",
+          "whyNot": "Candle wax is solid at room temperature and melts when it is warmed to about 50°C or more. Glass and iron need far more heat, well over 500°C."
         },
         {
           "ask": "Which of these needs the highest temperature to melt?",
           "answer": "Iron",
-          "distractors": ["Ice", "Chocolate", "Butter"]
+          "distractors": ["Ice", "Chocolate", "Butter"],
+          "whyRight": "Iron stays solid until it is about 1,540°C. It takes an extremely hot furnace to melt it.",
+          "whyNot": "Ice melts at 0°C. Chocolate and butter both melt at around 30 to 35°C, so they go soft in a warm hand. All of these are far cooler than a furnace."
         },
         {
           "ask": "Which of these is the hottest?",
           "answer": "Boiling water",
-          "distractors": ["Melting ice", "Your body", "A cold drink"]
+          "distractors": ["Melting ice", "Your body", "A cold drink"],
+          "whyRight": "Water boils at about 100°C. That is hot enough to burn you badly, so always keep away from boiling water.",
+          "whyNot": "Melting ice is at 0°C. A cold drink is only a few degrees warmer than that. Your body is at about 37°C, which is warm but much cooler than boiling water."
         },
         {
           "ask": "Which of these places is the coldest?",
           "answer": "Freezer",
-          "distractors": ["Fridge", "Classroom", "Oven"]
+          "distractors": ["Fridge", "Classroom", "Oven"],
+          "whyRight": "A freezer is kept at about -18°C. That is below 0°C, so water inside it turns to ice.",
+          "whyNot": "A fridge is cold, but at about 4°C it stays just above freezing. A classroom is about 20°C. An oven is for cooking, so it is very hot."
         },
         {
           "ask": "Which state of matter keeps its own shape the best?",
           "answer": "Solid",
-          "distractors": ["Liquid", "Gas", "Water vapour"]
+          "distractors": ["Liquid", "Gas", "Water vapour"],
+          "whyRight": "The particles in a solid are held tightly together. A solid, such as a brick, keeps its shape wherever you put it.",
+          "whyNot": "A liquid flows and takes the shape of its container. A gas spreads out to fill all the space. Water vapour is a gas, so it has no shape of its own either."
         },
         {
           "ask": "Which state of matter spreads out the most to fill its container?",
           "answer": "Gas",
-          "distractors": ["Solid", "Liquid", "Ice"]
+          "distractors": ["Solid", "Liquid", "Ice"],
+          "whyRight": "The particles in a gas move about freely in all directions. They spread out until they fill the whole container.",
+          "whyNot": "A solid keeps its own shape, and ice is a solid. A liquid flows to fill the bottom of its container, but it does not spread up to fill all the space."
         }
       ]
     },
@@ -545,12 +689,16 @@
         {
           "ask": "Which would you use to measure the temperature of warm water?",
           "answer": "Thermometer",
-          "distractors": ["Ruler", "Measuring jug", "Stopwatch"]
+          "distractors": ["Ruler", "Measuring jug", "Stopwatch"],
+          "whyRight": "A thermometer measures temperature in degrees Celsius. Put the end in the water, wait for the reading to stop changing, and then read the scale.",
+          "whyNot": "A ruler measures length. A measuring jug measures the volume of a liquid, which is how much there is. A stopwatch measures time."
         },
         {
           "ask": "Which would you use to measure how much water is left in a dish?",
           "answer": "Measuring jug",
-          "distractors": ["Thermometer", "Stopwatch", "Magnifying glass"]
+          "distractors": ["Thermometer", "Stopwatch", "Magnifying glass"],
+          "whyRight": "A measuring jug has a scale marked in millilitres. Pour the water in and read the scale at the water's surface to find its volume.",
+          "whyNot": "A thermometer measures temperature and a stopwatch measures time. A magnifying glass makes small things look bigger. None of them measures an amount of water."
         },
         {
           "ask": "You test if warmth makes water evaporate faster. What should you change?",
@@ -559,17 +707,23 @@
             "Amount of water",
             "Size of the dish",
             "Type of liquid"
-          ]
+          ],
+          "whyRight": "In a fair test you change only the thing you are testing. This test is about warmth, so you put the water in places with different temperatures.",
+          "whyNot": "If the amount of water, the size of the dish or the type of liquid changed as well, you could not tell what had made the difference. Those three should stay the same."
         },
         {
           "ask": "You test if warmth makes water evaporate faster. What must stay the same?",
           "answer": "Amount of water",
-          "distractors": ["The temperature", "Nothing at all", "The results"]
+          "distractors": ["The temperature", "Nothing at all", "The results"],
+          "whyRight": "A small amount of water dries up sooner than a large amount. Each dish must start with the same amount, or the test would not be fair.",
+          "whyNot": "The temperature is what you are testing, so it has to change. If nothing at all stayed the same, the test would be unfair. The results are what you find out, so you cannot fix them."
         },
         {
           "ask": "What is the best way to record the water level in a dish every day for a week?",
           "answer": "In a table",
-          "distractors": ["Guess at the end", "Remember it", "Ask a friend"]
+          "distractors": ["Guess at the end", "Remember it", "Ask a friend"],
+          "whyRight": "A table keeps each day's measurement next to its day. You can compare the numbers easily and turn them into a graph.",
+          "whyNot": "A guess at the end is not a measurement. It is easy to forget a week of numbers. A friend has no better way to know them unless somebody wrote them down."
         },
         {
           "ask": "Dish A in the sun dried in 2 days. Dish B in the shade took 5. What can you conclude?",
@@ -578,17 +732,23 @@
             "Shade speeds drying",
             "Sun stops drying",
             "Dishes do not matter"
-          ]
+          ],
+          "whyRight": "The only difference was that dish A was in the warm sun. It dried 3 days sooner, so warmth makes water evaporate faster.",
+          "whyNot": "The shaded dish took longer, so shade does not speed up drying. The sunny dish dried first, so the Sun did not stop it. This test compared two places and not two sorts of dish."
         },
         {
           "ask": "Which would you use to measure how loud a sound is?",
           "answer": "Data logger",
-          "distractors": ["Thermometer", "Ruler", "Stopwatch"]
+          "distractors": ["Thermometer", "Ruler", "Stopwatch"],
+          "whyRight": "A data logger with a sound sensor measures how loud a sound is, in units called decibels. It can record the readings for you as well.",
+          "whyNot": "A thermometer measures temperature, a ruler measures length and a stopwatch measures time. None of them can pick up sound."
         },
         {
           "ask": "You test which material best muffles a sound. What must stay the same?",
           "answer": "The sound used",
-          "distractors": ["The material", "Nothing at all", "The winner"]
+          "distractors": ["The material", "Nothing at all", "The winner"],
+          "whyRight": "If one sound was louder to start with, you could not compare the materials fairly. Using the same sound each time means that only the material changes.",
+          "whyNot": "The material is what you are testing, so it has to change. If nothing stayed the same, the test would not be fair. The winner is the result, and you only find that out at the end."
         }
       ]
     }

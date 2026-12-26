@@ -17,47 +17,65 @@
         {
           "ask": "1/2 + 1/3 = ?",
           "answer": "5/6",
-          "distractors": ["2/5", "2/6", "1/6"]
+          "distractors": ["2/5", "2/6", "1/6"],
+          "whyRight": "Halves and thirds are different sizes, so use a common denominator of 6. 1/2 = 3/6 and 1/3 = 2/6, and 3/6 + 2/6 = 5/6.",
+          "whyNot": "2/5 adds the numerators and the denominators, which gives less than the 1/2 you started with. 2/6 uses sixths but does not change the numerators to match. 1/6 subtracts instead of adding."
         },
         {
           "ask": "3/4 − 1/3 = ?",
           "answer": "5/12",
-          "distractors": ["2/12", "1/4", "7/12"]
+          "distractors": ["2/12", "1/4", "7/12"],
+          "whyRight": "Use a common denominator of 12. 3/4 = 9/12 and 1/3 = 4/12, and 9/12 − 4/12 = 5/12.",
+          "whyNot": "2/12 uses twelfths but just subtracts the original numerators, 3 − 1. 1/4 multiplies the two fractions, because 3/12 = 1/4. 7/12 is two twelfths too many, a slip in 9 − 4."
         },
         {
           "ask": "2/5 + 3/10 = ?",
           "answer": "7/10",
-          "distractors": ["5/15", "6/10", "7/20"]
+          "distractors": ["5/15", "6/10", "7/20"],
+          "whyRight": "10 is a multiple of 5, so change the fifths to tenths. 2/5 = 4/10, and 4/10 + 3/10 = 7/10.",
+          "whyNot": "5/15 adds the numerators and the denominators. 6/10 is one tenth too few, a slip in 4 + 3. 7/20 finds the right numerator but then adds the two denominators of 10."
         },
         {
           "ask": "5/6 − 1/4 = ?",
           "answer": "7/12",
-          "distractors": ["4/6", "4/24", "1/2"]
+          "distractors": ["4/6", "4/24", "1/2"],
+          "whyRight": "Use a common denominator of 12. 5/6 = 10/12 and 1/4 = 3/12, and 10/12 − 3/12 = 7/12.",
+          "whyNot": "4/6 just subtracts the numerators and ignores that quarters are not sixths. 4/24 does the same with a denominator of 6 × 4. 1/2 is 6/12, so it is one twelfth too few."
         },
         {
           "ask": "7/8 − 1/2 = ?",
           "answer": "3/8",
-          "distractors": ["6/6", "1/8", "5/8"]
+          "distractors": ["6/6", "1/8", "5/8"],
+          "whyRight": "8 is a multiple of 2, so change the half to eighths. 1/2 = 4/8, and 7/8 − 4/8 = 3/8.",
+          "whyNot": "6/6 subtracts the numerators and the denominators, and it equals 1, which is more than 7/8. 5/8 subtracts only 2/8, which is a quarter. 1/8 subtracts 6/8, which is three quarters."
         },
         {
           "ask": "2/3 + 3/4 = ?",
           "answer": "1 5/12",
-          "distractors": ["5/7", "5/12", "1 1/12"]
+          "distractors": ["5/7", "5/12", "1 1/12"],
+          "whyRight": "Use a common denominator of 12. 2/3 = 8/12 and 3/4 = 9/12, which total 17/12. As 12/12 is one whole, that is 1 5/12.",
+          "whyNot": "5/7 adds the numerators and the denominators, yet both fractions are over a half, so the total must be more than 1. 5/12 loses the whole one. 1 1/12 is 13/12, so it is four twelfths too few."
         },
         {
           "ask": "1 1/2 + 2 1/4 = ?",
           "answer": "3 3/4",
-          "distractors": ["3 2/6", "3 2/4", "4 1/4"]
+          "distractors": ["3 2/6", "3 2/4", "4 1/4"],
+          "whyRight": "Add the wholes: 1 + 2 = 3. Then add the fractions with a common denominator: 1/2 = 2/4, and 2/4 + 1/4 = 3/4. The total is 3 3/4.",
+          "whyNot": "3 2/6 adds the numerators and the denominators of the fractions. 3 2/4 uses quarters but treats 1/2 as 1/4 instead of 2/4. 4 1/4 is a half too much."
         },
         {
           "ask": "3 1/3 − 1 1/2 = ?",
           "answer": "1 5/6",
-          "distractors": ["2 1/6", "1 1/6", "2 5/6"]
+          "distractors": ["2 1/6", "1 1/6", "2 5/6"],
+          "whyRight": "Change both to sixths as improper fractions. 3 1/3 = 20/6 and 1 1/2 = 9/6. Then 20/6 − 9/6 = 11/6, which is 1 5/6.",
+          "whyNot": "2 1/6 finds 1/2 − 1/3, which swaps the fractions round. 2 5/6 exchanges a whole for sixths but forgets to take that whole off the 3. 1 1/6 is four sixths too few."
         },
         {
           "ask": "4 − 2 1/3 = ?",
           "answer": "1 2/3",
-          "distractors": ["2 1/3", "2 2/3", "1 1/3"]
+          "distractors": ["2 1/3", "2 2/3", "1 1/3"],
+          "whyRight": "Take away the 2 wholes first: 4 − 2 = 2. Then take away the third: 2 − 1/3 = 1 2/3, because one whole is 3/3.",
+          "whyNot": "2 1/3 is the amount subtracted, or 4 − 2 with the third left on. 2 2/3 breaks up a whole to take off the third but forgets to count that whole as used. 1 1/3 is one third too few, because 2 1/3 + 1 1/3 is only 3 2/3."
         }
       ]
     },
@@ -76,52 +94,72 @@
         {
           "ask": "1/4 × 1/2 = ?",
           "answer": "1/8",
-          "distractors": ["2/6", "1/6", "2/8"]
+          "distractors": ["2/6", "1/6", "2/8"],
+          "whyRight": "To multiply fractions, multiply the numerators and multiply the denominators: 1 × 1 = 1 and 4 × 2 = 8. Half of a quarter is an eighth.",
+          "whyNot": "2/6 adds the numerators and the denominators. 1/6 multiplies the numerators but adds the denominators. 2/8 adds the numerators, and it equals 1/4, so it has not been halved."
         },
         {
           "ask": "1/2 × 1/2 = ?",
           "answer": "1/4",
-          "distractors": ["1", "1/2", "1/8"]
+          "distractors": ["1", "1/2", "1/8"],
+          "whyRight": "Multiply the numerators and multiply the denominators: 1 × 1 = 1 and 2 × 2 = 4. It means half of a half, which is a quarter.",
+          "whyNot": "1 is what you get by adding two halves. 1/2 leaves the fraction as it was, but half of a half must be smaller. 1/8 is three halves multiplied together, one too many."
         },
         {
           "ask": "2/3 × 3/4 = ?",
           "answer": "1/2",
-          "distractors": ["5/7", "6/7", "8/9"]
+          "distractors": ["5/7", "6/7", "8/9"],
+          "whyRight": "Multiply the numerators and the denominators: 2 × 3 = 6 and 3 × 4 = 12. Then divide both by 6 to simplify 6/12 to 1/2.",
+          "whyNot": "5/7 adds the numerators and the denominators. 6/7 multiplies the numerators but adds the denominators. 8/9 comes from dividing 2/3 by 3/4 instead of multiplying."
         },
         {
           "ask": "3/5 × 1/3 = ?",
           "answer": "1/5",
-          "distractors": ["4/8", "3/8", "9/5"]
+          "distractors": ["4/8", "3/8", "9/5"],
+          "whyRight": "Multiply the numerators and the denominators: 3 × 1 = 3 and 5 × 3 = 15. Then divide both by 3 to simplify 3/15 to 1/5.",
+          "whyNot": "4/8 adds the numerators and the denominators. 3/8 multiplies the numerators but adds the denominators. 9/5 divides by 1/3 instead of multiplying, and a third of 3/5 cannot be more than 1."
         },
         {
           "ask": "5/6 × 2/5 = ?",
           "answer": "1/3",
-          "distractors": ["7/11", "10/11", "2/3"]
+          "distractors": ["7/11", "10/11", "2/3"],
+          "whyRight": "Multiply the numerators and the denominators: 5 × 2 = 10 and 6 × 5 = 30. Then divide both by 10 to simplify 10/30 to 1/3.",
+          "whyNot": "7/11 adds the numerators and the denominators. 10/11 multiplies the numerators but adds the denominators. 2/3 is 20/30, so it is double the true product."
         },
         {
           "ask": "3/8 × 2/3 = ?",
           "answer": "1/4",
-          "distractors": ["5/11", "6/11", "5/24"]
+          "distractors": ["5/11", "6/11", "5/24"],
+          "whyRight": "Multiply the numerators and the denominators: 3 × 2 = 6 and 8 × 3 = 24. Then divide both by 6 to simplify 6/24 to 1/4.",
+          "whyNot": "5/11 adds the numerators and the denominators. 6/11 multiplies the numerators but adds the denominators. 5/24 multiplies the denominators but adds the numerators."
         },
         {
           "ask": "1/3 ÷ 2 = ?",
           "answer": "1/6",
-          "distractors": ["2/3", "1/5", "3/2"]
+          "distractors": ["2/3", "1/5", "3/2"],
+          "whyRight": "Dividing by 2 means finding half. Cutting each third into 2 equal pieces makes sixths, so half of 1/3 is 1/6. In numbers, multiply the denominator: 3 × 2 = 6.",
+          "whyNot": "2/3 multiplies by 2 instead of dividing, so it is larger than 1/3. 1/5 adds 2 to the denominator instead of multiplying it. 3/2 turns the 1/3 upside down before halving it."
         },
         {
           "ask": "3/4 ÷ 3 = ?",
           "answer": "1/4",
-          "distractors": ["9/4", "3/7", "1/12"]
+          "distractors": ["9/4", "3/7", "1/12"],
+          "whyRight": "3/4 is three quarters. Share three quarters equally between 3 and each share is one quarter, 1/4.",
+          "whyNot": "9/4 multiplies by 3 instead of dividing. 3/7 adds 3 to the denominator. 1/12 divides the numerator by 3 and also multiplies the denominator by 3, so it divides twice."
         },
         {
           "ask": "2/5 ÷ 4 = ?",
           "answer": "1/10",
-          "distractors": ["8/5", "2/9", "1/20"]
+          "distractors": ["8/5", "2/9", "1/20"],
+          "whyRight": "To divide a fraction by 4, multiply the denominator by 4: 2/5 ÷ 4 = 2/20. Then divide both numbers by 2 to simplify it to 1/10.",
+          "whyNot": "8/5 multiplies by 4 instead of dividing. 2/9 adds 4 to the denominator instead of multiplying it. 1/20 halves the numerator of 2/20 but forgets to halve the denominator too."
         },
         {
           "ask": "4/7 ÷ 2 = ?",
           "answer": "2/7",
-          "distractors": ["8/7", "2/14", "4/9"]
+          "distractors": ["8/7", "2/14", "4/9"],
+          "whyRight": "4/7 is four sevenths. Share four sevenths equally between 2 and each share is two sevenths, 2/7.",
+          "whyNot": "8/7 multiplies by 2 instead of dividing. 2/14 halves the numerator and also doubles the denominator, so it divides twice. 4/9 adds 2 to the denominator."
         }
       ]
     },
@@ -140,52 +178,72 @@
         {
           "ask": "What is 15% of 360?",
           "answer": "54",
-          "distractors": ["36", "24", "45"]
+          "distractors": ["36", "24", "45"],
+          "whyRight": "Split 15% into 10% and 5%. 10% of 360 is 360 ÷ 10 = 36, and 5% is half of that, 18. Then 36 + 18 = 54.",
+          "whyNot": "36 is only 10%, so the 5% is missing. 24 is 360 ÷ 15, but 15% means 15 out of every 100. 45 adds 9 instead of 18, which halves the 10% twice."
         },
         {
           "ask": "What is 10% of 80?",
           "answer": "8",
-          "distractors": ["10", "80", "0.8"]
+          "distractors": ["10", "80", "0.8"],
+          "whyRight": "Percent means \"out of 100\", so 10% is 10/100, or one tenth. 80 ÷ 10 = 8.",
+          "whyNot": "10 is the percentage itself, not 10% of 80. 80 is the whole amount, or 100%. 0.8 is 80 ÷ 100, which is only 1%."
         },
         {
           "ask": "What is 25% of 60?",
           "answer": "15",
-          "distractors": ["25", "6", "20"]
+          "distractors": ["25", "6", "20"],
+          "whyRight": "25% is 25/100, which simplifies to 1/4. 60 ÷ 4 = 15.",
+          "whyNot": "25 is the percentage itself, not 25% of 60. 6 is only 10% of 60. 20 is 60 ÷ 3, which is one third, not one quarter."
         },
         {
           "ask": "What is 50% of 140?",
           "answer": "70",
-          "distractors": ["50", "7", "14"]
+          "distractors": ["50", "7", "14"],
+          "whyRight": "50% is 50/100, which simplifies to 1/2. 140 ÷ 2 = 70.",
+          "whyNot": "50 is the percentage itself, not 50% of 140. 14 is only 10% of 140. 7 is only 5%, or half with the final digit missing."
         },
         {
           "ask": "What is 75% of 200?",
           "answer": "150",
-          "distractors": ["75", "50", "125"]
+          "distractors": ["75", "50", "125"],
+          "whyRight": "75% is 75/100, which simplifies to 3/4. One quarter of 200 is 50, and 3 × 50 = 150.",
+          "whyNot": "75 is the percentage itself, or 75% of 100, but the amount is 200. 50 is only one quarter, 25%. 125 is only 62.5% of 200, as it is 25 short."
         },
         {
           "ask": "What is 5% of 40?",
           "answer": "2",
-          "distractors": ["4", "5", "20"]
+          "distractors": ["4", "5", "20"],
+          "whyRight": "Find 10% first: 40 ÷ 10 = 4. 5% is half of 10%, so halve it: 4 ÷ 2 = 2.",
+          "whyNot": "4 is 10% of 40, so it still needs halving. 5 is the percentage itself, not 5% of 40. 20 is half of 40, which is 50%."
         },
         {
           "ask": "What is 30% of £70?",
           "answer": "£21",
-          "distractors": ["£30", "£7", "£24"]
+          "distractors": ["£30", "£7", "£24"],
+          "whyRight": "Find 10% first: £70 ÷ 10 = £7. 30% is three lots of 10%, so 3 × £7 = £21.",
+          "whyNot": "£7 is only 10%. £30 is the percentage with a pound sign, or 30% of £100. £24 is 3 × £8, a times table slip."
         },
         {
           "ask": "What is 1% of 600?",
           "answer": "6",
-          "distractors": ["60", "1", "600"]
+          "distractors": ["60", "1", "600"],
+          "whyRight": "1% means 1 out of every 100, so divide by 100. 600 ÷ 100 = 6.",
+          "whyNot": "60 is 600 ÷ 10, which is 10%. 1 is the percentage itself, not 1% of 600. 600 is the whole amount, or 100%."
         },
         {
           "ask": "What is 60% of 25?",
           "answer": "15",
-          "distractors": ["16", "6", "10"]
+          "distractors": ["16", "6", "10"],
+          "whyRight": "Find 10% first: 25 ÷ 10 = 2.5. 60% is six lots of 10%, so 6 × 2.5 = 15.",
+          "whyNot": "10 is 40% of 25, the part left over after 60%. 6 treats 10% of 25 as 1 instead of 2.5. 16 is 64% of 25, so it is just 1 too many."
         },
         {
           "ask": "Which amount is the largest?",
           "answer": "20% of 80",
-          "distractors": ["30% of 50", "10% of 120", "50% of 28"]
+          "distractors": ["30% of 50", "10% of 120", "50% of 28"],
+          "whyRight": "Work out each amount before comparing. 20% of 80 is 8 × 2 = 16, which is larger than 15, 14 or 12.",
+          "whyNot": "30% of 50 is 15 and 50% of 28 is 14, so a larger percentage does not always give a larger amount. 10% of 120 is only 12, although 120 is the largest starting number."
         }
       ]
     },
@@ -204,53 +262,73 @@
         {
           "ask": "n + 7 = 15. What is n?",
           "answer": "8",
-          "distractors": ["22", "7", "9"]
+          "distractors": ["22", "7", "9"],
+          "whyRight": "The equation says a number plus 7 makes 15. Subtraction undoes addition, so n = 15 − 7 = 8. Check: 8 + 7 = 15.",
+          "whyNot": "22 adds 7 to 15 instead of subtracting it. 7 is the number already in the equation, and 7 + 7 is only 14. 9 is one too many, because 9 + 7 = 16."
         },
         {
           "ask": "4y = 28. What is y?",
           "answer": "7",
-          "distractors": ["24", "32", "112"]
+          "distractors": ["24", "32", "112"],
+          "whyRight": "4y means 4 × y. Division undoes multiplication, so y = 28 ÷ 4 = 7. Check: 4 × 7 = 28.",
+          "whyNot": "24 is 28 − 4 and 32 is 28 + 4, but 4y means multiply, not add or subtract. 112 is 28 × 4, which multiplies again instead of dividing."
         },
         {
           "ask": "30 − m = 12. What is m?",
           "answer": "18",
-          "distractors": ["42", "12", "28"]
+          "distractors": ["42", "12", "28"],
+          "whyRight": "The equation says 30 take away a number leaves 12. The missing part is the difference, so m = 30 − 12 = 18. Check: 30 − 18 = 12.",
+          "whyNot": "42 adds 30 and 12 instead of finding the difference. 12 is what is left, not what was taken away. 28 would leave only 2."
         },
         {
           "ask": "If a = 5, what is 3a + 2?",
           "answer": "17",
-          "distractors": ["37", "10", "15"]
+          "distractors": ["37", "10", "15"],
+          "whyRight": "3a means 3 × a. Substitute 5 for a: 3 × 5 = 15, and then 15 + 2 = 17.",
+          "whyNot": "37 reads 3a as the number 35, but it means 3 × 5. 10 adds 3 + 5 + 2 instead of multiplying first. 15 stops before adding the 2."
         },
         {
           "ask": "6 + k = 2k. What is k?",
           "answer": "6",
-          "distractors": ["3", "12", "2"]
+          "distractors": ["3", "12", "2"],
+          "whyRight": "2k means k + k. So 6 + k = k + k, and taking one k from each side leaves 6 = k. Check: 6 + 6 = 12 and 2 × 6 = 12.",
+          "whyNot": "3 halves the 6, but 6 + 3 = 9 while 2 × 3 = 6. 12 is the value of each side, not of k. With 2, the sides are 8 and 4, so they do not balance."
         },
         {
           "ask": "Perimeter of a square: P = 4s. If s = 6 cm, what is P?",
           "answer": "24 cm",
-          "distractors": ["36 cm", "10 cm", "12 cm"]
+          "distractors": ["36 cm", "10 cm", "12 cm"],
+          "whyRight": "4s means 4 × s, because a square has four equal sides. Substitute 6 for s: 4 × 6 = 24 cm.",
+          "whyNot": "36 is 6 × 6, which gives the area in cm², not the perimeter. 10 adds 4 + 6 instead of multiplying. 12 counts only two of the four sides."
         },
         {
           "ask": "Taxi cost = £2 + £3 per mile. What does a 4 mile ride cost?",
           "answer": "£14",
           "distractors": ["£20", "£9", "£12"],
-          "model": "taxi"
+          "model": "taxi",
+          "whyRight": "The £3 is charged for every mile, so 4 miles cost 4 × £3 = £12. The £2 is charged once, so £12 + £2 = £14.",
+          "whyNot": "£20 charges the £2 for every mile as well, giving £5 × 4. £9 just adds 2 + 3 + 4. £12 leaves out the £2 charge."
         },
         {
           "ask": "a + b = 10. Which pair works?",
           "answer": "a = 3, b = 7",
-          "distractors": ["a = 4, b = 7", "a = 2, b = 9", "a = 5, b = 6"]
+          "distractors": ["a = 4, b = 7", "a = 2, b = 9", "a = 5, b = 6"],
+          "whyRight": "Substitute each pair into a + b and see whether the total is 10. 3 + 7 = 10, so this pair satisfies the equation.",
+          "whyNot": "4 + 7, 2 + 9 and 5 + 6 all make 11, so each pair is one too many. They are close, but both sides of an equation must be exactly equal."
         },
         {
           "ask": "2x + y = 12. Which pair works?",
           "answer": "x = 4, y = 4",
-          "distractors": ["x = 5, y = 3", "x = 3, y = 5", "x = 2, y = 9"]
+          "distractors": ["x = 5, y = 3", "x = 3, y = 5", "x = 2, y = 9"],
+          "whyRight": "2x means 2 × x. Substitute x = 4 and y = 4: 2 × 4 = 8, and 8 + 4 = 12, so this pair satisfies the equation.",
+          "whyNot": "x = 5, y = 3 gives 10 + 3 = 13. x = 3, y = 5 gives 6 + 5 = 11. x = 2, y = 9 gives 4 + 9 = 13. Each is one away from 12."
         },
         {
           "ask": "a + b = 5 and a, b are whole numbers from 1 to 4. How many pairs (a, b)?",
           "answer": "4",
-          "distractors": ["2", "5", "6"]
+          "distractors": ["2", "5", "6"],
+          "whyRight": "Work through the values of a in order: (1, 4), (2, 3), (3, 2) and (4, 1). That makes 4 pairs, because a and b can each take either value.",
+          "whyNot": "2 counts (1, 4) and (4, 1) as the same, but a and b have swapped values, so they are different pairs. 5 is the total, not the number of pairs. 6 is more than the four possible values of a, and each a allows only one b."
         }
       ]
     },
@@ -269,52 +347,72 @@
         {
           "ask": "5 miles is about how many kilometres?",
           "answer": "8 km",
-          "distractors": ["5 km", "3 km", "10 km"]
+          "distractors": ["5 km", "3 km", "10 km"],
+          "whyRight": "A useful fact to remember is that 5 miles is about 8 km. A kilometre is shorter than a mile, so you need more of them.",
+          "whyNot": "5 km treats a kilometre as the same length as a mile. 3 km goes the wrong way, because it is about 5 km that makes 3 miles. 10 km doubles the 5, but a mile is only about 1.6 km."
         },
         {
           "ask": "About how many miles is 40 km?",
           "answer": "25 miles",
-          "distractors": ["64 miles", "40 miles", "50 miles"]
+          "distractors": ["64 miles", "40 miles", "50 miles"],
+          "whyRight": "5 miles is about 8 km. There are 40 ÷ 8 = 5 lots of 8 km, so there are 5 × 5 = 25 miles.",
+          "whyNot": "64 multiplies by 1.6 instead of dividing, but there must be fewer miles than kilometres. 40 treats the two units as equal. 50 uses 10 miles for every 8 km, which is double the true number."
         },
         {
           "ask": "About how many kilometres is 15 miles?",
           "answer": "24 km",
-          "distractors": ["9 km", "20 km", "30 km"]
+          "distractors": ["9 km", "20 km", "30 km"],
+          "whyRight": "5 miles is about 8 km. There are 15 ÷ 5 = 3 lots of 5 miles, so there are 3 × 8 = 24 km.",
+          "whyNot": "9 km converts the wrong way, because there must be more kilometres than miles. 20 km just adds 5. 30 km doubles the 15, but a mile is only about 1.6 km."
         },
         {
           "ask": "What is 3.075 kg in grams?",
           "answer": "3,075 g",
-          "distractors": ["3,750 g", "307.5 g", "3,705 g"]
+          "distractors": ["3,750 g", "307.5 g", "3,705 g"],
+          "whyRight": "There are 1,000 g in 1 kg, so multiply by 1,000. Each digit moves three places to the left: 3.075 × 1,000 = 3,075 g.",
+          "whyNot": "3,750 g and 3,705 g use the right digits in the wrong places: .075 of a kilogram is 75 g, not 750 g or 705 g. 307.5 g multiplies by only 100."
         },
         {
           "ask": "What is 2,450 ml in litres?",
           "answer": "2.45 litres",
-          "distractors": ["24.5 litres", "0.245 litres", "2.045 litres"]
+          "distractors": ["24.5 litres", "0.245 litres", "2.045 litres"],
+          "whyRight": "There are 1,000 ml in 1 litre, so divide by 1,000. Each digit moves three places to the right: 2,450 ÷ 1,000 = 2.45 litres.",
+          "whyNot": "24.5 litres divides by only 100, and 0.245 litres divides by 10,000. 2.045 litres puts the 4 in the hundredths place, which would be 2,045 ml."
         },
         {
           "ask": "What is 0.125 km in metres?",
           "answer": "125 m",
-          "distractors": ["12.5 m", "1,250 m", "1.25 m"]
+          "distractors": ["12.5 m", "1,250 m", "1.25 m"],
+          "whyRight": "There are 1,000 m in 1 km, so multiply by 1,000. 0.125 × 1,000 = 125 m, which is one eighth of a kilometre.",
+          "whyNot": "12.5 m multiplies by only 100, and 1.25 m multiplies by only 10. 1,250 m multiplies by 10,000, and it is longer than a whole kilometre."
         },
         {
           "ask": "What is 375 cm in metres?",
           "answer": "3.75 m",
-          "distractors": ["37.5 m", "0.375 m", "3,750 m"]
+          "distractors": ["37.5 m", "0.375 m", "3,750 m"],
+          "whyRight": "There are 100 cm in 1 m, so divide by 100. 375 ÷ 100 = 3.75 m.",
+          "whyNot": "37.5 m divides by only 10. 0.375 m divides by 1,000, which is for changing millimetres to metres. 3,750 m multiplies by 10, and that is almost 4 km."
         },
         {
           "ask": "What is 150 minutes in hours?",
           "answer": "2.5 hours",
-          "distractors": ["1.5 hours", "2.3 hours", "15 hours"]
+          "distractors": ["1.5 hours", "2.3 hours", "15 hours"],
+          "whyRight": "There are 60 minutes in an hour, so divide by 60. 150 ÷ 60 = 2 remainder 30, and 30 minutes is half an hour, which is 0.5. That makes 2.5 hours.",
+          "whyNot": "2.3 hours writes 2 hours 30 minutes with a decimal point, but .3 of an hour is only 18 minutes. 1.5 hours is 90 minutes. 15 hours divides by 10 instead of 60."
         },
         {
           "ask": "What is 4.2 m in millimetres?",
           "answer": "4,200 mm",
-          "distractors": ["420 mm", "42 mm", "42,000 mm"]
+          "distractors": ["420 mm", "42 mm", "42,000 mm"],
+          "whyRight": "There are 1,000 mm in 1 m, so multiply by 1,000. 4.2 × 1,000 = 4,200 mm.",
+          "whyNot": "420 multiplies by 100, which gives centimetres. 42 multiplies by only 10. 42,000 multiplies by 10,000, and that many millimetres would be 42 m."
         },
         {
           "ask": "What is 9 g in kilograms?",
           "answer": "0.009 kg",
-          "distractors": ["0.09 kg", "0.9 kg", "9,000 kg"]
+          "distractors": ["0.09 kg", "0.9 kg", "9,000 kg"],
+          "whyRight": "There are 1,000 g in 1 kg, so divide by 1,000. The 9 moves three places to the right, into the thousandths place: 0.009 kg.",
+          "whyNot": "0.09 kg is 90 g and 0.9 kg is 900 g, so the 9 has not moved far enough. 9,000 kg multiplies by 1,000 instead of dividing, and is heavier than an elephant."
         }
       ]
     },
@@ -333,54 +431,74 @@
         {
           "ask": "What is the mean of 4, 6 and 8?",
           "answer": "6",
-          "distractors": ["18", "8", "5"]
+          "distractors": ["18", "8", "5"],
+          "whyRight": "To find the mean, add the values and divide by how many there are. 4 + 6 + 8 = 18, and 18 ÷ 3 = 6.",
+          "whyNot": "18 is the total, before dividing by 3. 8 is the largest value. 5 is the mean of just 4 and 6, which leaves out the 8."
         },
         {
           "ask": "What is the mean of 3, 5, 7 and 9?",
           "answer": "6",
-          "distractors": ["24", "5", "7"]
+          "distractors": ["24", "5", "7"],
+          "whyRight": "To find the mean, add the values and divide by how many there are. 3 + 5 + 7 + 9 = 24, and 24 ÷ 4 = 6.",
+          "whyNot": "24 is the total, before dividing by 4. 5 and 7 are the two middle values, but the mean lies halfway between them."
         },
         {
           "ask": "What is the mean of 10, 20, 30, 40 and 50?",
           "answer": "30",
-          "distractors": ["150", "25", "50"]
+          "distractors": ["150", "25", "50"],
+          "whyRight": "To find the mean, add the values and divide by how many there are. 10 + 20 + 30 + 40 + 50 = 150, and 150 ÷ 5 = 30.",
+          "whyNot": "150 is the total, before dividing by 5. 25 is the mean of 10, 20, 30 and 40, which leaves out the 50. 50 is the largest value."
         },
         {
           "ask": "What is the mean of 2, 2 and 5?",
           "answer": "3",
-          "distractors": ["9", "2", "4"]
+          "distractors": ["9", "2", "4"],
+          "whyRight": "To find the mean, add the values and divide by how many there are. 2 + 2 + 5 = 9, and 9 ÷ 3 = 3.",
+          "whyNot": "9 is the total, before dividing by 3. 2 is the most common value, which is called the mode. 4 is too large, because three 4s would total 12."
         },
         {
           "ask": "What is the mean of 0, 0 and 9?",
           "answer": "3",
-          "distractors": ["9", "0", "4.5"]
+          "distractors": ["9", "0", "4.5"],
+          "whyRight": "Every value counts, even a zero. 0 + 0 + 9 = 9, and there are 3 values, so 9 ÷ 3 = 3.",
+          "whyNot": "9 is the total, before dividing by 3. 0 is the most common value, called the mode, not the mean. 4.5 divides by 2, which counts only one of the two zeros."
         },
         {
           "ask": "What is the mean of 1.5, 2.5 and 3.5?",
           "answer": "2.5",
-          "distractors": ["7.5", "3", "2"]
+          "distractors": ["7.5", "3", "2"],
+          "whyRight": "To find the mean, add the values and divide by how many there are. 1.5 + 2.5 + 3.5 = 7.5, and 7.5 ÷ 3 = 2.5.",
+          "whyNot": "7.5 is the total, before dividing by 3. 3 is the number of values, or the mean of just 2.5 and 3.5. 2 is the mean of just 1.5 and 2.5."
         },
         {
           "ask": "Temperatures were 5°C, 9°C, 7°C and 11°C. What is the mean?",
           "answer": "8°C",
           "distractors": ["32°C", "7°C", "6°C"],
-          "model": "thermometer"
+          "model": "thermometer",
+          "whyRight": "To find the mean, add the values and divide by how many there are. 5 + 9 + 7 + 11 = 32, and 32 ÷ 4 = 8°C.",
+          "whyNot": "32°C is the total, and a mean can never be hotter than the hottest day. 7°C is one of the readings, but it is below the mean. 6°C is the mean of just 5°C and 7°C."
         },
         {
           "ask": "Books read: Monday 12, Tuesday 8, Wednesday 10. What is the mean per day?",
           "answer": "10",
           "distractors": ["30", "8", "12"],
-          "model": "book"
+          "model": "book",
+          "whyRight": "To find the mean, add the values and divide by the number of days. 12 + 8 + 10 = 30, and 30 ÷ 3 = 10 books per day.",
+          "whyNot": "30 is the total for all three days, before dividing. 8 is the smallest value, from Tuesday. 12 is the largest value, from Monday."
         },
         {
           "ask": "The mean of 3 numbers is 7. What is their total?",
           "answer": "21",
-          "distractors": ["10", "7", "3"]
+          "distractors": ["10", "7", "3"],
+          "whyRight": "The mean is the total divided by how many numbers there are, so work backwards by multiplying. 3 × 7 = 21.",
+          "whyNot": "10 adds 3 and 7 instead of multiplying. 7 is the mean itself, which is what each number would be if the total were shared equally. 3 is how many numbers there are."
         },
         {
           "ask": "The mean of 4 numbers is 5. Three are 2, 4 and 6. What is the fourth?",
           "answer": "8",
-          "distractors": ["5", "4", "12"]
+          "distractors": ["5", "4", "12"],
+          "whyRight": "Four numbers with a mean of 5 must total 4 × 5 = 20. The three you know total 2 + 4 + 6 = 12, so the fourth is 20 − 12 = 8.",
+          "whyNot": "5 is the mean itself, and it would make the total only 17. 4 is the mean of the three known numbers. 12 is the total of the three known numbers."
         }
       ]
     },
@@ -399,52 +517,72 @@
         {
           "ask": "A triangle has angles 50° and 60°. What is the third angle?",
           "answer": "70°",
-          "distractors": ["250°", "110°", "80°"]
+          "distractors": ["250°", "110°", "80°"],
+          "whyRight": "The angles in a triangle add up to 180°. The two you know total 50° + 60° = 110°, so the third is 180° − 110° = 70°.",
+          "whyNot": "250° subtracts from 360°, which is for a quadrilateral. 110° is the two known angles added together, with the last step missing. 80° would make a total of 190°."
         },
         {
           "ask": "A right-angled triangle has a 35° angle. What is the other angle?",
           "answer": "55°",
-          "distractors": ["145°", "65°", "45°"]
+          "distractors": ["145°", "65°", "45°"],
+          "whyRight": "The angles in a triangle add up to 180°, and the right angle uses 90° of that. The other two share 90°, so the missing one is 90° − 35° = 55°.",
+          "whyNot": "145° subtracts 35° from 180° but forgets the right angle. 65° would make a total of 190°. 45° would be true only if the two smaller angles were equal."
         },
         {
           "ask": "An isosceles triangle has a top angle of 40°. What is each base angle?",
           "answer": "70°",
-          "distractors": ["140°", "50°", "40°"]
+          "distractors": ["140°", "50°", "40°"],
+          "whyRight": "The two base angles of an isosceles triangle are equal. Together they make 180° − 40° = 140°, so each one is 140° ÷ 2 = 70°.",
+          "whyNot": "140° is both base angles together, so it still needs halving. 50° subtracts 40° from 90°, but there is no right angle here. 40° is the top angle, and the equal pair is at the base."
         },
         {
           "ask": "What is each angle in an equilateral triangle?",
           "answer": "60°",
-          "distractors": ["90°", "45°", "180°"]
+          "distractors": ["90°", "45°", "180°"],
+          "whyRight": "An equilateral triangle has three equal angles, and they add up to 180°. So each one is 180° ÷ 3 = 60°.",
+          "whyNot": "90° is a right angle, and three of those would make 270°. 45° would make a total of only 135°. 180° is all three angles added together."
         },
         {
           "ask": "A quadrilateral has angles 90°, 90° and 110°. What is the fourth?",
           "answer": "70°",
-          "distractors": ["110°", "250°", "50°"]
+          "distractors": ["110°", "250°", "50°"],
+          "whyRight": "The angles in a quadrilateral add up to 360°. The three you know total 90° + 90° + 110° = 290°, so the fourth is 360° − 290° = 70°.",
+          "whyNot": "110° repeats the known angle, but that would make 400°. 250° subtracts only the 110° and forgets both right angles. 50° would make a total of only 340°."
         },
         {
           "ask": "A quadrilateral has angles 100°, 80° and 75°. What is the fourth?",
           "answer": "105°",
-          "distractors": ["75°", "85°", "255°"]
+          "distractors": ["75°", "85°", "255°"],
+          "whyRight": "The angles in a quadrilateral add up to 360°. The three you know total 100° + 80° + 75° = 255°, so the fourth is 360° − 255° = 105°.",
+          "whyNot": "255° is the three known angles added together, with the last step missing. 75° repeats a known angle and would make only 330°. 85° is 20° too small, as the total would be 340°."
         },
         {
           "ask": "Two lines cross. One angle is 65°. What is the vertically opposite angle?",
           "answer": "65°",
-          "distractors": ["115°", "25°", "295°"]
+          "distractors": ["115°", "25°", "295°"],
+          "whyRight": "When two straight lines cross, the angles facing each other are vertically opposite, and they are always equal. So it is also 65°.",
+          "whyNot": "115° is the angle next to it, because those two make a straight line: 180° − 65°. 25° subtracts from 90°, but there is no right angle here. 295° subtracts from 360°, which gives all the other angles together."
         },
         {
           "ask": "Two lines cross. One angle is 130°. What is the angle next to it?",
           "answer": "50°",
-          "distractors": ["130°", "230°", "40°"]
+          "distractors": ["130°", "230°", "40°"],
+          "whyRight": "Angles next to each other on a straight line add up to 180°. So this angle is 180° − 130° = 50°.",
+          "whyNot": "130° is the vertically opposite angle, the one facing it. 230° subtracts from 360°, which gives all the other angles together. 40° subtracts 90° from 130°, but there is no right angle here."
         },
         {
           "ask": "Angles on a straight line are 47° and ?",
           "answer": "133°",
-          "distractors": ["143°", "43°", "313°"]
+          "distractors": ["143°", "43°", "313°"],
+          "whyRight": "Angles on a straight line add up to 180°. So the missing angle is 180° − 47° = 133°.",
+          "whyNot": "143° is 10° too big, which is easy to do if you forget to exchange a ten. 43° subtracts from 90°, which is for a right angle. 313° subtracts from 360°, which is for angles around a point."
         },
         {
           "ask": "What is each interior angle of a regular hexagon?",
           "answer": "120°",
-          "distractors": ["60°", "108°", "135°"]
+          "distractors": ["60°", "108°", "135°"],
+          "whyRight": "A hexagon can be split into 4 triangles from one corner, so its angles total 4 × 180° = 720°. In a regular hexagon all 6 are equal, so each is 720° ÷ 6 = 120°.",
+          "whyNot": "60° is the exterior angle, the turn at each corner. 108° is the interior angle of a regular pentagon, with 5 sides. 135° is the interior angle of a regular octagon, with 8 sides."
         }
       ]
     },
@@ -463,47 +601,65 @@
         {
           "ask": "1,234 × 12 = ?",
           "answer": "14,808",
-          "distractors": ["3,702", "15,808", "14,708"]
+          "distractors": ["3,702", "15,808", "14,708"],
+          "whyRight": "Partition 12 into 10 and 2. 1,234 × 10 = 12,340 and 1,234 × 2 = 2,468. Then 12,340 + 2,468 = 14,808.",
+          "whyNot": "3,702 is 1,234 × 3, which treats the 1 in 12 as one instead of ten. 15,808 is a thousand too many and 14,708 is a hundred too few, which are easy slips when adding the two rows."
         },
         {
           "ask": "2,056 × 24 = ?",
           "answer": "49,344",
-          "distractors": ["12,336", "50,344", "49,244"]
+          "distractors": ["12,336", "50,344", "49,244"],
+          "whyRight": "Partition 24 into 20 and 4. 2,056 × 20 = 41,120 and 2,056 × 4 = 8,224. Then 41,120 + 8,224 = 49,344.",
+          "whyNot": "12,336 is 2,056 × 6, which misses the placeholder zero when multiplying by the 2 tens. 50,344 is a thousand too many and 49,244 is a hundred too few, so a carried digit has gone astray."
         },
         {
           "ask": "3,415 × 32 = ?",
           "answer": "109,280",
-          "distractors": ["17,075", "110,280", "109,180"]
+          "distractors": ["17,075", "110,280", "109,180"],
+          "whyRight": "Partition 32 into 30 and 2. 3,415 × 30 = 102,450 and 3,415 × 2 = 6,830. Then 102,450 + 6,830 = 109,280.",
+          "whyNot": "17,075 is 3,415 × 5, which treats the 3 tens as 3 ones. 110,280 is a thousand too many and 109,180 is a hundred too few, which are easy slips when adding the two rows."
         },
         {
           "ask": "4,700 × 15 = ?",
           "answer": "70,500",
-          "distractors": ["28,200", "71,500", "70,400"]
+          "distractors": ["28,200", "71,500", "70,400"],
+          "whyRight": "Partition 15 into 10 and 5. 4,700 × 10 = 47,000, and 4,700 × 5 is half of that, 23,500. Then 47,000 + 23,500 = 70,500.",
+          "whyNot": "28,200 is 4,700 × 6, which treats the 1 in 15 as one instead of ten. 71,500 is a thousand too many and 70,400 is a hundred too few, which are easy slips when adding the two rows."
         },
         {
           "ask": "1,999 × 21 = ?",
           "answer": "41,979",
-          "distractors": ["5,997", "42,979", "41,879"]
+          "distractors": ["5,997", "42,979", "41,879"],
+          "whyRight": "1,999 is one less than 2,000, so start with 2,000 × 21 = 42,000. Then take away one lot of 21: 42,000 − 21 = 41,979.",
+          "whyNot": "5,997 is 1,999 × 3, which treats the 2 tens as 2 ones. 42,979 must be too big, because even 2,000 × 21 is only 42,000. 41,879 is a hundred too few, a subtracting slip."
         },
         {
           "ask": "6,083 × 45 = ?",
           "answer": "273,735",
-          "distractors": ["54,747", "274,735", "273,635"]
+          "distractors": ["54,747", "274,735", "273,635"],
+          "whyRight": "Partition 45 into 40 and 5. 6,083 × 40 = 243,320 and 6,083 × 5 = 30,415. Then 243,320 + 30,415 = 273,735.",
+          "whyNot": "54,747 is 6,083 × 9, which misses the placeholder zero when multiplying by the 4 tens. 274,735 is a thousand too many and 273,635 is a hundred too few, so a carried digit has gone astray."
         },
         {
           "ask": "2,500 × 36 = ?",
           "answer": "90,000",
-          "distractors": ["22,500", "91,000", "89,900"]
+          "distractors": ["22,500", "91,000", "89,900"],
+          "whyRight": "2,500 is a quarter of 10,000. So 2,500 × 36 is a quarter of 360,000, which is 90,000. Or add 2,500 × 30 = 75,000 and 2,500 × 6 = 15,000.",
+          "whyNot": "22,500 is 2,500 × 9, which treats the 3 tens as 3 ones. 91,000 is a thousand too many. 89,900 is a hundred too few, and it is not a multiple of 2,500."
         },
         {
           "ask": "7,342 × 18 = ?",
           "answer": "132,156",
-          "distractors": ["66,078", "133,156", "132,056"]
+          "distractors": ["66,078", "133,156", "132,056"],
+          "whyRight": "Partition 18 into 10 and 8. 7,342 × 10 = 73,420 and 7,342 × 8 = 58,736. Then 73,420 + 58,736 = 132,156.",
+          "whyNot": "66,078 is 7,342 × 9, which treats the 1 in 18 as one instead of ten. 133,156 is a thousand too many and 132,056 is a hundred too few, which are easy slips when adding the two rows."
         },
         {
           "ask": "5,128 × 27 = ?",
           "answer": "138,456",
-          "distractors": ["46,152", "139,456", "138,356"]
+          "distractors": ["46,152", "139,456", "138,356"],
+          "whyRight": "Partition 27 into 20 and 7. 5,128 × 20 = 102,560 and 5,128 × 7 = 35,896. Then 102,560 + 35,896 = 138,456.",
+          "whyNot": "46,152 is 5,128 × 9, which misses the placeholder zero when multiplying by the 2 tens. 139,456 is a thousand too many and 138,356 is a hundred too few, so a carried digit has gone astray."
         }
       ]
     },
@@ -522,54 +678,74 @@
         {
           "ask": "432 ÷ 12 = ?",
           "answer": "36",
-          "distractors": ["34", "38", "26"]
+          "distractors": ["34", "38", "26"],
+          "whyRight": "12 × 30 = 360, which leaves 432 − 360 = 72. Then 12 × 6 = 72, so the quotient is 30 + 6 = 36.",
+          "whyNot": "Multiply back to check. 12 × 34 = 408, which is 24 too few, and 12 × 38 = 456, which is 24 too many. 26 has lost a ten, because 12 × 26 is only 312."
         },
         {
           "ask": "1,560 ÷ 24 = ?",
           "answer": "65",
-          "distractors": ["56", "75", "64"]
+          "distractors": ["56", "75", "64"],
+          "whyRight": "24 × 60 = 1,440, which leaves 1,560 − 1,440 = 120. Then 24 × 5 = 120, so the quotient is 60 + 5 = 65.",
+          "whyNot": "56 has the digits swapped, and 24 × 56 is only 1,344. 75 is a ten too many, because 24 × 75 = 1,800. 64 is one short, because 24 × 64 = 1,536."
         },
         {
           "ask": "4,536 ÷ 21 = ?",
           "answer": "216",
-          "distractors": ["206", "226", "2160"]
+          "distractors": ["206", "226", "2160"],
+          "whyRight": "21 × 200 = 4,200, which leaves 336. 21 × 10 = 210 leaves 126, and 21 × 6 = 126. So the quotient is 200 + 10 + 6 = 216.",
+          "whyNot": "206 has lost a ten, because 21 × 206 is only 4,326. 226 has a ten too many, because 21 × 226 = 4,746. 2160 has an extra zero, so it is ten times too large."
         },
         {
           "ask": "7,488 ÷ 16 = ?",
           "answer": "468",
-          "distractors": ["458", "486", "4680"]
+          "distractors": ["458", "486", "4680"],
+          "whyRight": "16 × 400 = 6,400, which leaves 1,088. 16 × 60 = 960 leaves 128, and 16 × 8 = 128. So the quotient is 400 + 60 + 8 = 468.",
+          "whyNot": "458 has lost a ten, because 16 × 458 is only 7,328. 486 has the last two digits swapped, and 16 × 486 = 7,776. 4680 has an extra zero, so it is ten times too large."
         },
         {
           "ask": "3,250 ÷ 25 = ?",
           "answer": "130",
-          "distractors": ["13", "125", "1300"]
+          "distractors": ["13", "125", "1300"],
+          "whyRight": "There are four 25s in every 100. 3,250 is 32 and a half hundreds, and 32.5 × 4 = 130.",
+          "whyNot": "13 is missing the zero that holds the ones place, because 25 × 13 is only 325. 1300 has an extra zero, so it is ten times too large. 125 is 5 short, because 25 × 125 = 3,125."
         },
         {
           "ask": "496 ÷ 11 = ?",
           "answer": "45 r 1",
-          "distractors": ["45", "44 r 12", "46 r 1"]
+          "distractors": ["45", "44 r 12", "46 r 1"],
+          "whyRight": "11 × 45 = 495, and 496 − 495 = 1. So 11 goes in 45 times with a remainder of 1.",
+          "whyNot": "45 leaves out the remainder of 1. 44 r 12 does make 496, but a remainder must be smaller than the divisor, and 12 holds another 11. 46 r 1 is too big, because 11 × 46 is already 506."
         },
         {
           "ask": "2,000 ÷ 15 = ?",
           "answer": "133 r 5",
-          "distractors": ["133 r 3", "134 r 5", "132 r 5"]
+          "distractors": ["133 r 3", "134 r 5", "132 r 5"],
+          "whyRight": "15 × 133 = 1,995, and 2,000 − 1,995 = 5. The remainder 5 is less than 15, so it is 133 r 5.",
+          "whyNot": "133 r 3 makes only 1,998. It may come from reading the decimal 133.333... as a remainder. 134 r 5 is one 15 too many, because 15 × 134 is already 2,010. 132 r 5 is one 15 too few, making 1,985."
         },
         {
           "ask": "Write 432 ÷ 15 as a mixed number.",
           "answer": "28 4/5",
-          "distractors": ["28 4/15", "28 2/5", "29 4/5"]
+          "distractors": ["28 4/15", "28 2/5", "29 4/5"],
+          "whyRight": "15 × 28 = 420, and 432 − 420 = 12, so the quotient is 28 12/15. Divide 12 and 15 by 3 to simplify the fraction to 4/5.",
+          "whyNot": "28 4/15 divides the 12 by 3 but forgets to divide the 15 as well. 28 2/5 is only 28 6/15, so half the remainder is missing. 29 4/5 has one whole too many, because 15 × 29 is already 435."
         },
         {
           "ask": "75 pizzas are shared equally between 12 tables. How much does each table get?",
           "answer": "6 1/4",
           "distractors": ["6 3/4", "7 1/4", "6 1/3"],
-          "model": "pizza"
+          "model": "pizza",
+          "whyRight": "12 × 6 = 72, which leaves 3 pizzas. Sharing 3 pizzas between 12 tables gives each one 3/12, which simplifies to 1/4. So each table gets 6 1/4.",
+          "whyNot": "6 3/4 would need 81 pizzas, and the 3 is the number left over, not the number of quarters. 7 1/4 would need 87 pizzas. 6 1/3 would need 76, because a third of 12 is 4 and only 3 pizzas are left."
         },
         {
           "ask": "500 children go on a trip. Each coach holds 45. How many coaches are needed?",
           "answer": "12",
           "distractors": ["11", "10", "13"],
-          "model": "coach"
+          "model": "coach",
+          "whyRight": "45 × 11 = 495, so 11 full coaches leave 5 children behind. They need a seat too, so round up to 12 coaches.",
+          "whyNot": "11 rounds down, which leaves 5 children without a seat. 10 coaches hold only 450 children. 13 coaches hold 585, so one of them would not be needed."
         }
       ]
     },
@@ -587,47 +763,65 @@
         {
           "ask": "Which number is the largest?",
           "answer": "4,560,003",
-          "distractors": ["4,056,300", "4,506,030", "4,065,300"]
+          "distractors": ["4,056,300", "4,506,030", "4,065,300"],
+          "whyRight": "All four have 4 millions, so compare the hundred thousands. 4,560,003 and 4,506,030 both have 5, but 4,560,003 has 6 ten thousands and 4,506,030 has none.",
+          "whyNot": "4,506,030 has only 6 thousands where 4,560,003 has 60 thousands. 4,056,300 and 4,065,300 have 0 in the hundred thousands place, so they are less than 4,100,000."
         },
         {
           "ask": "Which number is the smallest?",
           "answer": "7,009,999",
-          "distractors": ["7,099,999", "7,100,000", "7,090,000"]
+          "distractors": ["7,099,999", "7,100,000", "7,090,000"],
+          "whyRight": "All four have 7 millions, and 7,009,999 has no hundred thousands and no ten thousands. That makes it less than 7,010,000, so it is the smallest.",
+          "whyNot": "7,090,000 and 7,099,999 both have 9 ten thousands. 7,100,000 has 1 hundred thousand, so it is the largest, even though it has the most zeros. A row of 9s in the low places adds very little."
         },
         {
           "ask": "Round 3,682,415 to the nearest million.",
           "answer": "4,000,000",
-          "distractors": ["3,000,000", "3,700,000", "3,680,000"]
+          "distractors": ["3,000,000", "3,700,000", "3,680,000"],
+          "whyRight": "3,682,415 lies between 3,000,000 and 4,000,000. The hundred thousands digit is 6, which is 5 or more, so it rounds up to 4,000,000.",
+          "whyNot": "3,000,000 rounds down, but the number is past the halfway point of 3,500,000. 3,700,000 is rounded to the nearest 100,000. 3,680,000 is rounded to the nearest 10,000."
         },
         {
           "ask": "Round 3,682,415 to the nearest 100,000.",
           "answer": "3,700,000",
-          "distractors": ["3,600,000", "3,680,000", "4,000,000"]
+          "distractors": ["3,600,000", "3,680,000", "4,000,000"],
+          "whyRight": "3,682,415 lies between 3,600,000 and 3,700,000. The ten thousands digit is 8, which is 5 or more, so it rounds up to 3,700,000.",
+          "whyNot": "3,600,000 rounds down, but the number is past the halfway point of 3,650,000. 3,680,000 is rounded to the nearest 10,000. 4,000,000 is rounded to the nearest million."
         },
         {
           "ask": "Round 5,349,999 to the nearest 10,000.",
           "answer": "5,350,000",
-          "distractors": ["5,340,000", "5,300,000", "5,349,000"]
+          "distractors": ["5,340,000", "5,300,000", "5,349,000"],
+          "whyRight": "5,349,999 lies between 5,340,000 and 5,350,000. The thousands digit is 9, so it rounds up. It is only 1 away from 5,350,000.",
+          "whyNot": "5,340,000 rounds down, but the number is 9,999 away from it. 5,300,000 is rounded to the nearest 100,000. 5,349,000 cuts off the last three digits, and it is not a multiple of 10,000."
         },
         {
           "ask": "Round 9,999,600 to the nearest 1000.",
           "answer": "10,000,000",
-          "distractors": ["9,999,000", "9,990,000", "9,000,000"]
+          "distractors": ["9,999,000", "9,990,000", "9,000,000"],
+          "whyRight": "9,999,600 lies between 9,999,000 and 10,000,000. The hundreds digit is 6, so it rounds up. Adding a thousand to 9,999 thousands makes 10,000 thousands, which is ten million.",
+          "whyNot": "9,999,000 rounds down, but the number is 600 away from it and only 400 away from 10,000,000. 9,990,000 and 9,000,000 just swap digits for zeros, and both are much further away."
         },
         {
           "ask": "What is the value of the 6 in 2,604,513?",
           "answer": "600,000",
-          "distractors": ["60,000", "6,000,000", "6,000"]
+          "distractors": ["60,000", "6,000,000", "6,000"],
+          "whyRight": "In 2,604,513 the 2 is in the millions place. The 6 is next to it, in the hundred thousands place, so its value is 600,000.",
+          "whyNot": "60,000 would need the 6 in the ten thousands place, where the 0 is. 6,000,000 would need it in the millions place, where the 2 is. 6,000 would need it in the thousands place, where the 4 is."
         },
         {
           "ask": "Which number is between 6,500,000 and 6,600,000?",
           "answer": "6,550,000",
-          "distractors": ["6,055,000", "6,650,000", "5,650,000"]
+          "distractors": ["6,055,000", "6,650,000", "5,650,000"],
+          "whyRight": "A number in this range has 6 millions and 5 hundred thousands. 6,550,000 fits, and it is exactly halfway between the two.",
+          "whyNot": "6,055,000 has no hundred thousands, so it is below 6,500,000. 6,650,000 has 6 hundred thousands, so it is above 6,600,000. 5,650,000 has only 5 millions, so it is far too small."
         },
         {
           "ask": "Which of these is ten million?",
           "answer": "10,000,000",
-          "distractors": ["1,000,000", "100,000,000", "10,000"]
+          "distractors": ["1,000,000", "100,000,000", "10,000"],
+          "whyRight": "One million has six zeros. Ten million is ten times as large, so it has seven zeros: 10,000,000.",
+          "whyNot": "1,000,000 has six zeros, so it is one million. 100,000,000 has eight zeros, so it is a hundred million. 10,000 has four zeros, so it is only ten thousand."
         }
       ]
     },
@@ -645,52 +839,72 @@
         {
           "ask": "What is the highest common factor of 18 and 30?",
           "answer": "6",
-          "distractors": ["3", "2", "90"]
+          "distractors": ["3", "2", "90"],
+          "whyRight": "The factors of 18 are 1, 2, 3, 6, 9 and 18. Of these, 1, 2, 3 and 6 also divide into 30, and the highest is 6.",
+          "whyNot": "2 and 3 are common factors, but they are not the highest, because 2 × 3 = 6 also divides into both. 90 is the lowest common multiple of 18 and 30, not a factor of either."
         },
         {
           "ask": "What is the highest common factor of 24 and 40?",
           "answer": "8",
-          "distractors": ["4", "2", "120"]
+          "distractors": ["4", "2", "120"],
+          "whyRight": "The factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24. The largest that also divides into 40 is 8, because 5 × 8 = 40.",
+          "whyNot": "2 and 4 are common factors, but they are not the highest, because 8 divides into both as well. 120 is the lowest common multiple of 24 and 40, not a factor of either."
         },
         {
           "ask": "Which number is a common factor of 21 and 35, other than 1?",
           "answer": "7",
-          "distractors": ["3", "5", "105"]
+          "distractors": ["3", "5", "105"],
+          "whyRight": "21 = 3 × 7 and 35 = 5 × 7. The factor that appears in both is 7.",
+          "whyNot": "3 divides into 21 but not into 35. 5 divides into 35 but not into 21. 105 is a common multiple of 21 and 35, not a factor."
         },
         {
           "ask": "Which number is a common multiple of 4 and 6?",
           "answer": "24",
-          "distractors": ["10", "18", "16"]
+          "distractors": ["10", "18", "16"],
+          "whyRight": "A common multiple is in both times tables. 6 × 4 = 24 and 4 × 6 = 24, so 24 is a multiple of 4 and of 6.",
+          "whyNot": "10 is 4 + 6, and it is not a multiple of either number. 18 is a multiple of 6 but not of 4. 16 is a multiple of 4 but not of 6."
         },
         {
           "ask": "What is the lowest common multiple of 6 and 8?",
           "answer": "24",
-          "distractors": ["48", "14", "2"]
+          "distractors": ["48", "14", "2"],
+          "whyRight": "List the multiples of 8 and stop at the first one that is also a multiple of 6: 8, 16, 24. 24 = 4 × 6, so it is the lowest common multiple.",
+          "whyNot": "48 is 6 × 8, so it is a common multiple but not the lowest. 14 is 6 + 8, and it is not a multiple of either. 2 is the highest common factor of 6 and 8."
         },
         {
           "ask": "What is the lowest common multiple of 5 and 7?",
           "answer": "35",
-          "distractors": ["12", "70", "57"]
+          "distractors": ["12", "70", "57"],
+          "whyRight": "5 and 7 are both prime, so they share no factors except 1. That means their lowest common multiple is their product: 5 × 7 = 35.",
+          "whyNot": "12 is 5 + 7, and it is not a multiple of either. 70 is a common multiple, but it is double the lowest one. 57 just writes the two digits next to each other."
         },
         {
           "ask": "Which number is prime?",
           "answer": "37",
-          "distractors": ["39", "49", "51"]
+          "distractors": ["39", "49", "51"],
+          "whyRight": "A prime number has exactly two factors. Test 37 with 2, 3 and 5: none divides into it exactly, and the next prime, 7, is too big because 7 × 7 = 49. So 37 is prime.",
+          "whyNot": "All three are odd, but each has extra factors. 39 = 3 × 13, 49 = 7 × 7 and 51 = 3 × 17. If the digits add up to a multiple of 3, as in 39 and 51, the number divides by 3."
         },
         {
           "ask": "Which number is NOT prime?",
           "answer": "57",
-          "distractors": ["53", "59", "61"]
+          "distractors": ["53", "59", "61"],
+          "whyRight": "The digits of 57 add up to 12, which is a multiple of 3, so 57 divides by 3. 57 = 3 × 19, so it has more than two factors and is composite.",
+          "whyNot": "53, 59 and 61 are all prime. None of them can be divided exactly by 2, 3, 5 or 7, so their only factors are 1 and themselves."
         },
         {
           "ask": "How many prime numbers are between 20 and 30?",
           "answer": "2",
-          "distractors": ["3", "4", "1"]
+          "distractors": ["3", "4", "1"],
+          "whyRight": "Even numbers and 25 can be crossed out, leaving 21, 23, 27 and 29. 21 and 27 are multiples of 3, so only 23 and 29 are prime. That makes 2.",
+          "whyNot": "3 often comes from including 21 or 27, but 21 = 3 × 7 and 27 = 3 × 9. 4 counts every odd number except 25. 1 misses either 23 or 29."
         },
         {
           "ask": "What are the prime factors of 12?",
           "answer": "2 and 3",
-          "distractors": ["3 and 4", "2 and 6", "1 and 12"]
+          "distractors": ["3 and 4", "2 and 6", "1 and 12"],
+          "whyRight": "Prime factors are factors that are also prime numbers. 12 = 2 × 2 × 3, so its prime factors are 2 and 3.",
+          "whyNot": "Each of these pairs multiplies to make 12, but they are not all prime. 4 = 2 × 2, 6 = 2 × 3 and 12 are composite. 1 is not prime either, because it has only one factor."
         }
       ]
     },
@@ -708,52 +922,72 @@
         {
           "ask": "Simplify 6/8.",
           "answer": "3/4",
-          "distractors": ["2/4", "6/4", "3/8"]
+          "distractors": ["2/4", "6/4", "3/8"],
+          "whyRight": "The highest common factor of 6 and 8 is 2. Divide both by 2: 6 ÷ 2 = 3 and 8 ÷ 2 = 4, so 6/8 = 3/4.",
+          "whyNot": "3/8 halves only the numerator, and 6/4 halves only the denominator, so both change the value. 2/4 is equal to 1/2, which is smaller than 6/8."
         },
         {
           "ask": "Simplify 10/15.",
           "answer": "2/3",
-          "distractors": ["2/5", "5/3", "1/3"]
+          "distractors": ["2/5", "5/3", "1/3"],
+          "whyRight": "The highest common factor of 10 and 15 is 5. Divide both by 5: 10 ÷ 5 = 2 and 15 ÷ 5 = 3, so 10/15 = 2/3.",
+          "whyNot": "2/5 divides the numerator by 5 but the denominator by 3. 5/3 divides the numerator by 2 but the denominator by 5, and it is more than 1. 1/3 is only 5/15, which is half the size."
         },
         {
           "ask": "Simplify 18/24.",
           "answer": "3/4",
-          "distractors": ["2/3", "3/8", "9/16"]
+          "distractors": ["2/3", "3/8", "9/16"],
+          "whyRight": "The highest common factor of 18 and 24 is 6. Divide both by 6: 18 ÷ 6 = 3 and 24 ÷ 6 = 4, so 18/24 = 3/4.",
+          "whyNot": "3/8 divides the numerator by 6 but the denominator by only 3. 2/3 is equal to 16/24, so it is slightly too small. 9/16 halves the 18, but half of 24 is 12, not 16."
         },
         {
           "ask": "Simplify 20/45.",
           "answer": "4/9",
-          "distractors": ["4/5", "2/9", "5/9"]
+          "distractors": ["4/5", "2/9", "5/9"],
+          "whyRight": "The highest common factor of 20 and 45 is 5. Divide both by 5: 20 ÷ 5 = 4 and 45 ÷ 5 = 9, so 20/45 = 4/9.",
+          "whyNot": "4/5 divides the numerator by 5 but the denominator by 9. 2/9 divides the numerator by 10 but the denominator by 5. 5/9 is equal to 25/45, so it is slightly too large."
         },
         {
           "ask": "Simplify 14/49.",
           "answer": "2/7",
-          "distractors": ["7/2", "2/9", "1/7"]
+          "distractors": ["7/2", "2/9", "1/7"],
+          "whyRight": "The highest common factor of 14 and 49 is 7. Divide both by 7: 14 ÷ 7 = 2 and 49 ÷ 7 = 7, so 14/49 = 2/7.",
+          "whyNot": "7/2 has the numerator and denominator swapped, and it is more than 1. 1/7 is equal to only 7/49, which is half the size. 2/9 has the right numerator, but 49 ÷ 7 is 7, not 9."
         },
         {
           "ask": "Simplify 25/100.",
           "answer": "1/4",
-          "distractors": ["1/5", "2/5", "1/25"]
+          "distractors": ["1/5", "2/5", "1/25"],
+          "whyRight": "The highest common factor of 25 and 100 is 25. Divide both by 25: 25 ÷ 25 = 1 and 100 ÷ 25 = 4, so 25/100 = 1/4.",
+          "whyNot": "1/5 is equal to 20/100 and 2/5 is equal to 40/100. 1/25 uses the 25 you divide by as the denominator, but it is equal to only 4/100."
         },
         {
           "ask": "Which fraction is equal to 2/3?",
           "answer": "8/12",
-          "distractors": ["6/12", "4/12", "2/12"]
+          "distractors": ["6/12", "4/12", "2/12"],
+          "whyRight": "Multiply the numerator and denominator by the same number to keep the value equal. 2 × 4 = 8 and 3 × 4 = 12, so 2/3 = 8/12.",
+          "whyNot": "2/12 changes the denominator but not the numerator. 4/12 is equal to 1/3, only half as much. 6/12 is equal to 1/2, so the numerator was multiplied by 3 while the denominator was multiplied by 4."
         },
         {
           "ask": "Which fraction is the largest?",
           "answer": "4/3",
-          "distractors": ["5/4", "7/6", "9/8"]
+          "distractors": ["5/4", "7/6", "9/8"],
+          "whyRight": "Each fraction is one whole and one more part: 4/3 = 1 1/3, 5/4 = 1 1/4, 7/6 = 1 1/6 and 9/8 = 1 1/8. A third is the largest of those parts, so 4/3 is the largest.",
+          "whyNot": "5/4 has an extra quarter, 7/6 an extra sixth and 9/8 an extra eighth. Bigger numbers in a fraction do not make it larger, because a bigger denominator means smaller parts."
         },
         {
           "ask": "Which is the smallest?",
           "answer": "1 1/2",
-          "distractors": ["7/4", "5/3", "11/6"]
+          "distractors": ["7/4", "5/3", "11/6"],
+          "whyRight": "Write them all as mixed numbers. 7/4 = 1 3/4, 5/3 = 1 2/3 and 11/6 = 1 5/6. They all have 1 whole, and 1/2 is the smallest extra part.",
+          "whyNot": "The extra parts are 3/4, 2/3 and 5/6, and each of them is more than a half. In twelfths they are 9/12, 8/12 and 10/12, while 1/2 is only 6/12."
         },
         {
           "ask": "Which fraction is greater than 2?",
           "answer": "9/4",
-          "distractors": ["7/4", "5/3", "11/6"]
+          "distractors": ["7/4", "5/3", "11/6"],
+          "whyRight": "Two wholes are 8 quarters, because 2 × 4 = 8. 9/4 is one quarter more than that, so it is 2 1/4.",
+          "whyNot": "Each of the others is just one part short of 2. 7/4 needs 8 quarters, 5/3 needs 6 thirds and 11/6 needs 12 sixths. A large numerator, like 11, does not mean much until you compare it with the denominator."
         }
       ]
     },
@@ -771,52 +1005,72 @@
         {
           "ask": "A triangle has base 8 cm and height 5 cm. What is its area?",
           "answer": "20 cm²",
-          "distractors": ["40 cm²", "13 cm²", "26 cm²"]
+          "distractors": ["40 cm²", "13 cm²", "26 cm²"],
+          "whyRight": "A triangle is half of a parallelogram with the same base and height. So its area is base × height ÷ 2: 8 × 5 = 40, and 40 ÷ 2 = 20 cm².",
+          "whyNot": "40 cm² forgets to halve, so it is the area of the whole rectangle around the triangle. 13 adds 8 + 5 instead of multiplying. 26 is the perimeter of an 8 cm by 5 cm rectangle."
         },
         {
           "ask": "A triangle has base 10 cm and height 7 cm. What is its area?",
           "answer": "35 cm²",
-          "distractors": ["70 cm²", "17 cm²", "34 cm²"]
+          "distractors": ["70 cm²", "17 cm²", "34 cm²"],
+          "whyRight": "A triangle is half of a parallelogram with the same base and height. So its area is base × height ÷ 2: 10 × 7 = 70, and 70 ÷ 2 = 35 cm².",
+          "whyNot": "70 cm² forgets to halve, so it is the area of the whole rectangle around the triangle. 17 adds 10 + 7 instead of multiplying. 34 is the perimeter of a 10 cm by 7 cm rectangle."
         },
         {
           "ask": "A triangle has base 6 cm and height 9 cm. What is its area?",
           "answer": "27 cm²",
-          "distractors": ["54 cm²", "15 cm²", "30 cm²"]
+          "distractors": ["54 cm²", "15 cm²", "30 cm²"],
+          "whyRight": "A triangle is half of a parallelogram with the same base and height. So its area is base × height ÷ 2: 6 × 9 = 54, and 54 ÷ 2 = 27 cm².",
+          "whyNot": "54 cm² forgets to halve, so it is the area of the whole rectangle around the triangle. 15 adds 6 + 9 instead of multiplying. 30 is the perimeter of a 6 cm by 9 cm rectangle."
         },
         {
           "ask": "A parallelogram has base 9 cm and height 4 cm. What is its area?",
           "answer": "36 cm²",
-          "distractors": ["18 cm²", "13 cm²", "26 cm²"]
+          "distractors": ["18 cm²", "13 cm²", "26 cm²"],
+          "whyRight": "Cut a triangle off one end of a parallelogram and slide it to the other end, and you make a rectangle. So the area is base × height: 9 × 4 = 36 cm².",
+          "whyNot": "18 cm² halves the area, but that is the rule for a triangle. 13 adds 9 + 4 instead of multiplying. 26 is the perimeter of a 9 cm by 4 cm rectangle."
         },
         {
           "ask": "A parallelogram has base 12 cm, height 6 cm, slant side 7 cm. Area?",
           "answer": "72 cm²",
-          "distractors": ["84 cm²", "36 cm²", "42 cm²"]
+          "distractors": ["84 cm²", "36 cm²", "42 cm²"],
+          "whyRight": "The area of a parallelogram is base × perpendicular height, the height measured at right angles to the base. That is 12 × 6 = 72 cm². The slant side is not needed.",
+          "whyNot": "84 cm² is 12 × 7, which uses the slant side instead of the height. 42 cm² is 6 × 7, which leaves out the base. 36 cm² halves the area, but that is the rule for a triangle."
         },
         {
           "ask": "A triangle has area 30 cm² and base 10 cm. What is its height?",
           "answer": "6 cm",
-          "distractors": ["3 cm", "20 cm", "15 cm"]
+          "distractors": ["3 cm", "20 cm", "15 cm"],
+          "whyRight": "Area of a triangle = base × height ÷ 2, so work backwards. Double the area: 30 × 2 = 60. Then divide by the base: 60 ÷ 10 = 6 cm.",
+          "whyNot": "3 cm is 30 ÷ 10, which forgets to double the area first, and it would give only 15 cm². 20 is 30 − 10. 15 halves the area instead of doubling it."
         },
         {
           "ask": "A parallelogram has area 48 cm² and base 8 cm. What is its height?",
           "answer": "6 cm",
-          "distractors": ["40 cm", "12 cm", "4 cm"]
+          "distractors": ["40 cm", "12 cm", "4 cm"],
+          "whyRight": "Area of a parallelogram = base × height, so work backwards by dividing. 48 ÷ 8 = 6 cm.",
+          "whyNot": "40 is 48 − 8, but the area comes from multiplying, not adding. 12 cm doubles the area first, which is only needed for a triangle. 4 cm would give an area of only 32 cm²."
         },
         {
           "ask": "A 6 cm × 4 cm and an 8 cm × 3 cm rectangle have the same what?",
           "answer": "Area",
-          "distractors": ["Perimeter", "Area and perimeter", "Side lengths"]
+          "distractors": ["Perimeter", "Area and perimeter", "Side lengths"],
+          "whyRight": "Area is length × width. 6 × 4 = 24 and 8 × 3 = 24, so both rectangles cover 24 cm².",
+          "whyNot": "The perimeters differ: 2 × (6 + 4) = 20 cm and 2 × (8 + 3) = 22 cm. That rules out area and perimeter both matching. The side lengths are clearly different too, which shows that shapes with equal areas need not look alike."
         },
         {
           "ask": "Which rectangle has area 24 cm² and perimeter 28 cm?",
           "answer": "12 cm × 2 cm",
-          "distractors": ["6 cm × 4 cm", "8 cm × 3 cm", "24 cm × 1 cm"]
+          "distractors": ["6 cm × 4 cm", "8 cm × 3 cm", "24 cm × 1 cm"],
+          "whyRight": "Check both measurements. The area is 12 × 2 = 24 cm² and the perimeter is 2 × (12 + 2) = 28 cm, so it fits both.",
+          "whyNot": "All of these have an area of 24 cm², so the perimeter decides it. 6 cm × 4 cm has a perimeter of 20 cm, 8 cm × 3 cm has 22 cm and 24 cm × 1 cm has 50 cm."
         },
         {
           "ask": "Which rectangle has the same area as a 4 cm × 4 cm square?",
           "answer": "8 cm × 2 cm",
-          "distractors": ["4 cm × 3 cm", "8 cm × 4 cm", "6 cm × 2 cm"]
+          "distractors": ["4 cm × 3 cm", "8 cm × 4 cm", "6 cm × 2 cm"],
+          "whyRight": "The square's area is 4 × 4 = 16 cm². 8 × 2 = 16 cm² as well. One side has been doubled and the other halved, so the area stays the same.",
+          "whyNot": "4 cm × 3 cm and 6 cm × 2 cm both have an area of 12 cm². 8 cm × 4 cm has an area of 32 cm², because one side was doubled but the other was not halved."
         }
       ]
     },
@@ -834,48 +1088,66 @@
         {
           "ask": "What is the distance from the centre of a circle to its edge?",
           "answer": "Radius",
-          "distractors": ["Diameter", "Circumference", "Centre"]
+          "distractors": ["Diameter", "Circumference", "Centre"],
+          "whyRight": "The radius goes from the centre to the edge. Every radius of a circle is the same length, which is why a pair of compasses draws a perfect circle.",
+          "whyNot": "The diameter goes from edge to edge through the centre, so it is twice as long. The circumference is the distance all the way round. The centre is a point, so it has no length."
         },
         {
           "ask": "What is the distance all the way round a circle called?",
           "answer": "Circumference",
-          "distractors": ["Radius", "Diameter", "Centre"]
+          "distractors": ["Radius", "Diameter", "Centre"],
+          "whyRight": "The circumference is the perimeter of a circle. The start of the word, \"circum\", comes from Latin and means \"around\".",
+          "whyNot": "The radius goes from the centre to the edge. The diameter goes straight across through the centre. The centre is just the point in the middle."
         },
         {
           "ask": "What is a straight line across a circle through its centre?",
           "answer": "Diameter",
-          "distractors": ["Radius", "Circumference", "Centre"]
+          "distractors": ["Radius", "Circumference", "Centre"],
+          "whyRight": "The diameter joins two points on the edge and passes through the centre. The start of the word, \"dia\", comes from Greek and means \"across\" or \"through\".",
+          "whyNot": "The radius goes only halfway across, from the centre to the edge. The circumference is the curved distance all the way round. The centre is a point, not a line."
         },
         {
           "ask": "What is the point in the exact middle of a circle?",
           "answer": "Centre",
-          "distractors": ["Radius", "Diameter", "Circumference"]
+          "distractors": ["Radius", "Diameter", "Circumference"],
+          "whyRight": "The centre is the one point that is the same distance from every part of the edge. It is where the point of a pair of compasses goes.",
+          "whyNot": "The radius is a line from the middle to the edge. The diameter is a line right across, through the middle. The circumference is the distance all the way round."
         },
         {
           "ask": "The diameter is how many times the radius?",
           "answer": "2 times",
-          "distractors": ["Half", "3 times", "4 times"]
+          "distractors": ["Half", "3 times", "4 times"],
+          "whyRight": "A diameter is made of two radii end to end, one on each side of the centre. So d = 2 × r.",
+          "whyNot": "Half is the other way round, because the radius is half of the diameter. 3 times is nearer to the link between the circumference and the diameter. 4 times doubles the radius twice."
         },
         {
           "ask": "A circle has a radius of 5 cm. What is its diameter?",
           "answer": "10 cm",
-          "distractors": ["2.5 cm", "5 cm", "15 cm"]
+          "distractors": ["2.5 cm", "5 cm", "15 cm"],
+          "whyRight": "The diameter is twice the radius, because it goes from the edge to the centre and on to the other edge. 2 × 5 = 10 cm.",
+          "whyNot": "2.5 cm halves the radius instead of doubling it. 5 cm is the radius itself. 15 cm is three times the radius, which is one radius too many."
         },
         {
           "ask": "A circle has a diameter of 18 cm. What is its radius?",
           "answer": "9 cm",
-          "distractors": ["36 cm", "18 cm", "6 cm"]
+          "distractors": ["36 cm", "18 cm", "6 cm"],
+          "whyRight": "The radius is half of the diameter, because it goes only from the centre to the edge. 18 ÷ 2 = 9 cm.",
+          "whyNot": "36 cm doubles the diameter instead of halving it. 18 cm is the diameter itself. 6 cm divides by 3 instead of 2."
         },
         {
           "ask": "A circle has a radius of 3.5 cm. What is its diameter?",
           "answer": "7 cm",
-          "distractors": ["1.75 cm", "3.5 cm", "10.5 cm"]
+          "distractors": ["1.75 cm", "3.5 cm", "10.5 cm"],
+          "whyRight": "The diameter is twice the radius. 2 × 3.5 = 7 cm, because double 3 is 6 and double 0.5 is 1.",
+          "whyNot": "1.75 cm halves the radius instead of doubling it. 3.5 cm is the radius itself. 10.5 cm is three times the radius, which is one radius too many."
         },
         {
           "ask": "A wheel has a diameter of 1 m. What is its radius?",
           "answer": "50 cm",
           "distractors": ["2 m", "1 m", "25 cm"],
-          "model": "wheel"
+          "model": "wheel",
+          "whyRight": "The radius is half of the diameter. 1 m is 100 cm, and 100 ÷ 2 = 50 cm.",
+          "whyNot": "2 m doubles the diameter instead of halving it. 1 m is the diameter itself. 25 cm halves twice, so it is only a quarter of the diameter."
         }
       ]
     }

@@ -11,6 +11,7 @@ import {
   type PhonicsProgramme,
 } from "../../curriculum/phonics-programmes.js";
 import type { PracticeRecord } from "../family-device/family-device-page.js";
+import { whyNotHeading, whyRightHeading } from "../answer-explanation.js";
 import { buildRandom } from "../world-map-terrain.js";
 import {
   CheckPlay,
@@ -158,6 +159,10 @@ describe("CheckPlay", () => {
         "Warm-up",
       );
       typeAnswer(readProduct());
+      expect(
+        document.querySelector(".answer-explanation.right"),
+      ).not.toBeNull();
+      click(document.querySelector(".answer-explanation-continue"));
     }
     click(findButton("Start the check"));
     expect(
@@ -187,9 +192,14 @@ describe("CheckPlay", () => {
     expect(document.querySelector("#check-result")?.textContent).toBe(
       "You scored 24 out of 25",
     );
-    expect(document.querySelectorAll(".check-practise-list li")).toHaveLength(
-      1,
+    const [toPractise, gotRight] = document.querySelectorAll(
+      ".check-explained-list",
     );
+    expect(toPractise.querySelectorAll("li")).toHaveLength(1);
+    // Why it's right, and why other answers aren't.
+    expect(toPractise.querySelectorAll("p")).toHaveLength(2);
+    expect(gotRight.querySelectorAll("li")).toHaveLength(24);
+    expect(gotRight.querySelectorAll("p")).toHaveLength(24);
     expect(recordCheck).toHaveBeenCalledTimes(1);
     const [[result]] = recordCheck.mock.calls;
     expect(result.checkGameType).toBe("times-tables-check");
@@ -230,15 +240,26 @@ describe("CheckPlay", () => {
       "Not quite. Have another go.",
     );
     typeAnswer("1");
-    expect(document.querySelector(".check-feedback")?.textContent).toContain(
-      "The answer is",
-    );
+    const panel = document.querySelector(".answer-explanation.answer-shown");
+    expect(panel?.textContent).toContain("The answer is");
+    expect(panel?.textContent).toContain(whyRightHeading);
+    expect(panel?.textContent).toContain(whyNotHeading);
+    expect(
+      [...(panel?.querySelectorAll(".answer-explanation-tried li") ?? [])].map(
+        ({ textContent }) => textContent,
+      ),
+    ).toEqual(["0", "1"]);
+    expect(document.querySelector("#check-answer")).toBeNull();
     click(findButton("Next question"));
     expect(document.querySelector(".check-progress")?.textContent).toBe(
       "Question 2 of 25",
     );
     for (let question = 2; question <= 25; question += 1) {
       typeAnswer(readProduct());
+      const right = document.querySelector(".answer-explanation.right");
+      expect(right?.textContent).toContain(whyRightHeading);
+      expect(right?.textContent).not.toContain(whyNotHeading);
+      click(document.querySelector(".answer-explanation-continue"));
     }
 
     expect(document.querySelector("#check-result")?.textContent).toBe(
@@ -424,6 +445,8 @@ describe("describeCheckQuestionAloud", () => {
     answerShape,
     choices: [],
     acceptedAnswers: [],
+    whyRight: "It fits the question.",
+    whyNot: "They do not fit.",
   });
 
   it("reads a maths or grammar question", () => {

@@ -1,6 +1,15 @@
 import type { YearGroup } from "../../curriculum/skills.js";
 import { pickWholeNumber, shuffle } from "./shuffle.js";
 
+/** The numbers behind a call, so it can be explained once it is over. */
+export type BingoWorking =
+  | { kind: "take-away"; start: number; taken: number }
+  | { kind: "times"; table: number; other: number }
+  | { kind: "divide"; whole: number; table: number }
+  | { kind: "power"; base: number; exponent: 2 | 3 }
+  | { kind: "power-of-ten"; shown: number; multiplier: number }
+  | { kind: "percent"; percent: number; amount: number };
+
 /** One call from the ringmaster: a sum whose answer sits on the card. */
 export interface BingoCall {
   /** The sum as printed, with proper symbols, such as "13 − 5" or "6²". */
@@ -8,6 +17,7 @@ export interface BingoCall {
   /** The sum as read aloud, such as "13 take away 5" or "6 squared". */
   spoken: string;
   answer: number;
+  working: BingoWorking;
 }
 
 export interface BingoGame {
@@ -44,6 +54,7 @@ const takeAway: CallMaker = (random) => {
     text: `${String(start)} − ${String(taken)}`,
     spoken: `${String(start)} take away ${String(taken)}`,
     answer,
+    working: { kind: "take-away", start, taken },
   };
 };
 
@@ -57,6 +68,7 @@ const times =
       text: `${String(first)} × ${String(second)}`,
       spoken: `${String(first)} times ${String(second)}`,
       answer: first * second,
+      working: { kind: "times", table, other },
     };
   };
 
@@ -70,6 +82,7 @@ const dividedBy =
       text: `${String(whole)} ÷ ${String(table)}`,
       spoken: `${String(whole)} divided by ${String(table)}`,
       answer,
+      working: { kind: "divide", whole, table },
     };
   };
 
@@ -79,6 +92,7 @@ const squared: CallMaker = (random) => {
     text: `${String(base)}²`,
     spoken: `${String(base)} squared`,
     answer: base * base,
+    working: { kind: "power", base, exponent: 2 },
   };
 };
 
@@ -88,6 +102,7 @@ const cubed: CallMaker = (random) => {
     text: `${String(base)}³`,
     spoken: `${String(base)} cubed`,
     answer: base * base * base,
+    working: { kind: "power", base, exponent: 3 },
   };
 };
 
@@ -105,6 +120,7 @@ const timesPowerOfTen: CallMaker = (random) => {
     text: `${shown} × ${formatBingoNumber(multiplier)}`,
     spoken: `${shown} times ${formatBingoNumber(multiplier)}`,
     answer: (tenths * multiplier) / 10,
+    working: { kind: "power-of-ten", shown: tenths / 10, multiplier },
   };
 };
 
@@ -135,6 +151,7 @@ const percentageOf: CallMaker = (random) => {
     text: `${String(percent)}% of ${String(amount)}`,
     spoken: `${String(percent)} percent of ${String(amount)}`,
     answer: (percent * amount) / 100,
+    working: { kind: "percent", percent, amount },
   };
 };
 

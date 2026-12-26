@@ -284,11 +284,11 @@ A Game in the Challenge Arena that practises one statutory assessment, or one pa
 _Avoid_: Test, exam, quiz, mock
 
 **Practice**:
-Playing a Check untimed, with the usual hints and retries.
+Playing a Check untimed, with the usual hints and retries, and an explanation after every Question.
 _Avoid_: Training, easy mode
 
 **Timed Check**:
-Playing a Check against the clock the real assessment uses, with no hints until the end. A Question the clock runs out on is marked "not in time" and the Check moves on; nothing is failed or lost. Its result is a score the Child sees for themselves, and goes into their Check History. A Parent can take the clock away for a Child.
+Playing a Check against the clock the real assessment uses, with no hints or explanations until the end. A Question the clock runs out on is marked "not in time" and the Check moves on; nothing is failed or lost. Its result is a score the Child sees for themselves, and goes into their Check History. A Parent can take the clock away for a Child.
 _Avoid_: Exam, test run, hard mode
 
 **Check History**:

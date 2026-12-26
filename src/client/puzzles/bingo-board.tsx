@@ -6,12 +6,21 @@ import {
   listCompletedLines,
   type BingoCall,
 } from "./bingo.js";
+import { explainBingoCall, explainBingoMisses } from "./bingo-explanations.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "start"; call: BingoCall }
   | { kind: "dabbed"; done: BingoCall; next: BingoCall; lines: number }
   | { kind: "wrong"; picked: number; call: BingoCall }
+  | { kind: "shown"; done: BingoCall; next: BingoCall }
   | { kind: "already"; picked: number; call: BingoCall }
   | { kind: "hint"; call: BingoCall }
   | { kind: "bingo"; done: BingoCall };
@@ -31,6 +40,8 @@ const describeFeedback = (feedback: Feedback): string => {
     }
     case "wrong":
       return `${formatBingoNumber(feedback.picked)} isn't the answer to ${feedback.call.spoken}. Work it out and try another square.`;
+    case "shown":
+      return `The ringmaster dabbed ${formatBingoNumber(feedback.done.answer)} for you. Read why, then find the next call: ${feedback.next.spoken}.`;
     case "already":
       return `${formatBingoNumber(feedback.picked)} is already dabbed. Find the answer to ${feedback.call.spoken}.`;
     case "hint":
@@ -175,6 +186,8 @@ export const BingoBoard = ({
   const [callIndex, setCallIndex] = useState(0);
   const [dabbed, setDabbed] = useState<ReadonlySet<number>>(new Set());
   const [wrongTries, setWrongTries] = useState(0);
+  const [triedAnswers, setTriedAnswers] = useState<readonly number[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [wrong, setWrong] = useState<{ index: number; nonce: number }>();
   const [hinted, setHinted] = useState<number>();
   const [newLines, setNewLines] = useState(0);
@@ -189,6 +202,47 @@ export const BingoBoard = ({
   const lineCells = new Set(completedLines.flat());
   const calledSoFar = calls.slice(0, callIndex).reverse();
 
+  const settleCall = (
+    done: BingoCall,
+    wrongTotal: number,
+    tried: readonly number[],
+    isShown: boolean,
+  ) => {
+    const nextDabbed = new Set(dabbed).add(card.indexOf(done.answer));
+    const lines =
+      listCompletedLines(size, nextDabbed).length - completedLines.length;
+    const answer = `${done.text} = ${formatBingoNumber(done.answer)}`;
+    const whyRight = explainBingoCall(yearGroup, done);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            answer,
+            { whyRight, whyNot: explainBingoMisses(tried, done) },
+            tried.map(formatBingoNumber),
+          )
+        : settleRight(answer, whyRight),
+    ]);
+    setDabbed(nextDabbed);
+    setWrong(undefined);
+    setNewLines(lines);
+    onStepAnswered(wrongTotal);
+    setWrongTries(0);
+    setTriedAnswers([]);
+    const nextIndex = callIndex + 1;
+    setCallIndex(nextIndex);
+    if (nextIndex >= calls.length) {
+      setFeedback({ kind: "bingo", done });
+      onSolved();
+      return;
+    }
+    const next = calls[nextIndex];
+    setFeedback(
+      isShown
+        ? { kind: "shown", done, next }
+        : { kind: "dabbed", done, next, lines },
+    );
+  };
+
   const dabSquare = (index: number) => {
     if (call === undefined) {
       return;
@@ -199,34 +253,20 @@ export const BingoBoard = ({
       setFeedback({ kind: "already", picked, call });
       return;
     }
-    if (picked !== call.answer) {
-      setWrongTries((count) => count + 1);
-      setWrong((last) => ({ index, nonce: (last?.nonce ?? 0) + 1 }));
-      setNewLines(0);
-      setFeedback({ kind: "wrong", picked, call });
+    if (picked === call.answer) {
+      settleCall(call, wrongTries, triedAnswers, false);
       return;
     }
-    const nextDabbed = new Set(dabbed).add(index);
-    const linesBefore = completedLines.length;
-    const linesAfter = listCompletedLines(size, nextDabbed).length;
-    setDabbed(nextDabbed);
-    setWrong(undefined);
-    setNewLines(linesAfter - linesBefore);
-    onStepAnswered(wrongTries);
-    setWrongTries(0);
-    const nextIndex = callIndex + 1;
-    setCallIndex(nextIndex);
-    if (nextIndex >= calls.length) {
-      setFeedback({ kind: "bingo", done: call });
-      onSolved();
+    const nowTried = [...triedAnswers, picked];
+    if (isOutOfTries(nowTried.length)) {
+      settleCall(call, wrongTries + 1, nowTried, true);
       return;
     }
-    setFeedback({
-      kind: "dabbed",
-      done: call,
-      next: calls[nextIndex],
-      lines: linesAfter - linesBefore,
-    });
+    setTriedAnswers(nowTried);
+    setWrongTries(wrongTries + 1);
+    setWrong((last) => ({ index, nonce: (last?.nonce ?? 0) + 1 }));
+    setNewLines(0);
+    setFeedback({ kind: "wrong", picked, call });
   };
 
   const showHint = () => {
@@ -370,6 +410,7 @@ export const BingoBoard = ({
             {describeFeedback(feedback)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{dabbed.size}</strong> of {card.length} squares dabbed
           {completedLines.length > 0

@@ -17,13 +17,28 @@ import {
   type MahjongTile,
 } from "./mahjong.js";
 import { ReadAloudMessage } from "../read-aloud-button.js";
+import {
+  explainTileMisses,
+  explainTilePair,
+  nameTileMismatch,
+  writeFace,
+  type TileMismatch,
+} from "./mahjong-explanations.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "none" }
   | { kind: "picked"; face: AmountFace }
   | { kind: "matched"; left: number }
   | { kind: "wrong" }
+  | { kind: "shown"; left: number }
   | { kind: "blocked" }
   | { kind: "stuck" }
   | { kind: "shuffled" }
@@ -41,6 +56,8 @@ const describeFeedback = (feedback: Feedback): string => {
         : `A match! ${String(feedback.left)} pairs to go.`;
     case "wrong":
       return "Those two show different amounts. Have another look.";
+    case "shown":
+      return `Here is a pair that does match, so it's cleared for you. Read why. ${String(feedback.left)} ${feedback.left === 1 ? "pair" : "pairs"} to go.`;
     case "blocked":
       return "That tile is stuck. Pick one with nothing on top and a free side.";
     case "stuck":
@@ -237,12 +254,77 @@ export const MahjongBoard = ({
   const [hintIds, setHintIds] = useState<readonly number[]>([]);
   const [wrongIds, setWrongIds] = useState<readonly number[]>([]);
   const [wrongSinceLastPair, setWrongSinceLastPair] = useState(0);
+  const [mismatches, setMismatches] = useState<readonly TileMismatch[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [feedback, setFeedback] = useState<Feedback>({ kind: "none" });
   const freeIds = new Set(listFreeTiles(tiles).map(({ id }) => id));
   const pairCount = startingTiles.length / 2;
   const matchedPairs = pairCount - tiles.length / 2;
   const boardWidth = Math.max(...layout.map(({ x }) => x)) + tileColumns;
   const boardHeight = Math.max(...layout.map(({ y }) => y)) + tileColumns;
+
+  const settlePair = (
+    [first, second]: TileMismatch,
+    boardTiles: readonly MahjongTile[],
+    wrongTotal: number,
+    wrongPairs: readonly TileMismatch[],
+    isShown: boolean,
+  ) => {
+    const answer = `${writeFace(first.face)} with ${writeFace(second.face)}`;
+    const whyRight = explainTilePair(
+      yearGroup,
+      [first.face, second.face],
+      first.amountKey,
+    );
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            answer,
+            { whyRight, whyNot: explainTileMisses(yearGroup, wrongPairs) },
+            wrongPairs.map(nameTileMismatch),
+          )
+        : settleRight(answer, whyRight),
+    ]);
+    const tilesLeft = boardTiles.filter(
+      ({ id }) => id !== first.id && id !== second.id,
+    );
+    setTiles(tilesLeft);
+    onStepAnswered(wrongTotal);
+    setWrongSinceLastPair(0);
+    setMismatches([]);
+    if (tilesLeft.length === 0) {
+      setFeedback({ kind: "matched", left: 0 });
+      onSolved();
+      return;
+    }
+    setFeedback(
+      findMatchingFreePair(tilesLeft) === undefined
+        ? { kind: "stuck" }
+        : { kind: isShown ? "shown" : "matched", left: tilesLeft.length / 2 },
+    );
+  };
+
+  /** The pair the Child was after, if it is free, or else any pair that is. */
+  const findPairToShow = (
+    missed: TileMismatch,
+  ): { pair: TileMismatch; boardTiles: readonly MahjongTile[] } | undefined => {
+    const free = tiles.filter(({ id }) => freeIds.has(id));
+    for (const tile of missed) {
+      const partner = free.find((other) => isMahjongMatch(tile, other));
+      if (partner !== undefined) {
+        return { pair: [tile, partner], boardTiles: tiles };
+      }
+    }
+    const pair = findMatchingFreePair(tiles);
+    if (pair !== undefined) {
+      return { pair, boardTiles: tiles };
+    }
+    const shuffled = reshuffleMahjong(tiles, random);
+    const shuffledPair = findMatchingFreePair(shuffled);
+    return shuffledPair === undefined
+      ? undefined
+      : { pair: shuffledPair, boardTiles: shuffled };
+  };
 
   const pickTile = (tile: MahjongTile) => {
     setHintIds([]);
@@ -263,27 +345,30 @@ export const MahjongBoard = ({
     }
     setPickedId(undefined);
     if (!isMahjongMatch(picked, tile)) {
-      setWrongSinceLastPair((count) => count + 1);
+      const nowMismatches: readonly TileMismatch[] = [
+        ...mismatches,
+        [picked, tile],
+      ];
+      const shown = isOutOfTries(nowMismatches.length)
+        ? findPairToShow([picked, tile])
+        : undefined;
+      if (shown !== undefined) {
+        settlePair(
+          shown.pair,
+          shown.boardTiles,
+          wrongSinceLastPair + 1,
+          nowMismatches,
+          true,
+        );
+        return;
+      }
+      setMismatches(nowMismatches);
+      setWrongSinceLastPair(wrongSinceLastPair + 1);
       setWrongIds([picked.id, tile.id]);
       setFeedback({ kind: "wrong" });
       return;
     }
-    const tilesLeft = tiles.filter(
-      ({ id }) => id !== picked.id && id !== tile.id,
-    );
-    setTiles(tilesLeft);
-    onStepAnswered(wrongSinceLastPair);
-    setWrongSinceLastPair(0);
-    if (tilesLeft.length === 0) {
-      setFeedback({ kind: "matched", left: 0 });
-      onSolved();
-      return;
-    }
-    setFeedback(
-      findMatchingFreePair(tilesLeft) === undefined
-        ? { kind: "stuck" }
-        : { kind: "matched", left: tilesLeft.length / 2 },
-    );
+    settlePair([picked, tile], tiles, wrongSinceLastPair, mismatches, false);
   };
 
   const shuffleTiles = () => {
@@ -351,15 +436,24 @@ export const MahjongBoard = ({
             {describeFeedback(feedback)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{matchedPairs}</strong> of {pairCount} pairs matched
         </p>
         <div className="puzzle-tools">
-          <button type="button" onClick={showHint}>
+          <button
+            type="button"
+            onClick={showHint}
+            disabled={tiles.length === 0}
+          >
             <BulbIcon />
             Hint
           </button>
-          <button type="button" onClick={shuffleTiles}>
+          <button
+            type="button"
+            onClick={shuffleTiles}
+            disabled={tiles.length === 0}
+          >
             <ShuffleIcon />
             Shuffle
           </button>

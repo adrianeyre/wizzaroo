@@ -17,57 +17,77 @@
           "ask": "Which part of an atlas lists places from A to Z with page numbers?",
           "answer": "The index",
           "distractors": ["The contents", "The cover", "The key"],
-          "model": "atlas"
+          "model": "atlas",
+          "whyRight": "The index is at the back of an atlas. It lists place names in alphabetical order, with the page and often the grid square, so you can find one place quickly.",
+          "whyNot": "The contents page is at the front and lists maps in page order, not A to Z. The cover just shows the title, and the key explains the symbols on a map."
         },
         {
           "ask": "Where would you look to find which pages show each continent?",
           "answer": "The contents",
           "distractors": ["The index", "The scale bar", "The key"],
-          "model": "atlas"
+          "model": "atlas",
+          "whyRight": "The contents page lists the maps in the order they appear, often grouped by continent. That makes it the quickest way to find a whole region.",
+          "whyNot": "The index is better for finding a single place by name. The scale bar helps you measure distance, and the key explains symbols, so neither lists any pages."
         },
         {
           "ask": "Which kind of map best shows where the mountains and lowlands are?",
           "answer": "Physical map",
-          "distractors": ["Political map", "Road map", "Street map"]
+          "distractors": ["Political map", "Road map", "Street map"],
+          "whyRight": "A physical map shows natural features. It often uses colour for height, such as green for lowlands and brown for mountains, so you can see the shape of the land.",
+          "whyNot": "A political map shows countries and borders. Road maps and street maps help people find their way around, so they show routes much more clearly than the height of the land."
         },
         {
           "ask": "Which kind of map best shows country borders and capital cities?",
           "answer": "Political map",
-          "distractors": ["Physical map", "Climate map", "Weather map"]
+          "distractors": ["Physical map", "Climate map", "Weather map"],
+          "whyRight": "Political maps show how people have divided up the land. Countries are often in different colours, with borders as lines and capital cities specially marked.",
+          "whyNot": "A physical map concentrates on natural features such as mountains and rivers. Climate maps show the usual temperature and rainfall, and weather maps show conditions over a few hours or days."
         },
         {
           "ask": "Which kind of map shows rainfall and temperature around the world?",
           "answer": "Climate map",
-          "distractors": ["Political map", "Street map", "Road map"]
+          "distractors": ["Political map", "Street map", "Road map"],
+          "whyRight": "Climate is the usual pattern of weather in a place over many years. A climate map uses colours to show which parts of the world are normally hot, cold, wet or dry.",
+          "whyNot": "A political map shows countries and borders. Street maps and road maps show routes for getting about, and they cover areas too small to compare climates around the world."
         },
         {
           "ask": "The index says \"Lima 34 B3\". What does the 34 mean?",
           "answer": "The page number",
           "distractors": ["The grid square", "The population", "The height"],
-          "model": "atlas"
+          "model": "atlas",
+          "whyRight": "An index entry gives the place name, then the page, then the grid square. So 34 tells you to turn to page 34 to find Lima, the capital of Peru.",
+          "whyNot": "The grid square is the B3 part, which has a letter and a number. An index like this does not give population or height. Millions of people live in Lima, so 34 would be far too small."
         },
         {
           "ask": "The index says \"Lima 34 B3\". What does the B3 tell you?",
           "answer": "The grid square",
           "distractors": ["The page number", "The country", "The distance"],
-          "model": "atlas"
+          "model": "atlas",
+          "whyRight": "The letter and number name one square on the map's grid. Once you are on page 34, you find where column B meets row 3 and look for Lima inside that square.",
+          "whyNot": "The page number is 34, not B3. The country is Peru, and it would be written as a name. A distance would need a unit, such as kilometres."
         },
         {
           "ask": "When reading a grid reference, which do you read first?",
           "answer": "Along the bottom",
-          "distractors": ["Up the side", "Either one", "The key"]
+          "distractors": ["Up the side", "Either one", "The key"],
+          "whyRight": "You read along the bottom first, then up the side. A handy reminder is 'along the corridor, then up the stairs'. Everyone using the same order means everyone finds the same place.",
+          "whyNot": "Starting up the side swaps the two parts and can take you to a different place. That is also why 'either one' does not work. The key explains symbols and is not part of a grid reference."
         },
         {
           "ask": "What does the key on a map explain?",
           "answer": "What symbols mean",
           "distractors": ["Who drew it", "The page numbers", "The date"],
-          "model": "map"
+          "model": "map",
+          "whyRight": "Maps use small symbols and colours because there is no room to write everything out. The key lists each one with its meaning, such as a cross for a place of worship.",
+          "whyNot": "The map maker's name and the date may be printed on a map, but they are not what the key is for. Page numbers belong to the atlas, and you look them up in the contents or index."
         },
         {
           "ask": "What does the scale bar on a map help you work out?",
           "answer": "Real distances",
           "distractors": ["Country names", "The date", "Page numbers"],
-          "model": "map"
+          "model": "map",
+          "whyRight": "A map is much smaller than the real place. The scale bar shows how far a length on the map is in real life, so you can measure a gap and work out the kilometres.",
+          "whyNot": "Country names are written on the map itself. The date tells you when the map was made, and page numbers help you move around an atlas. None of them can tell you how far apart two places are."
         }
       ]
     }

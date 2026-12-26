@@ -101,6 +101,17 @@ beforeAll(() => {
   vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
 });
 
+const finishPuzzle = () => {
+  const finish = [...document.querySelectorAll("button")].find(
+    ({ textContent }) => textContent === "Finish",
+  );
+  if (finish === undefined) {
+    throw new Error("no Finish button");
+  }
+  expect(onSolved).not.toHaveBeenCalled();
+  click(finish);
+};
+
 beforeEach(() => {
   recordPractice = vi.fn<(record: PracticeRecord) => void>();
   onSolved = vi.fn<() => void>();
@@ -150,7 +161,9 @@ describe("TightropeWordsBoard", () => {
           }
         }
         expect(readStatus()).toContain(`You spelled ${entry.word}!`);
-        expect(readStatus()).toContain(entry.rule);
+        expect(
+          document.querySelector(".answer-explanation")?.textContent,
+        ).toContain(entry.rule);
         expect(document.querySelector("mark")?.textContent).toBe(entry.pattern);
         if (position < words.length - 1) {
           expect(onSolved).not.toHaveBeenCalled();
@@ -167,6 +180,7 @@ describe("TightropeWordsBoard", () => {
       );
       expect(records[0].isRightFirstTime).toBe(false);
       expect(records[1].isRightFirstTime).toBe(true);
+      finishPuzzle();
       expect(onSolved).toHaveBeenCalledTimes(1);
       expect(listFinishedRecords()).toEqual([
         {

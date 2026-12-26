@@ -16,52 +16,72 @@
         {
           "ask": "In \"I'm\", which letter does the apostrophe replace?",
           "answer": "a",
-          "distractors": ["i", "m", "e"]
+          "distractors": ["i", "m", "e"],
+          "whyRight": "'I'm' is short for 'I am'. The letter a drops out. The apostrophe takes its place.",
+          "whyNot": "The m is still there in 'I'm', and so is the I. There is no e in 'I am'."
         },
         {
           "ask": "In \"can't\" (cannot), which letters does the apostrophe replace?",
           "answer": "no",
-          "distractors": ["o", "n", "ot"]
+          "distractors": ["o", "n", "ot"],
+          "whyRight": "'Cannot' gets squashed into 'can't'. The letters n and o drop out together.",
+          "whyNot": "The o is only half of what is missing, and so is the n. The t did not go. You can still see it at the end."
         },
         {
           "ask": "In \"I'll\" (I will), which letters does the apostrophe replace?",
           "answer": "wi",
-          "distractors": ["w", "l", "il"]
+          "distractors": ["w", "l", "il"],
+          "whyRight": "'I will' gets squashed into 'I'll'. The w and the i drop out.",
+          "whyNot": "The w did go, but the i went with it. Both l letters are still there in 'I'll'."
         },
         {
           "ask": "In \"don't\" (do not), which letter does the apostrophe replace?",
           "answer": "o",
-          "distractors": ["n", "d", "t"]
+          "distractors": ["n", "d", "t"],
+          "whyRight": "'Do not' becomes 'don't'. The o in 'not' drops out. The apostrophe shows the gap.",
+          "whyNot": "Look at 'don't' again. The d, the n and the t are all still there."
         },
         {
           "ask": "In \"it's\" (it is), which letter does the apostrophe replace?",
           "answer": "i",
-          "distractors": ["s", "t", "e"]
+          "distractors": ["s", "t", "e"],
+          "whyRight": "'It is' becomes 'it's'. The i in 'is' drops out. The apostrophe fills the gap.",
+          "whyNot": "The s and the t are still there in 'it's'. There is no e in 'it is'."
         },
         {
           "ask": "In \"you're\" (you are), which letter does the apostrophe replace?",
           "answer": "a",
-          "distractors": ["r", "e", "u"]
+          "distractors": ["r", "e", "u"],
+          "whyRight": "'You are' becomes 'you're'. The a in 'are' drops out.",
+          "whyNot": "The r, the e and the u are all still there in 'you're'."
         },
         {
           "ask": "In \"we've\" (we have), which letters does the apostrophe replace?",
           "answer": "ha",
-          "distractors": ["h", "e", "av"]
+          "distractors": ["h", "e", "av"],
+          "whyRight": "'We have' becomes 'we've'. The h and the a drop out of 'have'.",
+          "whyNot": "The h did go, but the a went too. The v and the e both stay in 'we've'."
         },
         {
           "ask": "In \"didn't\" (did not), which letter does the apostrophe replace?",
           "answer": "o",
-          "distractors": ["n", "d", "t"]
+          "distractors": ["n", "d", "t"],
+          "whyRight": "'Did not' becomes 'didn't'. The o in 'not' drops out.",
+          "whyNot": "The n, the d and the t are all still there in 'didn't'."
         },
         {
           "ask": "What does \"isn't\" mean?",
           "answer": "is not",
-          "distractors": ["is it", "it is", "is no"]
+          "distractors": ["is it", "it is", "is no"],
+          "whyRight": "'Isn't' is two words squashed together: 'is' and 'not'. The o drops out.",
+          "whyNot": "'It is' means the opposite. 'Is it' asks a question. 'Is no' has lost the t, but you can hear t in 'isn't'."
         },
         {
           "ask": "What does \"they're\" mean?",
           "answer": "they are",
-          "distractors": ["there are", "they were", "their"]
+          "distractors": ["there are", "they were", "their"],
+          "whyRight": "'They're' is 'they' and 'are' squashed together. The a drops out.",
+          "whyNot": "'There are' starts with a different word. 'They were' is about the past. 'Their' means it belongs to them."
         }
       ]
     },
@@ -79,52 +99,72 @@
         {
           "ask": "Which is the right spelling of the day after Tuesday?",
           "answer": "Wednesday",
-          "distractors": ["Wensday", "Wednsday", "Wedensday"]
+          "distractors": ["Wensday", "Wednsday", "Wedensday"],
+          "whyRight": "Wednesday has a hidden d. Say it in bits to spell it: Wed, nes, day.",
+          "whyNot": "'Wensday' has no d. 'Wednsday' needs an e after the n. 'Wedensday' has its n and e the wrong way round."
         },
         {
           "ask": "Which is the right spelling of the day after Wednesday?",
           "answer": "Thursday",
-          "distractors": ["Thirsday", "Thursdy", "Thrusday"]
+          "distractors": ["Thirsday", "Thursdy", "Thrusday"],
+          "whyRight": "Thursday starts with 'Thur' and ends with 'day'. The u and r make the 'ur' sound.",
+          "whyNot": "'Thirsday' has i, not u. 'Thursdy' has lost the a from 'day'. 'Thrusday' has r and u swapped."
         },
         {
           "ask": "Which is the right spelling of the day after Friday?",
           "answer": "Saturday",
-          "distractors": ["Saterday", "Satuday", "Sattuday"]
+          "distractors": ["Saterday", "Satuday", "Sattuday"],
+          "whyRight": "Say it in bits: Sat, ur, day. The middle is spelt u, r.",
+          "whyNot": "'Saterday' has e, not u. 'Satuday' has lost its r. 'Sattuday' has an extra t and no r."
         },
         {
           "ask": "Which is the right spelling of the day before Saturday?",
           "answer": "Friday",
-          "distractors": ["Fryday", "Frieday", "Fridy"]
+          "distractors": ["Fryday", "Frieday", "Fridy"],
+          "whyRight": "Friday starts with 'Fri' and ends with 'day'. The i says its own name.",
+          "whyNot": "'Fryday' has y, not i. 'Frieday' has an extra e. 'Fridy' has lost the a from 'day'."
         },
         {
           "ask": "Which is the right spelling of the first day of the school week?",
           "answer": "Monday",
-          "distractors": ["Munday", "Mondy", "Monnday"]
+          "distractors": ["Munday", "Mondy", "Monnday"],
+          "whyRight": "Monday starts with 'Mon', like 'monkey'. The o makes an 'u' sound. It ends in 'day'.",
+          "whyNot": "'Munday' has u, not o. 'Mondy' has lost the a from 'day'. 'Monnday' has one n too many."
         },
         {
           "ask": "Pick the right spelling: 'I ___ hello to my friend.'",
           "answer": "said",
-          "distractors": ["sed", "sayd", "sedd"]
+          "distractors": ["sed", "sayd", "sedd"],
+          "whyRight": "'Said' is a tricky word. The letters a and i make an 'e' sound here.",
+          "whyNot": "'Sed' and 'sedd' are how it sounds, not how we write it. 'Sayd' has y, but it should be i."
         },
         {
           "ask": "Pick the right spelling: 'Can I have a cup ___ tea?'",
           "answer": "of",
-          "distractors": ["ov", "off", "uv"]
+          "distractors": ["ov", "off", "uv"],
+          "whyRight": "'Of' is a tricky word. The f makes a 'v' sound.",
+          "whyNot": "'Ov' and 'uv' are how it sounds, not how we write it. 'Off' has two letter f's, like 'turn it off'."
         },
         {
           "ask": "Pick the right spelling: 'Mum ___ it is time for bed.'",
           "answer": "says",
-          "distractors": ["sez", "sayz", "seys"]
+          "distractors": ["sez", "sayz", "seys"],
+          "whyRight": "'Says' is just 'say' with s on the end. We say it like 'sez'.",
+          "whyNot": "'Sez' is how it sounds, not how we write it. 'Sayz' ends in z, not s. 'Seys' has e, not a."
         },
         {
           "ask": "Pick the right spelling: 'This is ___ coat.'",
           "answer": "my",
-          "distractors": ["mi", "mie", "migh"]
+          "distractors": ["mi", "mie", "migh"],
+          "whyRight": "In 'my', the y sounds like 'eye'. 'By' and 'fly' work the same way.",
+          "whyNot": "'Mi', 'mie' and 'migh' could all sound right. But 'my' always has just two letters, m and y."
         },
         {
           "ask": "Pick the right spelling: 'What ___ you want to play?'",
           "answer": "do",
-          "distractors": ["doo", "du", "dew"]
+          "distractors": ["doo", "du", "dew"],
+          "whyRight": "'Do' is a tricky word. The o makes an 'oo' sound, like in 'to'.",
+          "whyNot": "'Doo' and 'du' are how it sounds, not how we write it. 'Dew' is tiny drops of water on the grass."
         }
       ]
     },
@@ -142,52 +182,72 @@
         {
           "ask": "English words hardly ever end in v. Pick the right spelling: 'I ___ a pet.'",
           "answer": "have",
-          "distractors": ["hav", "haf", "havv"]
+          "distractors": ["hav", "haf", "havv"],
+          "whyRight": "We hear a 'v' at the end. We write v, then add an e to finish.",
+          "whyNot": "'Hav' stops at v, so it needs an e. 'Haf' has the wrong sound at the end. 'Havv' has two v's and no e."
         },
         {
           "ask": "Pick the right spelling: you wear one on your hand.",
           "answer": "glove",
-          "distractors": ["gluv", "glov", "gloov"]
+          "distractors": ["gluv", "glov", "gloov"],
+          "whyRight": "'Glove' ends with a 'v' sound. We add an e after the v.",
+          "whyNot": "'Glov' and 'gluv' stop at v, so they need an e. 'Gloov' has an extra o and no e."
         },
         {
           "ask": "Pick the right spelling: a big grey animal with a trunk.",
           "answer": "elephant",
-          "distractors": ["elefant", "elephent", "eliphant"]
+          "distractors": ["elefant", "elephent", "eliphant"],
+          "whyRight": "In 'elephant', the letters p and h make the 'f' sound. The end is spelt 'ant'.",
+          "whyNot": "'Elefant' has f, but it needs ph. 'Elephent' ends in 'ent', not 'ant'. 'Eliphant' has i where e should be."
         },
         {
           "ask": "Pick the right spelling: a question word about a place, '___ is my bag?'",
           "answer": "Where",
-          "distractors": ["Wair", "Whare", "Were"]
+          "distractors": ["Wair", "Whare", "Were"],
+          "whyRight": "'Where' starts with wh, like 'what' and 'when'. You can see 'here' hiding inside it.",
+          "whyNot": "'Wair' is just how it sounds. 'Whare' has a, not e. 'Were' has no h. We use it in 'we were happy'."
         },
         {
           "ask": "Pick the right spelling: a question word, '___ is your name?'",
           "answer": "What",
-          "distractors": ["Wot", "Wat", "Whot"]
+          "distractors": ["Wot", "Wat", "Whot"],
+          "whyRight": "'What' starts with wh, like 'when' and 'where'. The a makes an 'o' sound.",
+          "whyNot": "'Wot' is just how it sounds. 'Wat' is missing the h. 'Whot' has o where a should be."
         },
         {
           "ask": "Before e, i or y, the /k/ sound is spelt k. Pick: you fly it on a windy day.",
           "answer": "kite",
-          "distractors": ["cite", "kyte", "ckite"]
+          "distractors": ["cite", "kyte", "ckite"],
+          "whyRight": "The letter i comes next, so we use k. The e at the end makes the i say its name.",
+          "whyNot": "'Cite' starts with c, but we need k before i. 'Kyte' has y, not i. 'Ckite' has ck, which never starts a word."
         },
         {
           "ask": "Pick the right spelling: you open a lock with it.",
           "answer": "key",
-          "distractors": ["cey", "kee", "ckey"]
+          "distractors": ["cey", "kee", "ckey"],
+          "whyRight": "We use k before e. The letters e and y make the 'ee' sound at the end.",
+          "whyNot": "'Cey' has c, but we need k before e. 'Kee' ends in ee, not ey. 'Ckey' has ck, which never starts a word."
         },
         {
           "ask": "Pick the right spelling: feeling glad and smiley.",
           "answer": "happy",
-          "distractors": ["happee", "hapy", "happey"]
+          "distractors": ["happee", "hapy", "happey"],
+          "whyRight": "'Happy' has two p's in the middle. The y at the end sounds like 'ee'.",
+          "whyNot": "'Happee' ends in ee, not y. 'Hapy' has only one p. 'Happey' has an e it does not need."
         },
         {
           "ask": "How many syllables are in the word 'pocket'?",
           "answer": "2",
-          "distractors": ["1", "3", "4"]
+          "distractors": ["1", "3", "4"],
+          "whyRight": "Clap it out: pock, et. That is 2 claps, so it has 2 syllables.",
+          "whyNot": "One clap is too short, like 'dog'. Three claps fit 'animal'. Four claps fit 'caterpillar'."
         },
         {
           "ask": "Which word has three syllables?",
           "answer": "animal",
-          "distractors": ["rabbit", "dog", "carpet"]
+          "distractors": ["rabbit", "dog", "carpet"],
+          "whyRight": "Clap it out: an, i, mal. That is three claps.",
+          "whyNot": "'Dog' has one clap. 'Rabbit' has two claps: rab, bit. 'Carpet' has two claps: car, pet."
         }
       ]
     },
@@ -205,52 +265,76 @@
         {
           "ask": "Which sentence is written correctly?",
           "answer": "The cat sat.",
-          "distractors": ["the cat sat.", "Thecat sat.", "The catsat."]
+          "distractors": ["the cat sat.", "Thecat sat.", "The catsat."],
+          "whyRight": "It starts with a capital T. Each word has a space around it. It ends with a full stop.",
+          "whyNot": "One starts with a small t. One has 'the' and 'cat' stuck together. One has 'cat' and 'sat' stuck together."
         },
         {
           "ask": "Which sentence has the spaces in the right places?",
           "answer": "I like jam.",
-          "distractors": ["Ilike jam.", "I likejam.", "I lik ejam."]
+          "distractors": ["Ilike jam.", "I likejam.", "I lik ejam."],
+          "whyRight": "There are three words: I, like, jam. There is one space between each word.",
+          "whyNot": "Two of them have words stuck together. The last one put the space inside 'like' and stuck its e to 'jam'."
         },
         {
           "ask": "Which sentence starts in the right way?",
           "answer": "We went home.",
-          "distractors": ["we went home.", "wE went home.", "we Went home."]
+          "distractors": ["we went home.", "wE went home.", "we Went home."],
+          "whyRight": "A sentence starts with a capital letter. So the W in 'We' is a capital.",
+          "whyNot": "One starts with a small w. One has the capital on the e, not the w. One has its capital on 'Went', but the first word needs it."
         },
         {
           "ask": "Pick the sentence that is written correctly.",
           "answer": "My dog is big.",
-          "distractors": ["my dog is big.", "My dogis big.", "Mydog is big."]
+          "distractors": ["my dog is big.", "My dogis big.", "Mydog is big."],
+          "whyRight": "It starts with a capital M. There is a space between every word.",
+          "whyNot": "One starts with a small m. One has 'dog' and 'is' stuck together. One has 'my' and 'dog' stuck together."
         },
         {
           "ask": "Which sentence has a capital letter and spaces?",
           "answer": "Sam can run.",
-          "distractors": ["sam can run.", "Sam canrun.", "Samcan run."]
+          "distractors": ["sam can run.", "Sam canrun.", "Samcan run."],
+          "whyRight": "It starts with a capital S. There is a space after 'Sam' and after 'can'.",
+          "whyNot": "One starts with a small s. Names need a capital too. The other two have words stuck together."
         },
         {
           "ask": "Which question is written correctly?",
           "answer": "Can you hop?",
-          "distractors": ["can you hop?", "Canyou hop?", "Can youhop?"]
+          "distractors": ["can you hop?", "Canyou hop?", "Can youhop?"],
+          "whyRight": "It starts with a capital C. It has spaces between the words. It ends with a question mark.",
+          "whyNot": "One starts with a small c. One has 'can' and 'you' stuck together. One has 'you' and 'hop' stuck together."
         },
         {
           "ask": "Find the sentence with no mistakes.",
           "answer": "The sun is hot.",
-          "distractors": ["the sun is hot.", "The sunis hot.", "The sun ishot."]
+          "distractors": [
+            "the sun is hot.",
+            "The sunis hot.",
+            "The sun ishot."
+          ],
+          "whyRight": "It has a capital T, good spaces and a full stop. Everything is in place.",
+          "whyNot": "One starts with a small t. One has 'sun' and 'is' stuck together. One has 'is' and 'hot' stuck together."
         },
         {
           "ask": "Which word should start with a capital letter? 'the bus is red.'",
           "answer": "the",
-          "distractors": ["bus", "is", "red"]
+          "distractors": ["bus", "is", "red"],
+          "whyRight": "'The' is the first word. The first word in a sentence starts with a capital letter.",
+          "whyNot": "'Bus', 'is' and 'red' are not at the start. They are not names. So they keep their small letters."
         },
         {
           "ask": "Which word needs a capital letter? 'it is a big ship.'",
           "answer": "it",
-          "distractors": ["big", "ship", "a"]
+          "distractors": ["big", "ship", "a"],
+          "whyRight": "'It' is the first word. A sentence always starts with a capital letter.",
+          "whyNot": "'A', 'big' and 'ship' come later in the sentence. They are not names, so they stay small."
         },
         {
           "ask": "How should 'Thefox ran.' be written?",
           "answer": "The fox ran.",
-          "distractors": ["Th efox ran.", "Thefo xran.", "the fox ran."]
+          "distractors": ["Th efox ran.", "Thefo xran.", "the fox ran."],
+          "whyRight": "There are three words: The, fox, ran. Each one needs a space before the next.",
+          "whyNot": "One has the space inside 'the'. One has the space inside 'fox'. One lost its capital T."
         }
       ]
     },
@@ -268,55 +352,75 @@
         {
           "ask": "Many fairy tales begin with which words?",
           "answer": "Once upon a time",
-          "distractors": ["The end", "In the end", "Yesterday"]
+          "distractors": ["The end", "In the end", "Yesterday"],
+          "whyRight": "'Once upon a time' means long ago. It tells us a story is starting.",
+          "whyNot": "'The end' and 'in the end' come when a story finishes. 'Yesterday' is just one day ago. Fairy tales are from long ago."
         },
         {
           "ask": "Fairy tales often end: 'They all lived happily ever ___.'",
           "answer": "after",
-          "distractors": ["more", "again", "before"]
+          "distractors": ["more", "again", "before"],
+          "whyRight": "'Ever after' means from then on, for always. It is a happy way to end.",
+          "whyNot": "'Ever more', 'ever again' and 'ever before' are not the words fairy tales use. 'Before' would mean in the past."
         },
         {
           "ask": "'Who's been eating my porridge?' Which story is this from?",
           "answer": "Goldilocks",
           "distractors": ["Cinderella", "Rapunzel", "Snow White"],
-          "model": "porridge-bowl"
+          "model": "porridge-bowl",
+          "whyRight": "Goldilocks went into the bears' house and ate their porridge. Then the bears came home and asked this.",
+          "whyNot": "Cinderella went to a ball. Rapunzel had very long hair. Snow White met seven dwarfs. None of them ate the bears' porridge."
         },
         {
           "ask": "'I'll huff and I'll puff and I'll blow your house down!' Who says this?",
           "answer": "The big bad wolf",
-          "distractors": ["The first pig", "The troll", "The giant"]
+          "distractors": ["The first pig", "The troll", "The giant"],
+          "whyRight": "The big bad wolf wants to get the three pigs. So he blows on their houses.",
+          "whyNot": "The first pig hides inside his straw house. The troll is in the Billy Goats story. The giant is in Jack and the Beanstalk."
         },
         {
           "ask": "'Run, run, as fast as you can!' Which character says this?",
           "answer": "Gingerbread Man",
-          "distractors": ["Little Red Hen", "Jack", "Goldilocks"]
+          "distractors": ["Little Red Hen", "Jack", "Goldilocks"],
+          "whyRight": "The Gingerbread Man runs away from everyone. He teases them because he is so fast.",
+          "whyNot": "The Little Red Hen makes bread. Jack climbs a beanstalk. Goldilocks visits the three bears. They do not say this."
         },
         {
           "ask": "'Fee-fi-fo-fum!' Which character says this?",
           "answer": "The giant",
-          "distractors": ["The wolf", "Jack", "The troll"]
+          "distractors": ["The wolf", "Jack", "The troll"],
+          "whyRight": "The giant lives at the top of Jack's beanstalk. He roars this when he smells Jack.",
+          "whyNot": "The wolf says he will huff and puff. Jack hides from the giant. The troll shouts at the goats on his bridge."
         },
         {
           "ask": "Who lives under the bridge in 'The Three Billy Goats Gruff'?",
           "answer": "A troll",
           "distractors": ["A giant", "A wolf", "A bear"],
-          "model": "bridge"
+          "model": "bridge",
+          "whyRight": "A grumpy troll lives under the bridge. The goats go trip, trap over his head.",
+          "whyNot": "The giant lives up Jack's beanstalk. The wolf chases the three pigs. The bears live in a house in the forest."
         },
         {
           "ask": "In a fairy tale, a 'cottage' is a ___.",
           "answer": "small house",
-          "distractors": ["big castle", "forest", "shop"]
+          "distractors": ["big castle", "forest", "shop"],
+          "whyRight": "A cottage is a small, cosy house. Lots of fairy tale people live in one.",
+          "whyNot": "A big castle is for kings and queens. A forest is full of trees. A shop is a place to buy things."
         },
         {
           "ask": "A 'wicked' witch in a fairy tale is ___.",
           "answer": "very bad",
-          "distractors": ["very kind", "very small", "very tired"]
+          "distractors": ["very kind", "very small", "very tired"],
+          "whyRight": "'Wicked' means very bad and mean. A wicked witch wants to hurt people.",
+          "whyNot": "'Very kind' is the opposite. 'Wicked' does not tell us about her size, so not 'small'. It does not mean she is sleepy."
         },
         {
           "ask": "In 'Jack and the Beanstalk', what does Jack swap his cow for?",
           "answer": "magic beans",
           "distractors": ["a golden egg", "some gold", "a harp"],
-          "model": "cow"
+          "model": "cow",
+          "whyRight": "Jack gives away his cow for magic beans. The beans grow into a giant beanstalk.",
+          "whyNot": "The gold, the golden egg and the harp all belong to the giant. Jack finds them later, up the beanstalk."
         }
       ]
     },
@@ -334,52 +438,72 @@
         {
           "ask": "Which word doesn't make sense? 'I ate my socks for lunch.'",
           "answer": "socks",
-          "distractors": ["ate", "my", "lunch"]
+          "distractors": ["ate", "my", "lunch"],
+          "whyRight": "We wear socks on our feet. We do not eat them! 'Soup' would make sense.",
+          "whyNot": "'Ate', 'my' and 'lunch' all fit together. You can say 'I ate my soup for lunch'."
         },
         {
           "ask": "Which word doesn't make sense? 'The cat drank milk from a fork.'",
           "answer": "fork",
-          "distractors": ["cat", "drank", "milk"]
+          "distractors": ["cat", "drank", "milk"],
+          "whyRight": "Milk would run through the gaps in a fork. A cat drinks from a bowl.",
+          "whyNot": "A cat can drink milk, so 'cat', 'drank' and 'milk' all make sense together."
         },
         {
           "ask": "Which word doesn't make sense? 'I put on my hat to keep my feet warm.'",
           "answer": "feet",
-          "distractors": ["keep", "put", "warm"]
+          "distractors": ["keep", "put", "warm"],
+          "whyRight": "A hat goes on your head. So it keeps your head warm, not your feet.",
+          "whyNot": "'Put', 'keep' and 'warm' all fit. We put on a hat to keep warm."
         },
         {
           "ask": "Which word doesn't make sense? 'We went to the park in the jumped.'",
           "answer": "jumped",
-          "distractors": ["went", "park", "We"]
+          "distractors": ["went", "park", "We"],
+          "whyRight": "We need the name of a thing here, like 'car'. 'Jumped' is something you do.",
+          "whyNot": "'We', 'went' and 'park' all fit. You can say 'We went to the park in the car'."
         },
         {
           "ask": "Which word doesn't make sense? 'I brush my teeth with a spoon.'",
           "answer": "spoon",
-          "distractors": ["brush", "teeth", "my"]
+          "distractors": ["brush", "teeth", "my"],
+          "whyRight": "A spoon is for eating. We brush our teeth with a toothbrush.",
+          "whyNot": "'Brush', 'my' and 'teeth' all fit. We really do brush our teeth."
         },
         {
           "ask": "Which word doesn't make sense? 'The bird sat in its nest and sang a cake.'",
           "answer": "cake",
-          "distractors": ["bird", "nest", "sat"]
+          "distractors": ["bird", "nest", "sat"],
+          "whyRight": "You eat a cake. You cannot sing it. A bird sings a song.",
+          "whyNot": "A bird does sit in a nest. So 'bird', 'sat' and 'nest' all make sense."
         },
         {
           "ask": "Which word doesn't make sense? 'Snow is hot and white.'",
           "answer": "hot",
-          "distractors": ["Snow", "white", "and"]
+          "distractors": ["Snow", "white", "and"],
+          "whyRight": "Snow is made of ice, so it feels cold. It would melt if it was hot.",
+          "whyNot": "Snow is white, so 'Snow' and 'white' fit. 'And' is just there to join two words."
         },
         {
           "ask": "Which word doesn't make sense? 'I drink milk out of a shoe.'",
           "answer": "shoe",
-          "distractors": ["drink", "milk", "out"]
+          "distractors": ["drink", "milk", "out"],
+          "whyRight": "A shoe goes on your foot. We drink milk out of a cup.",
+          "whyNot": "We do drink milk, so 'drink' and 'milk' fit. 'Out' fits too, because milk comes out of a cup."
         },
         {
           "ask": "Which word doesn't make sense? 'Fish swim in the sand.'",
           "answer": "sand",
-          "distractors": ["Fish", "swim", "the"]
+          "distractors": ["Fish", "swim", "the"],
+          "whyRight": "Fish need water to swim. Sand is dry, so 'sea' would make sense.",
+          "whyNot": "Fish do swim, so 'Fish' and 'swim' fit. 'The' is fine too, as in 'the sea'."
         },
         {
           "ask": "Which word doesn't make sense? 'I can see with my ears.'",
           "answer": "ears",
-          "distractors": ["can", "I", "my"]
+          "distractors": ["can", "I", "my"],
+          "whyRight": "Ears are for hearing. We see with our eyes.",
+          "whyNot": "'I', 'can' and 'my' all fit. You can say 'I can see with my eyes'."
         }
       ]
     }

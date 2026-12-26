@@ -607,6 +607,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "Harbours for boats",
         ],
         answer: 0,
+        whyRight:
+          "The Ancient Egyptians believed in life after death. They buried pharaohs, their kings, in huge pyramids with treasures to use in the next life.",
+        whyNot:
+          "Spices were sold in busy markets in towns, not inside stone pyramids. Harbours are sheltered places by the water where boats can stop.",
         curriculumLink:
           "Year 3 History: the achievements of the earliest civilizations, with a depth study of Ancient Egypt",
       },
@@ -653,6 +657,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "It hatched out of a stone egg",
         ],
         answer: 0,
+        whyRight:
+          "A fossil forms when a living thing is buried in mud or sand. Over millions of years, minerals replace the hard shell and it turns to rock.",
+        whyNot:
+          "A carving is made by a person, but a fossil comes from a real living thing. Ammonites were sea creatures, and no animal hatches from an egg made of stone.",
         curriculumLink:
           "Year 3 Science: describe in simple terms how fossils are formed when things that have lived are trapped within rock",
       },
@@ -699,6 +707,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "It only grows in snow and ice",
         ],
         answer: 0,
+        whyRight:
+          "Deserts get very little rain. A cactus soaks up water when rain does fall and keeps it in its thick stem for the dry days.",
+        whyNot:
+          "A plant that needed rain every day would soon die in a desert. Snow and ice are found in cold places, and most cacti grow where it is hot and dry.",
         curriculumLink:
           "Year 3 Geography: describe and understand key aspects of physical geography, including climate zones, biomes and vegetation belts",
       },
@@ -745,6 +757,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "The ground gets colder in one spot",
         ],
         answer: 0,
+        whyRight:
+          "Sunlight cannot pass through the solid pointer. Something that blocks light is called opaque, and the dark patch behind it is its shadow.",
+        whyNot:
+          "Clear glass is transparent, so light goes through it and hardly any shadow is made. A shadow is about missing light, although the shaded ground may feel cooler afterwards.",
         curriculumLink:
           "Year 3 Science: recognise that shadows are formed when the light from a light source is blocked by an opaque object",
       },
@@ -788,6 +804,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "8 camels each carry 4 jars of water. How many jars is that altogether?",
         choices: ["32", "24", "36"],
         answer: 0,
+        whyRight:
+          "There are 8 camels with 4 jars each, so work out 8 × 4. Double 8 is 16, and double 16 is 32.",
+        whyNot:
+          "24 is 8 × 3, so each camel is one jar short. 36 is 9 × 4, which counts one camel too many.",
         curriculumLink:
           "Year 3 Maths: recall and use multiplication and division facts for the 3, 4 and 8 multiplication tables",
       },
@@ -831,6 +851,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "The hour hand points to IX and the minute hand points to XII. What time is it?",
         choices: ["9 o'clock", "11 o'clock", "4 o'clock"],
         answer: 0,
+        whyRight:
+          "In Roman numerals, IX means one less than ten, which is 9. The minute hand on XII shows that it is exactly o'clock.",
+        whyNot:
+          "11 is written XI, with the I after the X instead of before it. 4 is written IV, which is one less than five.",
         curriculumLink:
           "Year 3 Maths: tell and write the time from an analogue clock, including using Roman numerals from I to XII",
       },
@@ -874,6 +898,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "The compass rose has an arrow halfway between North and East. Which compass point is that?",
         choices: ["North-east", "South-west", "North-west"],
         answer: 0,
+        whyRight:
+          "A point halfway between two compass points takes both of their names. Between north and east is north-east, and north or south is always said first.",
+        whyNot:
+          "South-west is the exact opposite direction, between south and west. North-west is between north and west, on the other side of north.",
         curriculumLink:
           "Year 3 Geography: use the eight points of a compass to build their knowledge of the United Kingdom and the wider world",
       },
@@ -921,6 +949,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "It helps you smell flowers",
         ],
         answer: 0,
+        whyRight:
+          "Your bones make a strong frame that holds you up. They protect soft parts, as your skull does for your brain, and muscles pull on them to make you move.",
+        whyNot:
+          "Your stomach and intestines digest food, not your bones. Your nose is the part that smells flowers.",
         curriculumLink:
           "Year 3 Science: identify that humans and some other animals have skeletons and muscles for support, protection and movement",
       },
@@ -963,6 +995,10 @@ export const sunscorchSandsQuest: IslandQuest = {
         prompt: "The prefix re- means 'again'. What does 'reopen' mean?",
         choices: ["To open again", "To open wrongly", "To never open"],
         answer: 0,
+        whyRight:
+          "A prefix is added to the start of a word to change its meaning. Re- means again, so re- and open together mean to open again.",
+        whyNot:
+          "Opening something wrongly would need a prefix like mis-, as in misread. Never opening something is not the same as opening it another time.",
         curriculumLink:
           "Year 3 English: use further prefixes and suffixes and understand how to add them, such as re- (meaning 'again')",
       },
@@ -1010,6 +1046,10 @@ export const sunscorchSandsQuest: IslandQuest = {
           "Our eyes only work when we are outside",
         ],
         answer: 0,
+        whyRight:
+          "We see things when light bounces off them and into our eyes. No sunlight reached the deep burrow, so the torch had to bring the light.",
+        whyNot:
+          "Meerkats are never invisible, and you can see them easily in daylight. Our eyes work indoors and underground too, as long as there is some light.",
         curriculumLink:
           "Year 3 Science: recognise that they need light in order to see things and that dark is the absence of light",
       },

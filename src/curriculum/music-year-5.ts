@@ -39,6 +39,18 @@ import {
   composerThemes,
   takeBeats,
 } from "./music-tunes.js";
+import {
+  capitalise,
+  defineLessons,
+  explainByLesson,
+  explainEach,
+  explainOrder,
+  explainQuestion,
+  explainRhythmCard,
+  joinWords,
+  placeWords,
+} from "./music-year-1.js";
+import { addUpRhythm } from "./music-year-4.js";
 
 const fillRhythmPieces = (
   firstPieces: readonly string[],
@@ -120,6 +132,26 @@ const buildDottedRhythmClip = (
     buildVoice(instrument, buildRhythmNotes(rhythm)),
   ]);
 
+const dottedFigureMeanings = new Map(
+  Object.entries({
+    "ta-i-ti":
+      "Ta-i-ti is a dotted crotchet, which lasts one and a half beats, and then a quaver to fill the last half.",
+    "tim-ka":
+      "Tim-ka squeezes a dotted quaver and a very short semiquaver into one beat.",
+  }),
+);
+
+const explainDottedRhythm = (rhythm: string): string => {
+  const pieces = rhythm.split(" ");
+  return [
+    `The rhythm goes ${pieces.join(", ")}.`,
+    ...[...dottedFigureMeanings].flatMap(([figure, meaning]) =>
+      pieces.includes(figure) ? [meaning] : [],
+    ),
+    "That long-short pattern gives the music its skip.",
+  ].join(" ");
+};
+
 export const dottedRhythmDetective = defineMusicGame({
   gameType: "dotted-rhythm-detective",
   title: "Dotted rhythm detective",
@@ -143,20 +175,24 @@ export const dottedRhythmDetective = defineMusicGame({
         distractors.add(candidate);
       }
     }
-    return {
-      prompt: {
-        ask: "Which rhythm did you hear?",
-        clips: [
-          buildDottedRhythmClip(
-            answer,
-            pickOne<Instrument>(["woodblock", "clap", "snare-drum"], random),
-          ),
-        ],
-        stage: { kind: "gramophone" },
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which rhythm did you hear?",
+          clips: [
+            buildDottedRhythmClip(
+              answer,
+              pickOne<Instrument>(["woodblock", "clap", "snare-drum"], random),
+            ),
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: shuffleValues([answer, ...distractors], random),
+        answer,
       },
-      choices: shuffleValues([answer, ...distractors], random),
-      answer,
-    };
+      explainDottedRhythm(answer),
+      explainEach(explainRhythmCard(answer)),
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -227,6 +263,39 @@ const buildChordsClip = (
     ),
   ]);
 
+const chordRootNames = new Map<number, Record<ChordNumeral, string>>([
+  [60, { I: "C", IV: "F", V: "G" }],
+  [55, { I: "G", IV: "C", V: "D" }],
+  [53, { I: "F", IV: "B flat", V: "C" }],
+]);
+
+const cMajorRootNames: Record<ChordNumeral, string> = {
+  I: "C",
+  IV: "F",
+  V: "G",
+};
+
+const buildChordLessons = (tonic: number) => {
+  const roots = chordRootNames.get(tonic) ?? cMajorRootNames;
+  return defineLessons({
+    I: {
+      whyRight: `The music is in ${roots.I} major. Chord I is built on the first note of the scale, ${roots.I}, so it is the home chord. The mystery chord sounded just as settled as the home chord, because it is the same one.`,
+      whenWrong: `Chord I is the home chord, built on ${roots.I}, and it sounds settled.`,
+      thisTime: "The mystery chord never left home.",
+    },
+    IV: {
+      whyRight: `The music is in ${roots.I} major. Chord IV is built on the fourth note of the scale, which is ${roots.IV}. It moves away from the home chord, but it sounds open and calm rather than tense.`,
+      whenWrong: `Chord IV is built on ${roots.IV}, the fourth note of the scale, and it sounds open and calm.`,
+      thisTime: `The lowest note of the mystery chord was ${roots.IV}, so it had moved gently away from home.`,
+    },
+    V: {
+      whyRight: `The music is in ${roots.I} major. Chord V is built on the fifth note of the scale, which is ${roots.V}. It sounds as if it wants to move on, because it pulls strongly back to the home chord.`,
+      whenWrong: `Chord V is built on ${roots.V}, the fifth note of the scale, and it pulls strongly back home.`,
+      thisTime: `The lowest note of the mystery chord was ${roots.V}, and it was pulling back towards home.`,
+    },
+  });
+};
+
 export const chordCastle = defineMusicGame({
   gameType: "chord-castle",
   title: "Chord castle",
@@ -246,22 +315,25 @@ export const chordCastle = defineMusicGame({
       ["piano", "organ", "strings"],
       random,
     );
-    return {
-      prompt: {
-        ask: isCadence
-          ? "Which chord is in the middle?"
-          : "Which chord is the mystery chord?",
-        clips: isCadence
-          ? [buildChordsClip([home, mystery, home], instrument)]
-          : [
-              buildChordsClip([home], instrument),
-              buildChordsClip([mystery], instrument),
-            ],
-        stage: { kind: "gramophone" },
+    return explainByLesson(
+      {
+        prompt: {
+          ask: isCadence
+            ? "Which chord is in the middle?"
+            : "Which chord is the mystery chord?",
+          clips: isCadence
+            ? [buildChordsClip([home, mystery, home], instrument)]
+            : [
+                buildChordsClip([home], instrument),
+                buildChordsClip([mystery], instrument),
+              ],
+          stage: { kind: "gramophone" },
+        },
+        choices: [...chordNumerals],
+        answer,
       },
-      choices: [...chordNumerals],
-      answer,
-    };
+      buildChordLessons(tonic),
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -312,6 +384,40 @@ const buildIntervalClip = (
     buildVoice(instrument, buildMelody([firstPitch, secondPitch], 1.5)),
   ]);
 
+const intervalLessons = defineLessons({
+  "2nd": {
+    whyRight:
+      "The second note is right next door to the first. You name an interval by counting both notes and every scale note between them: 1, 2. That makes a 2nd.",
+    whenWrong: "A 2nd is a small step to the next note.",
+    thisTime: "These two notes were next-door neighbours.",
+  },
+  "3rd": {
+    whyRight:
+      "The tune skipped over one note of the scale. You name an interval by counting both notes and every note between them: 1, 2, 3. That makes a 3rd.",
+    whenWrong: "A 3rd skips over just one note.",
+    thisTime: "These two notes had one scale note between them.",
+  },
+  "4th": {
+    whyRight:
+      "The tune skipped over two notes of the scale. You name an interval by counting both notes and every note between them: 1, 2, 3, 4. That makes a 4th.",
+    whenWrong: "A 4th skips over two notes.",
+    thisTime: "These two notes had two scale notes between them.",
+  },
+  "5th": {
+    whyRight:
+      "The tune skipped over three notes of the scale. You name an interval by counting both notes and every note between them: 1, 2, 3, 4, 5. That makes a 5th.",
+    whenWrong: "A 5th skips over three notes.",
+    thisTime: "These two notes had three scale notes between them.",
+  },
+  octave: {
+    whyRight:
+      "The two notes share the same letter name, so they blend like one voice high and one voice low. Count both notes and every scale note between them and you reach 8. That is why it is called an octave, like the eight legs of an octopus.",
+    whenWrong:
+      "An octave stretches across eight notes, to the next note with the same name.",
+    thisTime: "These two notes shared a letter name, one high and one low.",
+  },
+});
+
 export const intervalLeap = defineMusicGame({
   gameType: "interval-leap",
   title: "Interval leap",
@@ -335,21 +441,24 @@ export const intervalLeap = defineMusicGame({
     const secondPitch = isFalling
       ? firstPitch - semitones
       : firstPitch + semitones;
-    return {
-      prompt: {
-        ask: "How big is the leap?",
-        clips: [
-          buildIntervalClip(
-            firstPitch,
-            secondPitch,
-            pickOne<Instrument>(["piano", "marimba", "flute"], random),
-          ),
-        ],
-        stage: { kind: "lily-pads" },
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "How big is the leap?",
+          clips: [
+            buildIntervalClip(
+              firstPitch,
+              secondPitch,
+              pickOne<Instrument>(["piano", "marimba", "flute"], random),
+            ),
+          ],
+          stage: { kind: "lily-pads" },
+        },
+        choices: pickChoices(answer, pool, random),
+        answer,
       },
-      choices: pickChoices(answer, pool, random),
-      answer,
-    };
+      intervalLessons,
+    );
   },
   describeChoice: (choice) => intervalDescriptions.get(choice) ?? choice,
   findChoiceSound: (choice) =>
@@ -448,6 +557,45 @@ const buildWordNotes = (
   );
 };
 
+const stavePlaces = new Map(
+  Object.entries({
+    C4: "on the short line below the stave",
+    D4: "just below the bottom line",
+    E4: "on the bottom line",
+    F4: "in the bottom space",
+    G4: "on the second line",
+    A4: "in the second space",
+    B4: "on the middle line",
+    C5: "in the third space",
+    D5: "on the fourth line",
+    E5: "in the top space",
+    F5: "on the top line",
+    G5: "just above the top line",
+    A5: "on the short line above the stave",
+  }),
+);
+
+const explainNoteWord = (notes: readonly string[]): string =>
+  `Read the notes from left to right. ${capitalise(
+    joinWords(
+      [...new Set(notes)].map(
+        (note) => `${note.charAt(0)} is ${stavePlaces.get(note) ?? ""}`,
+      ),
+    ),
+  )}. Together the notes spell ${notes.map((note) => note.charAt(0)).join(", ")}.`;
+
+const explainOtherWord =
+  (answer: string) =>
+  (choice: string): string => {
+    if (choice.length !== answer.length) {
+      return `${choice} needs ${String(choice.length)} notes, but there are ${String(answer.length)} on the stave.`;
+    }
+    const position = Array.from(answer).findIndex(
+      (letter, index) => letter !== choice[index],
+    );
+    return `${choice} needs ${choice[position]} as its ${placeWords[position]} note, but that note is ${answer[position]}.`;
+  };
+
 export const noteWordPuzzle = defineMusicGame({
   gameType: "note-word-puzzle",
   title: "Note word puzzle",
@@ -474,21 +622,25 @@ export const noteWordPuzzle = defineMusicGame({
       notes: [note],
       beats: 1,
     }));
-    return {
-      prompt: {
-        ask: "Which word do the notes spell?",
-        clips: [],
-        stage: {
-          kind: "music-stand",
-          face: { kind: "staff", clef: "treble", chords, keySignature: 0 },
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which word do the notes spell?",
+          clips: [],
+          stage: {
+            kind: "music-stand",
+            face: { kind: "staff", clef: "treble", chords, keySignature: 0 },
+          },
+          reward: buildClip({ tempo: 100 }, [
+            buildVoice("piano", buildMelodyOf(notes)),
+          ]),
         },
-        reward: buildClip({ tempo: 100 }, [
-          buildVoice("piano", buildMelodyOf(notes)),
-        ]),
+        choices: pickChoices(answer, [answer, ...lookAlikes], random),
+        answer,
       },
-      choices: pickChoices(answer, [answer, ...lookAlikes], random),
-      answer,
-    };
+      explainNoteWord(notes),
+      explainEach(explainOtherWord(answer)),
+    );
   },
   describeChoice: (choice) => Array.from(choice).join(", "),
 });
@@ -526,6 +678,36 @@ const findBlackKey = (choice: string): BlackKey =>
 const buildKeyClip = (note: string): MusicClip =>
   buildClip({ tempo: 80 }, [buildVoice("piano", buildMelodyOf([note], 2))]);
 
+const findWhiteNeighbours = ({ sharpNote, flatNote }: BlackKey) => ({
+  left: sharpNote.charAt(0),
+  right: flatNote.charAt(0),
+});
+
+const explainBlackKey = (
+  key: BlackKey,
+  difficulty: MusicDifficulty,
+): string => {
+  const { left, right } = findWhiteNeighbours(key);
+  const explanations: Record<MusicDifficulty, string> = {
+    1: `A sharp raises a note by one semitone, to the very next key on the right. The glowing key is just to the right of ${left}, so it is ${left} sharp.`,
+    2: `A flat lowers a note by one semitone, to the very next key on the left. The glowing key is just to the left of ${right}, so it is ${right} flat.`,
+    3: `The glowing key sits between ${left} and ${right}. It is one semitone above ${left}, so it can be called ${left} sharp. It is also one semitone below ${right}, so it can be called ${right} flat.`,
+  };
+  return explanations[difficulty];
+};
+
+const describeBlackKeyPlace =
+  (difficulty: MusicDifficulty) =>
+  (choice: string): string => {
+    const { left, right } = findWhiteNeighbours(findBlackKey(choice));
+    const names: Record<MusicDifficulty, string> = {
+      1: `${left} sharp`,
+      2: `${right} flat`,
+      3: `${left} sharp, or ${right} flat,`,
+    };
+    return `${names[difficulty]} is between ${left} and ${right}.`;
+  };
+
 export const sharpsAndFlats = defineMusicGame({
   gameType: "sharps-and-flats",
   title: "Sharps and flats",
@@ -545,21 +727,28 @@ export const sharpsAndFlats = defineMusicGame({
       2: "Which flat is glowing?",
       3: "What are this key's two names?",
     };
-    return {
-      prompt: {
-        ask: asks[difficulty],
-        clips: [],
-        stage: {
-          kind: "keyboard",
-          lowest: "C4",
-          highest: "B5",
-          marked: [marked],
+    return explainQuestion(
+      {
+        prompt: {
+          ask: asks[difficulty],
+          clips: [],
+          stage: {
+            kind: "keyboard",
+            lowest: "C4",
+            highest: "B5",
+            marked: [marked],
+          },
+          reward: buildKeyClip(marked),
         },
-        reward: buildKeyClip(marked),
+        choices: pickChoices(nameKey(key), blackKeys.map(nameKey), random),
+        answer: nameKey(key),
       },
-      choices: pickChoices(nameKey(key), blackKeys.map(nameKey), random),
-      answer: nameKey(key),
-    };
+      explainBlackKey(key, difficulty),
+      (others) => {
+        const { left, right } = findWhiteNeighbours(key);
+        return `${explainEach(describeBlackKeyPlace(difficulty))(others)} The glowing key is between ${left} and ${right}.`;
+      },
+    );
   },
   describeChoice: (choice) => {
     const key = findBlackKey(choice);
@@ -618,6 +807,45 @@ const buildComposerClip = (name: GalleryThemeName): MusicClip => {
   ]);
 };
 
+const composerLessons = defineLessons({
+  Vivaldi: {
+    whyRight:
+      "This is Spring, from The Four Seasons, by Vivaldi. A lively violin leads the tune while a harpsichord plays underneath. The harpsichord was a favourite keyboard of the Baroque period, when Vivaldi lived.",
+    whenWrong:
+      "Vivaldi's Spring has a lively solo violin with a harpsichord underneath.",
+    thisTime: "This bright, bouncy violin tune is Vivaldi's Spring.",
+  },
+  Pachelbel: {
+    whyRight:
+      "This is the Canon in D by Pachelbel. The low notes play the same eight-note pattern round and round, while the violins move calmly down the scale above it.",
+    whenWrong:
+      "Pachelbel's Canon moves slowly and calmly over a repeating line of low notes.",
+    thisTime:
+      "This slow, stepping tune over a repeating bass is Pachelbel's Canon.",
+  },
+  Mozart: {
+    whyRight:
+      "This is Eine kleine Nachtmusik by Mozart, whose title means a little night music. It opens with a bold tune that jumps up the notes of a chord, like a call to pay attention.",
+    whenWrong:
+      "Mozart's Eine kleine Nachtmusik opens with bold jumps, like a call to attention.",
+    thisTime: "This bold, jumping tune is Mozart's Eine kleine Nachtmusik.",
+  },
+  Beethoven: {
+    whyRight:
+      "This is Ode to Joy, from Symphony No. 9 by Beethoven. The tune moves almost entirely by step, up and down like a gentle hill, which makes it easy to sing. Beethoven was deaf by the time he wrote it.",
+    whenWrong: "Beethoven's Ode to Joy moves smoothly by step, like a song.",
+    thisTime: "This smooth, stepping tune is Beethoven's Ode to Joy.",
+  },
+  Haydn: {
+    whyRight:
+      "This is the Surprise Symphony by Haydn. The tune tiptoes along, playing most of its notes twice. In the full piece, a sudden loud chord makes the audience jump.",
+    whenWrong:
+      "Haydn's Surprise Symphony tiptoes along, with most notes played twice.",
+    thisTime:
+      "This tiptoeing tune in pairs of notes is Haydn's Surprise Symphony.",
+  },
+});
+
 export const composerGallery = defineMusicGame({
   gameType: "composer-gallery",
   title: "Composer gallery",
@@ -628,20 +856,23 @@ export const composerGallery = defineMusicGame({
   labelStyle: "hidden",
   buildQuestion: (difficulty, random) => {
     const answer = pickOne(galleryComposers, random);
-    return {
-      prompt: {
-        ask: "Who composed this music?",
-        clips: [buildComposerClip(findGalleryTheme(answer))],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Who composed this music?",
+          clips: [buildComposerClip(findGalleryTheme(answer))],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          galleryComposers,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        galleryComposers,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      composerLessons,
+    );
   },
   findChoiceArt: (choice) => {
     const { composer, period } = composerThemes[findGalleryTheme(choice)];
@@ -746,6 +977,25 @@ const offBeatExamples = new Map(
   }),
 );
 
+const offBeatLessons = defineLessons({
+  "on the beat": {
+    whyRight:
+      "Every beat with a note had one starting right on the tick. Any quick notes shared a beat evenly, so the rhythm felt steady, like marching.",
+    whenWrong:
+      "On the beat means the main notes land exactly with the steady tick.",
+    thisTime:
+      "Here the notes landed firmly with the ticks, so nothing pulled against the beat.",
+  },
+  syncopated: {
+    whyRight:
+      "Some of the notes started in the gaps between the ticks instead of on them. Putting the weight off the beat like that is called syncopation, and it gives pop and jazz their bounce.",
+    whenWrong:
+      "Syncopated music puts important notes in the gaps between the beats.",
+    thisTime:
+      "Here some notes jumped in between the ticks, which made the rhythm feel bouncy.",
+  },
+});
+
 export const offBeatParty = defineMusicGame({
   gameType: "off-beat-party",
   title: "Off-beat party",
@@ -767,15 +1017,18 @@ export const offBeatParty = defineMusicGame({
       instrument === "piano"
         ? buildRhythmMelody(rhythm, random)
         : buildRhythmNotes(rhythm);
-    return {
-      prompt: {
-        ask: "On the beat or syncopated?",
-        clips: [buildOffBeatClip(rhythmNotes, instrument, tempo)],
-        stage: { kind: "drum", beatLamps: 4 },
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "On the beat or syncopated?",
+          clips: [buildOffBeatClip(rhythmNotes, instrument, tempo)],
+          stage: { kind: "drum", beatLamps: 4 },
+        },
+        choices: [...offBeatChoices],
+        answer,
       },
-      choices: [...offBeatChoices],
-      answer,
-    };
+      offBeatLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -819,6 +1072,38 @@ const buildScaleClip = (
     ]),
   ]);
 
+const scaleLessons = defineLessons({
+  major: {
+    whyRight:
+      "This scale sounds bright. It uses seven different notes, and the gap from the first note to the third is wide, at four semitones. That wide gap is what gives a major scale its sunny sound.",
+    whenWrong:
+      "A major scale has seven different notes and a bright, high third note.",
+    thisTime: "This scale had seven different notes and a bright third note.",
+  },
+  minor: {
+    whyRight:
+      "This scale sounds darker. It uses seven different notes, but its third note is a semitone lower than in a major scale. That lower third gives a minor scale its sad or serious sound.",
+    whenWrong:
+      "A minor scale has seven different notes and a darker, lower third note.",
+    thisTime: "This scale had seven different notes and a darker third note.",
+  },
+  pentatonic: {
+    whyRight:
+      "This scale uses only five different notes, so there are some wider gaps as it climbs. Penta means five, as in pentagon. With no semitones next to each other, it sounds open and smooth.",
+    whenWrong:
+      "A pentatonic scale has only five different notes, so it has some wider gaps.",
+    thisTime:
+      "This scale had only five different notes and sounded open and smooth.",
+  },
+  blues: {
+    whyRight:
+      "This scale has a crunchy patch in the middle, where three notes sit just a semitone apart. The middle one is called a blue note, and it gives blues music its bending, moody sound.",
+    whenWrong:
+      "A blues scale has a crunchy blue note squeezed into the middle.",
+    thisTime: "This scale had that crunchy blue note in the middle.",
+  },
+});
+
 export const scaleExplorer = defineMusicGame({
   gameType: "scale-explorer",
   title: "Scale explorer",
@@ -838,21 +1123,24 @@ export const scaleExplorer = defineMusicGame({
     const pitches = isReturning
       ? [...ascending, ...ascending.slice(0, -1).toReversed()]
       : ascending;
-    return {
-      prompt: {
-        ask: "Which scale?",
-        clips: [
-          buildScaleClip(
-            pitches,
-            isReturning ? 150 : 120,
-            pickOne<Instrument>(["piano", "marimba", "harp"], random),
-          ),
-        ],
-        stage: { kind: "keyboard", lowest: "C4", highest: "C6", marked: [] },
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Which scale?",
+          clips: [
+            buildScaleClip(
+              pitches,
+              isReturning ? 150 : 120,
+              pickOne<Instrument>(["piano", "marimba", "harp"], random),
+            ),
+          ],
+          stage: { kind: "keyboard", lowest: "C4", highest: "C6", marked: [] },
+        },
+        choices: [...pool],
+        answer,
       },
-      choices: [...pool],
-      answer,
-    };
+      scaleLessons,
+    );
   },
   findChoiceSound: (choice) =>
     buildScaleClip(buildScale(60, findScaleSteps(choice)), 160, "piano"),
@@ -895,6 +1183,30 @@ const buildSumRhythm = (
   ).join(" ");
 };
 
+const explainBeatSum = (rhythm: string, total: number): string => {
+  const sum = `${capitalise(addUpRhythm(rhythm))} = ${String(total)} beats.`;
+  if (rhythm.includes("ta-a-a") && !rhythm.includes("ta-a-a-a")) {
+    return `${sum} The dot adds half of a note's length again, so a dotted minim is 2 + 1.`;
+  }
+  return rhythm.includes("ta-i-ti")
+    ? `${sum} The dot adds half of a note's length again, so a dotted crotchet is one and a half beats.`
+    : `${sum} Give each note its length in beats, then add them up.`;
+};
+
+const explainOtherBeatSums =
+  (rhythm: string, total: number) =>
+  (others: string[]): string =>
+    explainOrder(
+      others,
+      (choice) => Number(choice) < total,
+      rhythm.includes("ta-a")
+        ? "too few, which can happen if a long note is counted as only 1 beat."
+        : "too few, which can happen if some of the beats are missed out.",
+      rhythm.includes("ti-ti")
+        ? "too many, which can happen if each quaver is counted as a whole beat."
+        : "too many, which can happen if a short note is given more beats than it lasts.",
+    );
+
 export const beatSums = defineMusicGame({
   gameType: "beat-sums",
   title: "Beat sums",
@@ -910,19 +1222,23 @@ export const beatSums = defineMusicGame({
     const nearby = Array.from({ length: 5 }, (_, offset) => total - 2 + offset)
       .filter((candidate) => candidate >= 1)
       .map(String);
-    return {
-      prompt: {
-        ask: "How many beats altogether?",
-        clips: [],
-        stage: {
-          kind: "music-stand",
-          face: { kind: "rhythm", rhythm, isSum: true },
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "How many beats altogether?",
+          clips: [],
+          stage: {
+            kind: "music-stand",
+            face: { kind: "rhythm", rhythm, isSum: true },
+          },
+          reward: buildRhythmClip(rhythm, "woodblock", 100),
         },
-        reward: buildRhythmClip(rhythm, "woodblock", 100),
+        choices: pickChoices(String(total), nearby, random),
+        answer: String(total),
       },
-      choices: pickChoices(String(total), nearby, random),
-      answer: String(total),
-    };
+      explainBeatSum(rhythm, total),
+      explainOtherBeatSums(rhythm, total),
+    );
   },
   describeChoice: (choice) => `${choice} beats`,
 });
@@ -977,6 +1293,41 @@ const buildRondoClip = (
     }),
   );
 
+const sectionPlanLessons = defineLessons({
+  ABACA: {
+    whyRight:
+      "The first tune, A, keeps coming back, with a different tune in between each time: first B, then C. A piece where the main tune returns like this is called a rondo.",
+    whenWrong: "ABACA brings back tune A between two different new tunes.",
+    thisTime:
+      "Here tune A came back twice, after a different new tune each time.",
+  },
+  ABABA: {
+    whyRight:
+      "Just two tunes take turns: A, B, A, B, A. After each visit to B, the first tune comes back, and no third tune ever appears.",
+    whenWrong: "ABABA swaps between only two tunes.",
+    thisTime: "Here two tunes took turns, one after the other.",
+  },
+  AABBA: {
+    whyRight:
+      "Tune A plays twice, then tune B plays twice, and A comes back once to finish. The repeats happen straight away, side by side.",
+    whenWrong: "AABBA plays each tune twice in a row before A returns.",
+    thisTime: "Here both tunes were repeated straight away, then A came back.",
+  },
+  ABCBA: {
+    whyRight:
+      "Three tunes arrive in order, A, B, C, and then the music goes back the way it came: B, then A. The plan is the same forwards and backwards, like a mirror.",
+    whenWrong: "ABCBA works like a mirror, with tune C once in the middle.",
+    thisTime: "Here the tunes went out to C and came back in reverse order.",
+  },
+  AABAC: {
+    whyRight:
+      "Tune A plays twice, B arrives, A comes back, and then a brand new tune, C, ends the piece. The music finishes somewhere new instead of returning to A.",
+    whenWrong: "AABAC repeats A straight away and ends on a new tune, C.",
+    thisTime:
+      "Here the last tune was a new one, so the piece did not end with A.",
+  },
+});
+
 export const rondoRoundabout = defineMusicGame({
   gameType: "rondo-roundabout",
   title: "Rondo roundabout",
@@ -998,20 +1349,23 @@ export const rondoRoundabout = defineMusicGame({
             notes,
           }))
         : themes;
-    return {
-      prompt: {
-        ask: "Which plan did you hear?",
-        clips: [buildRondoClip(answer, sectionThemes)],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Which plan did you hear?",
+          clips: [buildRondoClip(answer, sectionThemes)],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          sectionPlans,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        sectionPlans,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      sectionPlanLessons,
+    );
   },
   findChoiceArt: (choice) => ({ kind: "blocks", sections: choice }),
   describeChoice: (choice) => Array.from(choice).join(", "),

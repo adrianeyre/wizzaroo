@@ -21,6 +21,7 @@ import {
 import type { PhonicsProgramme } from "../../curriculum/phonics-programmes.js";
 import type { YearGroup } from "../../curriculum/skills.js";
 import type { PracticeRecord } from "../family-device/family-device-page.js";
+import { AnswerExplanationPanel } from "../answer-explanation.js";
 import { ReadAloudButton, ReadAloudMessage } from "../read-aloud-button.js";
 import { BusyProgress } from "../busy/busy-progress.js";
 import {
@@ -33,7 +34,8 @@ import {
   finishCheckPause,
   isCheckClockRunning,
   markReadAloudQuestion,
-  moveOnFromShownAnswer,
+  isCheckQuestionSettled,
+  moveOnFromSettledQuestion,
   startCheckAfterWarmUp,
   startCheckSession,
   type CheckSession,
@@ -279,27 +281,80 @@ const AnswerArea = ({
   );
 };
 
-const describePracticeFeedback = (
+const listQuestionsScored = (
   session: CheckSession,
-  question: CheckQuestion | undefined,
-): string | undefined => {
+  isScored: boolean,
+): CheckQuestion[] =>
+  session.outcomes.flatMap((outcome, index) => {
+    const question = session.paper.questions.at(index);
+    return isOutcomeScored(outcome) !== isScored || question === undefined
+      ? []
+      : [question];
+  });
+
+const findShownAnswer = (question: CheckQuestion): string =>
+  question.acceptedAnswers[0] ?? question.prompt;
+
+const describeQuestionToPractise = (question: CheckQuestion): string =>
+  question.answerShape === "read-aloud" || question.spokenWord !== undefined
+    ? findShownAnswer(question)
+    : `${question.prompt} ${question.acceptedAnswers[0] ?? ""}`.trim();
+
+/** The panel saying why a settled question's answer is right. */
+const SettledCheckQuestion = ({
+  session,
+  question,
+  onContinue,
+}: {
+  session: CheckSession;
+  question: CheckQuestion;
+  onContinue: () => void;
+}) => {
   const { stage } = session;
   if (stage.kind !== "answering" && stage.kind !== "warming-up") {
-    return undefined;
+    return null;
   }
-  switch (stage.feedback) {
-    case "right":
-      return "Right! On to the next one.";
-    case "wrong":
-      return "Not quite. Have another go.";
-    case "answer-shown":
-      return question === undefined
-        ? undefined
-        : `The answer is ${question.acceptedAnswers[0] ?? ""}.`;
-    case "none":
-      return undefined;
-  }
+  const questions =
+    stage.kind === "warming-up" ? session.warmUp : session.paper.questions;
+  const isLast = stage.index + 1 >= questions.length;
+  return (
+    <AnswerExplanationPanel
+      key={question.key}
+      tone={stage.feedback === "right" ? "right" : "answer-shown"}
+      answer={findShownAnswer(question)}
+      whyRight={question.whyRight}
+      whyNot={question.whyNot}
+      wrongAnswers={stage.wrongAnswers}
+      continueLabel={
+        !isLast
+          ? "Next question"
+          : stage.kind === "warming-up"
+            ? "Finish the warm-up"
+            : "Finish practising"
+      }
+      onContinue={onContinue}
+    />
+  );
 };
+
+/** A finished paper's questions, each with why its answer is right. */
+const ExplainedQuestions = ({
+  questions,
+  isWhyNotShown,
+}: {
+  questions: readonly CheckQuestion[];
+  isWhyNotShown: boolean;
+}) => (
+  <ul className="check-explained-list">
+    {questions.map((question) => (
+      <li key={question.key}>
+        <strong>{describeQuestionToPractise(question)}</strong>
+        <p>{question.whyRight}</p>
+        {isWhyNotShown ? <p>{question.whyNot}</p> : null}
+      </li>
+    ))}
+  </ul>
+);
 
 const ClockDisplay = ({
   session,
@@ -338,17 +393,6 @@ const ClockDisplay = ({
     </div>
   );
 };
-
-const listQuestionsToPractise = (session: CheckSession): CheckQuestion[] =>
-  session.outcomes.flatMap((outcome, index) => {
-    const question = session.paper.questions.at(index);
-    return isOutcomeScored(outcome) || question === undefined ? [] : [question];
-  });
-
-const describeQuestionToPractise = (question: CheckQuestion): string =>
-  question.answerShape === "read-aloud" || question.spokenWord !== undefined
-    ? (question.acceptedAnswers[0] ?? question.prompt)
-    : `${question.prompt} ${question.acceptedAnswers[0] ?? ""}`.trim();
 
 /**
  * A check question as words to read out loud for a Child. The Phonics
@@ -584,7 +628,10 @@ export const CheckPlay = ({
 
   if (stage.kind === "finished") {
     const score = countCheckScore(session.outcomes);
-    const toPractise = listQuestionsToPractise(session);
+    const toPractise = listQuestionsScored(session, false);
+    // Practice explains each question as it goes; a timed paper waits until now.
+    const isTimed = session.way === "timed";
+    const gotRight = isTimed ? listQuestionsScored(session, true) : [];
     const skillIds = [
       ...new Set(session.paper.questions.map(({ skillId }) => skillId)),
     ];
@@ -597,7 +644,7 @@ export const CheckPlay = ({
             aria-labelledby="check-result"
           >
             <ReadAloudButton className="check-read-aloud" readsSection />
-            {session.way === "timed" ? (
+            {isTimed ? (
               <>
                 <h2 id="check-result">
                   You scored {score} out of {session.outcomes.length}
@@ -624,13 +671,26 @@ export const CheckPlay = ({
                     ? "Facts to practise"
                     : "To practise"}
                 </h3>
-                <ul className="check-practise-list">
-                  {toPractise.map((practiseQuestion) => (
-                    <li key={practiseQuestion.key}>
-                      {describeQuestionToPractise(practiseQuestion)}
-                    </li>
-                  ))}
-                </ul>
+                {isTimed ? (
+                  <ExplainedQuestions questions={toPractise} isWhyNotShown />
+                ) : (
+                  <ul className="check-practise-list">
+                    {toPractise.map((practiseQuestion) => (
+                      <li key={practiseQuestion.key}>
+                        {describeQuestionToPractise(practiseQuestion)}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </>
+            ) : null}
+            {gotRight.length > 0 ? (
+              <>
+                <h3>Why your answers were right</h3>
+                <ExplainedQuestions
+                  questions={gotRight}
+                  isWhyNotShown={false}
+                />
               </>
             ) : null}
             <button
@@ -692,11 +752,7 @@ export const CheckPlay = ({
   const questionTotal = isWarmingUp
     ? session.warmUp.length
     : session.paper.questions.length;
-  const feedback = describePracticeFeedback(session, question);
-  const feedbackTone =
-    session.stage.kind === "answering" || session.stage.kind === "warming-up"
-      ? session.stage.feedback
-      : "none";
+  const isWrongSoFar = stage.kind !== "pausing" && stage.feedback === "wrong";
 
   return (
     <div className={`check-stage ${gameType}`}>
@@ -770,17 +826,17 @@ export const CheckPlay = ({
                   Hear it again
                 </button>
               )}
-              {stage.kind === "answering" &&
-              stage.feedback === "answer-shown" ? (
-                <button
-                  type="button"
-                  className="check-carry-on"
-                  onClick={() => {
-                    applyStep(moveOnFromShownAnswer(session, readTime()));
+              {isCheckQuestionSettled(session) ? (
+                <SettledCheckQuestion
+                  session={session}
+                  question={question}
+                  onContinue={() => {
+                    applyStep({
+                      session: moveOnFromSettledQuestion(session, readTime()),
+                      answered: undefined,
+                    });
                   }}
-                >
-                  Next question
-                </button>
+                />
               ) : (
                 <AnswerArea
                   key={`${String(questionNumber)}-${question.key}`}
@@ -800,13 +856,13 @@ export const CheckPlay = ({
               )}
             </>
           )}
-          {feedback === undefined ? null : (
+          {isWrongSoFar ? (
             <ReadAloudMessage>
-              <p className={`check-feedback ${feedbackTone}`} role="status">
-                {feedback}
+              <p className="check-feedback wrong" role="status">
+                Not quite. Have another go.
               </p>
             </ReadAloudMessage>
-          )}
+          ) : null}
         </section>
       </div>
       {leaveButton}

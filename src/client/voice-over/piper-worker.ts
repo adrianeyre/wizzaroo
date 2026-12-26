@@ -3,6 +3,7 @@ import * as ort from "onnxruntime-web/wasm";
 import ortWasmUrl from "onnxruntime-web/ort-wasm-simd-threaded.wasm?url";
 import { phonemize } from "phonemizer";
 import { splitPhonemes } from "./piper-phonemes.js";
+import { createVoiceFileStore, type VoiceFile } from "./voice-file-store.js";
 import {
   piperVoiceCacheName,
   type PiperRequest,
@@ -41,7 +42,7 @@ const isPiperConfig = (value: unknown): value is PiperConfig =>
   "num_speakers" in value &&
   "phoneme_id_map" in value;
 
-const parseConfig = (bytes: ArrayBuffer): PiperConfig => {
+const parseConfig = (bytes: Uint8Array): PiperConfig => {
   const config: unknown = JSON.parse(new TextDecoder().decode(bytes));
   if (!isPiperConfig(config)) {
     throw new Error("not a Piper voice's config");
@@ -59,84 +60,29 @@ const post = (message: PiperResponse, transfer: Transferable[] = []): void => {
   self.postMessage(message, transfer);
 };
 
-const fetching = new Map<string, Promise<ArrayBuffer>>();
-
-/** A file from the device's cache, or fetched once and kept, however many ask for it at once. */
-const readFile = (
-  path: string,
-  onProgress?: (received: number) => void,
-): Promise<ArrayBuffer> => {
-  const known = fetching.get(path);
-  if (known !== undefined) {
-    return known;
-  }
-  const reading = readOrFetchFile(path, onProgress).finally(() => {
-    fetching.delete(path);
-  });
-  fetching.set(path, reading);
-  return reading;
-};
-
-const readOrFetchFile = async (
-  path: string,
-  onProgress?: (received: number) => void,
-): Promise<ArrayBuffer> => {
-  const cache = await caches.open(piperVoiceCacheName);
-  const cached = await cache.match(path);
-  if (cached !== undefined) {
-    return cached.arrayBuffer();
-  }
-  const response = await fetch(path);
-  if (!response.ok || response.body === null) {
-    throw new Error(`${path} answered ${String(response.status)}`);
-  }
-  const reader = response.body.getReader();
-  const chunks: Uint8Array[] = [];
-  let received = 0;
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) {
-      break;
-    }
-    chunks.push(value);
-    received += value.byteLength;
-    onProgress?.(received);
-  }
-  const bytes = new Uint8Array(received);
-  let offset = 0;
-  for (const chunk of chunks) {
-    bytes.set(chunk, offset);
-    offset += chunk.byteLength;
-  }
-  await cache.put(
-    path,
-    new Response(bytes, {
-      headers: { "content-type": "application/octet-stream" },
-    }),
-  );
-  return bytes.buffer;
-};
+const files = createVoiceFileStore({
+  openCache: () => caches.open(piperVoiceCacheName),
+});
 
 let loaded: LoadedVoice | undefined;
 
 const loadVoice = async (
-  modelPath: string,
-  configPath: string,
+  modelFile: VoiceFile,
+  configFile: VoiceFile,
 ): Promise<LoadedVoice> => {
-  if (loaded?.modelPath === modelPath) {
+  if (loaded?.modelPath === modelFile.path) {
     return loaded;
   }
-  const [model, config] = await Promise.all([
-    readFile(modelPath),
-    readFile(configPath),
-  ]);
+  // The last voice goes first, so a device with little memory never holds two.
   const previous = loaded;
-  loaded = {
-    modelPath,
-    session: await ort.InferenceSession.create(new Uint8Array(model)),
-    config: parseConfig(config),
-  };
+  loaded = undefined;
   await previous?.session.release();
+  const config = parseConfig(await files.read(configFile));
+  loaded = {
+    modelPath: modelFile.path,
+    session: await ort.InferenceSession.create(await files.read(modelFile)),
+    config,
+  };
   return loaded;
 };
 
@@ -229,7 +175,7 @@ const speak = async (
 ): Promise<void> => {
   currentRequest = request.requestId;
   try {
-    const voice = await loadVoice(request.modelPath, request.configPath);
+    const voice = await loadVoice(request.model, request.config);
     for (const [index, sentence] of request.sentences.entries()) {
       if (currentRequest !== request.requestId) {
         return;
@@ -284,18 +230,23 @@ const download = async (
   request: Extract<PiperRequest, { kind: "download" }>,
 ): Promise<void> => {
   try {
-    await keepEngine();
-    await readFile(request.configPath);
-    await readFile(request.modelPath, (received) => {
-      post({ kind: "progress", modelPath: request.modelPath, received });
+    await files.download(request.config);
+    await files.download(request.model, (received) => {
+      post({ kind: "progress", modelPath: request.model.path, received });
     });
-    post({ kind: "downloaded", modelPath: request.modelPath });
+    post({ kind: "downloaded", modelPath: request.model.path });
   } catch (error) {
     post({
       kind: "download-failed",
-      modelPath: request.modelPath,
+      modelPath: request.model.path,
       reason: error instanceof Error ? error.message : String(error),
     });
+    return;
+  }
+  try {
+    await keepEngine();
+  } catch {
+    // The voice speaks without it, but needs the network next time.
   }
 };
 

@@ -1291,6 +1291,187 @@ main.mission {
   }
 }
 
+/* Why an answer is right, and why the others aren't, once a question is settled. It sits on its own paper, the same
+   over a Mission's scene, a puzzle, a Check and a Quest's question. */
+.answer-explanation {
+  --explanation-paper: #fffdf5;
+  --explanation-ink: #1c2433;
+  --explanation-muted: #46536a;
+  --explanation-right: #166534;
+  --explanation-right-soft: #dcfce7;
+  --explanation-wrong: #92400e;
+  --explanation-wrong-soft: #fef3c7;
+  --read-aloud-ink: var(--explanation-ink);
+  --read-aloud-accent: var(--explanation-right);
+  --read-aloud-icon-ink: #ffffff;
+  --read-aloud-surface: #ffffff;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-large);
+  background: var(--explanation-paper);
+  color: var(--explanation-ink);
+  box-shadow: 0 16px 48px rgb(2 8 23 / 0.4);
+  text-align: start;
+}
+
+/* It says when it changes, like a status message, but isn't drawn as one. */
+.answer-explanation .answer-explanation-words {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow-y: auto;
+  background: none;
+  color: var(--explanation-ink);
+}
+
+/* The words fade out at the bottom edge while there are more to scroll to. */
+.answer-explanation-words::after {
+  position: sticky;
+  bottom: 0;
+  block-size: 1.25rem;
+  margin-block-start: calc(-1 * var(--space-3));
+  background: linear-gradient(transparent, var(--explanation-paper));
+  content: "";
+  pointer-events: none;
+}
+
+.answer-explanation h2,
+.answer-explanation h3,
+.answer-explanation p,
+.answer-explanation strong {
+  margin: 0;
+  color: var(--explanation-ink);
+}
+
+.answer-explanation h2 {
+  font-size: 1.375rem;
+}
+
+.answer-explanation-answer {
+  font-size: 1.125rem;
+}
+
+.answer-explanation-part {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-left: 4px solid var(--explanation-right);
+  border-radius: var(--radius-small);
+  background: var(--explanation-right-soft);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.answer-explanation-part h3 {
+  font-size: 1rem;
+}
+
+.answer-explanation-part.is-right h3 {
+  color: var(--explanation-right);
+}
+
+.answer-explanation-part.is-wrong {
+  border-left-color: var(--explanation-wrong);
+  background: var(--explanation-wrong-soft);
+}
+
+.answer-explanation-part.is-wrong h3 {
+  color: var(--explanation-wrong);
+}
+
+.answer-explanation-tried {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.answer-explanation-tried li {
+  padding: 0 var(--space-2);
+  border: 1px solid var(--explanation-wrong);
+  border-radius: var(--radius-small);
+  color: var(--explanation-wrong);
+  font-weight: 700;
+}
+
+.answer-explanation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.answer-explanation button.answer-explanation-continue {
+  min-height: 48px;
+  margin-inline-start: auto;
+  padding: 0 var(--space-5);
+  border: 0;
+  border-radius: var(--radius-round);
+  background: var(--explanation-right);
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.answer-explanation button.answer-explanation-continue:focus-visible {
+  outline: 3px solid var(--explanation-ink);
+  outline-offset: 3px;
+}
+
+.mission > .answer-explanation {
+  position: absolute;
+  z-index: 2;
+  right: max(var(--space-3), env(safe-area-inset-right));
+  /* Above Back to the map and For parents, which stay in reach. */
+  bottom: calc(4.5rem + env(safe-area-inset-bottom));
+  left: max(var(--space-3), env(safe-area-inset-left));
+  max-width: 44rem;
+  max-height: min(34rem, calc(100% - 13rem));
+  margin-inline: auto;
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  .answer-explanation {
+    gap: var(--space-2);
+    padding: var(--space-3);
+  }
+
+  .answer-explanation h2 {
+    font-size: 1.125rem;
+  }
+
+  .answer-explanation .answer-explanation-words {
+    gap: var(--space-2);
+  }
+
+  .answer-explanation-part {
+    gap: var(--space-1);
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .answer-explanation-part,
+  .answer-explanation-answer {
+    font-size: 0.9375rem;
+  }
+
+  /* A phone held sideways: the panel takes the right half, so the question stays in sight on the left. */
+  .mission > .answer-explanation {
+    /* Under Finish playing. */
+    top: calc(3.75rem + env(safe-area-inset-top));
+    left: 44vw;
+    max-height: none;
+    margin-inline: 0;
+  }
+}
+
 .choice-layer {
   position: absolute;
   inset: 0;
@@ -8177,6 +8358,61 @@ li.region-card[data-access="earned"]
   font-size: 0.875rem;
 }
 
+/* Why the step just settled is right, in the side card beside the board. */
+.puzzle-explanations {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.puzzle-explanations .answer-explanation {
+  box-shadow: none;
+  overflow-wrap: anywhere;
+}
+
+/* The solved board stays up until the Child has read the last explanation. It sticks just above Back to the map. */
+.puzzle-finish {
+  position: sticky;
+  z-index: 1;
+  bottom: calc(
+    var(--site-footer-height, 0px) + 4.5rem + env(safe-area-inset-bottom)
+  );
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+  justify-self: center;
+  padding: var(--space-3) var(--space-4);
+  border: 3px solid var(--puzzle-gold);
+  border-radius: var(--radius-large);
+  background: var(--puzzle-paper);
+  color: var(--puzzle-paper-ink);
+  box-shadow: var(--puzzle-shadow);
+}
+
+.puzzle-finish p {
+  margin: 0;
+  color: var(--puzzle-paper-ink);
+  font-weight: 700;
+}
+
+.puzzle-stage .puzzle-finish button {
+  min-height: 3rem;
+  padding: 0 var(--space-5);
+  border: 0;
+  border-radius: var(--radius-round);
+  background: #166534;
+  color: #ffffff;
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+.puzzle-stage .puzzle-finish button:focus-visible {
+  outline: 3px solid var(--puzzle-paper-ink);
+  outline-offset: 3px;
+}
+
 .puzzle-stage button.leave-mission,
 .puzzle-mission button.leave-mission {
   position: fixed;
@@ -11799,14 +12035,6 @@ li.region-card[data-access="earned"]
   box-shadow: inset 0 -0.18em 0 var(--puzzle-gold);
 }
 
-.puzzle-stage .tightrope-words-rule {
-  margin: 0;
-  color: var(--puzzle-paper-ink);
-  font-size: 1.0625rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
 .puzzle-stage button.tightrope-words-next {
   display: inline-flex;
   align-items: center;
@@ -14720,6 +14948,35 @@ button.check-read-aloud {
   list-style: none;
 }
 
+.check-card .answer-explanation {
+  border: 1px solid var(--check-accent-soft);
+  box-shadow: none;
+  /* Clear of For parents and Back to the map. */
+  scroll-margin-block-end: 4rem;
+}
+
+.check-explained-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: start;
+}
+
+.check-explained-list li {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border-radius: var(--radius-small);
+  background: var(--check-accent-soft);
+}
+
+.check-explained-list p {
+  margin: 0;
+  line-height: 1.5;
+}
+
 .check-practise-list li {
   padding: var(--space-1) var(--space-3);
   border-radius: var(--radius-round);
@@ -17256,6 +17513,12 @@ ul.play-side-panel-list {
   min-width: 0;
 }
 
+.read-aloud-problem {
+  max-width: 24rem;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
 .busy.is-compact {
   gap: var(--space-2);
   max-width: 18rem;
@@ -17329,9 +17592,42 @@ ul.play-side-panel-list {
     transform var(--duration-press) ease-out;
 }
 
-.speaking-face[data-shown] {
+.speaking-face[data-shown],
+.speaking-face:has(:focus-visible) {
   opacity: 1;
   transform: none;
+}
+
+/* Covers the face, so it can be dragged anywhere; only while the face shows,
+   so a hidden face never takes a tap. */
+.speaking-face button.speaking-face-move {
+  position: absolute;
+  inset: 0;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-round);
+  background: none;
+  box-shadow: none;
+  transform: none;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.speaking-face[data-shown] button.speaking-face-move {
+  pointer-events: auto;
+}
+
+.speaking-face button.speaking-face-move:active {
+  cursor: grabbing;
+}
+
+.speaking-face button.speaking-face-move:focus-visible {
+  outline: 3px solid var(--colour-primary);
+  outline-offset: 4px;
 }
 
 .speaking-face .character-portrait {

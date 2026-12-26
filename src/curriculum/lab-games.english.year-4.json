@@ -16,52 +16,72 @@
         {
           "ask": "Which preposition phrase could expand 'the teacher'?",
           "answer": "with curly hair",
-          "distractors": ["strict", "smiled", "quickly"]
+          "distractors": ["strict", "smiled", "quickly"],
+          "whyRight": "A preposition phrase starts with a preposition, such as 'with', 'in' or 'under'. 'With curly hair' starts with 'with' and tells us more about the teacher.",
+          "whyNot": "'Strict' could describe the teacher, but it is an adjective, not a phrase. 'Smiled' is a verb, and 'quickly' is an adverb that tells us how something is done."
         },
         {
           "ask": "In 'the strict maths teacher', which noun is used to describe the teacher?",
           "answer": "maths",
-          "distractors": ["strict", "the", "teacher"]
+          "distractors": ["strict", "the", "teacher"],
+          "whyRight": "'Maths' is the name of a subject, so it is a noun. Here it does an adjective's job by telling us which kind of teacher it is.",
+          "whyNot": "'Strict' does describe the teacher, but it is an adjective, not a noun. 'The' is a determiner. 'Teacher' is a noun, but it is the one being described."
         },
         {
           "ask": "In 'the old oak tree by the river', what is the preposition phrase?",
           "answer": "by the river",
-          "distractors": ["the old", "oak tree", "old oak"]
+          "distractors": ["the old", "oak tree", "old oak"],
+          "whyRight": "'By' is a preposition that shows where something is. The phrase 'by the river' begins with it and tells us which oak tree is meant.",
+          "whyNot": "'The old' is a determiner and an adjective. 'Oak tree' names the thing itself. 'Old oak' describes the tree. None of them begins with a preposition."
         },
         {
           "ask": "Which word is the main noun in 'the shiny bike in the shed'?",
           "answer": "bike",
-          "distractors": ["shed", "shiny", "the"]
+          "distractors": ["shed", "shiny", "the"],
+          "whyRight": "The whole phrase is about the bike. 'Shiny' describes it and 'in the shed' tells us where it is, so 'bike' is the main noun.",
+          "whyNot": "'Shed' is a noun too, but it is part of the phrase telling us where the bike is. 'Shiny' is an adjective and 'the' is a determiner."
         },
         {
           "ask": "Which adjective could expand 'the ___ castle'?",
           "answer": "crumbling",
-          "distractors": ["slowly", "crumbles", "beside"]
+          "distractors": ["slowly", "crumbles", "beside"],
+          "whyRight": "An adjective describes a noun. 'Crumbling' tells us that the castle is old and falling to bits, so it fits neatly between 'the' and 'castle'.",
+          "whyNot": "'Slowly' is an adverb, so it describes how something is done. 'Crumbles' is a verb form, as in 'the castle crumbles'. 'Beside' is a preposition."
         },
         {
           "ask": "Which noun phrase includes a preposition phrase?",
           "answer": "a cat on the wall",
-          "distractors": ["a black cat", "the cat ran", "cats are cute"]
+          "distractors": ["a black cat", "the cat ran", "cats are cute"],
+          "whyRight": "The main noun is 'cat', and 'on the wall' tells us where it is. That part starts with the preposition 'on', so it is a preposition phrase.",
+          "whyNot": "'A black cat' is a noun phrase, but it has only an adjective and no preposition. 'The cat ran' and 'cats are cute' both have verbs, so they are whole sentences or clauses."
         },
         {
           "ask": "In 'muddy football boots', which noun describes the boots?",
           "answer": "football",
-          "distractors": ["muddy", "boots", "very"]
+          "distractors": ["muddy", "boots", "very"],
+          "whyRight": "'Football' is the name of a sport, so it is a noun. Here it tells us what kind of boots they are, just as an adjective would.",
+          "whyNot": "'Muddy' describes the boots, but it is an adjective. 'Boots' is the main noun being described. 'Very' is an adverb, and it is not in the phrase at all."
         },
         {
           "ask": "Which phrase adds detail to 'the girl'?",
           "answer": "with a red scarf",
-          "distractors": ["is running", "happily", "and the boy"]
+          "distractors": ["is running", "happily", "and the boy"],
+          "whyRight": "'With a red scarf' is a preposition phrase. It tells us which girl we mean and helps the reader to picture her.",
+          "whyNot": "'Is running' is a verb, so it tells us what she is doing. 'Happily' is an adverb of how she does it. 'And the boy' adds another person, not a detail about the girl."
         },
         {
           "ask": "Pick the best expanded noun phrase for a scary story.",
           "answer": "a dark, empty house",
-          "distractors": ["a house", "the house is", "houses"]
+          "distractors": ["a house", "the house is", "houses"],
+          "whyRight": "'Dark' and 'empty' are adjectives that make the reader feel uneasy. They expand the noun 'house' and suit a scary story perfectly.",
+          "whyNot": "'A house' and 'houses' give no detail, so they create no mood. 'The house is' contains a verb and is left unfinished, so it is not a noun phrase."
         },
         {
           "ask": "In 'a tall glass of cold milk', which word is the main noun?",
           "answer": "glass",
-          "distractors": ["milk", "tall", "cold"]
+          "distractors": ["milk", "tall", "cold"],
+          "whyRight": "The phrase is about a glass. 'Tall' describes it, and 'of cold milk' tells us what is inside it, so 'glass' is the main noun.",
+          "whyNot": "'Milk' is a noun, but it belongs to the phrase 'of cold milk', which adds detail. 'Tall' and 'cold' are adjectives."
         }
       ]
     },
@@ -79,52 +99,72 @@
         {
           "ask": "'Tom fed the dog. Tom then walked the dog.' Best word for the second 'Tom'?",
           "answer": "He",
-          "distractors": ["She", "It", "They"]
+          "distractors": ["She", "It", "They"],
+          "whyRight": "A pronoun stands in for a noun so that we do not repeat it. Tom is one boy and he is doing the walking, so we use 'He'.",
+          "whyNot": "'She' is used for a girl or woman. 'It' is used for a thing or an animal, so it would sound as if the dog did the walking. 'They' would usually sound like more than one person."
         },
         {
           "ask": "'The children ran outside. ___ were excited.'",
           "answer": "They",
-          "distractors": ["He", "It", "We"]
+          "distractors": ["He", "It", "We"],
+          "whyRight": "'The children' means more than one person, so we need a plural pronoun. 'They' also matches the verb 'were'.",
+          "whyNot": "'He' is for one boy or man, and 'It' is for one thing, so neither matches a group. 'We' would mean the writer was one of the children."
         },
         {
           "ask": "'Mia found a coin. Mia kept the coin.' Best word for 'the coin'?",
           "answer": "it",
-          "distractors": ["him", "them", "her"]
+          "distractors": ["him", "them", "her"],
+          "whyRight": "A coin is one thing, not a person, so the pronoun is 'it'. The sentence becomes 'Mia kept it'.",
+          "whyNot": "'Him' is for a boy or man and 'her' is for a girl or woman, but a coin is neither. 'Them' is for more than one, and Mia found only one coin."
         },
         {
           "ask": "'Tom and Ali met Jo. He waved.' Why is 'He' unclear?",
           "answer": "Tom or Ali?",
-          "distractors": ["it is a noun", "it is plural", "it is a verb"]
+          "distractors": ["it is a noun", "it is plural", "it is a verb"],
+          "whyRight": "A pronoun should point clearly to one person. Here 'He' could be Tom or it could be Ali, so the reader has to guess who waved.",
+          "whyNot": "'He' is a pronoun, not a noun or a verb. It is also singular, not plural. The problem is that the reader cannot tell which person it points to."
         },
         {
           "ask": "Which keeps it clear? 'Tom and Ali met Jo. ___ waved.'",
           "answer": "Ali",
-          "distractors": ["He", "Him", "It"]
+          "distractors": ["He", "Him", "It"],
+          "whyRight": "Using the name 'Ali' tells the reader exactly who waved. Sometimes repeating a noun is better than using a pronoun, because it keeps the meaning clear.",
+          "whyNot": "'He' could mean more than one of the people. 'Him' cannot be the one doing the action, as we would never say 'Him waved'. 'It' is not used for a person like this."
         },
         {
           "ask": "'My grandma baked a cake. ___ was delicious.'",
           "answer": "It",
-          "distractors": ["She", "They", "He"]
+          "distractors": ["She", "They", "He"],
+          "whyRight": "The word 'delicious' tells us the sentence is about the cake. A cake is one thing, so the pronoun is 'It'.",
+          "whyNot": "'She' would mean that Grandma was delicious! 'They' is for more than one, but there is only one cake. 'He' is for a boy or man, and there isn't one in the sentence."
         },
         {
           "ask": "Which pronoun can replace 'Lucy and I' at the start of a sentence?",
           "answer": "We",
-          "distractors": ["Us", "They", "She"]
+          "distractors": ["Us", "They", "She"],
+          "whyRight": "'Lucy and I' means Lucy and me together, so the pronoun is 'We'. We use 'We' when the group is doing the action, as in 'We went home'.",
+          "whyNot": "'Us' also means you and others, but it comes after the verb, as in 'She saw us'. 'They' would leave you out, and 'She' would mean only Lucy."
         },
         {
           "ask": "Which pronoun replaces 'the boys' in 'I saw the boys.'?",
           "answer": "them",
-          "distractors": ["they", "him", "us"]
+          "distractors": ["they", "him", "us"],
+          "whyRight": "The boys are having the seeing done to them, so they are the object of the sentence. The object pronoun for more than one person is 'them', giving 'I saw them'.",
+          "whyNot": "'They' is used for the people doing the action, as in 'They saw me'. 'Him' is for just one boy. 'Us' would mean the speaker was one of the group."
         },
         {
           "ask": "'The dragon roared. ___ breathed fire.' Which avoids repeating 'dragon'?",
           "answer": "The beast",
-          "distractors": ["Them", "Us", "We"]
+          "distractors": ["Them", "Us", "We"],
+          "whyRight": "'The beast' is another noun phrase for the same dragon. It links the two sentences together and saves repeating the word 'dragon'.",
+          "whyNot": "'Them' and 'Us' cannot be the ones doing the action, so 'Them breathed fire' sounds wrong. 'We' would mean that the speaker breathed fire too."
         },
         {
           "ask": "'Ben's sister lent Ben her bike.' Which word can replace the second 'Ben'?",
           "answer": "him",
-          "distractors": ["he", "his", "them"]
+          "distractors": ["he", "his", "them"],
+          "whyRight": "Ben receives the bike, so we need the object pronoun 'him'. The sentence becomes 'Ben's sister lent him her bike'.",
+          "whyNot": "'He' is for the person doing the action, but his sister did the lending. 'His' shows that something belongs to him. 'Them' is for more than one person."
         }
       ]
     },
@@ -143,55 +183,75 @@
           "ask": "Text: 'Bees make honey from nectar.' What do bees use to make honey?",
           "answer": "nectar",
           "distractors": ["pollen", "water", "leaves"],
-          "model": "bee"
+          "model": "bee",
+          "whyRight": "The text says that bees make honey 'from nectar'. The word 'from' tells us what they start with. Nectar is a sweet liquid found in flowers.",
+          "whyNot": "Bees do collect pollen and water, but the text does not say that honey is made from them. Leaves are not mentioned either. A retrieval answer must come from the text."
         },
         {
           "ask": "Text: 'Owls hunt at night and sleep by day.' When do owls hunt?",
           "answer": "at night",
           "distractors": ["by day", "at noon", "in the morning"],
-          "model": "owl"
+          "model": "owl",
+          "whyRight": "The question asks when owls hunt, so find the word 'hunt' in the text. The words straight after it are 'at night'.",
+          "whyNot": "'By day' is in the text, but it tells us when owls sleep. 'At noon' and 'in the morning' are not in the text, and both are during the day."
         },
         {
           "ask": "Text: 'Mount Everest is about 8,849 m tall.' How tall is it?",
           "answer": "about 8,849 m",
           "distractors": ["about 8,849 km", "about 849 m", "about 88,490 m"],
-          "model": "mountain"
+          "model": "mountain",
+          "whyRight": "The answer is copied straight from the text, with the same number and the same unit. The m stands for metres.",
+          "whyNot": "8,849 km has the wrong unit and would reach far out into space. 849 m has lost the 8 thousands. 88,490 m is ten times too tall."
         },
         {
           "ask": "Text: 'Penguins live in the Southern Hemisphere.' Where do they live?",
           "answer": "Southern Hemisphere",
           "distractors": ["Northern Hemisphere", "the Arctic", "the Sahara"],
-          "model": "penguin"
+          "model": "penguin",
+          "whyRight": "The text says it directly: penguins live in the Southern Hemisphere. That is the half of the Earth south of the equator.",
+          "whyNot": "The Northern Hemisphere is the other half of the Earth, and the Arctic is in it, around the North Pole. The Sahara is a hot desert in Africa. The text mentions none of them."
         },
         {
           "ask": "Which feature of a report helps you find facts quickly?",
           "answer": "subheadings",
-          "distractors": ["the blurb", "rhymes", "speech marks"]
+          "distractors": ["the blurb", "rhymes", "speech marks"],
+          "whyRight": "A subheading is a short title above each section. You can scan the subheadings, spot the one you need and read only that part.",
+          "whyNot": "The blurb on a book's back cover tells you what the book is about. Rhymes belong in poems. Speech marks show the words that someone says."
         },
         {
           "ask": "How many lines does a haiku have?",
           "answer": "3",
-          "distractors": ["5", "4", "14"]
+          "distractors": ["5", "4", "14"],
+          "whyRight": "A haiku is a short form of poem from Japan. It is written in 3 lines, usually with 5, 7 and 5 syllables.",
+          "whyNot": "A poem with 5 lines could be a limerick or a cinquain. A verse of 4 lines is called a quatrain. A sonnet has 14 lines."
         },
         {
           "ask": "How many lines does a limerick have?",
           "answer": "5",
-          "distractors": ["3", "4", "14"]
+          "distractors": ["3", "4", "14"],
+          "whyRight": "A limerick is a funny poem with 5 lines. Lines 1, 2 and 5 rhyme with each other, and the shorter lines 3 and 4 share a different rhyme.",
+          "whyNot": "A poem with 3 lines could be a haiku. A verse of 4 lines is called a quatrain. A poem with 14 lines is a sonnet."
         },
         {
           "ask": "A poem with 14 lines is called a ___.",
           "answer": "sonnet",
-          "distractors": ["haiku", "limerick", "cinquain"]
+          "distractors": ["haiku", "limerick", "cinquain"],
+          "whyRight": "A sonnet always has 14 lines, usually with a pattern of rhymes. Shakespeare wrote more than 150 of them, and many are about love.",
+          "whyNot": "A haiku has only 3 lines. A limerick has 5 lines and is usually funny. A cinquain also has 5 lines, and its name comes from the French word for five."
         },
         {
           "ask": "Which poem uses the first letter of each line to spell a word?",
           "answer": "acrostic",
-          "distractors": ["haiku", "limerick", "sonnet"]
+          "distractors": ["haiku", "limerick", "sonnet"],
+          "whyRight": "In an acrostic, you read down the first letters of the lines to find a hidden word. A poem about the SUN would have lines beginning with S, U and N.",
+          "whyNot": "A haiku is known for its 3 lines and its syllables. A limerick is known for its 5 lines and funny rhymes. A sonnet is known for its 14 lines."
         },
         {
           "ask": "A narrative poem ___.",
           "answer": "tells a story",
-          "distractors": ["has 3 lines", "never rhymes", "is a list"]
+          "distractors": ["has 3 lines", "never rhymes", "is a list"],
+          "whyRight": "'Narrative' means telling a story. A narrative poem has characters and events, just like a story, but it is written in verse.",
+          "whyNot": "A poem with 3 lines could be a haiku, and narrative poems are usually much longer. Many of them do rhyme. A list poem is a different kind, built from a list of ideas."
         }
       ]
     }

@@ -357,7 +357,7 @@ const prefixReasons: Record<Prefix, (root: string, word: string) => string> = {
   im: (root, word) =>
     `${quote(root)} starts with ${root.charAt(0)}, so it takes im-: ${word}.`,
   ir: (root, word) => `${quote(root)} starts with r, so it takes ir-: ${word}.`,
-  inter: (_root, word) => `inter- means between or among: ${word}.`,
+  inter: (_root, word) => `The prefix inter- means between or among: ${word}.`,
 };
 
 const prefixContent: RingSortContent = {

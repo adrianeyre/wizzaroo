@@ -5,14 +5,21 @@ const piper = vi.hoisted(() => {
   return {
     listeners: new Set<() => void>(),
     speakWithPiper: vi.fn(
-      (_voice: { id: string }, _words: string, onFinished: () => void) => {
+      (
+        _voice: { id: string },
+        _words: string,
+        onFinished: () => void,
+        onFailed: () => void,
+      ) => {
         piper.finish = onFinished;
+        piper.fail = onFailed;
         return true;
       },
     ),
     downloadVoice: vi.fn(),
     stopPiper: vi.fn(),
     finish: (): void => undefined,
+    fail: (): void => undefined,
   };
 });
 
@@ -113,7 +120,11 @@ describe("reading aloud in a Piper voice", () => {
     const speech = offerSpeech();
 
     readAloud("How many fish?", "john", "question");
-    setDownload({ state: "failed" });
+    setDownload({
+      state: "failed",
+      problem: "download",
+      reason: "the download was cut short",
+    });
 
     expect(speech.speak).toHaveBeenCalledOnce();
     expect(speech.speak.mock.calls[0][0].text).toBe("How many fish?");
@@ -126,7 +137,11 @@ describe("reading aloud in a Piper voice", () => {
     readAloud("Hello! I'm John.", "john", "sample", {
       isDeviceVoiceAllowed: false,
     });
-    setDownload({ state: "failed" });
+    setDownload({
+      state: "failed",
+      problem: "download",
+      reason: "the download was cut short",
+    });
 
     expect(speech.speak).not.toHaveBeenCalled();
     expect(findSpeakingReader()).toBeUndefined();
@@ -146,7 +161,11 @@ describe("reading aloud in a Piper voice", () => {
 
   it("gives up waiting when the download fails, or when the Child stops it", () => {
     readAloud("How many fish?", "kristin", "question");
-    setDownload({ state: "failed" });
+    setDownload({
+      state: "failed",
+      problem: "download",
+      reason: "the download was cut short",
+    });
     expect(findSpeakingReader()).toBeUndefined();
 
     readAloud("How many fish?", "kristin", "question");
@@ -154,5 +173,16 @@ describe("reading aloud in a Piper voice", () => {
     setDownload({ state: "downloaded" });
     expect(piper.speakWithPiper).not.toHaveBeenCalled();
     expect(piper.stopPiper).toHaveBeenCalled();
+  });
+
+  it("reads in the device's own voice when the device has the voice but can't speak with it", () => {
+    const speech = offerSpeech();
+    shown.download = { state: "downloaded" };
+
+    readAloud("How many fish?", "john", "question");
+    piper.fail();
+
+    expect(speech.speak).toHaveBeenCalledOnce();
+    expect(findSpeakingReader()).toBe("question");
   });
 });

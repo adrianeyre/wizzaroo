@@ -11,7 +11,9 @@
       "Is the gate closed?",
       "The gate is closed."
     ],
-    "answers": ["Close the gate behind you."]
+    "answers": ["Close the gate behind you."],
+    "whyRight": "A command tells someone to do something. This sentence starts with the imperative verb Close and has no subject, because the person being told is understood.",
+    "whyNot": "“What a lovely day it is!” is an exclamation. “Is the gate closed?” asks something, so it is a question. “The gate is closed.” gives a fact, so it is a statement."
   },
   {
     "id": "which-is-a-question",
@@ -25,7 +27,9 @@
       "How far did you run?",
       "You ran very far."
     ],
-    "answers": ["How far did you run?"]
+    "answers": ["How far did you run?"],
+    "whyRight": "A question asks for information. This sentence opens with the question word How, puts did before the subject you, and ends with a question mark.",
+    "whyNot": "“How quickly you ran!” starts with How, but it is an exclamation because it doesn't ask anything. “Run to the shop.” is a command, and “You ran very far.” is a statement."
   },
   {
     "id": "which-is-an-exclamation",
@@ -39,7 +43,9 @@
       "Where is the castle?",
       "That castle is huge."
     ],
-    "answers": ["What a huge castle that is!"]
+    "answers": ["What a huge castle that is!"],
+    "whyRight": "An exclamation sentence begins with What or How and contains a verb. Here, What a huge castle is followed by the subject that and the verb is, and it ends with an exclamation mark.",
+    "whyNot": "“Look at that castle.” is a command, “Where is the castle?” is a question, and “That castle is huge.” is a statement. None of them has the What a… or How… pattern of an exclamation."
   },
   {
     "id": "type-of-sentence-statement",
@@ -48,7 +54,9 @@
     "prompt": "What type of sentence is this? Tick one.\nThe swimming pool opens at nine o'clock.",
     "answerShape": "choice",
     "choices": ["Statement", "Question", "Command", "Exclamation"],
-    "answers": ["Statement"]
+    "answers": ["Statement"],
+    "whyRight": "A statement tells you a fact or an idea. This sentence gives you a piece of information, the opening time, and ends with a full stop.",
+    "whyNot": "A question would ask when the pool opens. A command would use an imperative verb, as in Open the pool. An exclamation would begin with What or How."
   },
   {
     "id": "type-of-sentence-question",
@@ -57,7 +65,9 @@
     "prompt": "What type of sentence is this? Tick one.\nHow many eggs do we need for the cake?",
     "answerShape": "choice",
     "choices": ["Statement", "Question", "Command", "Exclamation"],
-    "answers": ["Question"]
+    "answers": ["Question"],
+    "whyRight": "A question asks for an answer. This one begins with the question words How many, puts do before the subject we, and ends with a question mark.",
+    "whyNot": "A statement would tell you the number of eggs, and a command would tell you to do something, such as Fetch the eggs. An exclamation can also begin with How, but it wouldn't ask for an answer."
   },
   {
     "id": "present-perfect-sentence",
@@ -71,7 +81,9 @@
       "Sam has eaten his lunch.",
       "Sam was eating his lunch."
     ],
-    "answers": ["Sam has eaten his lunch."]
+    "answers": ["Sam has eaten his lunch."],
+    "whyRight": "The present perfect is made from has or have and a past participle. Here has joins the past participle eaten to show a finished action that still matters now.",
+    "whyNot": "“Sam ate his lunch.” is the simple past. “Sam is eating his lunch.” is the present progressive, and “Sam was eating his lunch.” is the past progressive. None of them pairs has or have with a past participle."
   },
   {
     "id": "past-progressive-sentence",
@@ -85,7 +97,9 @@
       "The birds sang in the trees.",
       "The birds were singing in the trees."
     ],
-    "answers": ["The birds were singing in the trees."]
+    "answers": ["The birds were singing in the trees."],
+    "whyRight": "The past progressive is made from was or were and a verb ending in -ing. Were singing shows an action that was going on for some time in the past.",
+    "whyNot": "“The birds sing” is the simple present, “have sung” is the present perfect, and “sang” is the simple past. None of these uses were with an -ing verb."
   },
   {
     "id": "simple-past-swim",
@@ -93,7 +107,9 @@
     "skillId": "english.verb-tenses",
     "prompt": "Write the verb in brackets in the simple past tense.\nYesterday, we ___ in the sea. (swim)",
     "answerShape": "words",
-    "answers": ["swam"]
+    "answers": ["swam"],
+    "whyRight": "Swim is an irregular verb, so its simple past isn't made with -ed. The vowel changes instead: swim becomes swam, just as sing becomes sang.",
+    "whyNot": "The most common slip is swum, but that is the past participle and needs have or has, as in we have swum. Swimmed follows the -ed rule, which this irregular verb doesn't use."
   },
   {
     "id": "present-perfect-finish",
@@ -101,7 +117,9 @@
     "skillId": "english.verb-tenses",
     "prompt": "Complete the sentence with the present perfect form of the verb to finish.\nAli ___ his homework already.",
     "answerShape": "words",
-    "answers": ["has finished"]
+    "answers": ["has finished"],
+    "whyRight": "The present perfect needs has or have with a past participle. Ali is one person, so the helper verb is has, and the past participle of finish is finished.",
+    "whyNot": "Finished by itself is the simple past, so the helper verb has must be there too. Have finished doesn't agree with Ali, and had finished is the past perfect."
   },
   {
     "id": "past-progressive-run",
@@ -109,7 +127,9 @@
     "skillId": "english.verb-tenses",
     "prompt": "Complete the sentence with the past progressive form of the verb to run.\nWe ___ for the bus when it began to rain.",
     "answerShape": "words",
-    "answers": ["were running"]
+    "answers": ["were running"],
+    "whyRight": "The past progressive uses was or were with an -ing verb. The subject We takes were, and run doubles its n to make running.",
+    "whyNot": "Was running is a common slip, but was doesn't agree with We in Standard English. Ran is the simple past, and are running is the present progressive."
   },
   {
     "id": "simple-past-bring",
@@ -117,7 +137,9 @@
     "skillId": "english.verb-tenses",
     "prompt": "Write the verb in brackets in the simple past tense.\nMum ___ a cake to the party. (bring)",
     "answerShape": "words",
-    "answers": ["brought"]
+    "answers": ["brought"],
+    "whyRight": "Bring is an irregular verb. Its simple past is brought, with the same -ought ending as thought and bought.",
+    "whyNot": "Bought is an easy mix-up, but it is the past tense of buy. Bringed and brang try to follow other verb patterns, which bring doesn't use."
   },
   {
     "id": "name-the-tense",
@@ -131,7 +153,9 @@
       "Present perfect",
       "Simple present"
     ],
-    "answers": ["Present progressive"]
+    "answers": ["Present progressive"],
+    "whyRight": "The present progressive is made from am, is or are and a verb ending in -ing. Is reading shows that the action is happening now.",
+    "whyNot": "The simple past would be read, as in Lucy read a book. The present perfect would be has read, and the simple present would be reads. None of those uses is with an -ing verb."
   },
   {
     "id": "simple-present-catch",
@@ -139,7 +163,9 @@
     "skillId": "english.verb-tenses",
     "prompt": "Write the verb in brackets in the simple present tense.\nMy brother ___ the bus every morning. (catch)",
     "answerShape": "words",
-    "answers": ["catches"]
+    "answers": ["catches"],
+    "whyRight": "In the simple present, a verb with a singular subject such as my brother adds -s or -es. Catch ends in ch, so it takes -es to make catches.",
+    "whyNot": "The most common slip is to leave the verb as catch, which would only agree with a subject such as I, you or they. Catchs misses out the e that is needed after ch, and caught is the simple past."
   },
   {
     "id": "which-is-passive",
@@ -153,7 +179,9 @@
       "The cat ran away from the dog.",
       "The dog is chasing the cat."
     ],
-    "answers": ["The cat was chased by the dog."]
+    "answers": ["The cat was chased by the dog."],
+    "whyRight": "In the passive voice, the subject has the action done to it. The cat didn't do the chasing: it was chased, and by the dog tells you who did it.",
+    "whyNot": "In “The dog chased the cat.”, “The dog is chasing the cat.” and “The cat ran away from the dog.” the subject does the action, so all three are active."
   },
   {
     "id": "which-is-active",
@@ -167,7 +195,9 @@
       "The letters were posted yesterday.",
       "Jack painted the fence."
     ],
-    "answers": ["Jack painted the fence."]
+    "answers": ["Jack painted the fence."],
+    "whyRight": "In the active voice, the subject does the action. Jack is the subject, and Jack is the one who painted.",
+    "whyNot": "The window, the cake and the letters didn't do anything: they were broken, eaten and posted. Their subjects receive the action, so those three sentences are passive, even though the last one doesn't say who did the posting."
   },
   {
     "id": "passive-version",
@@ -181,7 +211,9 @@
       "The chef has cooked the meal.",
       "The meal cooked the chef."
     ],
-    "answers": ["The meal was cooked by the chef."]
+    "answers": ["The meal was cooked by the chef."],
+    "whyRight": "To make the passive, the object of the active sentence becomes the subject. The meal moves to the front, the verb becomes was cooked, and by the chef shows who did it.",
+    "whyNot": "“The chef was cooking the meal.” and “The chef has cooked the meal.” only change the tense, so they are still active. “The meal cooked the chef.” swaps the nouns but not the verb form, which changes the meaning completely."
   },
   {
     "id": "passive-win",
@@ -195,7 +227,9 @@
       "had been won",
       "is won",
       "will be won"
-    ]
+    ],
+    "whyRight": "The passive is made from a form of the verb to be and a past participle. The match receives the action, so was won works, and by our team shows who did the winning. Other tenses, such as is won, also work.",
+    "whyNot": "A common slip is to write won by itself, but that is active, and a match can't win anything. Was winning is active too: the passive needs the past participle won after a form of to be."
   },
   {
     "id": "active-or-passive",
@@ -204,7 +238,9 @@
     "prompt": "Is this sentence written in the active or the passive voice?\nThe treasure was found by two divers.",
     "answerShape": "choice",
     "choices": ["Active", "Passive"],
-    "answers": ["Passive"]
+    "answers": ["Passive"],
+    "whyRight": "The subject, The treasure, has something done to it: it was found. The verb was found is a form of to be with a past participle, and by two divers names who did it.",
+    "whyNot": "In the active voice, the subject would be doing the action, as in Two divers found the treasure. Here the treasure didn't do any finding."
   },
   {
     "id": "plural-possessive-coats",
@@ -218,7 +254,9 @@
       "The girls' coats were wet.",
       "The girls's coats were wet."
     ],
-    "answers": ["The girls' coats were wet."]
+    "answers": ["The girls' coats were wet."],
+    "whyRight": "The coats belong to more than one girl. The plural girls already ends in s, so the apostrophe goes after that s to show belonging: girls'.",
+    "whyNot": "“The girl's coats' were wet” and “The girls coat's were wet” put an apostrophe on coat or coats, but the coats don't own anything. “The girls's coats” adds an extra s, which a plural already ending in s doesn't need."
   },
   {
     "id": "why-the-apostrophe",
@@ -232,7 +270,9 @@
       "To show there is more than one",
       "To end the sentence"
     ],
-    "answers": ["To show missing letters"]
+    "answers": ["To show missing letters"],
+    "whyRight": "We're is a contraction of We are. The apostrophe shows the place where the letter a has been left out.",
+    "whyNot": "To show belonging, the apostrophe would follow an owner, as in the dog's lead, but nothing is owned here. An apostrophe never makes a word plural, and it is a full stop that ends the sentence."
   },
   {
     "id": "childrens-toys",
@@ -246,7 +286,9 @@
       "the children's toys",
       "the childrens's toys"
     ],
-    "answers": ["the children's toys"]
+    "answers": ["the children's toys"],
+    "whyRight": "Children is an irregular plural that doesn't end in s. To show belonging, you add an apostrophe and then s: children's.",
+    "whyNot": "“The childrens' toys” puts the apostrophe after an s that isn't part of the plural word. “The childrens toys” has no apostrophe to show belonging, and “the childrens's toys” adds one s too many."
   },
   {
     "id": "its-or-its",
@@ -255,7 +297,9 @@
     "prompt": "Which word completes the sentence correctly? Tick one.\nThe dog wagged ___ tail.",
     "answerShape": "choice",
     "choices": ["it's", "its", "its'", "it is"],
-    "answers": ["its"]
+    "answers": ["its"],
+    "whyRight": "Its shows that something belongs to it, so here it means the dog's tail. Like his and hers, this possessive word has no apostrophe.",
+    "whyNot": "It's and it is mean the same thing, and “The dog wagged it is tail” doesn't make sense. Its' is not used in English at all, because its already shows belonging."
   },
   {
     "id": "contract-they-are",
@@ -263,7 +307,9 @@
     "skillId": "english.contractions",
     "prompt": "Write the contracted form of the words in brackets.\n___ coming to my party. (They are)",
     "answerShape": "words",
-    "answers": ["They're"]
+    "answers": ["They're"],
+    "whyRight": "In a contraction, an apostrophe marks where letters are missing. They are loses its a, so the apostrophe goes between the y and the r: They're.",
+    "whyNot": "Their and There sound the same, but Their shows belonging and There points to a place. Theyre without the apostrophe doesn't show that a letter is missing."
   },
   {
     "id": "prefix-for-possible",
@@ -272,7 +318,9 @@
     "prompt": "Which prefix makes the word possible mean the opposite? Tick one.",
     "answerShape": "choice",
     "choices": ["un", "im", "dis", "ir"],
-    "answers": ["im"]
+    "answers": ["im"],
+    "whyRight": "The prefix im- means not, and it is used before many words that begin with p or m. Impossible means not possible, just as impatient means not patient.",
+    "whyNot": "Un-, dis- and ir- can all mean not, but they don't join to possible. They belong with words such as unhappy, disagree and irregular, where ir- comes before an r."
   },
   {
     "id": "prefix-for-appear",
@@ -281,7 +329,9 @@
     "prompt": "Which prefix makes the word appear mean the opposite? Tick one.",
     "answerShape": "choice",
     "choices": ["un", "im", "mis", "dis"],
-    "answers": ["dis"]
+    "answers": ["dis"],
+    "whyRight": "The prefix dis- can reverse the meaning of a verb. To disappear is to go out of sight, the opposite of appear.",
+    "whyNot": "Un- and im- can make opposites too, as in unlock and impossible, but they don't join to appear. Mis- means wrongly, as in misspell, so it wouldn't make an opposite."
   },
   {
     "id": "synonym-for-journey",
@@ -290,7 +340,9 @@
     "prompt": "Which word is closest in meaning to journey? Tick one.",
     "answerShape": "choice",
     "choices": ["map", "trip", "road", "ticket"],
-    "answers": ["trip"]
+    "answers": ["trip"],
+    "whyRight": "A journey is the act of travelling from one place to another, and so is a trip. They are synonyms, although a trip is often shorter.",
+    "whyNot": "A map shows you the way, a road is something you travel along, and a ticket lets you travel. All three are linked with a journey, but none of them means journey."
   },
   {
     "id": "synonym-for-dwelling",
@@ -299,7 +351,9 @@
     "prompt": "Which word is closest in meaning to dwelling? Tick one.",
     "answerShape": "choice",
     "choices": ["farm", "street", "home", "village"],
-    "answers": ["home"]
+    "answers": ["home"],
+    "whyRight": "A dwelling is a place where someone lives, and so is a home. It comes from the verb dwell, which means to live somewhere.",
+    "whyNot": "A farm is land for growing crops or raising animals. A street and a village both contain many dwellings, so they are bigger than the place where one person or family lives."
   },
   {
     "id": "same-family-as-sign",
@@ -308,7 +362,9 @@
     "prompt": "Which word is in the same word family as sign? Tick one.",
     "answerShape": "choice",
     "choices": ["sing", "sigh", "single", "signal"],
-    "answers": ["signal"]
+    "answers": ["signal"],
+    "whyRight": "Words in the same family share a root and a linked meaning. Signal contains the whole root sign, and a signal is a sign that sends a message.",
+    "whyNot": "Sing uses the same four letters in a different order, but its meaning is about music. Sigh starts with the same three letters, and single looks similar, but neither has a meaning linked to a sign."
   },
   {
     "id": "suffix-for-kind",
@@ -317,7 +373,9 @@
     "prompt": "Which suffix turns the adjective kind into a noun? Tick one.",
     "answerShape": "choice",
     "choices": ["-ly", "-ness", "-ful", "-less"],
-    "answers": ["-ness"]
+    "answers": ["-ness"],
+    "whyRight": "The suffix -ness turns many adjectives into nouns. Kind becomes kindness, the name of a quality, just as sad becomes sadness.",
+    "whyNot": "The suffix -ly usually makes an adverb or adjective, as in kindly. The suffixes -ful and -less make adjectives, such as helpful and helpless, and they don't join to kind."
   },
   {
     "id": "word-class-of-carefully",
@@ -326,7 +384,9 @@
     "prompt": "What is the word class of carefully in this sentence? Tick one.\nShe carefully opened the box.",
     "answerShape": "choice",
     "choices": ["Adjective", "Verb", "Adverb", "Noun"],
-    "answers": ["Adverb"]
+    "answers": ["Adverb"],
+    "whyRight": "An adverb can tell you how an action is done. Carefully describes how she opened the box, so it modifies the verb opened.",
+    "whyNot": "An adjective would describe a noun, as in a careful girl. The verb here is opened, because that is the action, and the noun is box, because it names a thing."
   },
   {
     "id": "find-the-preposition",
@@ -335,7 +395,9 @@
     "prompt": "Which word in this sentence is a preposition? Tick one.\nThe cat slept under the warm blanket.",
     "answerShape": "choice",
     "choices": ["slept", "under", "warm", "blanket"],
-    "answers": ["under"]
+    "answers": ["under"],
+    "whyRight": "A preposition shows how things are related in place or time. Under tells you where the cat slept in relation to the blanket.",
+    "whyNot": "Slept is a verb because it is the action. Warm is an adjective describing the blanket, and blanket is a noun because it names a thing."
   },
   {
     "id": "find-the-conjunction",
@@ -344,7 +406,9 @@
     "prompt": "Which word in this sentence is a conjunction? Tick one.\nWe stayed inside because it was raining.",
     "answerShape": "choice",
     "choices": ["stayed", "inside", "because", "raining"],
-    "answers": ["because"]
+    "answers": ["because"],
+    "whyRight": "A conjunction joins words or clauses. Because links the main clause, We stayed inside, to the reason, it was raining.",
+    "whyNot": "Stayed is a verb. Inside is an adverb here, telling you where we stayed. Raining is part of the verb was raining. None of them joins two clauses."
   },
   {
     "id": "find-the-determiner",
@@ -353,7 +417,9 @@
     "prompt": "Which word in this sentence is a determiner? Tick one.\nThose apples look ripe.",
     "answerShape": "choice",
     "choices": ["Those", "apples", "look", "ripe"],
-    "answers": ["Those"]
+    "answers": ["Those"],
+    "whyRight": "A determiner comes before a noun and makes clear which one or how many. Those tells you which apples are meant.",
+    "whyNot": "Apples is a noun, look is a verb and ripe is an adjective describing the apples. None of them introduces a noun, which is the job of a determiner."
   },
   {
     "id": "word-class-of-play",
@@ -362,7 +428,9 @@
     "prompt": "What is the word class of play in this sentence? Tick one.\nWe watched a play at the theatre.",
     "answerShape": "choice",
     "choices": ["Verb", "Adverb", "Adjective", "Noun"],
-    "answers": ["Noun"]
+    "answers": ["Noun"],
+    "whyRight": "Here play names a thing, a show that is performed on stage. The determiner a in front of it is a clue that it is a noun.",
+    "whyNot": "Play can be a verb, as in We play outside, but the verb in this sentence is watched. It doesn't tell you how something is done, as an adverb would, or describe a noun, as an adjective would."
   },
   {
     "id": "find-the-adjective",
@@ -371,7 +439,9 @@
     "prompt": "Which word in this sentence is an adjective? Tick one.\nThe tired runner crossed the line.",
     "answerShape": "choice",
     "choices": ["runner", "tired", "crossed", "line"],
-    "answers": ["tired"]
+    "answers": ["tired"],
+    "whyRight": "An adjective describes a noun. Tired tells you more about the noun runner, and it sits just before it.",
+    "whyNot": "Runner and line are both nouns because they name a person and a thing. Crossed is the verb because it is the action."
   },
   {
     "id": "find-the-possessive-pronoun",
@@ -380,7 +450,9 @@
     "prompt": "Which word in this sentence is a possessive pronoun? Tick one.\nThat red bike is mine.",
     "answerShape": "choice",
     "choices": ["That", "red", "bike", "mine"],
-    "answers": ["mine"]
+    "answers": ["mine"],
+    "whyRight": "A possessive pronoun shows who owns something and replaces a whole noun phrase. Mine stands for my bike.",
+    "whyNot": "That is a determiner here, because it comes before the noun and points out which bike. Red is an adjective that describes the bike, and bike is a noun."
   },
   {
     "id": "inverted-commas",
@@ -394,7 +466,9 @@
       "Hurry up, “said Mum.”",
       "“Hurry up” said, Mum."
     ],
-    "answers": ["“Hurry up,” said Mum."]
+    "answers": ["“Hurry up,” said Mum."],
+    "whyRight": "Inverted commas go around only the words that are spoken, along with their punctuation. Mum says Hurry up, so the comma comes after up, inside the closing inverted commas.",
+    "whyNot": "“Hurry up, said Mum.” wraps the reporting words said Mum in the speech marks as well. Hurry up, “said Mum.” marks the wrong words altogether, and “Hurry up” said, Mum. has its comma in the wrong place."
   },
   {
     "id": "fronted-adverbial-comma",
@@ -408,7 +482,9 @@
       "After lunch, we played football.",
       "After lunch we played, football."
     ],
-    "answers": ["After lunch, we played football."]
+    "answers": ["After lunch, we played football."],
+    "whyRight": "After lunch is a fronted adverbial that tells you when. A comma separates it from the main clause, we played football.",
+    "whyNot": "The comma must come at the end of the whole adverbial. After, lunch splits the adverbial in two, After lunch we, played splits the subject from its verb, and played, football splits the verb from its object."
   },
   {
     "id": "list-commas",
@@ -422,7 +498,9 @@
       "I bought apples pears, plums, and, grapes.",
       "I, bought apples, pears plums and grapes."
     ],
-    "answers": ["I bought apples, pears, plums and grapes."]
+    "answers": ["I bought apples, pears, plums and grapes."],
+    "whyRight": "Commas separate the items in a list, and the word and links the last two. A comma follows apples and pears, and none is needed between plums and grapes.",
+    "whyNot": "I bought, apples pears has a comma after the verb but none between the first items. I bought apples pears, plums, and, grapes misses one and adds one after and. I, bought splits the subject from its verb."
   },
   {
     "id": "brackets-for-parenthesis",
@@ -436,7 +514,9 @@
       "My aunt who is a pilot (flies to Spain).",
       "My aunt (who is a pilot) flies to Spain."
     ],
-    "answers": ["My aunt (who is a pilot) flies to Spain."]
+    "answers": ["My aunt (who is a pilot) flies to Spain."],
+    "whyRight": "Brackets hold extra information, called parenthesis. If you take out who is a pilot, the sentence My aunt flies to Spain still makes complete sense.",
+    "whyNot": "Try removing the words in brackets. “My aunt who flies to Spain” and “My flies to Spain” don't work as sentences. “My aunt who is a pilot” loses its main verb, flies, so that part can't be extra information."
   },
   {
     "id": "semi-colon",
@@ -450,7 +530,9 @@
       "The sun set the; stars came out.",
       "The; sun set the stars came out."
     ],
-    "answers": ["The sun set; the stars came out."]
+    "answers": ["The sun set; the stars came out."],
+    "whyRight": "A semi-colon can join two main clauses that are closely linked. The sun set and the stars came out could each be a sentence by itself, so it goes between them.",
+    "whyNot": "In the other sentences the semi-colon breaks a clause apart. The sun, The sun set the and The are not complete clauses, so a semi-colon can't follow them."
   },
   {
     "id": "colon-before-a-list",
@@ -464,7 +546,9 @@
       "We: packed three things a tent, a stove and a map.",
       "We packed three: things a tent, a stove and a map."
     ],
-    "answers": ["We packed three things: a tent, a stove and a map."]
+    "answers": ["We packed three things: a tent, a stove and a map."],
+    "whyRight": "A colon can introduce a list, and it comes after a complete clause. We packed three things makes sense alone, and the colon then leads into what those things were.",
+    "whyNot": "We packed: three things a tent puts the colon too soon and runs into the list with no break. We: packed splits the subject from its verb, and three: things splits the number from its noun."
   },
   {
     "id": "find-the-subordinate-clause",
@@ -478,7 +562,9 @@
       "for a swim",
       "we went"
     ],
-    "answers": ["Although it was cold"]
+    "answers": ["Although it was cold"],
+    "whyRight": "A subordinate clause has a verb but can't stand alone. Although it was cold begins with the subordinating conjunction Although and depends on the rest of the sentence.",
+    "whyNot": "“We went for a swim” is the main clause, because it makes sense alone. “For a swim” is a phrase with no verb, and “we went” is only part of the main clause."
   },
   {
     "id": "find-the-main-clause",
@@ -492,7 +578,9 @@
       "The bell rang",
       "when"
     ],
-    "answers": ["The bell rang"]
+    "answers": ["The bell rang"],
+    "whyRight": "A main clause makes sense by itself. The bell rang has a subject, The bell, and a verb, rang, and it could be a complete sentence.",
+    "whyNot": "“When the lesson ended” is the subordinate clause, because When makes it depend on the rest. “The lesson ended” is only part of that clause, and “when” is just the conjunction."
   },
   {
     "id": "which-has-a-relative-clause",
@@ -506,7 +594,9 @@
       "The boy who won the prize smiled.",
       "The smiling boy won."
     ],
-    "answers": ["The boy who won the prize smiled."]
+    "answers": ["The boy who won the prize smiled."],
+    "whyRight": "A relative clause gives more information about a noun and often starts with who, which or that. Here who won the prize tells you which boy smiled.",
+    "whyNot": "“The boy smiled at the prize.” has only one clause. “The boy won and smiled.” joins two verbs with and. “The smiling boy won.” describes the boy with an adjective before the noun, not with a clause."
   },
   {
     "id": "write-a-subordinating-conjunction",
@@ -514,7 +604,9 @@
     "skillId": "english.subordinating-conjunctions",
     "prompt": "Write a subordinating conjunction to complete the sentence.\nYou can't go outside ___ you finish your lunch.",
     "answerShape": "words",
-    "answers": ["until", "unless", "before", "till"]
+    "answers": ["until", "unless", "before", "till"],
+    "whyRight": "A subordinating conjunction must link going outside to finishing lunch. Until and before show the time you must wait for, and unless gives the condition you must meet.",
+    "whyNot": "A common slip is to choose a conjunction that changes the sense. Because and when would say that finishing lunch keeps you in, while and or but are co-ordinating conjunctions, not subordinating ones."
   },
   {
     "id": "write-a-relative-pronoun",
@@ -522,6 +614,8 @@
     "skillId": "english.relative-clauses",
     "prompt": "Write a relative pronoun to complete the sentence.\nThe house ___ we stayed in had a pool.",
     "answerShape": "words",
-    "answers": ["which", "that"]
+    "answers": ["which", "that"],
+    "whyRight": "A relative pronoun begins a relative clause and refers back to a noun. The house is a thing, so which or that is needed to start the clause we stayed in.",
+    "whyNot": "Who is a common slip, but it refers to people, not to things. Where sounds possible, but the clause already ends with in, so where we stayed in would say the place twice."
   }
 ]

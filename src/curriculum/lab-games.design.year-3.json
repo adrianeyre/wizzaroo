@@ -17,52 +17,70 @@
           "ask": "A bench hook holds wood steady while you saw it.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "bench-hook"
+          "model": "bench-hook",
+          "whyRight": "A bench hook has a lip that hooks over the edge of the table and another that you push the wood against. The wood cannot slide away, so your cuts stay straight and safe.",
+          "whyNot": "It might sound like a hook for hanging things up. In fact it is a flat board for holding wood still. Without it, the wood could slip while you saw."
         },
         {
           "ask": "You should saw towards your other hand.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A saw can jump or slip while it is cutting. If you saw away from your other hand, a slip will not hurt you.",
+          "whyNot": "Sawing towards your hand puts your fingers in the way of the sharp teeth. Keep the hand that holds the wood behind or well to the side of the cut."
         },
         {
           "ask": "A junior hacksaw can cut thin wood such as dowel.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "junior-hacksaw"
+          "model": "junior-hacksaw",
+          "whyRight": "A junior hacksaw is small, with a thin blade and fine teeth. Those little teeth cut neatly through a thin wooden rod, which is called dowel.",
+          "whyNot": "You may have heard that hacksaws are for metal. They do cut thin metal, but in school the small ones are often used on thin wood too."
         },
         {
           "ask": "The nozzle of a glue gun gets hot.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "glue-gun"
+          "model": "glue-gun",
+          "whyRight": "A glue gun melts a stick of solid glue so that it can flow. The nozzle has to be hot to do this, so never touch it, and ask an adult to help.",
+          "whyNot": "The glue sets hard as it cools, so it may seem safe. The nozzle and the fresh glue are hot enough to burn skin, though."
         },
         {
           "ask": "Sandpaper makes rough edges smooth.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sandpaper"
+          "model": "sandpaper",
+          "whyRight": "Sandpaper is covered in tiny hard grains. As you rub, the grains scrape away splinters and bumps until the wood feels smooth.",
+          "whyNot": "Sandpaper feels rough, so it may seem odd that it makes things smooth. The roughness is what wears the bumps down."
         },
         {
           "ask": "To be accurate, measure once and cut quickly.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Accurate means exactly the right size. Makers say \"measure twice, cut once\", because you cannot put the material back after a wrong cut.",
+          "whyNot": "Being quick feels helpful, but one wrong measurement can waste the whole piece. A second check only takes a moment."
         },
         {
           "ask": "A ruler and a sharp pencil help you mark accurate lines.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The straight edge of the ruler guides your pencil. A sharp point makes a thin line, so you know exactly where to cut.",
+          "whyNot": "A blunt pencil draws a thick, fuzzy line, and drawing without a ruler gives a wobbly one. Both make it hard to cut in the right place."
         },
         {
           "ask": "You should carry scissors with the points facing up.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "scissors"
+          "model": "scissors",
+          "whyRight": "Hold the closed blades in your fist with the points facing down. If you trip, the sharp tips will not poke you or anyone else.",
+          "whyNot": "Points facing up are close to your face and to other people. One bump or trip could cause a nasty injury."
         },
         {
           "ask": "A G-clamp holds work tightly to the table.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "g-clamp"
+          "model": "g-clamp",
+          "whyRight": "A G-clamp is shaped like the letter G and has a screw. As you turn the screw, it squeezes the work against the table, which leaves your hands free.",
+          "whyNot": "It is not a tool for cutting or measuring. Its whole job is to grip, so the work does not move while you saw or glue it."
         }
       ]
     },
@@ -81,28 +99,38 @@
           "ask": "Which property does a raincoat need?",
           "answer": "Waterproof",
           "distractors": ["Absorbent", "See-through", "Brittle"],
-          "model": "raincoat"
+          "model": "raincoat",
+          "whyRight": "Waterproof means that water cannot soak through. The rain runs off the coat and your clothes stay dry.",
+          "whyNot": "Absorbent material soaks up water, so you would get wet. See-through only changes how the coat looks. Brittle things snap easily, so the coat would crack."
         },
         {
           "ask": "Which property does a tea towel need?",
           "answer": "Absorbent",
           "distractors": ["Waterproof", "Magnetic", "Rigid"],
-          "model": "tea-towel"
+          "model": "tea-towel",
+          "whyRight": "Absorbent means it soaks up liquid. The tiny gaps in the cloth pull the water off the wet plates.",
+          "whyNot": "A waterproof cloth would just push the water around. Magnetic means pulled by a magnet, which does not help with drying. A rigid cloth could not bend around a cup."
         },
         {
           "ask": "Which property does a bridge beam need most?",
           "answer": "Strong",
-          "distractors": ["Bendy", "Soft", "Absorbent"]
+          "distractors": ["Bendy", "Soft", "Absorbent"],
+          "whyRight": "A beam is the long flat part that you walk or drive across. It must be strong so it can hold heavy loads without breaking.",
+          "whyNot": "A bendy beam would sag. A soft beam would squash under the weight. An absorbent beam would soak up rain and could get heavy and weak."
         },
         {
           "ask": "Which material would make a cosy winter hat?",
           "answer": "Wool",
-          "distractors": ["Netting", "Plastic sheet", "Paper"]
+          "distractors": ["Netting", "Plastic sheet", "Paper"],
+          "whyRight": "Wool has lots of tiny pockets of air between its fibres. The air stops heat from escaping, so your head stays warm.",
+          "whyNot": "Netting is full of holes, so the wind blows through. A plastic sheet is not cosy and would make you sweaty. Paper tears and goes soggy."
         },
         {
           "ask": "Felt is good for puppets because it...",
           "answer": "Does not fray",
-          "distractors": ["Is waterproof", "Is see-through", "Is very hard"]
+          "distractors": ["Is waterproof", "Is see-through", "Is very hard"],
+          "whyRight": "Fraying is when threads come loose at a cut edge. Felt is made from fibres pressed together, not woven threads, so its edges stay neat.",
+          "whyNot": "Felt soaks up water, so it is not waterproof. You cannot see through it. It is soft, not hard, which makes it nice for a puppet."
         },
         {
           "ask": "What does 'aesthetic' mean when talking about a product?",
@@ -111,22 +139,30 @@
             "How strong it is",
             "How heavy it is",
             "How much it costs"
-          ]
+          ],
+          "whyRight": "Aesthetic is the word for how a product looks and how pleasing it is. Its colour, shape and pattern are all part of this.",
+          "whyNot": "How strong it is tells you how well it can do its job. Its weight and its cost are useful facts too. None of those three is about its looks."
         },
         {
           "ask": "Which of these is an aesthetic quality?",
           "answer": "Colour",
-          "distractors": ["Strength", "Waterproofness", "Stiffness"]
+          "distractors": ["Strength", "Waterproofness", "Stiffness"],
+          "whyRight": "Aesthetic qualities are about how something looks. Colour is something you see and like or dislike, so it is aesthetic.",
+          "whyNot": "Strength, waterproofness and stiffness are functional properties. They tell you how well a material does its job, not how it looks."
         },
         {
           "ask": "Which of these is a functional property?",
           "answer": "Strength",
-          "distractors": ["Colour", "Pattern", "Decoration"]
+          "distractors": ["Colour", "Pattern", "Decoration"],
+          "whyRight": "Functional means to do with the job a product does. A chair needs strength to hold you up, so strength is functional.",
+          "whyNot": "Colour, pattern and decoration are aesthetic. They change how a product looks, but they do not help it carry a load."
         },
         {
           "ask": "Which material bends without snapping, for a hinge?",
           "answer": "Fabric",
-          "distractors": ["Dry spaghetti", "Chalk", "Glass"]
+          "distractors": ["Dry spaghetti", "Chalk", "Glass"],
+          "whyRight": "A hinge has to bend again and again. Fabric is flexible, which means it bends easily and goes back without breaking.",
+          "whyNot": "Dry spaghetti, chalk and glass are all brittle. Brittle things snap or crack when you try to bend them."
         }
       ]
     },
@@ -145,30 +181,40 @@
           "ask": "Why does a pencil case have a zip?",
           "answer": "Keep pens inside",
           "distractors": ["Make it heavy", "Make a noise", "Look old"],
-          "model": "pencil-case"
+          "model": "pencil-case",
+          "whyRight": "The teeth of a zip lock together and close the gap. Your pens cannot fall out in your bag, but you can still open it easily.",
+          "whyNot": "A zip is light, so it is not there to add weight. It may make a small noise, but that is not its job. It does not make the case look old."
         },
         {
           "ask": "Why are many lunchboxes made of plastic?",
           "answer": "Easy to clean",
           "distractors": ["It rusts", "It is fragile", "It is absorbent"],
-          "model": "lunchbox"
+          "model": "lunchbox",
+          "whyRight": "Plastic does not soak up food or water. You can wipe or wash away the crumbs and sticky bits.",
+          "whyNot": "Plastic does not rust, because only iron and steel do that. It is tough, not fragile. It is not absorbent, so spills stay on the surface."
         },
         {
           "ask": "Why do wellington boots have a thick, grooved sole?",
           "answer": "Grip on mud",
           "distractors": ["Look taller", "Keep feet wet", "Make it squeak"],
-          "model": "wellington-boot"
+          "model": "wellington-boot",
+          "whyRight": "Grooves are the deep lines cut into the sole. Their edges press into the soft mud and stop your foot from sliding. This is called grip.",
+          "whyNot": "The sole is not there to make you look taller. Boots should keep your feet dry, not wet. A squeak may happen, but nobody designs a boot for it."
         },
         {
           "ask": "Why are cereal boxes made of card?",
           "answer": "Light and printable",
           "distractors": ["Waterproof", "Unbreakable", "See-through"],
-          "model": "cereal-box"
+          "model": "cereal-box",
+          "whyRight": "Card weighs very little, so boxes are easy to carry and stack. Its smooth surface is good for printing pictures and words.",
+          "whyNot": "Card goes soggy, so it is not waterproof. It tears and squashes, so it is not unbreakable. You cannot see through it either."
         },
         {
           "ask": "Why are baby toys made big?",
           "answer": "Can't be swallowed",
-          "distractors": ["Easy to lose", "Hard to hold", "Fit in pockets"]
+          "distractors": ["Easy to lose", "Hard to hold", "Fit in pockets"],
+          "whyRight": "Babies explore by putting things in their mouths. A toy that is too big to swallow cannot get stuck in a baby's throat.",
+          "whyNot": "A big toy is harder to lose, not easier. Good baby toys are easy to hold, even when they are big. They do not need to fit in a pocket."
         },
         {
           "ask": "Which question helps you investigate a product?",
@@ -177,25 +223,33 @@
             "Is it Tuesday?",
             "Where is my bag?",
             "What is for tea?"
-          ]
+          ],
+          "whyRight": "To investigate a product means to look at it closely and find things out. Asking what it is for tells you the job it has to do.",
+          "whyNot": "The day of the week, your bag and your tea have nothing to do with the product. The answers would not teach you how it works."
         },
         {
           "ask": "Why does a sports bottle have a narrow spout?",
           "answer": "Less spilling",
           "distractors": ["Holds more", "Keeps it cold", "Makes it heavy"],
-          "model": "sports-bottle"
+          "model": "sports-bottle",
+          "whyRight": "A spout is the part you drink from. A narrow one only lets out a little at a time, so less spills while you are moving.",
+          "whyNot": "The size of the bottle decides how much it holds, not the spout. Thick walls keep a drink cold. A narrow spout adds hardly any weight."
         },
         {
           "ask": "Why are oven gloves thick?",
           "answer": "Insulate from heat",
           "distractors": ["Look stylish", "Be waterproof", "Be stretchy"],
-          "model": "oven-glove"
+          "model": "oven-glove",
+          "whyRight": "To insulate means to slow heat down. The thick padding traps air, so the heat from the tray takes longer to reach your hands.",
+          "whyNot": "Some gloves look stylish, but that would not stop a burn. The thickness does not make them waterproof. It does not make them stretchy either."
         },
         {
           "ask": "Why do bike lights have a clip?",
           "answer": "Fix it to a bike",
           "distractors": ["Make it louder", "Keep it dark", "Make it heavy"],
-          "model": "bike-light"
+          "model": "bike-light",
+          "whyRight": "The clip grips the bike so that the light stays pointing at the road. You can also take the light off to charge it.",
+          "whyNot": "A light makes no sound, so a clip cannot make it louder. The light should shine, not stay dark. A clip is small and does not add much weight."
         }
       ]
     },
@@ -213,34 +267,50 @@
         {
           "ask": "Who is the 'user' of a product?",
           "answer": "Who will use it",
-          "distractors": ["Who sells it", "Who made it first", "Who paints it"]
+          "distractors": ["Who sells it", "Who made it first", "Who paints it"],
+          "whyRight": "The user is the person who uses the product when it is finished. Designers think about the user first, so that it suits them.",
+          "whyNot": "The person who sells it is a shopkeeper. The first person to make it is the inventor or maker. The painter only helps to finish it."
         },
         {
           "ask": "What does 'fit for purpose' mean?",
           "answer": "It does its job",
-          "distractors": ["It looks shiny", "It is expensive", "It is very big"]
+          "distractors": [
+            "It looks shiny",
+            "It is expensive",
+            "It is very big"
+          ],
+          "whyRight": "Purpose means the job something is made to do. If a product is fit for purpose, it does that job well.",
+          "whyNot": "A shiny, expensive or very big product may still not work. A huge shiny cup with a hole in it is not fit for purpose."
         },
         {
           "ask": "Which is a good design criterion for a pencil case?",
           "answer": "Holds 10 pencils",
           "distractors": ["Was made today", "Has a name", "Is very old"],
-          "model": "pencil-case"
+          "model": "pencil-case",
+          "whyRight": "A design criterion is a rule that the product has to meet. You can test this one by putting 10 pencils inside.",
+          "whyNot": "The day it was made and its age do not tell you if it works. Having a name does not help it to hold pencils either."
         },
         {
           "ask": "What is the best way to find out what a user likes?",
           "answer": "Ask them questions",
-          "distractors": ["Guess", "Copy a friend", "Ignore them"]
+          "distractors": ["Guess", "Copy a friend", "Ignore them"],
+          "whyRight": "Only the user really knows what they like and need. Asking questions gives you true answers to design from.",
+          "whyNot": "A guess is often wrong. A friend may like very different things. If you ignore the user, the product may not suit them at all."
         },
         {
           "ask": "Which of these is research?",
           "answer": "Looking at products",
-          "distractors": ["Sweeping up", "Washing brushes", "Sawing wood"]
+          "distractors": ["Sweeping up", "Washing brushes", "Sawing wood"],
+          "whyRight": "Research means finding things out before you start. Looking at products that already exist shows you what works well and what could be better.",
+          "whyNot": "Sweeping up and washing brushes are jobs for tidying at the end. Sawing wood is part of making."
         },
         {
           "ask": "A torch for camping: which criterion fits best?",
           "answer": "Waterproof",
           "distractors": ["Made of paper", "Very heavy", "Melts in the sun"],
-          "model": "torch"
+          "model": "torch",
+          "whyRight": "Camping happens outdoors, where it may rain. A waterproof torch keeps water away from the battery and keeps on working.",
+          "whyNot": "A paper torch would go soggy. A very heavy one would be hard to carry. One that melts in the sun would be ruined on a hot day."
         },
         {
           "ask": "A purse for a young child should have...",
@@ -250,18 +320,24 @@
             "Sharp edges",
             "Heavy metal lock"
           ],
-          "model": "purse"
+          "model": "purse",
+          "whyRight": "A clasp is the part that keeps a purse shut. Small fingers are still learning to do tricky jobs, so an easy clasp suits a young child.",
+          "whyNot": "A tiny fiddly clasp would be hard to open. Sharp edges could cut a child. A heavy metal lock would be difficult to use and to carry."
         },
         {
           "ask": "A questionnaire is used to...",
           "answer": "Collect opinions",
-          "distractors": ["Cut wood", "Join fabric", "Cook food"]
+          "distractors": ["Cut wood", "Join fabric", "Cook food"],
+          "whyRight": "A questionnaire is a list of questions that you give to lots of people. Their answers show you what they think and like.",
+          "whyNot": "You need a saw to cut wood. You need a needle and thread to join fabric. You need an oven or a hob to cook food."
         },
         {
           "ask": "Who is the target audience for a baby's rattle?",
           "answer": "Babies",
           "distractors": ["Teenagers", "Builders", "Pilots"],
-          "model": "rattle"
+          "model": "rattle",
+          "whyRight": "The target audience is the group of people a product is made for. Babies enjoy shaking a rattle and hearing its sound.",
+          "whyNot": "Teenagers have grown too old for rattles. Builders and pilots are grown-ups, so they need tools and controls for their work."
         }
       ]
     },
@@ -279,32 +355,44 @@
         {
           "ask": "A drawing with notes and labels is called...",
           "answer": "An annotated sketch",
-          "distractors": ["A shopping list", "A timeline", "A bar chart"]
+          "distractors": ["A shopping list", "A timeline", "A bar chart"],
+          "whyRight": "To annotate means to add notes. An annotated sketch has words around it that explain the parts and materials.",
+          "whyNot": "A shopping list tells you what to buy. A timeline shows when things happened. A bar chart compares numbers."
         },
         {
           "ask": "What is a prototype?",
           "answer": "A test model",
-          "distractors": ["A shop", "A price tag", "A recipe"]
+          "distractors": ["A shop", "A price tag", "A recipe"],
+          "whyRight": "A prototype is an early version of a product. You use it to find out what works before you make the final one.",
+          "whyNot": "A shop is a place where products are sold. A price tag tells you the cost. A recipe tells you how to cook something."
         },
         {
           "ask": "Why make a prototype first?",
           "answer": "To test the idea",
-          "distractors": ["To sell it", "To waste card", "To skip testing"]
+          "distractors": ["To sell it", "To waste card", "To skip testing"],
+          "whyRight": "Trying out a prototype shows you any problems early. It is easier and cheaper to fix a test model than the finished product.",
+          "whyNot": "A prototype is for testing, not for selling. The card is not wasted, because you learn from it. You make one so that you can test, not so you can skip it."
         },
         {
           "ask": "Shapes you draw round to cut out fabric are called...",
           "answer": "Pattern pieces",
-          "distractors": ["Labels", "Gears", "Recipes"]
+          "distractors": ["Labels", "Gears", "Recipes"],
+          "whyRight": "Pattern pieces are shapes made of paper. You pin them to the fabric and draw round them, so every part is the right size.",
+          "whyNot": "Labels are words that name parts. Gears are wheels with teeth. Recipes tell you how to cook."
         },
         {
           "ask": "What should annotations on a sketch explain?",
           "answer": "Materials and parts",
-          "distractors": ["Your favourite TV", "The lunch menu", "The weather"]
+          "distractors": ["Your favourite TV", "The lunch menu", "The weather"],
+          "whyRight": "Annotations are notes on a drawing. They tell the maker what each part is and what it should be made from.",
+          "whyNot": "Your favourite TV show, the lunch menu and the weather do not help anyone to make the product. Notes on a sketch should be about the design."
         },
         {
           "ask": "What does the D in CAD stand for?",
           "answer": "Design",
-          "distractors": ["Device", "Data", "Disc"]
+          "distractors": ["Device", "Data", "Disc"],
+          "whyRight": "CAD stands for computer-aided design. It means using a computer to help you draw and change your design.",
+          "whyNot": "A computer is a device, it stores data and it may use a disc. Those are all computer words, but the D is about what you are doing, which is designing."
         },
         {
           "ask": "Which is quickest for trying out lots of ideas?",
@@ -313,17 +401,23 @@
             "A final model",
             "A metal casting",
             "A wooden version"
-          ]
+          ],
+          "whyRight": "A rough sketch takes only a minute or two. You can draw many ideas and then pick the best one to work on.",
+          "whyNot": "A final model, a metal casting and a wooden version all take a long time to make. They also use up materials, so save them for your best idea."
         },
         {
           "ask": "A paper model of a bag to check its size is a...",
           "answer": "Mock-up",
-          "distractors": ["Recipe", "Circuit", "Graph"]
+          "distractors": ["Recipe", "Circuit", "Graph"],
+          "whyRight": "A mock-up is a simple model made from cheap material. A paper one shows you if the bag is the right size before you cut any fabric.",
+          "whyNot": "A recipe tells you how to cook. A circuit is a loop that electricity flows around. A graph shows numbers as a picture."
         },
         {
           "ask": "When discussing ideas in a group, you should...",
           "answer": "Listen and share",
-          "distractors": ["Talk over others", "Stay silent", "Copy them"]
+          "distractors": ["Talk over others", "Stay silent", "Copy them"],
+          "whyRight": "When you listen, you hear ideas you had not thought of. When you share, the others hear yours too, so the design gets better.",
+          "whyNot": "If you talk over others, you miss their ideas. If you stay silent, they miss yours. Copying adds nothing new to the group."
         }
       ]
     },
@@ -342,48 +436,66 @@
           "ask": "An egg box is which kind of structure?",
           "answer": "Shell",
           "distractors": ["Frame", "Mechanism", "Circuit"],
-          "model": "egg-box"
+          "model": "egg-box",
+          "whyRight": "A shell structure is a hollow shape that gets its strength from its outside surface. The curved cups of an egg box protect the eggs.",
+          "whyNot": "A frame is made from bars joined together. A mechanism has moving parts. A circuit carries electricity."
         },
         {
           "ask": "An electricity pylon is which kind of structure?",
           "answer": "Frame",
           "distractors": ["Shell", "Mechanism", "Circuit"],
-          "model": "electricity-pylon"
+          "model": "electricity-pylon",
+          "whyRight": "A frame structure is made from thin bars joined together. A pylon has many metal bars, with gaps in between that let the wind through.",
+          "whyNot": "A shell is a hollow shape with a solid outside. A mechanism has moving parts. A circuit is a loop for electricity, and the pylon only holds the wires up."
         },
         {
           "ask": "Which shape makes frames rigid?",
           "answer": "Triangle",
-          "distractors": ["Square", "Rectangle", "Pentagon"]
+          "distractors": ["Square", "Rectangle", "Pentagon"],
+          "whyRight": "Rigid means it keeps its shape when you push it. The three sides of a triangle lock together, so the corners cannot move.",
+          "whyNot": "Squares, rectangles and pentagons can all be pushed out of shape at the corners. They need a diagonal strip to make triangles inside them."
         },
         {
           "ask": "Small card triangles glued over frame corners are called...",
           "answer": "Gussets",
-          "distractors": ["Axles", "Cams", "Pulleys"]
+          "distractors": ["Axles", "Cams", "Pulleys"],
+          "whyRight": "A gusset is a triangle that goes across a joint. It holds the two strips firmly so that the corner cannot swing.",
+          "whyNot": "An axle is the rod that a wheel turns on. A cam is a shaped wheel that pushes things up and down. A pulley is a wheel for a rope or belt."
         },
         {
           "ask": "Gluing layers of card together to make it stronger is...",
           "answer": "Laminating",
-          "distractors": ["Grating", "Kneading", "Sanding"]
+          "distractors": ["Grating", "Kneading", "Sanding"],
+          "whyRight": "Laminating means sticking thin layers together to make one thick layer. The layers hold each other flat, so the card is harder to bend.",
+          "whyNot": "Grating means cutting food into shreds. Kneading means pushing and folding dough. Sanding means rubbing a surface to make it smooth."
         },
         {
           "ask": "Corrugated card is stiff because it has...",
           "answer": "A wavy middle layer",
-          "distractors": ["Holes in it", "Wet glue", "Paint on top"]
+          "distractors": ["Holes in it", "Wet glue", "Paint on top"],
+          "whyRight": "Corrugated card has a wavy sheet between two flat ones. The waves work like lots of tiny arches and stop the card from bending.",
+          "whyNot": "Holes would make the card weaker. Wet glue would make it soft. Paint only changes the colour."
         },
         {
           "ask": "What does a diagonal strut do to a square frame?",
           "answer": "Makes it rigid",
-          "distractors": ["Makes it wobble", "Makes it bend", "Makes it round"]
+          "distractors": ["Makes it wobble", "Makes it bend", "Makes it round"],
+          "whyRight": "A strut is a stiff strip. When it goes from corner to corner, it splits the square into two triangles, and triangles keep their shape.",
+          "whyNot": "The strut takes away the wobble and the bend. The frame still has four straight sides, so it does not become round."
         },
         {
           "ask": "Which force squashes a structure?",
           "answer": "Compression",
-          "distractors": ["Tension", "Friction", "Magnetism"]
+          "distractors": ["Tension", "Friction", "Magnetism"],
+          "whyRight": "Compression is a pushing force that squashes things. The legs of a chair are in compression when you sit on it.",
+          "whyNot": "Tension is a pulling force that stretches things. Friction is a rubbing force that slows things down. Magnetism pulls on some metals."
         },
         {
           "ask": "Which force stretches a structure?",
           "answer": "Tension",
-          "distractors": ["Compression", "Gravity", "Magnetism"]
+          "distractors": ["Compression", "Gravity", "Magnetism"],
+          "whyRight": "Tension is a pulling force that stretches things. The rope in a tug of war is in tension.",
+          "whyNot": "Compression is the opposite, because it squashes. Gravity pulls everything down towards the ground. Magnetism pulls on some metals."
         }
       ]
     },
@@ -401,38 +513,52 @@
         {
           "ask": "The point a lever turns around is the...",
           "answer": "Pivot",
-          "distractors": ["Slot", "Cam", "Handle"]
+          "distractors": ["Slot", "Cam", "Handle"],
+          "whyRight": "The pivot is the fixed point of a lever. It stays in place while the rest of the lever swings around it.",
+          "whyNot": "A slot is a gap that a slider moves along. A cam is a shaped wheel. A handle is the part of the lever that you hold and push."
         },
         {
           "ask": "What is a linkage?",
           "answer": "Joined-up levers",
-          "distractors": ["A battery", "A gear", "A pulley belt"]
+          "distractors": ["A battery", "A gear", "A pulley belt"],
+          "whyRight": "A linkage is two or more levers joined together. When you move one lever, it makes the next one move too.",
+          "whyNot": "A battery gives electricity to a circuit. A gear is a wheel with teeth. A pulley belt loops around wheels to turn them."
         },
         {
           "ask": "What joins card levers but lets them move?",
           "answer": "Paper fastener",
-          "distractors": ["Glue stick", "Staple", "Sticky tape"]
+          "distractors": ["Glue stick", "Staple", "Sticky tape"],
+          "whyRight": "A paper fastener goes through a hole in each lever and opens out at the back. The levers stay joined, but they can still turn.",
+          "whyNot": "A glue stick, a staple and sticky tape make fixed joins. The levers would be stuck and could not move."
         },
         {
           "ask": "Push one end of a seesaw lever down. The other end...",
           "answer": "Goes up",
           "distractors": ["Goes down", "Stays still", "Falls off"],
-          "model": "seesaw"
+          "model": "seesaw",
+          "whyRight": "A seesaw turns around the pivot in its middle. When one side is pushed down, the other side swings up.",
+          "whyNot": "Both ends cannot go down together, because the pivot holds up the middle. The far end cannot stay still, as it is part of the same stiff bar. The pivot stops it from falling off."
         },
         {
           "ask": "Which linkage makes the output move the opposite way?",
           "answer": "Reverse motion",
-          "distractors": ["Parallel motion", "Bell crank", "Fixed pivot"]
+          "distractors": ["Parallel motion", "Bell crank", "Fixed pivot"],
+          "whyRight": "This linkage has a lever with a fixed pivot in its middle. When you push one side, the lever swings and the other side moves back towards you.",
+          "whyNot": "Parallel motion makes the output move the same way as the input. A bell crank turns the movement round a corner. A fixed pivot is just one part, not a whole linkage."
         },
         {
           "ask": "Which linkage turns a movement through 90 degrees?",
           "answer": "Bell crank",
-          "distractors": ["Reverse motion", "Parallel motion", "Slider"]
+          "distractors": ["Reverse motion", "Parallel motion", "Slider"],
+          "whyRight": "A bell crank is a lever shaped like the letter L, with its pivot at the corner. Push one arm sideways and the other arm moves up or down.",
+          "whyNot": "Reverse motion sends the movement back the opposite way. Parallel motion keeps it going the same way. A slider only moves in a straight line."
         },
         {
           "ask": "A fixed pivot joins a lever to the...",
           "answer": "Background card",
-          "distractors": ["Moving lever", "Handle", "Slider"]
+          "distractors": ["Moving lever", "Handle", "Slider"],
+          "whyRight": "Fixed means it stays in one place. The fastener goes through the lever and the background card, so the lever turns around that spot.",
+          "whyNot": "If it joined on to a moving lever, it would be a loose pivot. The handle is the part you push. A slider moves along a slot instead."
         },
         {
           "ask": "A loose pivot joins...",
@@ -441,12 +567,16 @@
             "Card to the table",
             "Two batteries",
             "A wheel to a gear"
-          ]
+          ],
+          "whyRight": "A loose pivot is not fastened to the background. It joins one lever to another, so it travels with them as they move.",
+          "whyNot": "Card fixed to the table would not move. Batteries belong in a circuit. A wheel and a gear turn on axles, not on loose pivots."
         },
         {
           "ask": "Which everyday object is made from two levers?",
           "answer": "Scissors",
-          "distractors": ["Football", "Pillow", "Plate"]
+          "distractors": ["Football", "Pillow", "Plate"],
+          "whyRight": "Each half of the scissors is a lever with a handle and a blade. They are joined at a pivot, so closing the handles closes the blades.",
+          "whyNot": "A football rolls, a pillow is soft and a plate stays still. None of them has two stiff arms joined at a pivot."
         }
       ]
     },
@@ -464,49 +594,67 @@
         {
           "ask": "Swap a fizzy drink for...",
           "answer": "Water",
-          "distractors": ["Cola", "Energy drink", "Milkshake"]
+          "distractors": ["Cola", "Energy drink", "Milkshake"],
+          "whyRight": "Water gives your body the drink it needs and has no sugar in it. That is much kinder to your teeth.",
+          "whyNot": "Cola is a fizzy drink too, so nothing would change. Energy drinks often have lots of sugar and are not for children. Many milkshakes also have a lot of added sugar."
         },
         {
           "ask": "Swap white bread for...",
           "answer": "Wholemeal bread",
           "distractors": ["Cake", "Doughnut", "Biscuits"],
-          "model": "slice-of-bread"
+          "model": "slice-of-bread",
+          "whyRight": "Wholemeal flour uses the whole wheat grain. That gives the bread more fibre, which helps your body move food along.",
+          "whyNot": "Cake, doughnuts and biscuits have a lot of added sugar and fat. They are treats, so they would not be a healthier swap."
         },
         {
           "ask": "Swap a bag of crisps for...",
           "answer": "Carrot sticks",
           "distractors": ["Chocolate", "Sweets", "Cheese puffs"],
-          "model": "crisps"
+          "model": "crisps",
+          "whyRight": "Carrot sticks are crunchy like crisps, but they are a vegetable. They give you vitamins and fibre with very little fat.",
+          "whyNot": "Chocolate and sweets are full of sugar. Cheese puffs are salty and fatty, just like crisps."
         },
         {
           "ask": "Swap a sugary cereal for...",
           "answer": "Porridge",
-          "distractors": ["Frosted flakes", "Biscuits", "Sweets"]
+          "distractors": ["Frosted flakes", "Biscuits", "Sweets"],
+          "whyRight": "Porridge is made from oats, which are a whole grain. It fills you up for a long time, and plain porridge has no added sugar.",
+          "whyNot": "Frosted flakes are a sugary cereal, so that is not a change. Biscuits and sweets have lots of sugar too."
         },
         {
           "ask": "In the Eatwell Guide, the two biggest groups are fruit and veg and...",
           "answer": "Starchy carbs",
-          "distractors": ["Oils and spreads", "Sweets", "Dairy"]
+          "distractors": ["Oils and spreads", "Sweets", "Dairy"],
+          "whyRight": "The Eatwell Guide is a picture of how to balance your food. Starchy foods such as bread, rice, potatoes and pasta take up about a third of it, because they give you energy.",
+          "whyNot": "Oils and spreads fill only a tiny slice. Sweets are kept outside the main picture. Dairy foods are important, but we need smaller amounts of them."
         },
         {
           "ask": "Which group is the smallest in the Eatwell Guide?",
           "answer": "Oils and spreads",
-          "distractors": ["Fruit and veg", "Starchy carbs", "Protein foods"]
+          "distractors": ["Fruit and veg", "Starchy carbs", "Protein foods"],
+          "whyRight": "Oils and spreads have a lot of fat, and a little gives you plenty of energy. That is why they have the thinnest slice in the guide.",
+          "whyNot": "Fruit and veg and starchy carbs are the two biggest groups. Protein foods come in the middle, because we need some every day to grow."
         },
         {
           "ask": "How many cups or glasses of fluid a day does the Eatwell Guide suggest?",
           "answer": "6 to 8",
-          "distractors": ["1 to 2", "15 to 20", "None"]
+          "distractors": ["1 to 2", "15 to 20", "None"],
+          "whyRight": "Your body loses water all day when you breathe, sweat and go to the toilet. The guide suggests 6 to 8 cups or glasses to put it back.",
+          "whyNot": "One or 2 would leave you thirsty and tired. You do not normally need as much as 15 to 20. Having none would make you ill."
         },
         {
           "ask": "Which food is high in fibre?",
           "answer": "Brown rice",
-          "distractors": ["White sugar", "Butter", "Cola"]
+          "distractors": ["White sugar", "Butter", "Cola"],
+          "whyRight": "Fibre is the part of plant food that helps your tummy work well. Brown rice still has its outer layer, and that is where the fibre is.",
+          "whyNot": "White sugar and cola have no fibre at all. Butter comes from milk, and fibre is only found in plants."
         },
         {
           "ask": "Eating lots of sugary food can harm your...",
           "answer": "Teeth",
-          "distractors": ["Hair", "Eyebrows", "Nails"]
+          "distractors": ["Hair", "Eyebrows", "Nails"],
+          "whyRight": "Germs in your mouth feed on sugar and make acid. The acid wears away the hard outside of your teeth and makes holes.",
+          "whyNot": "Sugar does its damage inside your mouth. It does not make holes in your hair, eyebrows or nails."
         }
       ]
     },
@@ -525,51 +673,69 @@
           "ask": "When are British strawberries in season?",
           "answer": "Summer",
           "distractors": ["Winter", "Autumn", "December"],
-          "model": "strawberry"
+          "model": "strawberry",
+          "whyRight": "Strawberries need warm sunshine and long days to ripen. In Britain they are at their best in June and July.",
+          "whyNot": "Winter and December are too cold and dark for strawberries outdoors. By autumn, most of the plants have finished giving fruit."
         },
         {
           "ask": "When are British apples picked?",
           "answer": "Autumn",
           "distractors": ["Spring", "Midsummer", "March"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Apple trees have blossom in spring, and the fruit grows all summer. By September and October the apples are ripe enough to pick.",
+          "whyNot": "In spring, and that includes March, there is only blossom or bare twigs. In midsummer most apples are still small and sour."
         },
         {
           "ask": "Which vegetable is in season at Halloween?",
           "answer": "Pumpkin",
-          "distractors": ["Asparagus", "New potatoes", "Strawberries"]
+          "distractors": ["Asparagus", "New potatoes", "Strawberries"],
+          "whyRight": "Halloween is on 31 October, in the middle of autumn. Pumpkins grow all summer and are ripe by then.",
+          "whyNot": "Asparagus is picked in spring. New potatoes are dug up from spring into summer. Strawberries are a summer fruit."
         },
         {
           "ask": "When are Brussels sprouts in season?",
           "answer": "Winter",
           "distractors": ["Summer", "Spring", "June"],
-          "model": "brussels-sprout"
+          "model": "brussels-sprout",
+          "whyRight": "Brussels sprouts are tough plants that can stand the cold. A frost can even make them taste sweeter, which is why we eat them at Christmas.",
+          "whyNot": "In spring farmers are planting the seeds. In summer, and that includes June, the plants are still growing."
         },
         {
           "ask": "Which fruit cannot be grown outdoors in the UK?",
           "answer": "Banana",
-          "distractors": ["Apple", "Pear", "Plum"]
+          "distractors": ["Apple", "Pear", "Plum"],
+          "whyRight": "Bananas need hot, damp weather all year round. British winters are far too cold for them outside.",
+          "whyNot": "Apple, pear and plum trees all grow well in Britain. They like cool winters and mild summers."
         },
         {
           "ask": "What does 'in season' mean?",
           "answer": "Ready to harvest",
-          "distractors": ["Out of date", "Frozen", "Sold abroad"]
+          "distractors": ["Out of date", "Frozen", "Sold abroad"],
+          "whyRight": "Every plant has a time of year when it is ripe. When food is in season, farmers can pick it fresh and it tastes its best.",
+          "whyNot": "Out of date means too old to eat. Frozen food has been stored in the cold for later. Sold abroad means sent to another country."
         },
         {
           "ask": "One benefit of eating local, seasonal food is...",
           "answer": "Less transport",
-          "distractors": ["More packaging", "More air miles", "Less flavour"]
+          "distractors": ["More packaging", "More air miles", "Less flavour"],
+          "whyRight": "Food grown nearby only has a short way to travel. Lorries, ships and planes burn less fuel, which makes less pollution.",
+          "whyNot": "Local food often needs less packaging, not more. Air miles measure how far food has flown, so they go down. Fresh food usually has more flavour, not less."
         },
         {
           "ask": "Where do bananas come from?",
           "answer": "Hot countries",
           "distractors": ["The Arctic", "UK farms", "Cold mountains"],
-          "model": "banana"
+          "model": "banana",
+          "whyRight": "Banana plants need heat and lots of rain. They grow in warm places such as Ecuador, Costa Rica and the Caribbean.",
+          "whyNot": "The Arctic is frozen for much of the year. UK farms are too cool for bananas to grow outside. Cold mountains would harm the plants with frost."
         },
         {
           "ask": "When is British asparagus in season?",
           "answer": "Late spring",
           "distractors": ["Midwinter", "Autumn", "December"],
-          "model": "asparagus"
+          "model": "asparagus",
+          "whyRight": "Asparagus is the young shoot of a plant that rests under the soil all winter. The shoots pop up as the ground warms, from about late April to June.",
+          "whyNot": "In midwinter, and that includes December, the plant is resting. By autumn the shoots have grown into tall ferns that we do not eat."
         }
       ]
     },
@@ -587,47 +753,65 @@
         {
           "ask": "My hand makes an arch over the food while the knife cuts underneath. What am I?",
           "answer": "Bridge hold",
-          "distractors": ["Claw grip", "Kneading", "Whisking"]
+          "distractors": ["Claw grip", "Kneading", "Whisking"],
+          "whyRight": "Your thumb and fingers hold each side of the food and make a bridge shape. The knife goes under the bridge, so your fingers stay clear of the blade.",
+          "whyNot": "In the claw grip your fingertips are curled in, with no arch. Kneading is pushing dough. Whisking is beating air into food."
         },
         {
           "ask": "My fingertips tuck in as I slice past my knuckles. What am I?",
           "answer": "Claw grip",
-          "distractors": ["Bridge hold", "Rubbing in", "Grating"]
+          "distractors": ["Bridge hold", "Rubbing in", "Grating"],
+          "whyRight": "Your curled hand looks like an animal's claw. The tucked-in fingertips stay away from the knife, and your knuckles guide the blade.",
+          "whyNot": "The bridge hold makes an arch with the knife underneath. Rubbing in mixes fat with flour. Grating uses a grater, not slices with a knife."
         },
         {
           "ask": "I have sharp holes and turn cheese into shreds. What am I?",
           "answer": "Grater",
-          "distractors": ["Whisk", "Peeler", "Sieve"]
+          "distractors": ["Whisk", "Peeler", "Sieve"],
+          "whyRight": "A grater has lots of small, sharp holes. When you push cheese down it, each hole slices off a thin strip.",
+          "whyNot": "A whisk beats air into food. A peeler takes off skin in long strips. A sieve has tiny holes, but they are not sharp."
         },
         {
           "ask": "I take the thin skin off carrots and potatoes. What am I?",
           "answer": "Peeler",
-          "distractors": ["Grater", "Whisk", "Sieve"]
+          "distractors": ["Grater", "Whisk", "Sieve"],
+          "whyRight": "A peeler has a small blade with a slot in it. It takes off only the thin skin and leaves the rest of the vegetable.",
+          "whyNot": "A grater cuts food into shreds. A whisk beats air into food. A sieve takes lumps out of flour."
         },
         {
           "ask": "I am pushing, folding and stretching bread dough. What am I?",
           "answer": "Kneading",
-          "distractors": ["Grating", "Peeling", "Whisking"]
+          "distractors": ["Grating", "Peeling", "Whisking"],
+          "whyRight": "Kneading makes the dough stretchy and smooth. This helps the bread to trap bubbles of gas and rise.",
+          "whyNot": "Grating cuts food into shreds. Peeling takes off the skin. Whisking beats air into runny foods such as eggs."
         },
         {
           "ask": "I am rubbing fat into flour with your fingertips. What am I?",
           "answer": "Rubbing in",
-          "distractors": ["Kneading", "Peeling", "Grating"]
+          "distractors": ["Kneading", "Peeling", "Grating"],
+          "whyRight": "You use your cool fingertips to mix the fat with the flour until it looks like breadcrumbs. This makes pastry and crumble topping light.",
+          "whyNot": "Kneading pushes a whole lump of dough with your hands. Peeling takes the skin off food. Grating cuts food into shreds."
         },
         {
           "ask": "I have loops of wire and beat air into eggs and cream. What am I?",
           "answer": "Whisk",
-          "distractors": ["Grater", "Peeler", "Sieve"]
+          "distractors": ["Grater", "Peeler", "Sieve"],
+          "whyRight": "As the wire loops move through the food, they pull in lots of tiny air bubbles. That makes eggs and cream light and fluffy.",
+          "whyNot": "A grater cuts food into shreds. A peeler takes off skin. A sieve lets fine flour fall through its mesh."
         },
         {
           "ask": "I am a mesh tool that takes lumps out of flour. What am I?",
           "answer": "Sieve",
-          "distractors": ["Whisk", "Grater", "Peeler"]
+          "distractors": ["Whisk", "Grater", "Peeler"],
+          "whyRight": "Mesh is like a very fine net. Soft flour falls through the tiny holes, and the lumps are left behind.",
+          "whyNot": "A whisk stirs in air. A grater has big, sharp holes for shredding. A peeler takes the skin off vegetables."
         },
         {
           "ask": "I am the first job before touching any food. What am I?",
           "answer": "Washing hands",
-          "distractors": ["Tasting", "Chopping", "Serving"]
+          "distractors": ["Tasting", "Chopping", "Serving"],
+          "whyRight": "Your hands pick up germs that are too small to see. Soap and warm water wash them off, so they do not get into the food.",
+          "whyNot": "Tasting, chopping and serving all come later. If you did them with dirty hands, you could spread germs and make someone ill."
         }
       ]
     }

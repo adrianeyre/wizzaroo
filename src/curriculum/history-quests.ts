@@ -1,4 +1,9 @@
 import {
+  explanationFields,
+  readExplanation,
+  type AnswerExplanation,
+} from "./answer-explanations.js";
+import {
   findRepeat,
   InvalidCurriculumFileError,
   isNonEmptyList,
@@ -72,14 +77,14 @@ export const historyChoiceProps = [
 ] as const;
 export type HistoryChoiceProp = (typeof historyChoiceProps)[number];
 
-export interface HistoryQuizQuestion {
+export interface HistoryQuizQuestion extends AnswerExplanation {
   ask: string;
   answer: string;
   wrong: string[];
   fact: string;
 }
 
-export interface HistorySortQuestion {
+export interface HistorySortQuestion extends AnswerExplanation {
   ask: string;
   answer: string;
   fact: string;
@@ -144,8 +149,14 @@ const questFields = [
   "questions",
   "events",
 ];
-const quizQuestionFields = ["ask", "answer", "wrong", "fact"];
-const sortQuestionFields = ["ask", "answer", "fact"];
+const quizQuestionFields = [
+  "ask",
+  "answer",
+  "wrong",
+  "fact",
+  ...explanationFields,
+];
+const sortQuestionFields = ["ask", "answer", "fact", ...explanationFields];
 const eventFields = ["label", "date", "order", "fact"];
 
 const isOneOf = <Value extends string>(
@@ -221,6 +232,7 @@ const parseQuizQuestion = (
     answer,
     wrong,
     fact: readText(fields.get("fact"), `${describedAs}'s fact`),
+    ...readExplanation(fields, `${describedAs}: ${String(fields.get("ask"))}`),
   };
 };
 
@@ -241,6 +253,7 @@ const parseSortQuestion = (
     ask: readText(fields.get("ask"), `${describedAs}'s ask`),
     answer,
     fact: readText(fields.get("fact"), `${describedAs}'s fact`),
+    ...readExplanation(fields, `${describedAs}: ${String(fields.get("ask"))}`),
   };
 };
 

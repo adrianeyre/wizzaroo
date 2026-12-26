@@ -28,6 +28,7 @@ import { BusyProgress } from "../busy/busy-progress.js";
 import {
   describeVoiceDownloadDetail,
   describeVoiceDownloadLabel,
+  describeVoiceProblem,
   ReadAloudButton,
 } from "../read-aloud-button.js";
 import {
@@ -136,7 +137,7 @@ export const describeVoiceDownload = (
     case "downloading":
       return `Downloading this voice (${size}): ${String(Math.round(download.share * 100))}%. It reads as soon as it's ready.`;
     case "failed":
-      return "This voice couldn't be downloaded. Your device's own voice reads questions for now.";
+      return `${describeVoiceProblem(voice, download)} Until then, your device's own voice reads questions if it has one. (Reason: ${download.reason}.)`;
     case "not-downloaded":
       return `Downloads once (${size}) the first time it reads, then works offline.`;
   }

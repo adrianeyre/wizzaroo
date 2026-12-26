@@ -22,73 +22,97 @@
           "ask": "What was a Roman foot soldier who was a Roman citizen called?",
           "answer": "A legionary",
           "wrong": ["A gladiator", "A senator", "A druid"],
-          "fact": "Legionaries usually served in the army for 20 to 25 years."
+          "fact": "Legionaries usually served in the army for 20 to 25 years.",
+          "whyRight": "The name comes from legion, the largest unit in the Roman army. Being a citizen came first: only citizens could join a legion.",
+          "whyNot": "A gladiator fought to entertain crowds, and a senator helped to govern Rome. A druid was a religious leader among the Celts, not a Roman at all."
         },
         {
           "ask": "Which officer was in charge of a group of about 80 soldiers?",
           "answer": "A centurion",
           "wrong": ["An emperor", "A legionary", "A senator"],
-          "fact": "Despite the name, a centurion's group, called a century, had 80 men, not 100."
+          "fact": "Despite the name, a centurion's group, called a century, had 80 men, not 100.",
+          "whyRight": "Centurion comes from centum, the Latin for a hundred, because the group was once meant to be that size. He trained his men and led them in battle.",
+          "whyNot": "The emperor ruled the whole empire and a senator helped to govern in Rome. A legionary was one of the ordinary soldiers who took the orders."
         },
         {
           "ask": "What was the Roman 'tortoise' shield formation called?",
           "answer": "The testudo",
           "wrong": ["The phalanx", "The shield wall", "The pincer"],
-          "fact": "Soldiers held their shields above and around them, like a tortoise's shell."
+          "fact": "Soldiers held their shields above and around them, like a tortoise's shell.",
+          "whyRight": "Testudo is simply the Latin word for tortoise. The overlapping shields made a hard shell that arrows and stones bounced off.",
+          "whyNot": "A phalanx was a Greek block of soldiers with long spears. A shield wall was used by Saxons and Vikings, and a pincer attacks from two sides at once."
         },
         {
           "ask": "What was the legionary's short sword called?",
           "answer": "Gladius",
           "wrong": ["Pilum", "Scutum", "Galea"],
-          "fact": "Its short blade suited fighting in tight, close lines of soldiers."
+          "fact": "Its short blade suited fighting in tight, close lines of soldiers.",
+          "whyRight": "Gladius is Latin for sword. Soldiers stabbed with it from behind their shields, and the word gladiator comes from it too.",
+          "whyNot": "These are all Latin names for army kit, so they are easy to muddle. A pilum was a spear, a scutum was a shield and a galea was a helmet."
         },
         {
           "ask": "What was a pilum?",
           "answer": "A throwing spear",
           "wrong": ["A helmet", "A shield", "A sandal"],
-          "fact": "Its thin iron neck bent when it struck, so it could not be thrown back."
+          "fact": "Its thin iron neck bent when it struck, so it could not be thrown back.",
+          "whyRight": "Legionaries threw it just before the two sides met. If it stuck in an enemy's shield, the shield became too awkward to use.",
+          "whyNot": "The Latin names for the other kit are different. A helmet was a galea, a shield was a scutum and army sandals were caligae."
         },
         {
           "ask": "What was the large, curved Roman shield called?",
           "answer": "Scutum",
           "wrong": ["Gladius", "Toga", "Torc"],
-          "fact": "It was made of layers of wood covered with leather, with a metal boss in the middle."
+          "fact": "It was made of layers of wood covered with leather, with a metal boss in the middle.",
+          "whyRight": "The curve wrapped around the soldier's body, so blows slid off to the side. It covered him from shoulder to knee.",
+          "whyNot": "A gladius was a sword and a toga was a robe worn by citizens. A torc was a neck ring worn by important Celts."
         },
         {
           "ask": "What was a legionary's body armour often made from?",
           "answer": "Metal strips",
           "wrong": ["Woollen cloth", "Gold plates", "Cotton padding"],
-          "fact": "We call strip armour lorica segmentata; other soldiers wore chain mail."
+          "fact": "We call strip armour lorica segmentata; other soldiers wore chain mail.",
+          "whyRight": "Overlapping strips could slide over one another. That protected the soldier but still let him bend, march and fight.",
+          "whyNot": "Wool and cotton would not stop a sword on their own. Gold is soft, heavy and very expensive, so it would make poor armour for thousands of men."
         },
         {
           "ask": "About how many soldiers were in a Roman legion?",
           "answer": "About 5,000",
           "wrong": ["About 50", "About 500", "About 50,000"],
-          "fact": "For most of Roman times, three legions were based in Britain."
+          "fact": "For most of Roman times, three legions were based in Britain.",
+          "whyRight": "A legion was made up of ten cohorts, and each cohort was made up of centuries. Added together they came to roughly 5,000 men.",
+          "whyNot": "50 is smaller than a single century, and 500 is close to one cohort. 50,000 would be as many men as about ten legions."
         },
         {
           "ask": "What were soldiers who were not Roman citizens called?",
           "answer": "Auxiliaries",
           "wrong": ["Centurions", "Gladiators", "Senators"],
-          "fact": "Auxiliaries could become Roman citizens when they retired after 25 years."
+          "fact": "Auxiliaries could become Roman citizens when they retired after 25 years.",
+          "whyRight": "Auxiliary means helping. These soldiers came from lands Rome had conquered and brought skills such as archery and horse riding.",
+          "whyNot": "Centurions were officers inside the legions. Gladiators fought in arenas, and senators were wealthy men who helped to govern Rome."
         },
         {
           "ask": "What did a legion build each night when it was on the march?",
           "answer": "A marching camp",
           "wrong": ["A stone castle", "A new town", "A bridge"],
-          "fact": "Soldiers dug a ditch and bank around neat rows of tents, ready by nightfall."
+          "fact": "Soldiers dug a ditch and bank around neat rows of tents, ready by nightfall.",
+          "whyRight": "Sleeping in enemy land was dangerous. A camp with the same layout every time could be built fast, and everyone knew where to go.",
+          "whyNot": "A stone castle or a town takes years, not one evening. The army did build bridges, but only where there was a river to cross."
         },
         {
           "ask": "About how far could Roman soldiers march in a day?",
           "answer": "About 20 miles",
           "wrong": ["About 2 miles", "About 200 miles", "About 500 miles"],
-          "fact": "They carried heavy packs with tools, food and cooking pots as they marched."
+          "fact": "They carried heavy packs with tools, food and cooking pots as they marched.",
+          "whyRight": "Soldiers trained by marching regularly, and good roads helped them keep a steady pace. Walking for about seven hours would cover this distance.",
+          "whyNot": "Two miles takes less than an hour. Nobody can walk 200 or 500 miles in one day, even without a heavy pack."
         },
         {
           "ask": "What were the soldiers' studded sandals called?",
           "answer": "Caligae",
           "wrong": ["Togas", "Tunics", "Torcs"],
-          "fact": "Iron nails in the soles gave grip and helped the sandals last on long marches."
+          "fact": "Iron nails in the soles gave grip and helped the sandals last on long marches.",
+          "whyRight": "Caligae were open leather boots that let air in and water out. The emperor Caligula got his nickname, Little Boot, from them.",
+          "whyNot": "Togas and tunics were clothes worn on the body. A torc was a metal ring worn around the neck by Celts."
         }
       ]
     },
@@ -194,73 +218,97 @@
           "ask": "Which Roman emperor ordered the wall to be built?",
           "answer": "Hadrian",
           "wrong": ["Claudius", "Julius Caesar", "Nero"],
-          "fact": "Hadrian visited Britain in AD 122, the year building began."
+          "fact": "Hadrian visited Britain in AD 122, the year building began.",
+          "whyRight": "The wall is named after him. He wanted to make the empire's borders strong and settled, instead of conquering more and more land.",
+          "whyNot": "Claudius ordered the invasion of Britain in AD 43, and Julius Caesar came even earlier. Nero ruled when Boudica rebelled, about 60 years before the wall."
         },
         {
           "ask": "About how long is Hadrian's Wall?",
           "answer": "About 73 miles",
           "wrong": ["About 7 miles", "About 700 miles", "About 3 miles"],
-          "fact": "It ran coast to coast, from Wallsend on the River Tyne to Bowness-on-Solway."
+          "fact": "It ran coast to coast, from Wallsend on the River Tyne to Bowness-on-Solway.",
+          "whyRight": "The builders chose a narrow part of Britain, where the coasts are fairly close together. That kept the wall as short as possible.",
+          "whyNot": "Three or seven miles would leave most of the border open. 700 miles is longer than the whole length of England."
         },
         {
           "ask": "What were the small forts placed every Roman mile along the wall?",
           "answer": "Milecastles",
           "wrong": ["Hillforts", "Lighthouses", "Castles"],
-          "fact": "Between each pair of milecastles stood two small watchtowers called turrets."
+          "fact": "Between each pair of milecastles stood two small watchtowers called turrets.",
+          "whyRight": "The clue is in the name: there was one for every Roman mile. Each had a gate, so soldiers could check people passing through.",
+          "whyNot": "Hillforts were built by Iron Age tribes, and lighthouses guide ships. Large stone castles came to Britain about 1,000 years later with the Normans."
         },
         {
           "ask": "Which fort near the wall is famous for its writing tablets?",
           "answer": "Vindolanda",
           "wrong": ["Skara Brae", "Sutton Hoo", "Maiden Castle"],
-          "fact": "Vindolanda was built before the wall and stands just south of it."
+          "fact": "Vindolanda was built before the wall and stands just south of it.",
+          "whyRight": "The wet ground at Vindolanda had almost no air in it, so wood did not rot. That is why the letters lasted for nearly 2,000 years.",
+          "whyNot": "Skara Brae is a Stone Age village in Orkney, and Sutton Hoo is an Anglo-Saxon burial site. Maiden Castle is an Iron Age hillfort in Dorset."
         },
         {
           "ask": "What were the Vindolanda tablets made from?",
           "answer": "Thin slices of wood",
           "wrong": ["Clay", "Stone", "Animal bone"],
-          "fact": "Written in ink, they are some of the oldest handwritten documents found in Britain."
+          "fact": "Written in ink, they are some of the oldest handwritten documents found in Britain.",
+          "whyRight": "Local wood such as birch and alder was cheap and easy to slice. Sheets about as thin as a postcard could be written on and folded.",
+          "whyNot": "The Romans did carve words into stone, but that was slow and heavy for letters. Clay tablets are linked with Mesopotamia, and bone was not used here."
         },
         {
           "ask": "In one tablet, Claudia Severa invites her friend to what?",
           "answer": "Her birthday party",
           "wrong": ["A chariot race", "A wedding", "A battle"],
-          "fact": "It is thought to be the oldest known writing in Latin by a woman."
+          "fact": "It is thought to be the oldest known writing in Latin by a woman.",
+          "whyRight": "The letter was written to Sulpicia Lepidina, whose husband commanded the fort. It shows that families, and not only soldiers, lived near the frontier.",
+          "whyNot": "Chariot races, weddings and battles were all part of the Roman world. But the words on this tablet talk about celebrating the day she was born."
         },
         {
           "ask": "What do historians think was one reason the wall was built?",
           "answer": "To control the border",
           "wrong": ["To stop floods", "As a racetrack", "To keep sheep in"],
-          "fact": "Soldiers could watch who crossed the frontier and collect taxes on trade."
+          "fact": "Soldiers could watch who crossed the frontier and collect taxes on trade.",
+          "whyRight": "The wall marked the northern edge of Rome's land in Britain. With gates and guards, the Romans could decide who and what came through.",
+          "whyNot": "A wall across hills would not stop floods. It was far too grand for keeping sheep in, and chariots raced on oval tracks, not along walls."
         },
         {
           "ask": "Where did many soldiers on the wall come from?",
           "answer": "All over the empire",
           "wrong": ["Only from Rome", "Only from Britain", "From China"],
-          "fact": "Soldiers came from places such as modern Belgium, Spain, Syria and North Africa."
+          "fact": "Soldiers came from places such as modern Belgium, Spain, Syria and North Africa.",
+          "whyRight": "Rome recruited men from every land it ruled. They were often posted far from home, perhaps so they would not side with local people.",
+          "whyNot": "Few men on the wall came from the city of Rome itself, and it was not only Britons either. China was never part of the Roman Empire."
         },
         {
           "ask": "What was Hadrian's Wall built from?",
           "answer": "Stone and turf",
           "wrong": ["Wood only", "Bricks and glass", "Iron and steel"],
-          "fact": "The western part was first built of turf and later rebuilt in stone."
+          "fact": "The western part was first built of turf and later rebuilt in stone.",
+          "whyRight": "The Romans used what was nearby. There was good stone in the east, while turf, which is grass with its soil, was quicker to cut in the west.",
+          "whyNot": "Wood alone would rot or burn. Glass is too weak for a defence, and people could not make iron and steel in amounts big enough for a wall."
         },
         {
           "ask": "Which country is all of Hadrian's Wall in today?",
           "answer": "England",
           "wrong": ["Scotland", "Wales", "Ireland"],
-          "fact": "Many people think it marks the Scottish border, but it lies wholly in England."
+          "fact": "Many people think it marks the Scottish border, but it lies wholly in England.",
+          "whyRight": "The wall crosses northern England from the east coast to the west. Today's border was agreed about 1,000 years later and runs further north.",
+          "whyNot": "Scotland is close, but the wall never crosses into it. Wales is far to the south-west, and Ireland is across the sea."
         },
         {
           "ask": "What was dug along the north side of the wall?",
           "answer": "A deep ditch",
           "wrong": ["A canal", "A railway", "A road"],
-          "fact": "Behind the wall, a bigger earthwork called the Vallum marked the army's zone."
+          "fact": "Behind the wall, a bigger earthwork called the Vallum marked the army's zone.",
+          "whyRight": "Anyone attacking had to climb down and up again before even reaching the wall. This made it much harder to rush at the soldiers.",
+          "whyNot": "A canal is for boats and railways did not exist. The Romans did build a road, but it ran along the south side for their own troops."
         },
         {
           "ask": "About how long did it take to build most of the wall?",
           "answer": "About 6 years",
           "wrong": ["About 6 days", "About 60 years", "About 600 years"],
-          "fact": "Most of the work was done by soldiers from the three legions in Britain."
+          "fact": "Most of the work was done by soldiers from the three legions in Britain.",
+          "whyRight": "Thousands of trained soldiers worked at the same time, each group building its own section. That is how such a long wall could go up so fast.",
+          "whyNot": "Six days is far too short to cut and carry so much stone. In 60 years Hadrian would have died, and 600 years would outlast Roman Britain."
         }
       ]
     },
@@ -286,62 +334,86 @@
         {
           "ask": "Villas with mosaic floors",
           "answer": "Romans",
-          "fact": "Mosaics were pictures made from thousands of tiny coloured tiles called tesserae."
+          "fact": "Mosaics were pictures made from thousands of tiny coloured tiles called tesserae.",
+          "whyRight": "A villa was a large country house, often with a farm. Rich families used mosaics to show off their wealth and good taste.",
+          "whyNot": "Celtic families lived in round houses with floors of beaten earth. Mosaics came to Britain after the Roman invasion."
         },
         {
           "ask": "Long, straight roads",
           "answer": "Romans",
-          "fact": "The Romans built about 2,000 miles of roads in Britain to move soldiers quickly."
+          "fact": "The Romans built about 2,000 miles of roads in Britain to move soldiers quickly.",
+          "whyRight": "A straight line is the shortest way between two places. Roman surveyors used simple tools to mark out the route before soldiers built it.",
+          "whyNot": "The Celts did have paths and tracks, but these usually wound around hills and rivers. They were not built with layers of stone like Roman ones."
         },
         {
           "ask": "Speaking and writing Latin",
           "answer": "Romans",
-          "fact": "Latin was the language of the Roman Empire and its laws."
+          "fact": "Latin was the language of the Roman Empire and its laws.",
+          "whyRight": "Everyone who dealt with the army or the government needed Latin. It let people from many different lands understand one another.",
+          "whyNot": "The Celts spoke their own Celtic languages, which are related to modern Welsh. Some learned Latin only after the Romans arrived."
         },
         {
           "ask": "Public bath houses",
           "answer": "Romans",
-          "fact": "Romans went to the baths to wash, relax, exercise and chat with friends."
+          "fact": "Romans went to the baths to wash, relax, exercise and chat with friends.",
+          "whyRight": "The Romans were skilled at moving and heating water. Bath houses had hot, warm and cold rooms, and most towns had one.",
+          "whyNot": "Celtic villages did not have heated public baths. People there would wash in rivers or with water carried to the house."
         },
         {
           "ask": "Wearing togas",
           "answer": "Romans",
-          "fact": "Only Roman citizens were allowed to wear the toga."
+          "fact": "Only Roman citizens were allowed to wear the toga.",
+          "whyRight": "A toga was a very long piece of woollen cloth wrapped around the body. It showed other people that the wearer had a special place in Rome.",
+          "whyNot": "Celtic men usually wore trousers, tunics and cloaks, often with checked patterns. These suited the cooler, wetter weather."
         },
         {
           "ask": "Towns with a forum",
           "answer": "Romans",
-          "fact": "The forum was a market square at the heart of every Roman town."
+          "fact": "The forum was a market square at the heart of every Roman town.",
+          "whyRight": "Roman towns were planned, with straight streets meeting near the centre. The forum gave people one place to trade, meet and hear news.",
+          "whyNot": "The Celts mostly lived in villages, farms and hillforts. They did not build towns with a planned central square."
         },
         {
           "ask": "Living in roundhouses",
           "answer": "Celts",
-          "fact": "Roundhouses had thatched roofs and a fire in the middle for warmth and cooking."
+          "fact": "Roundhouses had thatched roofs and a fire in the middle for warmth and cooking.",
+          "whyRight": "This was the usual home in Iron Age Britain long before the Romans came. The walls were made of woven sticks covered in mud.",
+          "whyNot": "Roman buildings usually had straight walls and corners, with tiled roofs for those who could afford them. A round family home was not the Roman style."
         },
         {
           "ask": "Druid priests",
           "answer": "Celts",
-          "fact": "Druids were religious leaders, teachers and judges for the Celtic tribes."
+          "fact": "Druids were religious leaders, teachers and judges for the Celtic tribes.",
+          "whyRight": "The tribes believed druids could speak to the gods. Their power worried the Romans, who attacked the druids on Anglesey.",
+          "whyNot": "Roman priests served gods such as Jupiter in stone temples. Druids belonged to the Celtic tribes and held many ceremonies outdoors."
         },
         {
           "ask": "Gold torcs worn by chiefs",
           "answer": "Celts",
-          "fact": "A torc was a heavy neck ring that showed a person was rich and important."
+          "fact": "A torc was a heavy neck ring that showed a person was rich and important.",
+          "whyRight": "Chiefs wore their wealth, so everyone could see it. Skilled Celtic metalworkers twisted gold wires together to make them.",
+          "whyNot": "Important Romans showed their rank in other ways, such as a toga with a purple stripe. A torc was a sign of a Celtic leader."
         },
         {
           "ask": "Painting skin blue with woad",
           "answer": "Celts",
-          "fact": "Julius Caesar wrote that Britons coloured themselves blue with woad."
+          "fact": "Julius Caesar wrote that Britons coloured themselves blue with woad.",
+          "whyRight": "Woad is a plant whose leaves give a blue dye. Warriors may have wanted to look frightening in battle.",
+          "whyNot": "Roman soldiers relied on armour and matching shields. It was a Roman writer who described this custom, because it seemed so strange to him."
         },
         {
           "ask": "Fighting from chariots",
           "answer": "Celts",
-          "fact": "Caesar was amazed by British chariot drivers, who could leap out and run along the pole."
+          "fact": "Caesar was amazed by British chariot drivers, who could leap out and run along the pole.",
+          "whyRight": "Fast, light chariots let warriors strike quickly and then escape. The Celts were still using them in battle when the Romans arrived.",
+          "whyNot": "The Romans did use chariots, but for racing and parades. In battle their strength was foot soldiers marching in close order."
         },
         {
           "ask": "Stories passed on by word of mouth",
           "answer": "Celts",
-          "fact": "The Celts in Britain did not write books, so they remembered stories and laws."
+          "fact": "The Celts in Britain did not write books, so they remembered stories and laws.",
+          "whyRight": "This is called oral tradition. Poets called bards and druids trained their memories so that history was not lost.",
+          "whyNot": "The Romans wrote things down in Latin on scrolls, tablets and stone. That is why we often have to rely on Roman accounts of the Celts."
         }
       ]
     },
@@ -371,73 +443,97 @@
             "Being made of wood",
             "Having traffic lights"
           ],
-          "fact": "Many modern roads, like parts of the A5, follow the old Roman Watling Street."
+          "fact": "Many modern roads, like parts of the A5, follow the old Roman Watling Street.",
+          "whyRight": "A direct route saved time when moving soldiers, messages and goods. Builders only turned aside for things like steep hills or marshes.",
+          "whyNot": "Bendy routes are longer, so the Romans avoided them. Roads had layers of stone and gravel, not wood, and traffic lights need electricity."
         },
         {
           "ask": "What did the Romans call London?",
           "answer": "Londinium",
           "wrong": ["Eboracum", "Aquae Sulis", "Camulodunum"],
-          "fact": "The Romans built the first bridge across the Thames in London."
+          "fact": "The Romans built the first bridge across the Thames in London.",
+          "whyRight": "You can still hear the modern name inside the Roman one. It grew into the biggest town in Britain because ships could reach it by river.",
+          "whyNot": "These are real Roman names for other places. Eboracum was York, Aquae Sulis was Bath and Camulodunum was Colchester."
         },
         {
           "ask": "What did the Romans call the town of Bath?",
           "answer": "Aquae Sulis",
           "wrong": ["Londinium", "Eboracum", "Deva"],
-          "fact": "Hot spring water still bubbles up there at about 46°C."
+          "fact": "Hot spring water still bubbles up there at about 46°C.",
+          "whyRight": "Aquae means waters, and Sulis was a Celtic goddess of the spring. The name means the waters of Sulis.",
+          "whyNot": "Londinium was London, Eboracum was York and Deva was Chester. Only the name with waters in it fits a town with hot springs."
         },
         {
           "ask": "What was the Roman system of underfloor heating called?",
           "answer": "A hypocaust",
           "wrong": ["An aqueduct", "A mosaic", "A forum"],
-          "fact": "Hot air from a fire flowed under floors held up by stacks of tiles."
+          "fact": "Hot air from a fire flowed under floors held up by stacks of tiles.",
+          "whyRight": "The word comes from Greek and means heat from below. Raising the floor left a space for the hot air to move through.",
+          "whyNot": "An aqueduct carried water and a mosaic was a picture made from tiny tiles. A forum was the main square of a town."
         },
         {
           "ask": "Which month is named after Julius Caesar?",
           "answer": "July",
           "wrong": ["June", "March", "May"],
-          "fact": "August is named after the first Roman emperor, Augustus."
+          "fact": "August is named after the first Roman emperor, Augustus.",
+          "whyRight": "His family name, Julius, turned into July. He was born in that month, and he also changed the Roman calendar.",
+          "whyNot": "June is probably named after the goddess Juno, and March after Mars, the god of war. May probably comes from a goddess called Maia."
         },
         {
           "ask": "Which language did the Romans speak?",
           "answer": "Latin",
           "wrong": ["Greek", "French", "German"],
-          "fact": "English words like 'video', 'audio' and 'animal' come straight from Latin."
+          "fact": "English words like 'video', 'audio' and 'animal' come straight from Latin.",
+          "whyRight": "It began as the language of Latium, the area around Rome, and spread with the empire. Italian, Spanish and French all grew from it.",
+          "whyNot": "Many educated Romans learned Greek too, but Latin was their own tongue. French developed later from Latin, and German comes from a different family."
         },
         {
           "ask": "What did the Romans build to carry fresh water to towns?",
           "answer": "Aqueducts",
           "wrong": ["Hypocausts", "Mosaics", "Amphitheatres"],
-          "fact": "Water flowed gently downhill along channels, sometimes over tall bridges."
+          "fact": "Water flowed gently downhill along channels, sometimes over tall bridges.",
+          "whyRight": "Aqua is Latin for water, and the second part means to lead. So an aqueduct leads water from one place to another.",
+          "whyNot": "A hypocaust heated floors, and mosaics decorated them. An amphitheatre was an oval arena where crowds watched shows."
         },
         {
           "ask": "Whose head was shown on most Roman coins?",
           "answer": "The emperor's",
           "wrong": ["A farmer's", "A gladiator's", "A druid's"],
-          "fact": "Coins spread the emperor's face and name across the whole empire."
+          "fact": "Coins spread the emperor's face and name across the whole empire.",
+          "whyRight": "There was no television or newspaper, so coins were a clever way to show who was in charge. People everywhere handled them.",
+          "whyNot": "Farmers, gladiators and druids did not rule the empire. Putting a head on a coin was a sign of power, as it still is today."
         },
         {
           "ask": "Which religion began to spread in Britain in later Roman times?",
           "answer": "Christianity",
           "wrong": ["Islam", "Sikhism", "Hinduism"],
-          "fact": "Emperor Constantine allowed Christians to worship freely in AD 313."
+          "fact": "Emperor Constantine allowed Christians to worship freely in AD 313.",
+          "whyRight": "Christians believe in one God and follow the teachings of Jesus, who lived in the Roman Empire. Travellers and soldiers helped the faith spread.",
+          "whyNot": "Islam and Sikhism both began after the Romans had left Britain. Hinduism is very old, but it was mainly followed in India."
         },
         {
           "ask": "The word 'plumber' comes from the Latin for which metal?",
           "answer": "Lead",
           "wrong": ["Gold", "Iron", "Tin"],
-          "fact": "Romans made water pipes from lead, which they called plumbum."
+          "fact": "Romans made water pipes from lead, which they called plumbum.",
+          "whyRight": "A plumber was first a person who worked with lead. The sign for lead in science is still Pb, from the same Latin word.",
+          "whyNot": "Gold in Latin is aurum, iron is ferrum and tin is stannum. None of these sounds like plumber."
         },
         {
           "ask": "What was the open square at the centre of a Roman town called?",
           "answer": "The forum",
           "wrong": ["The villa", "The hypocaust", "The testudo"],
-          "fact": "Around the forum stood shops, offices and the basilica, a kind of town hall."
+          "fact": "Around the forum stood shops, offices and the basilica, a kind of town hall.",
+          "whyRight": "It was where people met to shop, talk and do business. We still use the word forum for a place to share ideas, such as an online one.",
+          "whyNot": "A villa was a country house and a hypocaust was a heating system. The testudo was an army formation made with shields."
         },
         {
           "ask": "Town names ending in '-chester' come from a Latin word meaning what?",
           "answer": "A fort or camp",
           "wrong": ["A river", "A church", "A farm"],
-          "fact": "Manchester, Lancaster and Gloucester all grew up around Roman forts."
+          "fact": "Manchester, Lancaster and Gloucester all grew up around Roman forts.",
+          "whyRight": "The Latin word is castra. Saxon settlers turned it into endings like -chester, -caster and -cester for places with Roman remains.",
+          "whyNot": "The Latin words for river, church and farm are quite different. Many of these towns do stand by rivers, but the name points to the army."
         }
       ]
     },
@@ -463,62 +559,86 @@
         {
           "ask": "Citizens voted in a democracy",
           "answer": "Athens",
-          "fact": "Athens had the world's first democracy, though only men who were citizens could vote."
+          "fact": "Athens had the world's first democracy, though only men who were citizens could vote.",
+          "whyRight": "Democracy meant that decisions were made by voting instead of by one king. Thousands of men could meet on a hill to argue and vote.",
+          "whyNot": "Sparta did have an assembly, but kings and a small council of elders held much of the power. It is not the city remembered for democracy."
         },
         {
           "ask": "Home of the philosopher Socrates",
           "answer": "Athens",
-          "fact": "Philosophers like Socrates and Plato asked big questions about life."
+          "fact": "Philosophers like Socrates and Plato asked big questions about life.",
+          "whyRight": "Athens welcomed debate, and people met in the marketplace to talk about ideas. Socrates taught there by asking question after question.",
+          "whyNot": "Sparta put its effort into training soldiers. It is not remembered for its thinkers and writers in the way that Athens is."
         },
         {
           "ask": "Built the Parthenon temple",
           "answer": "Athens",
-          "fact": "The Parthenon was built on the Acropolis, a rocky hill above the city."
+          "fact": "The Parthenon was built on the Acropolis, a rocky hill above the city.",
+          "whyRight": "Athens was rich from trade and silver and wanted to show it. The temple was a gift of thanks to the goddess who protected the city.",
+          "whyNot": "Spartans chose to live plainly and spent little on grand buildings. Visitors were surprised by how simple their city looked."
         },
         {
           "ask": "Named after the goddess Athena",
           "answer": "Athens",
-          "fact": "The Greeks told a myth that Athena won the city in a contest with Poseidon."
+          "fact": "The Greeks told a myth that Athena won the city in a contest with Poseidon.",
+          "whyRight": "The two names share the same beginning. In the myth, her gift of an olive tree was judged better than the sea god's salty spring.",
+          "whyNot": "Sparta has a different story. In myth it was named after Sparta, the wife of a king called Lacedaemon."
         },
         {
           "ask": "Famous for plays and theatres",
           "answer": "Athens",
-          "fact": "Huge crowds watched plays at the Theatre of Dionysus on the Acropolis hillside."
+          "fact": "Huge crowds watched plays at the Theatre of Dionysus on the Acropolis hillside.",
+          "whyRight": "Drama grew out of festivals for the god Dionysus. Writers in Athens competed to win prizes for the best plays.",
+          "whyNot": "Spartans enjoyed music and dance, but these were often linked to army training. The famous Greek playwrights worked in Athens."
         },
         {
           "ask": "A great navy of triremes",
           "answer": "Athens",
-          "fact": "A trireme was a fast warship rowed by about 170 oarsmen in three rows."
+          "fact": "A trireme was a fast warship rowed by about 170 oarsmen in three rows.",
+          "whyRight": "Athens was close to the sea and traded for much of its food. It needed strong ships to protect its trade and its allies.",
+          "whyNot": "Sparta lay inland, and its great strength was its army on land. It relied on foot soldiers far more than on ships."
         },
         {
           "ask": "Boys left home at 7 to train",
           "answer": "Sparta",
-          "fact": "Spartan boys lived in groups and trained to be soldiers in the agoge."
+          "fact": "Spartan boys lived in groups and trained to be soldiers in the agoge.",
+          "whyRight": "Sparta wanted every male citizen to be a tough, loyal soldier. Starting young taught boys to put up with hunger, cold and hard work.",
+          "whyNot": "Boys in Athens usually lived at home. Those whose families could pay went to school to learn reading, music and sport."
         },
         {
           "ask": "Ruled by two kings at once",
           "answer": "Sparta",
-          "fact": "Having two kings meant one could lead the army while the other stayed home."
+          "fact": "Having two kings meant one could lead the army while the other stayed home.",
+          "whyRight": "The kings came from two separate royal families. Each could keep a check on the other, so neither became too powerful.",
+          "whyNot": "Athens had got rid of its kings long before. By its most famous years, its citizens were choosing their leaders and voting on laws."
         },
         {
           "ask": "Girls trained hard in sports",
           "answer": "Sparta",
-          "fact": "Spartan girls ran, wrestled and threw the javelin to keep strong."
+          "fact": "Spartan girls ran, wrestled and threw the javelin to keep strong.",
+          "whyRight": "Spartans believed that fit, healthy women would have strong children. This gave girls there more freedom than in most of Greece.",
+          "whyNot": "In Athens, most girls stayed at home and learned skills such as weaving. They were not expected to train in public."
         },
         {
           "ask": "Helots farmed the land",
           "answer": "Sparta",
-          "fact": "Helots were people forced to work the land, so Spartan citizens could train."
+          "fact": "Helots were people forced to work the land, so Spartan citizens could train.",
+          "whyRight": "The helots were neighbouring people whom Sparta had conquered. Their work produced the food, which left citizens free to be full-time soldiers.",
+          "whyNot": "Athens had enslaved people too, which was also cruel. But helot is the name for the people controlled by Sparta."
         },
         {
           "ask": "Warriors in red cloaks",
           "answer": "Sparta",
-          "fact": "Spartan soldiers were famous across Greece for their red cloaks and discipline."
+          "fact": "Spartan soldiers were famous across Greece for their red cloaks and discipline.",
+          "whyRight": "Matching cloaks made the army look united and frightening. Some writers said that red also hid the blood of wounded men.",
+          "whyNot": "Soldiers from Athens mostly brought their own kit and had other jobs in peacetime. They were not known for one colour of cloak."
         },
         {
           "ask": "Used iron bars as money",
           "answer": "Sparta",
-          "fact": "Heavy iron bars made it hard to get rich, as Spartans were meant to live simply."
+          "fact": "Heavy iron bars made it hard to get rich, as Spartans were meant to live simply.",
+          "whyRight": "Iron is heavy and not worth much, so it was awkward to save up, carry or steal. That suited a city that distrusted luxury.",
+          "whyNot": "Athens used silver coins stamped with an owl. They were easy to trade with, which suited a busy trading city."
         }
       ]
     },
@@ -544,73 +664,97 @@
           "ask": "Where were the ancient Olympic Games held?",
           "answer": "Olympia",
           "wrong": ["Athens", "Sparta", "Rome"],
-          "fact": "Olympia was not a city but a holy site with temples, a stadium and training grounds."
+          "fact": "Olympia was not a city but a holy site with temples, a stadium and training grounds.",
+          "whyRight": "Olympic comes from the name of the place. People travelled there from all over the Greek world because it was sacred to their chief god.",
+          "whyNot": "Athens and Sparta sent athletes but did not host these Games. Rome is in Italy and was not a Greek city."
         },
         {
           "ask": "When were the first Olympic Games recorded?",
           "answer": "776 BC",
           "wrong": ["AD 43", "AD 410", "1066"],
-          "fact": "The Games were then held every four years for over a thousand years."
+          "fact": "The Games were then held every four years for over a thousand years.",
+          "whyRight": "That is the date of the earliest winner whose name was written down: a cook called Coroebus. The Greeks even counted years from it.",
+          "whyNot": "AD 43 is the Roman invasion of Britain, and AD 410 is about when Roman rule there ended. 1066 is the Norman Conquest."
         },
         {
           "ask": "Which god were the Games held to honour?",
           "answer": "Zeus",
           "wrong": ["Poseidon", "Ares", "Hermes"],
-          "fact": "A giant gold and ivory statue of Zeus at Olympia was a Wonder of the World."
+          "fact": "A giant gold and ivory statue of Zeus at Olympia was a Wonder of the World.",
+          "whyRight": "Zeus was king of the gods, so the most important festival was held for him. Sport was mixed with prayers and offerings.",
+          "whyNot": "Poseidon was god of the sea, Ares was god of war and Hermes was the messenger. Other Greek games, such as those at Isthmia, honoured Poseidon."
         },
         {
           "ask": "What prize did an Olympic winner receive at the Games?",
           "answer": "An olive wreath",
           "wrong": ["A gold medal", "A silver cup", "A bag of coins"],
-          "fact": "Back home, some cities gave winners free meals for the rest of their lives."
+          "fact": "Back home, some cities gave winners free meals for the rest of their lives.",
+          "whyRight": "The leaves were cut from a sacred olive tree near the temple of Zeus. The honour mattered more than what the prize was worth.",
+          "whyNot": "Gold medals belong to the modern Olympics. Silver cups and bags of coins were not given out at Olympia, though home cities might reward a winner."
         },
         {
           "ask": "What was the short sprint, one length of the stadium, called?",
           "answer": "The stade",
           "wrong": ["The marathon", "The relay", "The hurdles"],
-          "fact": "It was about 192 metres long, and our word 'stadium' comes from it."
+          "fact": "It was about 192 metres long, and our word 'stadium' comes from it.",
+          "whyRight": "A stade was a Greek measure of length, about 600 feet. For the first Games it was the only event.",
+          "whyNot": "The marathon was added in modern times and is a very long run. Ancient Greeks did have other races, but not under the names relay or hurdles at Olympia."
         },
         {
           "ask": "What was the pankration?",
           "answer": "Boxing and wrestling",
           "wrong": ["A chariot race", "A long jump", "A swimming race"],
-          "fact": "Its name means 'all strength' or 'all power' in Greek."
+          "fact": "Its name means 'all strength' or 'all power' in Greek.",
+          "whyRight": "It joined two fighting sports into one, with almost no rules. Only biting and poking the eyes were forbidden.",
+          "whyNot": "Chariot races and the long jump were separate events. Swimming races were not part of the ancient Games."
         },
         {
           "ask": "How many events were there in the pentathlon?",
           "answer": "Five",
           "wrong": ["Two", "Ten", "Twenty"],
-          "fact": "They were running, long jump, discus, javelin and wrestling."
+          "fact": "They were running, long jump, discus, javelin and wrestling.",
+          "whyRight": "Penta is Greek for five, and athlon means contest. You can see the same start in pentagon, a shape with five sides.",
+          "whyNot": "Ten events make a decathlon, because deca means ten. Two or twenty would not match the beginning of the word."
         },
         {
           "ask": "In the chariot race, who was named the winner?",
           "answer": "The chariot's owner",
           "wrong": ["The fastest horse", "The crowd", "The judges"],
-          "fact": "That is how Kyniska, a Spartan princess, became the first woman to win."
+          "fact": "That is how Kyniska, a Spartan princess, became the first woman to win.",
+          "whyRight": "Keeping horses and a chariot cost a fortune, so the honour went to the person who paid. The driver took the danger but not the prize.",
+          "whyNot": "The horses did the running, the crowd only watched and the judges made sure of fair play. None of them was given the title."
         },
         {
           "ask": "What was the Olympic truce?",
           "answer": "A promise of peace",
           "wrong": ["A big feast", "A type of race", "A gold prize"],
-          "fact": "It let athletes and fans travel safely to Olympia, even in times of war."
+          "fact": "It let athletes and fans travel safely to Olympia, even in times of war.",
+          "whyRight": "Truce means an agreement to stop fighting for a while. Messengers travelled around Greece to announce it before each Games.",
+          "whyNot": "There were feasts, races and prizes too, but those have other names. A truce is always about pausing a quarrel or a war."
         },
         {
           "ask": "Who was allowed to compete in the ancient Olympic Games?",
           "answer": "Free Greek males",
           "wrong": ["Anyone at all", "Only women", "Only soldiers"],
-          "fact": "Women held their own games for the goddess Hera, called the Heraia."
+          "fact": "Women held their own games for the goddess Hera, called the Heraia.",
+          "whyRight": "The Games were a festival for people who shared the Greek language and gods. Enslaved people and foreigners were left out.",
+          "whyNot": "It was not open to everybody, and women could not take part. Competitors did not have to be soldiers; one early winner was a cook."
         },
         {
           "ask": "What did athletes rub onto their skin before competing?",
           "answer": "Olive oil",
           "wrong": ["Sun cream", "Honey", "Mud"],
-          "fact": "Afterwards they scraped off the oil and dust with a curved tool called a strigil."
+          "fact": "Afterwards they scraped off the oil and dust with a curved tool called a strigil.",
+          "whyRight": "Oil came from the olive trees that grew all over Greece. It may have softened the skin, kept out dust and made the athletes gleam.",
+          "whyNot": "Sun cream is a modern invention. Honey would be sticky, and although athletes did get dusty, they did not cover themselves in mud first."
         },
         {
           "ask": "In which year did the modern Olympic Games begin?",
           "answer": "1896",
           "wrong": ["776 BC", "1066", "2012"],
-          "fact": "The first modern Games were held in Athens, Greece."
+          "fact": "The first modern Games were held in Athens, Greece.",
+          "whyRight": "A Frenchman called Pierre de Coubertin wanted to bring nations together through sport. He revived the idea about 1,500 years after the ancient Games ended.",
+          "whyNot": "776 BC is the date of the first ancient Games, and 1066 is the Norman Conquest. In 2012 the modern Games came to London, but they were not the first."
         }
       ]
     },
@@ -636,55 +780,73 @@
           "ask": "Who did the Greeks believe was king of the gods?",
           "answer": "Zeus",
           "wrong": ["Poseidon", "Hades", "Apollo"],
-          "fact": "The Greeks believed Zeus threw thunderbolts from his home on Mount Olympus."
+          "fact": "The Greeks believed Zeus threw thunderbolts from his home on Mount Olympus.",
+          "whyRight": "In the myths, Zeus led the other gods against the Titans and then ruled the sky. He was often called father of gods and men.",
+          "whyNot": "Poseidon and Hades were his brothers, who ruled the sea and the underworld. Apollo was his son, the god of music and light."
         },
         {
           "ask": "Who did the Greeks believe was the god of the sea?",
           "answer": "Poseidon",
           "wrong": ["Zeus", "Ares", "Hermes"],
-          "fact": "He was often shown holding a three-pronged spear called a trident."
+          "fact": "He was often shown holding a three-pronged spear called a trident.",
+          "whyRight": "Greece has a long coastline and many islands, so sailors prayed to him for safe journeys. They also blamed him for storms and earthquakes.",
+          "whyNot": "Zeus ruled the sky and Ares was the god of war. Hermes was the messenger of the gods, with wings on his sandals."
         },
         {
           "ask": "Which goddess of wisdom was the protector of Athens?",
           "answer": "Athena",
           "wrong": ["Aphrodite", "Hera", "Artemis"],
-          "fact": "Her symbol was the owl, which appeared on the coins of Athens."
+          "fact": "Her symbol was the owl, which appeared on the coins of Athens.",
+          "whyRight": "She stood for clever thinking, crafts and planning in war. The city shares her name and built the Parthenon for her.",
+          "whyNot": "Aphrodite was the goddess of love, and Hera was queen of the gods. Artemis was the goddess of hunting and the Moon."
         },
         {
           "ask": "In the famous myth, how did the Greeks get inside the city of Troy?",
           "answer": "In a wooden horse",
           "wrong": ["Through a tunnel", "Up a ladder", "Dressed as Trojans"],
-          "fact": "That's why a hidden trick is still called a 'Trojan horse' today."
+          "fact": "That's why a hidden trick is still called a 'Trojan horse' today.",
+          "whyRight": "The Trojans thought it was a gift and pulled it inside their walls. Greek soldiers hidden in it crept out at night and opened the gates.",
+          "whyNot": "Troy's walls had held out for ten years, so ladders did not do the job. Tunnels and disguises are good ideas, but they are not in this story."
         },
         {
           "ask": "What does the Greek word 'democracy' mean?",
           "answer": "Rule by the people",
           "wrong": ["Rule by a king", "Rule by the gods", "Rule by soldiers"],
-          "fact": "In Athens, male citizens voted on laws; women and enslaved people could not."
+          "fact": "In Athens, male citizens voted on laws; women and enslaved people could not.",
+          "whyRight": "Demos means the people and kratos means power or rule. Put them together and you have a system where citizens share in decisions.",
+          "whyNot": "Rule by a king is called monarchy, and rule by a god or priests is theocracy. Rule by soldiers is a military government."
         },
         {
           "ask": "The word 'alphabet' comes from which two Greek letters?",
           "answer": "Alpha and beta",
           "wrong": ["Gamma and delta", "Pi and sigma", "Omega and rho"],
-          "fact": "Greek letters like pi (π) are still used in maths and science today."
+          "fact": "Greek letters like pi (π) are still used in maths and science today.",
+          "whyRight": "They are the first two letters, just like A and B. Saying alphabet is rather like saying your ABC.",
+          "whyNot": "Gamma and delta are the third and fourth letters. Pi, sigma and rho come later, and omega is the very last one."
         },
         {
           "ask": "Which Greek thinker is said to have shouted 'Eureka!' in his bath?",
           "answer": "Archimedes",
           "wrong": ["Pythagoras", "Plato", "Homer"],
-          "fact": "'Eureka' means 'I have found it!'; he had worked out how to measure volume."
+          "fact": "'Eureka' means 'I have found it!'; he had worked out how to measure volume.",
+          "whyRight": "He noticed that the water rose as he got in. The amount that rises matches the space an object takes up, which works even for odd shapes.",
+          "whyNot": "Pythagoras studied numbers and triangles, and Plato was a philosopher. Homer was the poet linked with the Iliad and the Odyssey."
         },
         {
           "ask": "Which Greek mathematician is famous for a rule about triangles?",
           "answer": "Pythagoras",
           "wrong": ["Archimedes", "Homer", "Socrates"],
-          "fact": "Pupils all over the world still learn Pythagoras' theorem in maths."
+          "fact": "Pupils all over the world still learn Pythagoras' theorem in maths.",
+          "whyRight": "His rule is about right-angled triangles. It links the lengths of the three sides, so you can work out one from the other two.",
+          "whyNot": "Archimedes was a great mathematician, but he is known for circles, levers and volume. Homer was a poet and Socrates was a philosopher."
         },
         {
           "ask": "Which race is named after a legendary messenger's run?",
           "answer": "The marathon",
           "wrong": ["The sprint", "The relay", "The hurdles"],
-          "fact": "The legend says a runner dashed about 25 miles from Marathon to Athens with news of victory."
+          "fact": "The legend says a runner dashed about 25 miles from Marathon to Athens with news of victory.",
+          "whyRight": "The race takes its name from the place where the run began. Modern runners cover 26.2 miles in memory of the story.",
+          "whyNot": "A sprint is short and fast, and a relay is shared by a team. Hurdles are barriers to jump, so none of these is named after a place."
         },
         {
           "ask": "Which two kinds of play did the Greeks invent?",
@@ -694,19 +856,25 @@
             "Ballet and musicals",
             "Puppets and mime"
           ],
-          "fact": "Actors wore big masks so people at the back of huge open-air theatres could see."
+          "fact": "Actors wore big masks so people at the back of huge open-air theatres could see.",
+          "whyRight": "Tragedies were serious stories that often ended sadly. Comedies made fun of people and usually ended happily, and we still use both words.",
+          "whyNot": "Pantomime as we know it, opera and ballet grew up much later in Europe. Puppets and mime are not the two main types of Greek play."
         },
         {
           "ask": "Who did the Greeks believe ruled the underworld?",
           "answer": "Hades",
           "wrong": ["Zeus", "Apollo", "Hermes"],
-          "fact": "In the myths, a three-headed dog called Cerberus guarded its gates."
+          "fact": "In the myths, a three-headed dog called Cerberus guarded its gates.",
+          "whyRight": "In the myths, three brothers divided the world between them. Zeus got the sky, Poseidon the sea and Hades the land of the dead.",
+          "whyNot": "Zeus was king of the gods and Apollo was the god of music and light. Hermes guided souls down to the underworld, but he did not rule there."
         },
         {
           "ask": "Where did the Greeks believe their gods lived?",
           "answer": "Mount Olympus",
           "wrong": ["Mount Everest", "Mount Vesuvius", "Ben Nevis"],
-          "fact": "Mount Olympus is a real mountain, the highest in Greece, nearly 3,000 metres tall."
+          "fact": "Mount Olympus is a real mountain, the highest in Greece, nearly 3,000 metres tall.",
+          "whyRight": "Its top is often hidden by cloud, so it seemed like a secret palace in the sky. That is why the main gods are called the Olympians.",
+          "whyNot": "Everest is in Asia and Vesuvius is a volcano in Italy. Ben Nevis is in Scotland, so none of them is in Greece."
         }
       ]
     },
@@ -732,67 +900,89 @@
           "ask": "In which English county is Sutton Hoo?",
           "answer": "Suffolk",
           "wrong": ["Kent", "Cornwall", "Yorkshire"],
-          "fact": "Sutton Hoo is near the town of Woodbridge, beside the River Deben."
+          "fact": "Sutton Hoo is near the town of Woodbridge, beside the River Deben.",
+          "whyRight": "Suffolk is on the east coast of England. The river gave the Anglo-Saxons a way to bring a ship in from the North Sea.",
+          "whyNot": "Kent is in the south-east and Cornwall is in the far south-west. Yorkshire is much further north, so none of them holds this site."
         },
         {
           "ask": "Who began digging the great ship burial in 1939?",
           "answer": "Basil Brown",
           "wrong": ["Howard Carter", "Lord Carnarvon", "Julius Caesar"],
-          "fact": "Basil Brown was a local self-taught archaeologist who also loved astronomy."
+          "fact": "Basil Brown was a local self-taught archaeologist who also loved astronomy.",
+          "whyRight": "The local museum recommended him because he knew the Suffolk soil so well. He worked with great care and spotted the ship's shape from the rivets.",
+          "whyNot": "Howard Carter and Lord Carnarvon are linked with Tutankhamun's tomb in Egypt. Julius Caesar was a Roman leader who lived long before."
         },
         {
           "ask": "Who owned the land and asked for the mounds to be dug?",
           "answer": "Edith Pretty",
           "wrong": ["Queen Victoria", "Boudica", "Claudia Severa"],
-          "fact": "She gave the treasure to the British Museum, where you can still see it today."
+          "fact": "She gave the treasure to the British Museum, where you can still see it today.",
+          "whyRight": "The mounds were on her estate, and she was curious about what was inside. Without her, the ship might never have been found.",
+          "whyNot": "Queen Victoria died in 1901, before the dig. Boudica led a revolt against the Romans, and Claudia Severa wrote a letter at Vindolanda."
         },
         {
           "ask": "What huge object was buried inside the biggest mound?",
           "answer": "A whole ship",
           "wrong": ["A chariot", "A stone tower", "A wooden cart"],
-          "fact": "The wood had rotted away, but rows of iron rivets showed the ship's shape."
+          "fact": "The wood had rotted away, but rows of iron rivets showed the ship's shape.",
+          "whyRight": "The Anglo-Saxons may have thought a leader needed a ship for the journey after death. Hauling it up from the river showed how important he was.",
+          "whyNot": "A few Iron Age people were buried with chariots, but not here. A stone tower or a cart would not leave long, curved rows of rivets."
         },
         {
           "ask": "About how long was the Sutton Hoo ship?",
           "answer": "About 27 metres",
           "wrong": ["About 2 metres", "About 7 metres", "About 270 metres"],
-          "fact": "That's longer than two double-decker buses parked end to end."
+          "fact": "That's longer than two double-decker buses parked end to end.",
+          "whyRight": "Archaeologists could measure the mark left in the sand. A ship this size would need about 40 rowers, so it was fit for a king.",
+          "whyNot": "Two metres is about the length of a bed, and seven is only a small boat. 270 metres is as long as a modern cruise ship."
         },
         {
           "ask": "Who do most experts think was buried at Sutton Hoo?",
           "answer": "King Rædwald",
           "wrong": ["King Alfred", "King Harold", "King Canute"],
-          "fact": "The acid soil dissolved the body, so experts cannot be completely sure."
+          "fact": "The acid soil dissolved the body, so experts cannot be completely sure.",
+          "whyRight": "The treasure is rich enough for a king, and its date matches the time of his death. He also ruled the area where the mound stands.",
+          "whyNot": "Alfred, Canute and Harold were all kings much later. Alfred died in 899, Canute in 1035 and Harold at Hastings in 1066."
         },
         {
           "ask": "Which Anglo-Saxon kingdom did Rædwald rule?",
           "answer": "East Anglia",
           "wrong": ["Wessex", "Mercia", "Northumbria"],
-          "fact": "Rædwald was a powerful king who had influence over other kingdoms too."
+          "fact": "Rædwald was a powerful king who had influence over other kingdoms too.",
+          "whyRight": "Suffolk and Norfolk formed the heart of this kingdom. Its name lives on, as we still call that part of England East Anglia.",
+          "whyNot": "Wessex was in the south, Mercia was in the Midlands and Northumbria was in the north. The burial site is in none of these."
         },
         {
           "ask": "Which object with a face mask is Sutton Hoo's most famous find?",
           "answer": "An iron helmet",
           "wrong": ["A golden crown", "A clay pot", "A stone axe"],
-          "fact": "It was found in hundreds of pieces and put back together like a jigsaw."
+          "fact": "It was found in hundreds of pieces and put back together like a jigsaw.",
+          "whyRight": "The mask has eyebrows, a nose and a moustache, which together look like a flying creature. It shows both skill in metalwork and the power of its owner.",
+          "whyNot": "No crown was found there. Clay pots and stone axes are common finds from other times and places, and neither would have a face mask."
         },
         {
           "ask": "What was the great gold buckle made to fasten?",
           "answer": "A belt",
           "wrong": ["A door", "A book", "A boat"],
-          "fact": "Its hollow back opens up, so it may once have held something special."
+          "fact": "Its hollow back opens up, so it may once have held something special.",
+          "whyRight": "A buckle holds a strap closed. This one is covered in twisting animals and would have been worn by someone of great importance.",
+          "whyNot": "A door needs hinges and a latch, and a book might have a clasp. A boat is tied up with rope, not with a golden buckle."
         },
         {
           "ask": "About when was the ship burial made?",
           "answer": "About AD 625",
           "wrong": ["About 3000 BC", "About AD 43", "About 1900"],
-          "fact": "Gold coins found in a purse helped experts work out the date."
+          "fact": "Gold coins found in a purse helped experts work out the date.",
+          "whyRight": "This is the early Anglo-Saxon period, about 200 years after the Romans left. The coins could not have been buried before they were made.",
+          "whyNot": "3000 BC is about when Stonehenge was begun, and AD 43 is the Roman invasion. 1900 is near the end of the reign of Queen Victoria."
         },
         {
           "ask": "Which red gemstones decorate many of the gold treasures?",
           "answer": "Garnets",
           "wrong": ["Diamonds", "Sapphires", "Emeralds"],
-          "fact": "Thousands of tiny garnets were cut to fit, showing amazing Anglo-Saxon skill."
+          "fact": "Thousands of tiny garnets were cut to fit, showing amazing Anglo-Saxon skill.",
+          "whyRight": "Garnets are a deep red, and thin gold foil was placed behind them to make them sparkle. Some may have come from as far away as Asia.",
+          "whyNot": "Diamonds are usually clear, sapphires are usually blue and emeralds are green. Only one of these gems is well known for being red."
         },
         {
           "ask": "Which event began just weeks after the 1939 dig ended?",
@@ -802,7 +992,9 @@
             "The Roman invasion",
             "The first Olympics"
           ],
-          "fact": "The treasure was kept safe in a London Underground tunnel during the war."
+          "fact": "The treasure was kept safe in a London Underground tunnel during the war.",
+          "whyRight": "The war started on 3 September 1939. The dig had to be finished quickly, and the ship's outline was covered over to protect it.",
+          "whyNot": "The Great Fire was in 1666 and the Roman invasion was in AD 43. The first Olympics were in 776 BC, so all are far too early."
         }
       ]
     },
@@ -828,7 +1020,9 @@
           "ask": "About when did Anglo-Saxons begin to settle in Britain?",
           "answer": "About AD 450",
           "wrong": ["About 3000 BC", "About AD 43", "About 1066"],
-          "fact": "The Roman army had left around AD 410, and new settlers soon arrived."
+          "fact": "The Roman army had left around AD 410, and new settlers soon arrived.",
+          "whyRight": "Without Roman soldiers, Britain was easier to enter. Some settlers may have been invited to fight for the Britons, and others came for farmland.",
+          "whyNot": "3000 BC is the Stone Age and AD 43 is when the Romans invaded. By 1066 the Anglo-Saxons had already been here for about 600 years."
         },
         {
           "ask": "Which three groups were the main Anglo-Saxon settlers?",
@@ -838,67 +1032,89 @@
             "Vikings and Normans",
             "Celts and Picts"
           ],
-          "fact": "The name England comes from 'Angle-land', the land of the Angles."
+          "fact": "The name England comes from 'Angle-land', the land of the Angles.",
+          "whyRight": "Each group came from a different part of northern Europe. Later they were joined together under one name, Anglo-Saxons.",
+          "whyNot": "The Romans came before them, and Vikings and Normans came afterwards. The Celts and Picts were already living in Britain."
         },
         {
           "ask": "Where did the Anglo-Saxons come from?",
           "answer": "Germany and Denmark",
           "wrong": ["Italy and Greece", "Spain and France", "Egypt"],
-          "fact": "They crossed the North Sea in long wooden boats rowed by oars."
+          "fact": "They crossed the North Sea in long wooden boats rowed by oars.",
+          "whyRight": "Floods and crowded land at home may have pushed them to leave. Britain was only a sea crossing away and had good soil.",
+          "whyNot": "Italy, Greece and Spain are much further south, and Egypt is in Africa. The Normans, who came later, were the ones from France."
         },
         {
           "ask": "Where did the Scots come from before settling in Scotland?",
           "answer": "Ireland",
           "wrong": ["Norway", "France", "Italy"],
-          "fact": "The Scots set up a kingdom called Dál Riata on the west coast of Scotland."
+          "fact": "The Scots set up a kingdom called Dál Riata on the west coast of Scotland.",
+          "whyRight": "It is confusing, but the people called Scots began across the sea. They gave their name to Scotland after they settled there.",
+          "whyNot": "Norway was the home of many Vikings, who came later. The Normans were from France, and the Romans were from Italy."
         },
         {
           "ask": "Which Anglo-Saxon kingdom covered much of the Midlands?",
           "answer": "Mercia",
           "wrong": ["Wessex", "Kent", "Northumbria"],
-          "fact": "Other big kingdoms included Wessex, Northumbria and East Anglia."
+          "fact": "Other big kingdoms included Wessex, Northumbria and East Anglia.",
+          "whyRight": "Its name comes from an Old English word for border people. Under King Offa it was the strongest kingdom in England.",
+          "whyNot": "Wessex was in the south and south-west, and Kent was in the south-east corner. Northumbria was the land north of the River Humber."
         },
         {
           "ask": "What were Anglo-Saxon village homes made from?",
           "answer": "Wood and thatch",
           "wrong": ["Stone and marble", "Brick and glass", "Concrete"],
-          "fact": "A chief and his people feasted together in a large wooden hall."
+          "fact": "A chief and his people feasted together in a large wooden hall.",
+          "whyRight": "Britain had large forests, so timber was easy to get. Thatch is a thick layer of straw or reeds that keeps out the rain.",
+          "whyNot": "Stone, brick, glass and concrete are linked with the Romans. Anglo-Saxons did use stone for some churches, but not for ordinary homes."
         },
         {
           "ask": "What did the place-name ending '-ham' mean?",
           "answer": "Home or village",
           "wrong": ["Castle", "River", "Mountain"],
-          "fact": "'-ton' meant a farm or settlement, as in Brighton or Taunton."
+          "fact": "'-ton' meant a farm or settlement, as in Brighton or Taunton.",
+          "whyRight": "You can hear it in our word home. Names such as Birmingham tell us that a group of Saxon people settled in that place.",
+          "whyNot": "Castle names often have -chester or -castle, from the Romans or Normans. Rivers and mountains have their own words, such as -ford for a river crossing."
         },
         {
           "ask": "Who came from Rome in AD 597 to spread Christianity?",
           "answer": "St Augustine",
           "wrong": ["St Patrick", "St George", "Julius Caesar"],
-          "fact": "He became the first Archbishop of Canterbury, in the kingdom of Kent."
+          "fact": "He became the first Archbishop of Canterbury, in the kingdom of Kent.",
+          "whyRight": "Pope Gregory sent him to teach the Anglo-Saxons. King Ethelbert of Kent allowed him to preach and then became a Christian himself.",
+          "whyNot": "St Patrick is linked with Ireland, and St George was a soldier who never came to England as far as we know. Julius Caesar lived before Jesus was born."
         },
         {
           "ask": "What were the letters of the early Anglo-Saxon alphabet called?",
           "answer": "Runes",
           "wrong": ["Hieroglyphs", "Numerals", "Pictograms"],
-          "fact": "Runes were made of straight lines, which were easy to carve into wood or stone."
+          "fact": "Runes were made of straight lines, which were easy to carve into wood or stone.",
+          "whyRight": "The word rune may come from an old word meaning secret. Few people could read, so writing seemed mysterious.",
+          "whyNot": "Hieroglyphs were the picture signs of Ancient Egypt. Numerals stand for numbers, and pictograms are pictures that stand for things."
         },
         {
           "ask": "Which Anglo-Saxon poem tells of a hero who fights a monster?",
           "answer": "Beowulf",
           "wrong": ["Robin Hood", "The Odyssey", "King Lear"],
-          "fact": "Beowulf battles the monster Grendel and, later, a dragon."
+          "fact": "Beowulf battles the monster Grendel and, later, a dragon.",
+          "whyRight": "The poem is named after its hero. It was told aloud in halls long before anyone wrote it down in Old English.",
+          "whyNot": "Robin Hood is an outlaw from later English stories. The Odyssey is a Greek poem, and King Lear is a play by Shakespeare."
         },
         {
           "ask": "How did most Anglo-Saxon people make a living?",
           "answer": "By farming",
           "wrong": ["Working in shops", "Mining gold", "Building roads"],
-          "fact": "Teams of oxen pulled heavy ploughs, and farmers grew wheat, barley and oats."
+          "fact": "Teams of oxen pulled heavy ploughs, and farmers grew wheat, barley and oats.",
+          "whyRight": "There were few shops, so families had to produce their own food and clothes. Nearly everyone in the village helped in the fields.",
+          "whyNot": "Towns were small, so few people worked in shops. Gold mining was rare, and it was the Romans who were famous for building roads."
         },
         {
           "ask": "Which language did the Anglo-Saxons speak?",
           "answer": "Old English",
           "wrong": ["Latin", "French", "Welsh"],
-          "fact": "Everyday words like 'house', 'bread' and 'day' come from Old English."
+          "fact": "Everyday words like 'house', 'bread' and 'day' come from Old English.",
+          "whyRight": "It came with the settlers and slowly grew into the English we speak now. It would look very strange to us if we saw it written down.",
+          "whyNot": "Latin was used by the Romans and the Church. French arrived with the Normans, and Welsh comes from the language of the earlier Britons."
         }
       ]
     }

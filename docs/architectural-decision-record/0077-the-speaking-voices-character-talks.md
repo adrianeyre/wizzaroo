@@ -2,6 +2,8 @@
 
 > **Personal use only.** Wizzaroo is intended for your own personal use only. It is not intended for use with or by a school, teacher, parent or student. Only use it for yourself.
 
+> **Update:** the face can now be dragged, and Cori is now called Helen ([ADR 0083](./0083-the-talking-face-can-be-moved-and-cori-is-called-helen.md)).
+
 Each reading voice has a 3D fantasy character ([ADR 0074](./0074-sixteen-voices-mostly-from-the-uk-each-a-fantasy-character.md)), but only Settings showed it. When a Game said its line or **Read it to me** read a question, the voice came from nowhere. The owner asked for the character's face to appear whenever Wizzaroo plays a voice, in the Games too, with its mouth moving to the words so it looks like it is speaking.
 
 ## What changes

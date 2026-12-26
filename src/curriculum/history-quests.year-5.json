@@ -22,73 +22,97 @@
           "ask": "In which year did Vikings raid the monastery at Lindisfarne?",
           "answer": "AD 793",
           "wrong": ["AD 43", "AD 410", "AD 1066"],
-          "fact": "News of the raid shocked people across Europe, and it is often seen as the start of the Viking Age."
+          "fact": "News of the raid shocked people across Europe, and it is often seen as the start of the Viking Age.",
+          "whyRight": "The date comes from written records kept by monks and scholars of the time. It falls in the Anglo-Saxon period, long after the Romans had left and well before the Normans arrived.",
+          "whyNot": "AD 43 is the Roman invasion and AD 410 is about when Roman rule in Britain ended. AD 1066 is the Battle of Hastings, which comes near the end of the Viking Age instead of its start."
         },
         {
           "ask": "Lindisfarne is a small island off the coast of which English county today?",
           "answer": "Northumberland",
           "wrong": ["Cornwall", "Kent", "Norfolk"],
-          "fact": "At low tide you can walk across the sand to the island, which is also called Holy Island."
+          "fact": "At low tide you can walk across the sand to the island, which is also called Holy Island.",
+          "whyRight": "Northumberland is on the north-east coast, just below Scotland. Its name comes from the old kingdom of Northumbria, where the monastery was an important centre of Christianity.",
+          "whyNot": "Cornwall is in the far south-west, Kent is in the south-east and Norfolk is on the east coast. They all have coastlines, but Lindisfarne lies much further north than any of them."
         },
         {
           "ask": "Who lived and worked at the monastery on Lindisfarne?",
           "answer": "Monks",
           "wrong": ["Knights", "Roman soldiers", "Pirates"],
-          "fact": "The monks prayed, farmed, studied and made beautiful handwritten books."
+          "fact": "The monks prayed, farmed, studied and made beautiful handwritten books.",
+          "whyRight": "Monks were men who gave up ordinary life to serve God together in a monastery. A quiet island suited them, but it also left them with no protection when raiders came.",
+          "whyNot": "Roman soldiers had left Britain nearly 400 years earlier, and armoured knights belong to later medieval times. The raiders behaved like pirates, but they were not the ones living there."
         },
         {
           "ask": "Which part of northern Europe did the Vikings come from?",
           "answer": "Scandinavia",
           "wrong": ["North Africa", "Ireland", "Greece"],
-          "fact": "Scandinavia is the area that is today Norway, Denmark and Sweden."
+          "fact": "Scandinavia is the area that is today Norway, Denmark and Sweden.",
+          "whyRight": "These lands have long coasts, deep inlets and many islands, so people there became expert sailors. From the west coast, Britain was only a few days away.",
+          "whyNot": "Ireland was raided by Vikings, and some settled there, but it was not where they first came from. Greece is in southern Europe, and North Africa is not in Europe at all."
         },
         {
           "ask": "Why did Vikings raid monasteries like Lindisfarne?",
           "answer": "For treasure",
           "wrong": ["To build castles", "To learn to read", "To play games"],
-          "fact": "Monasteries held gold, silver and jewelled objects, and had no soldiers to guard them."
+          "fact": "Monasteries held gold, silver and jewelled objects, and had no soldiers to guard them.",
+          "whyRight": "The raiders were not Christians, so they did not see these places as holy. To them a monastery by the sea was simply rich, easy to reach and easy to rob.",
+          "whyNot": "Castles were mainly built later by the Normans. The monks could have taught reading, but the raiders wanted goods they could carry away and sell, not lessons or games."
         },
         {
           "ask": "What were the Vikings' fast wooden ships called?",
           "answer": "Longships",
           "wrong": ["Galleons", "Steamships", "Canoes"],
-          "fact": "Longships could cross the open sea and also row up shallow rivers."
+          "fact": "Longships could cross the open sea and also row up shallow rivers.",
+          "whyRight": "The name describes them well: they were long and narrow, which made them fast. Speed mattered because raiders wanted to arrive and leave before an army could gather.",
+          "whyNot": "Galleons were big sailing ships of the 1500s, and steamships came in the 1800s. Canoes are small paddled boats that could not carry a crew and treasure across the open sea."
         },
         {
           "ask": "Later, many Vikings came to Britain to stay. What were they looking for?",
           "answer": "Land to farm",
           "wrong": ["Gold mines", "Hot weather", "Spices"],
-          "fact": "Good farmland was hard to find in parts of Scandinavia, so many Vikings settled in Britain."
+          "fact": "Good farmland was hard to find in parts of Scandinavia, so many Vikings settled in Britain.",
+          "whyRight": "Raiding brought quick riches, but a farm could feed a family for years. This is why Vikings changed from summer raiders into settlers who lived alongside the Anglo-Saxons.",
+          "whyNot": "Britain had few gold mines and is not known for hot weather. Spices came from Asia, so traders would have had to go east for those."
         },
         {
           "ask": "Which famous decorated book was made by monks at Lindisfarne?",
           "answer": "Lindisfarne Gospels",
           "wrong": ["Domesday Book", "Magna Carta", "Book of Kells"],
-          "fact": "The Lindisfarne Gospels were made over 1,300 years ago and are kept at the British Library."
+          "fact": "The Lindisfarne Gospels were made over 1,300 years ago and are kept at the British Library.",
+          "whyRight": "Gospels are the four books of the Bible that tell the life of Jesus. The book is named after the island where it was made as an act of worship.",
+          "whyNot": "Domesday Book was William the Conqueror's survey, and Magna Carta was King John's agreement with his barons. The Book of Kells is a similar decorated gospel book, but it is linked with Iona and Ireland."
         },
         {
           "ask": "Which scholar from York wrote letters full of sadness about the raid?",
           "answer": "Alcuin",
           "wrong": ["Bede", "Alfred", "Offa"],
-          "fact": "Alcuin was working for the Frankish king Charlemagne when he heard the news."
+          "fact": "Alcuin was working for the Frankish king Charlemagne when he heard the news.",
+          "whyRight": "He had been educated in York, so an attack on Northumbria felt like an attack on his home. His letters are valuable because he was writing at the time of the events.",
+          "whyNot": "Bede had died in 735, more than 50 years before the raid. Alfred was not yet born, and Offa was a king of Mercia, not a scholar from York."
         },
         {
           "ask": "Which saint is closely linked with Lindisfarne?",
           "answer": "St Cuthbert",
           "wrong": ["St George", "St Patrick", "St David"],
-          "fact": "After more raids, the monks left the island, carrying St Cuthbert's coffin with them."
+          "fact": "After more raids, the monks left the island, carrying St Cuthbert's coffin with them.",
+          "whyRight": "Cuthbert had been bishop there in the 600s and was famous for his holy life. Pilgrims came to visit his tomb, which helped to make the monastery both respected and wealthy.",
+          "whyNot": "St George is the patron saint of England, St Patrick of Ireland and St David of Wales. All are well known, but none of them lived and worked at Lindisfarne."
         },
         {
           "ask": "Which year-by-year record of English history tells us about the raid?",
           "answer": "Anglo-Saxon Chronicle",
           "wrong": ["Bayeux Tapestry", "Domesday Book", "Magna Carta"],
-          "fact": "The Chronicle was started in King Alfred's time and was added to for over 250 years."
+          "fact": "The Chronicle was started in King Alfred's time and was added to for over 250 years.",
+          "whyRight": "A chronicle is a record of events set out in order of time. Its writers noted the most important news for each year, and the raid was shocking enough to be included.",
+          "whyNot": "The Bayeux Tapestry shows the events of 1066 in pictures. Domesday Book lists land and property, and Magna Carta sets out rules for a king, so neither is a yearly history."
         },
         {
           "ask": "Which sea did the Vikings cross to reach Lindisfarne?",
           "answer": "The North Sea",
           "wrong": ["The Irish Sea", "The Red Sea", "The Black Sea"],
-          "fact": "With a good wind, a longship could cross the North Sea in just a few days."
+          "fact": "With a good wind, a longship could cross the North Sea in just a few days.",
+          "whyRight": "The North Sea lies between Britain and Scandinavia. Lindisfarne is on the east coast, facing straight towards it, so it was one of the first places a raider might reach.",
+          "whyNot": "The Irish Sea is on the other side of Britain, to the west. The Red Sea is between Africa and Arabia, and the Black Sea is in the far east of Europe."
         }
       ]
     },
@@ -114,73 +138,97 @@
           "ask": "Which wood were most Viking longships built from?",
           "answer": "Oak",
           "wrong": ["Bamboo", "Palm", "Balsa"],
-          "fact": "Shipbuilders split oak trunks into long planks using axes and wedges."
+          "fact": "Shipbuilders split oak trunks into long planks using axes and wedges.",
+          "whyRight": "Oak is strong, does not rot quickly and grew in the forests of southern Scandinavia. Planks split along the grain could be thin and light yet still tough.",
+          "whyNot": "Bamboo and palm grow in much warmer places. Balsa comes from Central and South America and is so soft and light that waves would soon damage it."
         },
         {
           "ask": "What do we call a ship whose planks overlap like tiles on a roof?",
           "answer": "Clinker-built",
           "wrong": ["Brick-built", "Flat-packed", "Patchwork"],
-          "fact": "Overlapping planks held with iron rivets made the hull strong but able to bend in the waves."
+          "fact": "Overlapping planks held with iron rivets made the hull strong but able to bend in the waves.",
+          "whyRight": "The word comes from clinch, which means to fasten. Each plank was riveted to the edge of the next, so the planks supported one another and fewer heavy frames were needed.",
+          "whyNot": "Bricks would sink, and flat-packed describes furniture you build at home. Patchwork means sewing scraps of cloth together, so none of these is a way of building ships."
         },
         {
           "ask": "What was a longship's big square sail usually made from?",
           "answer": "Wool",
           "wrong": ["Silk", "Leather", "Cotton"],
-          "fact": "Spinning and weaving one huge woollen sail took a great deal of time and work."
+          "fact": "Spinning and weaving one huge woollen sail took a great deal of time and work.",
+          "whyRight": "Scandinavian farmers kept sheep, so there was plenty of wool to use. It was often coated with fat or tar to help it hold the wind and keep out the wet.",
+          "whyNot": "Silk was a rare luxury brought from far away, and cotton did not grow in northern Europe. A sail of leather would be far too heavy, especially when wet."
         },
         {
           "ask": "Which fierce carved head sometimes decorated the front of a longship?",
           "answer": "A dragon",
           "wrong": ["A lion", "An owl", "A unicorn"],
-          "fact": "Carved dragon or snake heads on the prow made the ships look frightening to enemies."
+          "fact": "Carved dragon or snake heads on the prow made the ships look frightening to enemies.",
+          "whyRight": "Dragons were powerful monsters in Viking stories, so the carving sent a message of strength. Some heads could be taken off, perhaps so as not to upset friendly spirits near home.",
+          "whyNot": "Lions and unicorns are linked with later royal badges in Britain. An owl was the symbol of the Greek goddess Athena, so none of these is the typical Viking choice."
         },
         {
           "ask": "Why could longships travel far up shallow rivers?",
           "answer": "A shallow hull",
           "wrong": ["Wheels underneath", "A huge anchor", "Very tall masts"],
-          "fact": "Longships could even be pulled up onto a beach, so no harbour was needed."
+          "fact": "Longships could even be pulled up onto a beach, so no harbour was needed.",
+          "whyRight": "The hull is the main body of a ship. As only a small part of it sat below the water, it could float where deeper ships would scrape the bottom, letting raiders strike far inland.",
+          "whyNot": "Tall masts help to catch the wind, and a heavy anchor holds a ship still. Longships had no wheels, although crews sometimes dragged them over land on log rollers."
         },
         {
           "ask": "When there was no wind, how did the Vikings move their longship?",
           "answer": "With oars",
           "wrong": ["With an engine", "With pedals", "With kites"],
-          "fact": "Oars poked through holes in the side of the ship, which could be closed when sailing."
+          "fact": "Oars poked through holes in the side of the ship, which could be closed when sailing.",
+          "whyRight": "The crew were rowers as well as warriors. Pulling together, they could keep moving on a still day, steer closely in a river or make a quick escape.",
+          "whyNot": "Engines and pedals were invented many centuries later. Kites need wind just as sails do, so they would be no help on a calm day."
         },
         {
           "ask": "How did Viking sailors find their way across the open sea?",
           "answer": "Sun and stars",
           "wrong": ["Satellite maps", "Lighthouses", "Road signs"],
-          "fact": "They also watched birds, whales and the colour of the water to tell when land was near."
+          "fact": "They also watched birds, whales and the colour of the water to tell when land was near.",
+          "whyRight": "The sun rises in the east and sets in the west, and the Pole Star always shows north. Knowing these directions let sailors keep on course with no land in sight.",
+          "whyNot": "Satellites and road signs are modern. There were no lighthouses along these northern coasts then, and even a lighthouse only helps when you are already close to shore."
         },
         {
           "ask": "Which Viking explorer reached North America around AD 1000?",
           "answer": "Leif Erikson",
           "wrong": ["Erik the Red", "Harald Hardrada", "Christopher Columbus"],
-          "fact": "Remains of Viking buildings have been found at L'Anse aux Meadows in Newfoundland, Canada."
+          "fact": "Remains of Viking buildings have been found at L'Anse aux Meadows in Newfoundland, Canada.",
+          "whyRight": "He is the explorer named in the old Icelandic sagas, which say he found a place he called Vinland. The remains found in Canada support the story that Vikings landed there.",
+          "whyNot": "Erik the Red was his father, who settled in Greenland. Harald Hardrada was a king of Norway who died in 1066, and Columbus crossed the Atlantic nearly 500 years later."
         },
         {
           "ask": "Vikings sailed down rivers to trade in which great city, now Istanbul?",
           "answer": "Constantinople",
           "wrong": ["Rome", "Paris", "Athens"],
-          "fact": "Some Vikings joined the emperor's bodyguard there, known as the Varangian Guard."
+          "fact": "Some Vikings joined the emperor's bodyguard there, known as the Varangian Guard.",
+          "whyRight": "The city stood where Europe and Asia meet, so goods from both passed through it. Vikings brought furs, amber and enslaved people, and went home with silk and silver.",
+          "whyNot": "Rome is in Italy, Paris is in France and Athens is in Greece. The city now called Istanbul is in Turkey and was once named after the emperor Constantine."
         },
         {
           "ask": "Viking traders reached the markets of which faraway Islamic city?",
           "answer": "Baghdad",
           "wrong": ["Beijing", "Timbuktu", "Delhi"],
-          "fact": "Thousands of Arab silver coins have been found buried in Viking treasure hoards."
+          "fact": "Thousands of Arab silver coins have been found buried in Viking treasure hoards.",
+          "whyRight": "It was the rich capital of a huge Islamic empire and a centre of trade. Vikings reached it by travelling along the great rivers of eastern Europe and then further south.",
+          "whyNot": "Beijing is in China and Delhi is in India, both much further east. Timbuktu is an Islamic trading city in West Africa, but it grew important later and was not on Viking routes."
         },
         {
           "ask": "Which Viking ship was found in a burial mound in Norway in 1904?",
           "answer": "The Oseberg ship",
           "wrong": ["The Mary Rose", "The Golden Hind", "HMS Victory"],
-          "fact": "Two women were buried in the Oseberg ship with a cart, sledges and many fine objects."
+          "fact": "Two women were buried in the Oseberg ship with a cart, sledges and many fine objects.",
+          "whyRight": "It is named after the farm where it was discovered. The clay soil around it kept out air, so the wood and its beautiful carvings survived for more than 1,000 years.",
+          "whyNot": "The Mary Rose was Henry VIII's warship, and the Golden Hind was sailed by Francis Drake. HMS Victory was Nelson's ship at Trafalgar, so all three are English and much later."
         },
         {
           "ask": "The Gokstad ship, found in Norway, had holes for about how many oars?",
           "answer": "32",
           "wrong": ["4", "200", "1,000"],
-          "fact": "In 1893 a copy of the Gokstad ship sailed all the way across the Atlantic to America."
+          "fact": "In 1893 a copy of the Gokstad ship sailed all the way across the Atlantic to America.",
+          "whyRight": "There were 16 holes along each side, and 16 doubled makes 32. With one rower to each oar, that fits a ship about 23 metres long.",
+          "whyNot": "Four oars would only move a small boat. To fit 200 or 1,000 oars, the ship would need to be longer than any the Vikings ever built."
         }
       ]
     },
@@ -286,62 +334,86 @@
         {
           "ask": "A longship with a carved dragon prow",
           "answer": "Vikings",
-          "fact": "Longships carried Viking raiders, traders and settlers across the seas."
+          "fact": "Longships carried Viking raiders, traders and settlers across the seas.",
+          "whyRight": "Viking life depended on the sea, and their ships were built for both speed and show. The prow is the front of the ship, so it was the first thing people on shore would see.",
+          "whyNot": "The Anglo-Saxons did have ships, such as the one buried at Sutton Hoo. By this time, though, they were mostly settled farmers, and the dragon-headed longship belongs to the Vikings."
         },
         {
           "ask": "The city of Jorvik",
           "answer": "Vikings",
-          "fact": "Jorvik was the Viking name for York, which became a busy Viking trading town."
+          "fact": "Jorvik was the Viking name for York, which became a busy Viking trading town.",
+          "whyRight": "After capturing the city, Vikings made it their base in the north. Many street names there still end in gate, from the Old Norse word gata, meaning street.",
+          "whyNot": "The Anglo-Saxons lived in the city first but used a different name, Eoforwic. The spelling Jorvik shows how Scandinavian speakers changed that older name."
         },
         {
           "ask": "Land ruled by Danish law, called the Danelaw",
           "answer": "Vikings",
-          "fact": "The Danelaw covered much of northern and eastern England."
+          "fact": "The Danelaw covered much of northern and eastern England.",
+          "whyRight": "Alfred and the Viking leader Guthrum agreed to divide England after years of war. The Danes were Vikings from Denmark, so their own customs and laws were followed in their part.",
+          "whyNot": "The Anglo-Saxons kept Wessex and part of Mercia, where English law was used. The clue is the word Danelaw, which means the law of the Danes."
         },
         {
           "ask": "Sagas telling of heroes and voyages",
           "answer": "Vikings",
-          "fact": "Many sagas were written down in Iceland, long after the stories were first told aloud."
+          "fact": "Many sagas were written down in Iceland, long after the stories were first told aloud.",
+          "whyRight": "Saga is an Old Norse word for something said or told. On long winter nights, families listened to these tales of explorers, quarrels and brave deeds.",
+          "whyNot": "The Anglo-Saxons had heroic stories too, such as the poem Beowulf. But the long prose tales known as sagas come from the Norse world, especially Iceland."
         },
         {
           "ask": "Rune stones raised across Scandinavia",
           "answer": "Vikings",
-          "fact": "Many rune stones were put up to remember family members or great journeys."
+          "fact": "Many rune stones were put up to remember family members or great journeys.",
+          "whyRight": "Scandinavia was the Viking homeland, so that is where most of these stones stand. People paid carvers to cut the messages, which often name both the dead and the family who remembered them.",
+          "whyNot": "The Anglo-Saxons also used runes in earlier times, so this can be confusing. The clue is the place: they lived in England, not across Scandinavia."
         },
         {
           "ask": "Leif Erikson, the explorer",
           "answer": "Vikings",
-          "fact": "Leif Erikson sailed from Greenland and reached North America around AD 1000."
+          "fact": "Leif Erikson sailed from Greenland and reached North America around AD 1000.",
+          "whyRight": "His name follows the Viking custom of using your father's name: Erikson means son of Erik. His father was Erik the Red, who led settlers to Greenland.",
+          "whyNot": "The Anglo-Saxons came to Britain from northern Germany and Denmark and are not known for crossing the Atlantic. Leif was a Norse sailor from the Viking world."
         },
         {
           "ask": "King Alfred the Great",
           "answer": "Anglo-Saxons",
-          "fact": "Alfred is the only English king to be called 'the Great'."
+          "fact": "Alfred is the only English king to be called 'the Great'.",
+          "whyRight": "He was king of Wessex, the last Anglo-Saxon kingdom to hold out against the Vikings. He defended it, made good laws and encouraged people to learn to read.",
+          "whyNot": "He is closely linked with the Vikings because he fought them. That makes him their opponent, as he beat Guthrum's army at Edington in 878."
         },
         {
           "ask": "Burhs, the walled towns built for defence",
           "answer": "Anglo-Saxons",
-          "fact": "Alfred planned burhs so that no one in Wessex lived more than a day's walk from safety."
+          "fact": "Alfred planned burhs so that no one in Wessex lived more than a day's walk from safety.",
+          "whyRight": "A burh was a safe place for people to shelter when raiders were near. The word lives on in place names ending in -bury, -borough and -burgh.",
+          "whyNot": "The Vikings were the reason burhs were needed, but they did not plan this network. It was King Alfred who set it up to protect Wessex."
         },
         {
           "ask": "Bede, the monk who wrote a history of England",
           "answer": "Anglo-Saxons",
-          "fact": "Bede lived at Jarrow and finished his history in AD 731."
+          "fact": "Bede lived at Jarrow and finished his history in AD 731.",
+          "whyRight": "He was a monk in the Anglo-Saxon kingdom of Northumbria. His history explains how the English kingdoms began and became Christian, so historians still rely on it.",
+          "whyNot": "Bede died in 735, almost 60 years before the attack on Lindisfarne. He could not have been a Viking, and he lived before they began raiding England."
         },
         {
           "ask": "The royal ship burial at Sutton Hoo",
           "answer": "Anglo-Saxons",
-          "fact": "Sutton Hoo in Suffolk held a famous helmet and is thought to be the grave of King Rædwald."
+          "fact": "Sutton Hoo in Suffolk held a famous helmet and is thought to be the grave of King Rædwald.",
+          "whyRight": "The burial dates from about AD 625, when the kingdom of East Anglia was ruled by Anglo-Saxon kings. The gold and garnet jewellery is in the finest Anglo-Saxon style.",
+          "whyNot": "Vikings buried important people in ships as well, so this is an easy mix-up. But this burial took place more than 150 years before the Viking Age began."
         },
         {
           "ask": "The Lindisfarne Gospels",
           "answer": "Anglo-Saxons",
-          "fact": "This beautiful book was made by Anglo-Saxon monks, probably by a monk called Eadfrith."
+          "fact": "This beautiful book was made by Anglo-Saxon monks, probably by a monk called Eadfrith.",
+          "whyRight": "The book was made around AD 700 at a monastery in Anglo-Saxon Northumbria. Later, a priest added an Old English translation between the lines of Latin.",
+          "whyNot": "The Vikings attacked the monastery, but they did not make its books. Most Vikings were not yet Christian, so they would not have copied out the Gospels."
         },
         {
           "ask": "Offa's Dyke, the long earth bank",
           "answer": "Anglo-Saxons",
-          "fact": "King Offa of Mercia had the dyke built along the border with Wales."
+          "fact": "King Offa of Mercia had the dyke built along the border with Wales.",
+          "whyRight": "A dyke here means a long bank with a ditch beside it. It marked the edge of the Anglo-Saxon kingdom of Mercia in the 700s, and long stretches can still be walked today.",
+          "whyNot": "The Vikings settled mainly in the north and east of England. Offa was an Anglo-Saxon king who ruled mostly before their raids began."
         }
       ]
     },
@@ -367,73 +439,97 @@
           "ask": "What did the Vikings call the city we know today as York?",
           "answer": "Jorvik",
           "wrong": ["Eboracum", "Londinium", "Lundenwic"],
-          "fact": "The Romans called it Eboracum, and the Anglo-Saxons called it Eoforwic."
+          "fact": "The Romans called it Eboracum, and the Anglo-Saxons called it Eoforwic.",
+          "whyRight": "Viking settlers changed the older English name into one that suited their own language. Over the centuries Jorvik was shortened again and again until it became York.",
+          "whyNot": "Eboracum is also York, but it is the name the Romans used. Londinium was Roman London, and Lundenwic was the Anglo-Saxon trading settlement there."
         },
         {
           "ask": "In which year did the Viking Great Army capture York?",
           "answer": "AD 866",
           "wrong": ["AD 43", "AD 1066", "AD 1666"],
-          "fact": "York became the capital of a Viking kingdom in the north of England."
+          "fact": "York became the capital of a Viking kingdom in the north of England.",
+          "whyRight": "This army had landed the year before, and it came to conquer instead of just raid. The rulers of Northumbria were busy fighting each other, which made York easier to take.",
+          "whyNot": "AD 43 is the Roman invasion, and AD 1066 is the Battle of Hastings. AD 1666 is the Great Fire of London, when the Viking Age was long over."
         },
         {
           "ask": "In which York street did archaeologists dig up Viking houses from 1976 to 1981?",
           "answer": "Coppergate",
           "wrong": ["Pudding Lane", "Downing Street", "Baker Street"],
-          "fact": "The wet ground stopped wood, leather and cloth from rotting for over 1,000 years."
+          "fact": "The wet ground stopped wood, leather and cloth from rotting for over 1,000 years.",
+          "whyRight": "The name probably means street of the cup-makers, and the finds included many turned wooden bowls and cups. A visitor centre now stands on the site of the dig.",
+          "whyNot": "Pudding Lane, Downing Street and Baker Street are all in London. They are known for the Great Fire, the Prime Minister's home and the Sherlock Holmes stories."
         },
         {
           "ask": "What do we call silver chopped into pieces and used to pay for things?",
           "answer": "Hacksilver",
           "wrong": ["Pocket money", "Banknotes", "Copper pennies"],
-          "fact": "Traders weighed hacksilver on small folding scales to work out what it was worth."
+          "fact": "Traders weighed hacksilver on small folding scales to work out what it was worth.",
+          "whyRight": "To hack means to chop roughly. What mattered was the weight of the silver, not its shape, so bracelets and coins could be cut up to make the exact amount.",
+          "whyNot": "Copper is a different metal, and pennies are whole coins. Banknotes are made of paper or plastic and came much later, while pocket money is what children are given."
         },
         {
           "ask": "Which golden stone, made from ancient tree sap, did Viking traders bring?",
           "answer": "Amber",
           "wrong": ["Coral", "Glass", "Copper"],
-          "fact": "Much of the amber came from the shores of the Baltic Sea and was made into beads."
+          "fact": "Much of the amber came from the shores of the Baltic Sea and was made into beads.",
+          "whyRight": "Resin from ancient pine trees was buried and hardened over millions of years. It is light, warm to touch and easy to carve, so it was perfect for jewellery to trade.",
+          "whyNot": "Coral is made by tiny sea creatures. Glass is made by melting sand, and copper is a metal, so none of these began as sap from a tree."
         },
         {
           "ask": "Which Arctic sea animal's tusks gave Viking traders precious ivory?",
           "answer": "Walrus",
           "wrong": ["Penguin", "Seal", "Puffin"],
-          "fact": "Walrus ivory was carved into combs, handles and even chess pieces."
+          "fact": "Walrus ivory was carved into combs, handles and even chess pieces.",
+          "whyRight": "Walruses have long tusks that people used in place of elephant ivory, which was very hard to get in the north. Hunters in Greenland and Arctic Norway sent it to markets far away.",
+          "whyNot": "Seals live in the Arctic too, but they have no tusks. Puffins are birds, and penguins are birds that live in the southern half of the world."
         },
         {
           "ask": "In Scandinavia, many Viking families lived in what kind of home?",
           "answer": "Longhouses",
           "wrong": ["Castles", "Tower blocks", "Igloos"],
-          "fact": "A fire burned in the middle of the longhouse, and animals sometimes lived at one end."
+          "fact": "A fire burned in the middle of the longhouse, and animals sometimes lived at one end.",
+          "whyRight": "The name describes the shape: one long room with a curved roof, walls of wood, stone or turf, and benches along the sides. Sharing one space with a fire kept the family warm.",
+          "whyNot": "Castles were built for lords in later times, and tower blocks are modern. Igloos were built from snow by Inuit people in the Arctic, not by the Vikings."
         },
         {
           "ask": "What was the Viking meeting called where free men made laws?",
           "answer": "A Thing",
           "wrong": ["A Feast", "A Saga", "A Raid"],
-          "fact": "Iceland's great Thing, the Althing, first met around AD 930 and still meets today."
+          "fact": "Iceland's great Thing, the Althing, first met around AD 930 and still meets today.",
+          "whyRight": "The word meant an assembly. People gathered outdoors to settle arguments, judge crimes and agree rules, so disputes could be ended by talking instead of fighting.",
+          "whyNot": "A feast is a big meal and a raid is a sudden attack. A saga is a long story, and although it may describe such a meeting, it is not the meeting itself."
         },
         {
           "ask": "Which god did the Vikings believe carried a mighty hammer?",
           "answer": "Thor",
           "wrong": ["Loki", "Odin", "Freya"],
-          "fact": "Vikings believed thunder was the sound of Thor's hammer, which was called Mjölnir."
+          "fact": "Vikings believed thunder was the sound of Thor's hammer, which was called Mjölnir.",
+          "whyRight": "Thor was the god of thunder and was thought to protect people from giants. Many Vikings wore small hammer charms for good luck, and Thursday is named after him.",
+          "whyNot": "Odin was the chief god, who carried a spear and gave us Wednesday. Loki was a trickster, and Freya was a goddess of love who wore a famous necklace."
         },
         {
           "ask": "What were the letters of the Viking alphabet called?",
           "answer": "Runes",
           "wrong": ["Glyphs", "Hieroglyphs", "Cuneiform"],
-          "fact": "Runes were made of straight lines, so they were easy to carve into wood or stone."
+          "fact": "Runes were made of straight lines, so they were easy to carve into wood or stone.",
+          "whyRight": "The Viking set of letters is called the futhark, after the sounds of its first six runes. It was used for names, messages and memorials.",
+          "whyNot": "Hieroglyphs come from Ancient Egypt, and cuneiform comes from Mesopotamia. Glyphs is a general word for carved signs, used especially for Maya writing."
         },
         {
           "ask": "Where did Vikings believe brave warriors went after they died?",
           "answer": "Valhalla",
           "wrong": ["Olympus", "Atlantis", "Avalon"],
-          "fact": "Vikings believed Valhalla was the god Odin's great hall, where warriors feasted."
+          "fact": "Vikings believed Valhalla was the god Odin's great hall, where warriors feasted.",
+          "whyRight": "The name means hall of the slain, which is a word for those killed in battle. Believing this may have made warriors less afraid of dying in a fight.",
+          "whyNot": "Olympus was the home of the Greek gods, and Atlantis is a lost island in a Greek tale. Avalon is the island in the legends of King Arthur."
         },
         {
           "ask": "Who usually ran a Viking farm and home while the men were away trading?",
           "answer": "The women",
           "wrong": ["The king", "The monks", "The priests"],
-          "fact": "Unusually for that time, Viking women could own property and ask for a divorce."
+          "fact": "Unusually for that time, Viking women could own property and ask for a divorce.",
+          "whyRight": "Someone had to look after the animals, food, cloth and workers for months at a time. The keys to the household stores were a sign of a woman's authority.",
+          "whyNot": "A king had a whole land to rule, not one family's farm. Monks and priests belonged to the Christian Church and did not run ordinary Viking homes."
         }
       ]
     },
@@ -459,13 +555,17 @@
           "ask": "In which year did Edward the Confessor become king of England?",
           "answer": "1042",
           "wrong": ["793", "1066", "1215"],
-          "fact": "Edward reigned for about 24 years, until he died in January 1066."
+          "fact": "Edward reigned for about 24 years, until he died in January 1066.",
+          "whyRight": "Before him, England had been ruled by Danish kings: Cnut and his sons. When the last son died, the crown went back to the old royal family of Wessex.",
+          "whyNot": "793 is the raid on Lindisfarne, and 1066 is the year Edward died, not the year he began. In 1215 King John agreed to Magna Carta."
         },
         {
           "ask": "Why was King Edward known as 'the Confessor'?",
           "answer": "He was very holy",
           "wrong": ["He told secrets", "He was a judge", "He wrote books"],
-          "fact": "Edward was made a saint in 1161, nearly 100 years after he died."
+          "fact": "Edward was made a saint in 1161, nearly 100 years after he died.",
+          "whyRight": "In the Church, a confessor was someone who lived a holy life and showed their faith openly. Edward was known for his prayers and for giving money to build a great church.",
+          "whyNot": "Today, to confess can mean to admit a secret, so it is easy to be misled. The title has nothing to do with being a judge or writing books either."
         },
         {
           "ask": "Which great church in London did Edward have built?",
@@ -475,7 +575,9 @@
             "York Minster",
             "Canterbury Cathedral"
           ],
-          "fact": "It was consecrated in December 1065, and nearly every monarch since has been crowned there."
+          "fact": "It was consecrated in December 1065, and nearly every monarch since has been crowned there.",
+          "whyRight": "Edward wanted a grand church beside his palace, where he could be buried. Minster means a large church, and this one stood to the west of the city, which explains its name.",
+          "whyNot": "St Paul's is also in London, but it was founded much earlier, in AD 604. York Minster and Canterbury Cathedral are great churches in other cities."
         },
         {
           "ask": "Why was there a struggle for the crown when Edward died?",
@@ -485,55 +587,73 @@
             "He moved to France",
             "His crown was lost"
           ],
-          "fact": "With no son to follow him, three powerful men each said the crown should be theirs."
+          "fact": "With no son to follow him, three powerful men each said the crown should be theirs.",
+          "whyRight": "Normally a crown might pass to a son. Without one, others could argue using family links, promises or support from the nobles, and there was no agreed way to decide.",
+          "whyNot": "Edward died peacefully in London, so he had not moved away or lost a battle. The crown itself was safe: the argument was about who should wear it."
         },
         {
           "ask": "Which English earl was crowned king the day after Edward died?",
           "answer": "Harold Godwinson",
           "wrong": ["Harald Hardrada", "William of Normandy", "Cnut the Great"],
-          "fact": "Harold was Earl of Wessex and the brother of Edward's wife, Edith."
+          "fact": "Harold was Earl of Wessex and the brother of Edward's wife, Edith.",
+          "whyRight": "He was the most powerful noble in England and was already helping to run the country. The council of leading men, called the Witan, chose him quickly because rivals were expected.",
+          "whyNot": "Harald Hardrada was king of Norway, and William was a duke in France, so neither was an English earl. Cnut had been king of England but died in 1035."
         },
         {
           "ask": "Which king of Norway also claimed the English throne in 1066?",
           "answer": "Harald Hardrada",
           "wrong": ["Erik the Red", "Cnut the Great", "Guthrum"],
-          "fact": "His nickname, Hardrada, means 'hard ruler' in Old Norse."
+          "fact": "His nickname, Hardrada, means 'hard ruler' in Old Norse.",
+          "whyRight": "His claim went back to an agreement made between earlier kings of Norway and Denmark. He was also encouraged by Tostig, who had quarrelled with his own brother, King Harold.",
+          "whyNot": "Erik the Red was an explorer who settled in Greenland. Cnut had died in 1035, and Guthrum was the Viking leader who fought King Alfred in the 870s."
         },
         {
           "ask": "Which duke from France said Edward had promised him the crown?",
           "answer": "William of Normandy",
           "wrong": ["Charlemagne", "Philip of France", "Robert the Bruce"],
-          "fact": "William's great-aunt Emma was Edward's mother, so the two men were related."
+          "fact": "William's great-aunt Emma was Edward's mother, so the two men were related.",
+          "whyRight": "Normandy is a region in the north of France, just across the Channel. William also said that Harold had sworn an oath to support him, so he called Harold a promise-breaker.",
+          "whyNot": "Charlemagne ruled the Franks more than 200 years earlier. Philip was the king of France, not a duke, and Robert the Bruce was a Scottish king in the 1300s."
         },
         {
           "ask": "Where did Harold defeat Harald Hardrada in September 1066?",
           "answer": "Stamford Bridge",
           "wrong": ["Hastings", "Edington", "Brunanburh"],
-          "fact": "Days later, Harold had to march his tired army hundreds of miles south to face William."
+          "fact": "Days later, Harold had to march his tired army hundreds of miles south to face William.",
+          "whyRight": "This village is near York, close to where the Norwegians had landed. Harold marched north so fast that he caught them by surprise, and many had left their armour on their ships.",
+          "whyNot": "Hastings was the next battle, in October, and Harold lost it. Edington was Alfred's victory over Guthrum in 878, and Brunanburh was fought in 937."
         },
         {
           "ask": "On which date was the Battle of Hastings fought?",
           "answer": "14 October 1066",
           "wrong": ["25 December 1066", "1 January 1066", "5 November 1066"],
-          "fact": "The battle lasted most of the day, which was unusually long for that time."
+          "fact": "The battle lasted most of the day, which was unusually long for that time.",
+          "whyRight": "The Normans landed in late September, and Harold had to rush south from his other battle. That puts the fight in the middle of October, only about three weeks later.",
+          "whyNot": "25 December is when William was crowned. On 1 January Edward the Confessor was still alive, and by 5 November the battle was already over."
         },
         {
           "ask": "Who won the Battle of Hastings and became king?",
           "answer": "William of Normandy",
           "wrong": ["Harold Godwinson", "Harald Hardrada", "Edgar Ætheling"],
-          "fact": "William was crowned in Westminster Abbey on Christmas Day 1066."
+          "fact": "William was crowned in Westminster Abbey on Christmas Day 1066.",
+          "whyRight": "His army mixed archers, foot soldiers and knights on horseback. When some Normans ran away, or pretended to, English soldiers chased them and broke their own strong shield wall.",
+          "whyNot": "Harold Godwinson was killed in the battle, and Harald Hardrada had died weeks before. Some nobles then chose young Edgar Ætheling, but he was never crowned."
         },
         {
           "ask": "Which long embroidered cloth tells the story of 1066 in pictures?",
           "answer": "Bayeux Tapestry",
           "wrong": ["Domesday Book", "Magna Carta", "Lindisfarne Gospels"],
-          "fact": "It is about 70 metres long and is kept in the town of Bayeux, in Normandy, France."
+          "fact": "It is about 70 metres long and is kept in the town of Bayeux, in Normandy, France.",
+          "whyRight": "It was made within a few years of the events, probably by English embroiderers for the Normans. It shows the story from the winners' point of view, so historians use it with care.",
+          "whyNot": "The other three are written documents, not cloth. Domesday Book is a survey, Magna Carta is an agreement with a king, and the Lindisfarne Gospels are a holy book."
         },
         {
           "ask": "What appeared in the sky in April 1066 that some people saw as a sign?",
           "answer": "A comet",
           "wrong": ["An eclipse", "A rainbow", "A meteor shower"],
-          "fact": "It was Halley's Comet, which returns about every 76 years and appears on the tapestry."
+          "fact": "It was Halley's Comet, which returns about every 76 years and appears on the tapestry.",
+          "whyRight": "A comet is a ball of ice and dust with a glowing tail. People then did not know what it was, so many believed it was a warning that something terrible would happen.",
+          "whyNot": "An eclipse lasts only minutes or hours, and a rainbow needs sun and rain. A meteor shower is many quick streaks, but this was one bright light seen for several nights."
         }
       ]
     },
@@ -559,67 +679,89 @@
           "ask": "Roughly when was the Classic period, when Maya cities were at their greatest?",
           "answer": "AD 250 to 900",
           "wrong": ["3000 to 2000 BC", "AD 1500 to 1700", "AD 1900 to 2000"],
-          "fact": "At the same time, Britain was ruled by the Romans, then the Anglo-Saxons and Vikings."
+          "fact": "At the same time, Britain was ruled by the Romans, then the Anglo-Saxons and Vikings.",
+          "whyRight": "Classic is the name historians give to the time when the most temples, carvings and writing were produced. We know the dates because the Maya carved them on stone monuments.",
+          "whyNot": "From 3000 to 2000 BC, people in the area were only beginning to settle in villages. By AD 1500 Spain was about to invade, and the 1900s are modern times."
         },
         {
           "ask": "In which part of the world did the ancient Maya live?",
           "answer": "Central America",
           "wrong": ["Southern Africa", "Northern Europe", "East Asia"],
-          "fact": "Maya lands covered parts of today's Mexico, Guatemala, Belize, Honduras and El Salvador."
+          "fact": "Maya lands covered parts of today's Mexico, Guatemala, Belize, Honduras and El Salvador.",
+          "whyRight": "Central America is the strip of land joining North and South America. The Maya built up their way of life there without any contact with Europe, Africa or Asia.",
+          "whyNot": "Southern Africa, Northern Europe and East Asia all lie across vast oceans from Maya lands. Each had its own peoples and civilisations at the time."
         },
         {
           "ask": "Which great Maya city in Guatemala has temples rising above the rainforest?",
           "answer": "Tikal",
           "wrong": ["Machu Picchu", "Petra", "Angkor Wat"],
-          "fact": "Tikal's tallest temple is about 65 metres high, taller than Nelson's Column."
+          "fact": "Tikal's tallest temple is about 65 metres high, taller than Nelson's Column.",
+          "whyRight": "It was one of the most powerful Maya cities, with tens of thousands of people. After it was abandoned, trees grew over it, which is why only the tops of the temples show.",
+          "whyNot": "Machu Picchu was built by the Inca in the mountains of Peru. Petra is carved from rock in Jordan, and Angkor Wat is a temple in Cambodia."
         },
         {
           "ask": "What shape were the big Maya temples?",
           "answer": "Stepped pyramids",
           "wrong": ["Round towers", "Onion domes", "Wooden huts"],
-          "fact": "A small temple sat on top, where kings and priests held ceremonies."
+          "fact": "A small temple sat on top, where kings and priests held ceremonies.",
+          "whyRight": "Building in layers, each smaller than the one below, made a tall structure stable. The height brought the priests closer to the sky, where many gods were thought to live.",
+          "whyNot": "Round towers were rare in Maya cities, and onion domes are found on churches in Russia. Ordinary Maya homes were wooden huts, but temples were built of stone to last."
         },
         {
           "ask": "Which king of Palenque was buried in a tomb deep inside a pyramid?",
           "answer": "Pakal the Great",
           "wrong": ["Montezuma", "Tutankhamun", "Alfred the Great"],
-          "fact": "K'inich Janaab' Pakal became king aged 12 and ruled from AD 615 to 683."
+          "fact": "K'inich Janaab' Pakal became king aged 12 and ruled from AD 615 to 683.",
+          "whyRight": "Palenque is a Maya city in Mexico, and he ruled it for 68 years. His stone coffin lid is covered in carvings of him between this world and the next.",
+          "whyNot": "Montezuma ruled the Aztecs, and Tutankhamun was a pharaoh of Egypt. Alfred the Great was an Anglo-Saxon king of Wessex, so none of them was Maya."
         },
         {
           "ask": "What was the most important crop grown by Maya farmers?",
           "answer": "Maize",
           "wrong": ["Wheat", "Rice", "Barley"],
-          "fact": "Maya stories told that the first people were made from maize dough."
+          "fact": "Maya stories told that the first people were made from maize dough.",
+          "whyRight": "Maize is the plant that gives us sweetcorn. It grows well in warm places, can be dried and stored, and gives a lot of food from a small area, so it could feed big cities.",
+          "whyNot": "Wheat and barley were grown in Europe and the Middle East, and rice was grown in Asia. None of them reached the Americas until after Europeans arrived."
         },
         {
           "ask": "In the Maya ball game, which part of the body did players mostly hit the ball with?",
           "answer": "Their hips",
           "wrong": ["Their hands", "Their feet", "A bat"],
-          "fact": "The heavy ball was made of rubber from rainforest trees."
+          "fact": "The heavy ball was made of rubber from rainforest trees.",
+          "whyRight": "The rules did not allow players simply to catch or throw the ball. As it could weigh several kilograms, they wore thick padding around the waist to protect themselves.",
+          "whyNot": "Using your hands, your feet or a bat makes us think of modern games such as netball, football and cricket. In the usual Maya version, those were not the way to play."
         },
         {
           "ask": "Each Maya city had its own ruler. What do historians call this kind of city?",
           "answer": "A city-state",
           "wrong": ["An empire", "A colony", "A hamlet"],
-          "fact": "Powerful city-states such as Tikal and Calakmul were often rivals."
+          "fact": "Powerful city-states such as Tikal and Calakmul were often rivals.",
+          "whyRight": "The word joins two ideas: a city, and a state, which is a place with its own government. Ancient Greece was organised like this too, with Athens and Sparta.",
+          "whyNot": "An empire has many lands under one ruler, and the Maya were never united like that. A colony is controlled by a distant country, and a hamlet is a tiny village."
         },
         {
           "ask": "Which Maya city in Mexico has the famous pyramid El Castillo?",
           "answer": "Chichén Itzá",
           "wrong": ["Tenochtitlan", "Cusco", "Babylon"],
-          "fact": "At the spring and autumn equinoxes, a shadow like a snake seems to slide down its steps."
+          "fact": "At the spring and autumn equinoxes, a shadow like a snake seems to slide down its steps.",
+          "whyRight": "El Castillo is Spanish for the castle, a name given by later visitors. The pyramid is really a temple to a feathered snake god, and its steps add up to 365, one for each day of the year.",
+          "whyNot": "Tenochtitlan was the Aztec capital, where Mexico City now stands. Cusco was the Inca capital in Peru, and Babylon was a city in Mesopotamia."
         },
         {
           "ask": "What kind of land surrounded many Maya cities?",
           "answer": "Rainforest",
           "wrong": ["Desert", "Frozen tundra", "Snowy mountains"],
-          "fact": "Jaguars, monkeys and brightly coloured quetzal birds lived in the forests."
+          "fact": "Jaguars, monkeys and brightly coloured quetzal birds lived in the forests.",
+          "whyRight": "Much of Central America is hot and wet, so trees grow thickly. Maya farmers had to clear patches of forest to plant crops, and the forest gave them rubber, cacao and building wood.",
+          "whyNot": "Deserts are too dry for such thick forest, and tundra is found near the Arctic. There are highlands in the south of Maya lands, but snow is very rare there."
         },
         {
           "ask": "What happened to many Maya cities in the south around AD 900?",
           "answer": "People left them",
           "wrong": ["They froze over", "Romans took them", "They sank at sea"],
-          "fact": "Historians think droughts, wars and too many people may all have played a part."
+          "fact": "Historians think droughts, wars and too many people may all have played a part.",
+          "whyRight": "A long drought would mean poor harvests, hunger and quarrels between cities. Families moved away to find food and safety, while cities further north carried on for centuries.",
+          "whyNot": "The region is far too warm to freeze over. The Romans never reached the Americas, and the ruins still stand on dry land, so they did not sink."
         },
         {
           "ask": "What is true of the Maya people today?",
@@ -629,7 +771,9 @@
             "They all moved away",
             "They live in Europe"
           ],
-          "fact": "Millions of Maya people still live in Central America and speak Maya languages."
+          "fact": "Millions of Maya people still live in Central America and speak Maya languages.",
+          "whyRight": "When the cities were abandoned, the people themselves did not vanish. Their families carried on, keeping their languages, weaving, farming and many beliefs alive to this day.",
+          "whyNot": "It is a common mistake to think that they died out or all moved away. Some Maya people do live in other countries, but their homeland is still Central America, not Europe."
         }
       ]
     },
@@ -655,73 +799,97 @@
           "ask": "In Maya numbers, what did a single dot stand for?",
           "answer": "One",
           "wrong": ["Five", "Ten", "Twenty"],
-          "fact": "Three dots side by side meant the number 3."
+          "fact": "Three dots side by side meant the number 3.",
+          "whyRight": "A dot looks like a single object, such as a seed or a pebble used for counting. Dots were added one at a time until there were four, and then a new symbol was needed.",
+          "whyNot": "Five was shown by a bar, and ten by two bars. For twenty, the Maya moved up to the next level, in the same way that we start a new column."
         },
         {
           "ask": "In Maya numbers, what did a bar stand for?",
           "answer": "Five",
           "wrong": ["One", "Ten", "Hundred"],
-          "fact": "A bar with two dots above it showed the number 7."
+          "fact": "A bar with two dots above it showed the number 7.",
+          "whyRight": "Writing five dots would be slow to draw and hard to read. One bar replaced them, much as we draw a line across a tally to make a group of five.",
+          "whyNot": "One was shown by a dot, and ten needed two bars. A hundred is five lots of twenty, so it was written using a higher level and not one symbol."
         },
         {
           "ask": "How would a Maya scribe write the number 10?",
           "answer": "Two bars",
           "wrong": ["Ten dots", "One shell", "Two shells"],
-          "fact": "Numbers up to 19 used bars and dots; bigger numbers were stacked in levels."
+          "fact": "Numbers up to 19 used bars and dots; bigger numbers were stacked in levels.",
+          "whyRight": "A bar is worth 5, so you add 5 and 5 to make 10. Maya numbers up to 19 work by adding up the symbols, using as few as possible.",
+          "whyNot": "Ten dots would break the rule that five dots become a bar. A shell stood for nothing at all, so one or two shells could not make 10."
         },
         {
           "ask": "Which symbol did the Maya use for zero?",
           "answer": "A shell",
           "wrong": ["A feather", "A star", "A leaf"],
-          "fact": "The Maya were one of the first peoples in the world to use a symbol for zero."
+          "fact": "The Maya were one of the first peoples in the world to use a symbol for zero.",
+          "whyRight": "An empty shell is a good picture for nothing inside. The symbol was needed to show that a level was empty, just as the 0 in 205 shows that there are no tens.",
+          "whyNot": "Feathers, stars and leaves do appear in Maya art and writing. None of them was the usual sign for an empty place in a number."
         },
         {
           "ask": "Maya counting was based on groups of which number?",
           "answer": "20",
           "wrong": ["10", "60", "100"],
-          "fact": "Counting on both fingers and toes makes twenty, which may be how it began."
+          "fact": "Counting on both fingers and toes makes twenty, which may be how it began.",
+          "whyRight": "Each level was worth twenty times the one below it: ones, then twenties, then four hundreds. This is called a base 20, or vigesimal, system.",
+          "whyNot": "Our own system is based on 10, so that is a natural guess. The Sumerians used 60, and 100 is simply 10 lots of 10 in our system."
         },
         {
           "ask": "How many days were in the Maya solar calendar, the Haab'?",
           "answer": "365",
           "wrong": ["100", "260", "1,000"],
-          "fact": "The Haab' had 18 months of 20 days, plus 5 extra days at the end."
+          "fact": "The Haab' had 18 months of 20 days, plus 5 extra days at the end.",
+          "whyRight": "A solar calendar follows the Earth's journey round the Sun, which takes about 365 days. You can check it: 18 times 20 is 360, and 5 more makes 365.",
+          "whyNot": "The Maya did have a calendar of 260 days, but that was the sacred one. Neither 100 nor 1,000 days would match the seasons that farmers needed to follow."
         },
         {
           "ask": "How many days were in the sacred Maya calendar, the Tzolk'in?",
           "answer": "260",
           "wrong": ["7", "52", "365"],
-          "fact": "Both calendars fitted together in a great cycle that lasted 52 years."
+          "fact": "Both calendars fitted together in a great cycle that lasted 52 years.",
+          "whyRight": "It joined 13 numbers with 20 day names, and 13 times 20 is 260. Priests used it to choose days for ceremonies and to read what the future might bring.",
+          "whyNot": "365 days belonged to the other calendar, the Haab'. The two lined up again after 52 years, not 52 days, and 7 is the number of days in our week."
         },
         {
           "ask": "What do we call the picture-signs the Maya used for writing?",
           "answer": "Glyphs",
           "wrong": ["Runes", "Cuneiform", "Braille"],
-          "fact": "Maya glyphs could stand for whole words or for the sounds of syllables."
+          "fact": "Maya glyphs could stand for whole words or for the sounds of syllables.",
+          "whyRight": "A glyph is a carved or painted sign. The Maya had around 800 of them and arranged them in neat square blocks, which are usually read in pairs of columns.",
+          "whyNot": "Runes are the straight-lined letters of the Vikings and Anglo-Saxons. Cuneiform is wedge-shaped writing from Mesopotamia, and Braille is a modern system of raised dots."
         },
         {
           "ask": "What were Maya folding books, called codices, made from?",
           "answer": "Bark paper",
           "wrong": ["Clay tablets", "Silk", "Gold sheets"],
-          "fact": "Only four Maya codices survive today; most were destroyed in the 1500s."
+          "fact": "Only four Maya codices survive today; most were destroyed in the 1500s.",
+          "whyRight": "The inner bark of wild fig trees was soaked and beaten into thin sheets. These were coated with white plaster to give a smooth surface and folded like a concertina.",
+          "whyNot": "Clay tablets were used in Mesopotamia, and silk was used in China. Gold was too precious and heavy for books, and it was not common in Maya lands."
         },
         {
           "ask": "Which beans did the Maya grind to make a frothy drink?",
           "answer": "Cacao beans",
           "wrong": ["Coffee beans", "Baked beans", "Broad beans"],
-          "fact": "The Maya poured the drink from pot to pot to make froth on top."
+          "fact": "The Maya poured the drink from pot to pot to make froth on top.",
+          "whyRight": "Cacao trees grow in the warm, shady forests of Central America. The beans were dried, roasted and ground to a paste, then mixed with water and spices.",
+          "whyNot": "Coffee came from Africa and reached the Americas much later. Baked beans are a modern tinned food, and broad beans came from Europe and the Middle East."
         },
         {
           "ask": "Besides making drinks, how were cacao beans sometimes used?",
           "answer": "As money",
           "wrong": ["As glue", "As fuel", "As toys"],
-          "fact": "Cacao beans are what we still use to make chocolate today."
+          "fact": "Cacao beans are what we still use to make chocolate today.",
+          "whyRight": "The beans were small, easy to count and wanted by everyone, and they did not spoil quickly. Those are useful qualities for money, so they could be swapped for food or cloth.",
+          "whyNot": "The beans are not sticky enough to be glue, and wood was far easier to burn. They were also much too valuable to be used as toys."
         },
         {
           "ask": "Which planet did Maya astronomers track very carefully?",
           "answer": "Venus",
           "wrong": ["Neptune", "Uranus", "Pluto"],
-          "fact": "A Maya book called the Dresden Codex has tables showing when Venus would appear."
+          "fact": "A Maya book called the Dresden Codex has tables showing when Venus would appear.",
+          "whyRight": "It is the brightest planet and appears as a morning or evening star. The Maya linked it with war, so they worked out its pattern to choose the right time for battles and ceremonies.",
+          "whyNot": "Uranus, Neptune and Pluto are so far away that they were only discovered using telescopes. The Maya studied the sky with their eyes alone."
         }
       ]
     },
@@ -747,62 +915,86 @@
         {
           "ask": "Stone pyramid cities home to tens of thousands",
           "answer": "Maya",
-          "fact": "Big Maya cities had plazas, palaces and pyramids built from limestone."
+          "fact": "Big Maya cities had plazas, palaces and pyramids built from limestone.",
+          "whyRight": "The rulers of these cities could organise huge numbers of workers. Feeding so many people needed clever farming, including terraces and raised fields in wet ground.",
+          "whyNot": "The Anglo-Saxons mostly lived in small villages, and their towns held only a few thousand people. They did not build pyramids, and most of their homes were made of wood."
         },
         {
           "ask": "Fields of maize",
           "answer": "Maya",
-          "fact": "Maize was ground into dough to make tortillas and tamales."
+          "fact": "Maize was ground into dough to make tortillas and tamales.",
+          "whyRight": "Maize was first grown in Mexico, so it was the natural crop for this region. It was so important that the Maya worshipped a maize god.",
+          "whyNot": "No one in Europe knew about maize until explorers brought it back after 1492. Anglo-Saxon farmers grew crops such as wheat, barley, oats and rye."
         },
         {
           "ask": "Jaguars prowling the rainforest",
           "answer": "Maya",
-          "fact": "Maya kings sometimes wore jaguar skins to show their power."
+          "fact": "Maya kings sometimes wore jaguar skins to show their power.",
+          "whyRight": "Jaguars are big cats that live in the Americas and need forest and water to hunt. Their strength and skill at night made them a symbol of power.",
+          "whyNot": "There were no wild jaguars or rainforests in Anglo-Saxon England. The woodland there was home to animals such as wolves, deer and wild boar."
         },
         {
           "ask": "A shell symbol meaning zero",
           "answer": "Maya",
-          "fact": "Zero let Maya astronomers write down very large numbers."
+          "fact": "Zero let Maya astronomers write down very large numbers.",
+          "whyRight": "The Maya used place value, where the position of a symbol changes its worth. That kind of system needs a sign to show that a place is empty.",
+          "whyNot": "The Anglo-Saxons used Roman numerals, which had no sign for zero. The idea reached England from India and the Islamic world, hundreds of years later."
         },
         {
           "ask": "A frothy chocolate drink",
           "answer": "Maya",
-          "fact": "Maya chocolate was bitter, not sweet, and was sometimes flavoured with chilli."
+          "fact": "Maya chocolate was bitter, not sweet, and was sometimes flavoured with chilli.",
+          "whyRight": "Chocolate comes from cacao, a tree that grew in Maya lands. The drink was served at feasts and ceremonies and was especially enjoyed by important people.",
+          "whyNot": "Cacao did not reach Europe until the 1500s, long after the Anglo-Saxon period. At their feasts, people drank ale and mead instead."
         },
         {
           "ask": "Ball courts for a sacred game",
           "answer": "Maya",
-          "fact": "Ball courts had long sloping walls, and some had stone rings high up."
+          "fact": "Ball courts had long sloping walls, and some had stone rings high up.",
+          "whyRight": "The game was part of their religion as well as a sport. It was linked with a story of hero twins who played against the lords of the underworld.",
+          "whyNot": "The Anglo-Saxons enjoyed wrestling, board games and riddles. They did not build stone courts, and they had no rubber to make bouncing balls."
         },
         {
           "ask": "Small villages of wooden, thatched houses",
           "answer": "Anglo-Saxons",
-          "fact": "Most Anglo-Saxon villages had only a few families living in them."
+          "fact": "Most Anglo-Saxon villages had only a few families living in them.",
+          "whyRight": "England had plenty of timber, and straw or reeds for roofs. Most people were farmers, so they lived in small groups close to their fields.",
+          "whyNot": "Ordinary Maya families also lived in thatched homes, so this is an easy mix-up. The better clue is that the Maya are known for large cities, while small villages were typical of Anglo-Saxon England."
         },
         {
           "ask": "Fields of wheat and barley",
           "answer": "Anglo-Saxons",
-          "fact": "Wheat was baked into bread, and barley was used for brewing ale."
+          "fact": "Wheat was baked into bread, and barley was used for brewing ale.",
+          "whyRight": "These crops suit a cool, damp climate like England's. They had been grown in Britain since the first farmers arrived in the New Stone Age.",
+          "whyNot": "Wheat and barley were unknown in the Americas until Europeans took them there. Maya farmers grew maize, beans and squash."
         },
         {
           "ask": "Wolves roaming the woodland",
           "answer": "Anglo-Saxons",
-          "fact": "Wolves still lived wild in England in Anglo-Saxon times."
+          "fact": "Wolves still lived wild in England in Anglo-Saxon times.",
+          "whyRight": "Large areas of woodland and few people gave wolves space to live. The Anglo-Saxons even used wulf in names, such as Wulfstan, because the animal was seen as strong.",
+          "whyNot": "The Maya lived in tropical rainforest, where the great hunter was the jaguar. The word woodland also suggests the cooler forests of northern Europe."
         },
         {
           "ask": "Roman numerals, with no zero",
           "answer": "Anglo-Saxons",
-          "fact": "Monks wrote numbers using Roman letters such as I, V, X and C."
+          "fact": "Monks wrote numbers using Roman letters such as I, V, X and C.",
+          "whyRight": "Latin was the language of the Church, so Roman numerals came with it. They work by adding and subtracting letters, which makes long sums very awkward.",
+          "whyNot": "The Maya had their own system of dots, bars and a shell for zero. They had no contact with Rome, so they never used its numerals."
         },
         {
           "ask": "Mead made from honey",
           "answer": "Anglo-Saxons",
-          "fact": "Mead was drunk at feasts in a lord's great hall."
+          "fact": "Mead was drunk at feasts in a lord's great hall.",
+          "whyRight": "Honey was the main sweet food in England, as sugar was not known there. Mixing it with water and leaving it to ferment turned it into an alcoholic drink.",
+          "whyNot": "The Maya did keep bees and make a honey drink of their own. But mead is an Old English word, and the drink belongs to the feasting halls of the Anglo-Saxons."
         },
         {
           "ask": "Monks copying books in Latin",
           "answer": "Anglo-Saxons",
-          "fact": "Monks wrote with quill pens on parchment made from animal skin."
+          "fact": "Monks wrote with quill pens on parchment made from animal skin.",
+          "whyRight": "Before printing, every book had to be copied by hand. Monasteries became centres of learning, and Latin was used by the Church all across western Europe.",
+          "whyNot": "Maya scribes wrote in their own glyphs on bark paper. Christian monks and the Latin language only reached Maya lands with the Spanish in the 1500s."
         }
       ]
     },
@@ -828,25 +1020,33 @@
           "ask": "When did Queen Victoria reign?",
           "answer": "1837 to 1901",
           "wrong": ["1066 to 1087", "1558 to 1603", "1952 to 2022"],
-          "fact": "Victoria reigned for 63 years, longer than any British monarch before her."
+          "fact": "Victoria reigned for 63 years, longer than any British monarch before her.",
+          "whyRight": "She became queen at 18, when her uncle William IV died without a living child to follow him. The years of her reign give the Victorian period its name.",
+          "whyNot": "1066 to 1087 was the reign of William the Conqueror, and 1558 to 1603 was Elizabeth I. Elizabeth II reigned from 1952 to 2022."
         },
         {
           "ask": "Which father and son built the famous steam engine Rocket in 1829?",
           "answer": "The Stephensons",
           "wrong": ["The Wright brothers", "The Brunels", "The Darwins"],
-          "fact": "Rocket won the Rainhill Trials, reaching about 30 miles per hour."
+          "fact": "Rocket won the Rainhill Trials, reaching about 30 miles per hour.",
+          "whyRight": "George Stephenson was an expert railway engineer, and his son Robert led the building of the engine. Its many boiler tubes heated water quickly, giving more steam and more speed.",
+          "whyNot": "The Wright brothers built an aeroplane in 1903. Marc and Isambard Brunel were father and son engineers too, but they are known for a tunnel under the Thames. Charles Darwin was a scientist."
         },
         {
           "ask": "Which engineer built the Great Western Railway?",
           "answer": "Isambard Brunel",
           "wrong": ["Thomas Telford", "Charles Darwin", "Michael Faraday"],
-          "fact": "Brunel also designed the SS Great Britain, one of the first big iron ships with a propeller."
+          "fact": "Brunel also designed the SS Great Britain, one of the first big iron ships with a propeller.",
+          "whyRight": "He planned the route from London to Bristol to be as level as possible, so trains could run fast and smoothly. He designed its bridges, tunnels and stations as well.",
+          "whyNot": "Thomas Telford was a great builder of roads, bridges and canals, a little earlier. Charles Darwin studied living things, and Michael Faraday explored electricity."
         },
         {
           "ask": "Which fuel was burned to power most Victorian steam engines?",
           "answer": "Coal",
           "wrong": ["Petrol", "Sunlight", "Batteries"],
-          "fact": "Burning coal boiled water, and the steam pushed pistons to make engines move."
+          "fact": "Burning coal boiled water, and the steam pushed pistons to make engines move.",
+          "whyRight": "Britain had huge amounts of coal underground, and it gives out far more heat than wood. This is one reason why factories and railways grew so quickly here.",
+          "whyNot": "Petrol engines only appeared near the end of Victoria's reign. Batteries of the time were too weak, and sunlight could not boil enough water to drive a train."
         },
         {
           "ask": "In which giant glass building was the Great Exhibition of 1851 held?",
@@ -856,25 +1056,33 @@
             "Westminster Abbey",
             "The Tower of London"
           ],
-          "fact": "The Crystal Palace was built of iron and glass in Hyde Park, London."
+          "fact": "The Crystal Palace was built of iron and glass in Hyde Park, London.",
+          "whyRight": "A magazine gave the building its nickname because it sparkled like crystal. Its parts were made in factories and bolted together, so it went up in only a few months.",
+          "whyNot": "Buckingham Palace is a royal home, and Westminster Abbey is a church. The Tower of London is a castle begun by the Normans, so all three are mostly stone."
         },
         {
           "ask": "Which member of the royal family helped organise the Great Exhibition?",
           "answer": "Prince Albert",
           "wrong": ["Prince Charles", "King Henry VIII", "Lord Nelson"],
-          "fact": "Over six million visits were made to the exhibition in under six months."
+          "fact": "Over six million visits were made to the exhibition in under six months.",
+          "whyRight": "Albert was Queen Victoria's husband and was very interested in science, art and industry. He hoped that the exhibition would bring nations together and show off new inventions.",
+          "whyNot": "Henry VIII died in 1547, and Prince Charles was not born until 1948. Lord Nelson was a naval hero, not a royal, and he died in 1805."
         },
         {
           "ask": "What was the Penny Black, first used in 1840?",
           "answer": "A postage stamp",
           "wrong": ["A steam train", "A penny coin", "A top hat"],
-          "fact": "It was the world's first sticky postage stamp, showing the young Queen Victoria."
+          "fact": "It was the world's first sticky postage stamp, showing the young Queen Victoria.",
+          "whyRight": "It cost one penny and was printed in black, which explains its name. Before it, the person receiving a letter usually had to pay, so posting became cheaper and simpler.",
+          "whyNot": "The word penny makes a coin seem likely, but here it tells you the price. A steam train and a top hat are Victorian things too, but neither was sold for a penny."
         },
         {
           "ask": "Who invented the telephone in 1876?",
           "answer": "Alexander Graham Bell",
           "wrong": ["Thomas Edison", "Charles Babbage", "Michael Faraday"],
-          "fact": "Bell was born in Edinburgh, Scotland, and later moved to Canada and the USA."
+          "fact": "Bell was born in Edinburgh, Scotland, and later moved to Canada and the USA.",
+          "whyRight": "He taught deaf people and studied how sound works. He found a way to turn the vibrations of a voice into an electric signal and then back into sound.",
+          "whyNot": "Thomas Edison worked on the light bulb and recorded sound. Charles Babbage designed an early computer, and Michael Faraday discovered how to make electricity using magnets."
         },
         {
           "ask": "Why did many factory and mine owners hire young children?",
@@ -884,25 +1092,33 @@
             "The law said so",
             "They asked to go"
           ],
-          "fact": "Small children could crawl under machines and through narrow tunnels in mines."
+          "fact": "Small children could crawl under machines and through narrow tunnels in mines.",
+          "whyRight": "Owners wanted to make as much profit as they could, and poor families needed every penny. As there were few laws at first, children worked long, dangerous hours for tiny wages.",
+          "whyNot": "Children are not stronger than adults. No law said they must be hired; new laws tried to protect them. Most worked because their families were poor, not because they wished to."
         },
         {
           "ask": "What were the laws passed to protect children in factories called?",
           "answer": "Factory Acts",
           "wrong": ["Magna Carta", "Corn Laws", "Highway Code"],
-          "fact": "The Factory Act of 1833 banned children under 9 from working in textile mills."
+          "fact": "The Factory Act of 1833 banned children under 9 from working in textile mills.",
+          "whyRight": "An act is a law passed by Parliament. People such as Lord Shaftesbury campaigned for these, and inspectors were sent to check that factory owners obeyed.",
+          "whyNot": "Magna Carta was agreed by King John in 1215. The Corn Laws were about the price of grain, and the Highway Code gives rules for using the road."
         },
         {
           "ask": "From 1880, what did all children aged 5 to 10 have to do?",
           "answer": "Go to school",
           "wrong": ["Get a job", "Join the army", "Learn to ride"],
-          "fact": "Victorian pupils often wrote on slates with chalk and copied from the blackboard."
+          "fact": "Victorian pupils often wrote on slates with chalk and copied from the blackboard.",
+          "whyRight": "Earlier laws had set up more schools, but many children still worked. Making lessons compulsory meant that every child had a chance to learn reading, writing and arithmetic.",
+          "whyNot": "The law was meant to keep young children out of work, not to give them jobs. They were too young for the army, and riding was mostly for wealthier families."
         },
         {
           "ask": "Which Victorian author wrote Oliver Twist?",
           "answer": "Charles Dickens",
           "wrong": ["William Shakespeare", "Roald Dahl", "Beatrix Potter"],
-          "fact": "Dickens worked in a boot-polish factory when he was just 12 years old."
+          "fact": "Dickens worked in a boot-polish factory when he was just 12 years old.",
+          "whyRight": "The story follows a poor orphan in a workhouse and on the streets of London. Its author had known poverty himself and wanted readers to care about it.",
+          "whyNot": "Shakespeare wrote plays in Tudor and Stuart times. Beatrix Potter was born a Victorian but wrote about Peter Rabbit in the 1900s, and Roald Dahl wrote in the 20th century."
         }
       ]
     }

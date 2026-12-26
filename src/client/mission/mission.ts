@@ -4,6 +4,7 @@ import {
   type CapitalLetterDifficulty,
 } from "../../curriculum/capital-letters.js";
 import type { AdditionQuestion } from "../../curriculum/adding-to-20.js";
+import type { AnswerExplanation } from "../../curriculum/answer-explanations.js";
 import type { BlockMeasureQuestion } from "../../curriculum/block-measures.js";
 import type { HeightExtreme } from "../../curriculum/comparing-heights.js";
 import type { CountingInStepsQuestion } from "../../curriculum/counting-in-steps.js";
@@ -61,6 +62,11 @@ import type { TakingAwayQuestion } from "../../curriculum/taking-away-within-20.
 import type { MapPicture } from "../../curriculum/treasure-map.js";
 import type { ClockQuestion } from "../../curriculum/telling-the-time.js";
 import { formatNumber } from "../../curriculum/number-format.js";
+import {
+  explainCapitalLetter,
+  explainSound,
+  explainTimeline,
+} from "./letter-sound-and-timeline-explanations.js";
 import type {
   LabGame,
   LabModel,
@@ -144,6 +150,7 @@ export interface MissionQuestion {
   prompt: QuestionPrompt;
   choices: string[];
   answer: string;
+  explanation: AnswerExplanation;
 }
 
 export interface MissionActivity {
@@ -184,11 +191,17 @@ export interface FinishedActivity {
   secondsSpent: number;
 }
 
+/**
+ * A question is settled by its right answer, or by the last wrong choice,
+ * when only the right answer is left and there is nothing more to try. Its
+ * progress is the question after it.
+ */
 export type AnswerOutcome =
   | { kind: "wrong"; progress: MissionProgress }
   | {
-      kind: "right";
+      kind: "right" | "answer-shown";
       progress: MissionProgress;
+      wrongChoices: string[];
       answeredQuestion: AnsweredQuestion;
       finishedActivity: FinishedActivity | undefined;
     };
@@ -246,6 +259,12 @@ export const buildChoices = (
   return shuffle([answer, ...distractors], random);
 };
 
+export const listWrongChoices = ({
+  choices,
+  answer,
+}: Pick<MissionQuestion, "choices" | "answer">): string[] =>
+  choices.filter((choice) => choice !== answer);
+
 export const buildLetterMatchMission = ({
   random,
   buildId,
@@ -263,9 +282,17 @@ export const buildLetterMatchMission = ({
     questions: shuffle(buildCapitalLetterQuestions(difficulty), random)
       .slice(0, questionsPerActivity)
       .map(({ smallLetter, capitalLetter }) => ({
-        prompt: { kind: "capital-letter", smallLetter },
+        prompt: { kind: "capital-letter" as const, smallLetter },
         choices: buildChoices(capitalLetter, listCapitalLetters(), random),
         answer: capitalLetter,
+      }))
+      .map((question) => ({
+        ...question,
+        explanation: explainCapitalLetter(
+          question.prompt.smallLetter,
+          question.answer,
+          listWrongChoices(question),
+        ),
       })),
   })),
 });
@@ -284,11 +311,15 @@ const buildMusicQuestion = (
   difficulty: MusicDifficulty,
   random: () => number,
 ): MissionQuestion => {
-  const { prompt, choices, answer } = game.buildQuestion(difficulty, random);
+  const { prompt, choices, answer, whyRight, whyNot } = game.buildQuestion(
+    difficulty,
+    random,
+  );
   return {
     prompt: { kind: "music", music: prompt },
     choices: game.hasFixedChoiceOrder ? choices : shuffle(choices, random),
     answer,
+    explanation: { whyRight, whyNot },
   };
 };
 
@@ -334,12 +365,21 @@ export const buildMusicMission = (
 };
 
 const buildComputingMissionQuestion = (
-  { ask, scene, hint, answer, distractors }: ComputingQuestion,
+  {
+    ask,
+    scene,
+    hint,
+    answer,
+    distractors,
+    whyRight,
+    whyNot,
+  }: ComputingQuestion,
   random: () => number,
 ): MissionQuestion => ({
   prompt: { kind: "computing", ask, scene, hint },
   choices: buildChoices(answer, distractors, random),
   answer,
+  explanation: { whyRight, whyNot },
 });
 
 const listComputingQuestionsPerActivity = (
@@ -411,10 +451,11 @@ export const buildEnglishMission = (
       gameType,
       questions: shuffle(questions, random)
         .slice(0, questionsPerActivity)
-        .map(({ prompt, answer, slips }) => ({
+        .map(({ prompt, answer, slips, whyRight, whyNot }) => ({
           prompt: { kind: "english", english: prompt },
           choices: buildChoices(answer, slips, random),
           answer,
+          explanation: { whyRight, whyNot },
         })),
     })),
   };
@@ -451,6 +492,7 @@ const buildLabActivity = (
       },
       choices: buildLabChoices({ ...question, station: game.station }, random),
       answer: question.answer,
+      explanation: { whyRight: question.whyRight, whyNot: question.whyNot },
     })),
 });
 
@@ -563,11 +605,19 @@ const buildListenAndPickActivity = (
     id: buildId(),
     skillId: skill.id,
     gameType: "listen-and-pick",
-    questions: Array.from({ length: questionsPerActivity }, () => ({
-      prompt: { kind: "sound", sound },
-      choices: buildChoices(answer, distractorPool, random),
-      answer,
-    })),
+    questions: Array.from({ length: questionsPerActivity }, () => {
+      const choices = buildChoices(answer, distractorPool, random);
+      return {
+        prompt: { kind: "sound", sound },
+        choices,
+        answer,
+        explanation: explainSound(
+          sound,
+          answer,
+          listWrongChoices({ choices, answer }),
+        ),
+      };
+    }),
   };
 };
 
@@ -610,10 +660,11 @@ const buildPhonicsGameActivity = (
   gameType: "phonics-games",
   questions: shuffle(phonicsGame.questions, random)
     .slice(0, questionsPerActivity)
-    .map(({ prompt, answer, distractors }) => ({
+    .map(({ prompt, answer, distractors, whyRight, whyNot }) => ({
       prompt: { kind: "phonics-word", ask: phonicsGame.ask, text: prompt },
       choices: shuffle([answer, ...distractors], random),
       answer,
+      explanation: { whyRight, whyNot },
     })),
 });
 
@@ -642,17 +693,20 @@ const buildGeographyGameActivity = (
   id: buildId(),
   skillId: geographyGame.skillId,
   gameType: "geography-games",
-  questions: questions.map(({ ask, show, answer, wrongAnswers }) => ({
-    prompt: { kind: "geography", ask, show },
-    choices: shuffle(
-      [
-        answer,
-        ...shuffle(wrongAnswers, random).slice(0, choicesPerQuestion - 1),
-      ],
-      random,
-    ),
-    answer,
-  })),
+  questions: questions.map(
+    ({ ask, show, answer, wrongAnswers, whyRight, whyNot }) => ({
+      prompt: { kind: "geography", ask, show },
+      choices: shuffle(
+        [
+          answer,
+          ...shuffle(wrongAnswers, random).slice(0, choicesPerQuestion - 1),
+        ],
+        random,
+      ),
+      answer,
+      explanation: { whyRight, whyNot },
+    }),
+  ),
 });
 
 export const buildGeographyGameMission = (
@@ -707,10 +761,13 @@ const buildTimelineQuestions = (
     .toSorted((first, second) => first.order - second.order);
   return chosenEvents.slice(0, questionsPerActivity).map((event, position) => {
     const laterEvents = chosenEvents.slice(position + 1);
-    const choices = shuffle(
-      [event, ...shuffle(laterEvents, random).slice(0, choicesPerQuestion - 1)],
-      random,
-    ).map(({ label }) => label);
+    const offeredLaterEvents = shuffle(laterEvents, random).slice(
+      0,
+      choicesPerQuestion - 1,
+    );
+    const choices = shuffle([event, ...offeredLaterEvents], random).map(
+      ({ label }) => label,
+    );
     return {
       prompt: buildHistoryPrompt(
         quest,
@@ -722,6 +779,7 @@ const buildTimelineQuestions = (
       ),
       choices,
       answer: event.label,
+      explanation: explainTimeline(event, offeredLaterEvents),
     };
   });
 };
@@ -732,16 +790,20 @@ const buildAskedQuestions = (
 ): MissionQuestion[] => {
   switch (quest.play) {
     case "quiz":
-      return quest.questions.map(({ ask, answer, wrong, fact }) => ({
-        prompt: buildHistoryPrompt(quest, ask, fact),
-        choices: shuffle([answer, ...wrong], random),
-        answer,
-      }));
+      return quest.questions.map(
+        ({ ask, answer, wrong, fact, whyRight, whyNot }) => ({
+          prompt: buildHistoryPrompt(quest, ask, fact),
+          choices: shuffle([answer, ...wrong], random),
+          answer,
+          explanation: { whyRight, whyNot },
+        }),
+      );
     case "sort":
-      return quest.questions.map(({ ask, answer, fact }) => ({
+      return quest.questions.map(({ ask, answer, fact, whyRight, whyNot }) => ({
         prompt: buildHistoryPrompt(quest, ask, fact),
         choices: [...quest.bins],
         answer,
+        explanation: { whyRight, whyNot },
       }));
   }
 };
@@ -854,24 +916,26 @@ export const answerQuestion = (
     mission,
     progress,
   );
-  if (choice !== question.answer) {
-    return {
-      kind: "wrong",
-      progress: remainingChoices.includes(choice)
-        ? { ...progress, wrongChoices: [...progress.wrongChoices, choice] }
-        : progress,
-    };
+  const isRight = choice === question.answer;
+  const wrongChoices =
+    isRight || !remainingChoices.includes(choice)
+      ? progress.wrongChoices
+      : [...progress.wrongChoices, choice];
+  const isEveryTryUsed = wrongChoices.length >= question.choices.length - 1;
+  if (!isRight && !isEveryTryUsed) {
+    return { kind: "wrong", progress: { ...progress, wrongChoices } };
   }
 
-  const wrongAnswerCount = progress.wrongChoices.length;
+  const wrongAnswerCount = wrongChoices.length;
   const next = moveOnFrom(mission, progress, now);
   return {
-    kind: "right",
+    kind: isRight ? "right" : "answer-shown",
     progress: next.progress,
+    wrongChoices,
     answeredQuestion: {
       activityId: activity.id,
       skillId: activity.skillId,
-      isRightFirstTime: wrongAnswerCount === 0,
+      isRightFirstTime: isRight && wrongAnswerCount === 0,
       wrongAnswerCount,
     },
     finishedActivity: next.isActivityFinished

@@ -604,6 +604,10 @@ export const frostIsleQuest: IslandQuest = {
           "In a hot, sandy desert",
         ],
         answer: 0,
+        whyRight:
+          "The Poles are at the very top and bottom of the Earth. The Sun's rays are weak there, so it stays icy cold.",
+        whyNot:
+          "The Equator is the line around the middle of the Earth, where it is hot. A hot, sandy desert gets lots of strong sunshine.",
         curriculumLink:
           "Year 2 Geography: identify the location of hot and cold areas of the world in relation to the Equator and the North and South Poles",
       },
@@ -647,6 +651,10 @@ export const frostIsleQuest: IslandQuest = {
           "The rubber hose stretches to fit over the pipe. Which of these can you stretch?",
         choices: ["A rubber band", "A glass jar", "A stone"],
         answer: 0,
+        whyRight:
+          "Rubber is a stretchy material. You can pull a rubber band longer, and it springs back when you let go.",
+        whyNot:
+          "Glass is hard and stiff, so a jar would break if you bent it. A stone is hard too, and pulling it does not change its shape.",
         curriculumLink:
           "Year 2 Science: find out how the shapes of solid objects made from some materials can be changed by squashing, bending, twisting and stretching",
       },
@@ -694,6 +702,10 @@ export const frostIsleQuest: IslandQuest = {
           "Sweets, snow and music",
         ],
         answer: 0,
+        whyRight:
+          "All animals must drink, eat and breathe. Without water, food and air, their bodies would stop working.",
+        whyNot:
+          "Toys, hats, books and music are nice to have, but we can live without them. Sweets and snow are not things every animal needs.",
         curriculumLink:
           "Year 2 Science: find out about and describe the basic needs of animals, including humans, for survival (water, food and air)",
       },
@@ -737,6 +749,10 @@ export const frostIsleQuest: IslandQuest = {
           "Penguins are suited to living in cold, icy places. Which of these animals also lives in a cold, icy habitat?",
         choices: ["A polar bear", "A camel", "A parrot"],
         answer: 0,
+        whyRight:
+          "A habitat is the place where an animal lives. Polar bears live in the icy Arctic, and their thick fur and fat keep them warm.",
+        whyNot:
+          "A camel is suited to hot, dry deserts. Most parrots live in warm places, such as rainforests.",
         curriculumLink:
           "Year 2 Science: identify that most living things live in habitats to which they are suited and describe how different habitats provide for the basic needs of different kinds of animals and plants",
       },
@@ -780,6 +796,10 @@ export const frostIsleQuest: IslandQuest = {
           "Each chair on the ski lift holds 5 people. How many people can ride on 3 chairs?",
         choices: ["15", "8", "10"],
         answer: 0,
+        whyRight:
+          "There are 3 chairs with 5 people on each. Count in fives: 5, 10, 15. So 3 times 5 is 15.",
+        whyNot:
+          "8 is what you get if you add 3 and 5. 10 people would fill only 2 chairs, so one chair was missed out.",
         curriculumLink:
           "Year 2 Maths: recall and use multiplication and division facts for the 2, 5 and 10 multiplication tables",
       },
@@ -823,6 +843,10 @@ export const frostIsleQuest: IslandQuest = {
           "The short hand is just past 3 and the long hand points to 4. What time does the cuckoo clock show?",
         choices: ["Twenty past 3", "Four o'clock", "Quarter to 4"],
         answer: 0,
+        whyRight:
+          "Each number on the clock is 5 minutes for the long hand. At 4 it shows 5, 10, 15, 20 minutes past. The short hand is just past 3, so it is twenty past 3.",
+        whyNot:
+          "At four o'clock, the short hand points to 4 and the long hand to 12. At quarter to 4, the long hand points to 9.",
         curriculumLink:
           "Year 2 Maths: tell and write the time to five minutes, including quarter past/to the hour and draw the hands on a clock face to show these times",
       },
@@ -866,6 +890,10 @@ export const frostIsleQuest: IslandQuest = {
           "The cake is cut into 4 equal pieces. What fraction of the cake is one piece?",
         choices: ["One quarter (1/4)", "One half (1/2)", "One third (1/3)"],
         answer: 0,
+        whyRight:
+          "The cake has 4 equal pieces and you are looking at 1 of them. One out of 4 equal parts is called a quarter.",
+        whyNot:
+          "One half is 1 of 2 equal parts, so it would be a bigger piece. One third is 1 of 3 equal parts.",
         curriculumLink:
           "Year 2 Maths: recognise, find, name and write fractions 1/3, 1/4, 2/4 and 3/4 of a length, shape, set of objects or quantity",
       },
@@ -909,6 +937,10 @@ export const frostIsleQuest: IslandQuest = {
           "The statue is of Matthew Henson, a brave explorer. In 1909 he was one of the first people to reach which place?",
         choices: ["The North Pole", "The Moon", "The top of a volcano"],
         answer: 0,
+        whyRight:
+          "Matthew Henson explored the icy Arctic with Robert Peary. In 1909 their team travelled by sledge to reach the North Pole.",
+        whyNot:
+          "Nobody walked on the Moon until 1969, which was 60 years later. Henson was famous for exploring ice and snow, not for climbing volcanoes.",
         curriculumLink:
           "Year 2 History: the lives of significant individuals in the past who have contributed to national and international achievements, such as the polar explorer Matthew Henson",
       },
@@ -956,6 +988,10 @@ export const frostIsleQuest: IslandQuest = {
           "A noise a robot makes",
         ],
         answer: 0,
+        whyRight:
+          "An algorithm is a list of clear steps in the right order. The robot follows each step to get its job done.",
+        whyNot:
+          "A snowflake is a tiny piece of ice that falls from the sky. A robot may beep, but a noise does not tell it what steps to follow.",
         curriculumLink:
           "Year 2 Computing: understand what algorithms are, how they are implemented as programs on digital devices, and that programs execute by following precise and unambiguous instructions",
       },
@@ -998,6 +1034,10 @@ export const frostIsleQuest: IslandQuest = {
         prompt: "Add the suffix -ful to the word help. Which word do you make?",
         choices: ["helpful", "helpless", "helping"],
         answer: 0,
+        whyRight:
+          "A suffix is a group of letters added to the end of a word. Put help and -ful together and you get helpful, which means giving help.",
+        whyNot:
+          "Helpless ends with the suffix -less, which means without. Helping ends with the suffix -ing.",
         curriculumLink:
           "Year 2 English: add suffixes to spell longer words, including -ment, -ness, -ful, -less and -ly",
       },

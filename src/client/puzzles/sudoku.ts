@@ -71,28 +71,37 @@ export const buildSudokuSolution = (
   );
 };
 
-const listPeers = (
+/** The squares of the row, the column and the box a square is in, in that order. */
+export const listSudokuHouses = (
   index: number,
   {
     size,
     boxRows,
     boxColumns,
   }: Pick<Sudoku, "size" | "boxRows" | "boxColumns">,
-): number[] => {
+): [number[], number[], number[]] => {
   const row = Math.floor(index / size);
   const column = index % size;
   const boxTop = row - (row % boxRows);
   const boxLeft = column - (column % boxColumns);
-  const peers = new Set<number>();
-  for (let offset = 0; offset < size; offset++) {
-    peers.add(row * size + offset);
-    peers.add(offset * size + column);
-    peers.add(
-      (boxTop + Math.floor(offset / boxColumns)) * size +
+  const offsets = Array.from({ length: size }, (_, offset) => offset);
+  return [
+    offsets.map((offset) => row * size + offset),
+    offsets.map((offset) => offset * size + column),
+    offsets.map(
+      (offset) =>
+        (boxTop + Math.floor(offset / boxColumns)) * size +
         boxLeft +
         (offset % boxColumns),
-    );
-  }
+    ),
+  ];
+};
+
+const listPeers = (
+  index: number,
+  shape: Pick<Sudoku, "size" | "boxRows" | "boxColumns">,
+): number[] => {
+  const peers = new Set(listSudokuHouses(index, shape).flat());
   peers.delete(index);
   return [...peers];
 };

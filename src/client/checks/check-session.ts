@@ -10,16 +10,18 @@ import {
 
 export type PracticeFeedback = "none" | "right" | "wrong" | "answer-shown";
 
+/** How a Child is getting on with a question that gives them hints. */
+interface QuestionTries {
+  wrongAnswerCount: number;
+  /** What they answered that wasn't right, where the answer has words. */
+  wrongAnswers: readonly string[];
+  feedback: PracticeFeedback;
+}
+
 export type CheckStage =
-  | { kind: "warming-up"; index: number; feedback: PracticeFeedback }
+  | ({ kind: "warming-up"; index: number } & QuestionTries)
   | { kind: "ready-to-start" }
-  | {
-      kind: "answering";
-      index: number;
-      startedAt: number;
-      wrongAnswerCount: number;
-      feedback: PracticeFeedback;
-    }
+  | ({ kind: "answering"; index: number; startedAt: number } & QuestionTries)
   | { kind: "pausing"; nextIndex: number; endsAt: number }
   | { kind: "finished"; finishedAt: number };
 
@@ -56,12 +58,45 @@ export const isCheckClockRunning = ({
 }: Pick<CheckSession, "way" | "isClockOff" | "format">): boolean =>
   way === "timed" && !isClockOff && format.clock.kind !== "none";
 
+const noTriesYet: QuestionTries = {
+  wrongAnswerCount: 0,
+  wrongAnswers: [],
+  feedback: "none",
+};
+
+/**
+ * Whether the current question is over and showing why its answer is right,
+ * until the Child moves on: Practice and the warm-up, never the timed paper.
+ */
+export const isCheckQuestionSettled = ({ stage }: CheckSession): boolean =>
+  (stage.kind === "answering" || stage.kind === "warming-up") &&
+  (stage.feedback === "right" || stage.feedback === "answer-shown");
+
+const addTry = (
+  { wrongAnswerCount, wrongAnswers }: QuestionTries,
+  isRight: boolean,
+  givenAnswer: string | undefined,
+): QuestionTries => {
+  if (isRight) {
+    return { wrongAnswerCount, wrongAnswers, feedback: "right" };
+  }
+  const isNewWords =
+    givenAnswer !== undefined && !wrongAnswers.includes(givenAnswer);
+  return {
+    wrongAnswerCount: wrongAnswerCount + 1,
+    wrongAnswers: isNewWords ? [...wrongAnswers, givenAnswer] : wrongAnswers,
+    feedback:
+      wrongAnswerCount + 1 >= wrongAnswersBeforeShowing
+        ? "answer-shown"
+        : "wrong",
+  };
+};
+
 const buildAnsweringStage = (index: number, now: number): CheckStage => ({
   kind: "answering",
   index,
   startedAt: now,
-  wrongAnswerCount: 0,
-  feedback: "none",
+  ...noTriesYet,
 });
 
 export const startCheckSession = (
@@ -80,7 +115,7 @@ export const startCheckSession = (
     paper,
     warmUp: isWarmingUp ? [...warmUp] : [],
     stage: isWarmingUp
-      ? { kind: "warming-up", index: 0, feedback: "none" }
+      ? { kind: "warming-up", index: 0, ...noTriesYet }
       : buildAnsweringStage(0, now),
     outcomes: [],
     paperStartedAt: now,
@@ -170,36 +205,22 @@ const isPastDeadline = (session: CheckSession, now: number): boolean => {
   return deadline !== undefined && now > deadline;
 };
 
-const answerWarmUp = (
-  session: CheckSession,
-  index: number,
-  isRight: boolean,
-): CheckSession => {
-  if (!isRight) {
-    return {
-      ...session,
-      stage: { kind: "warming-up", index, feedback: "wrong" },
-    };
-  }
-  const nextIndex = index + 1;
-  return {
-    ...session,
-    stage:
-      nextIndex >= session.warmUp.length
-        ? { kind: "ready-to-start" }
-        : { kind: "warming-up", index: nextIndex, feedback: "right" },
-  };
-};
-
 const settleQuestion = (
   session: CheckSession,
   isRight: boolean,
   now: number,
+  givenAnswer?: string,
 ): CheckStep => {
   const { stage } = session;
+  if (isCheckQuestionSettled(session)) {
+    return { session, answered: undefined };
+  }
   if (stage.kind === "warming-up") {
     return {
-      session: answerWarmUp(session, stage.index, isRight),
+      session: {
+        ...session,
+        stage: { ...stage, ...addTry(stage, isRight, givenAnswer) },
+      },
       answered: undefined,
     };
   }
@@ -208,44 +229,27 @@ const settleQuestion = (
     return { session, answered: undefined };
   }
   const millisecondsTaken = now - stage.startedAt;
-  if (session.way === "practice" && !isRight) {
-    const wrongAnswerCount = stage.wrongAnswerCount + 1;
+  const isPractice = session.way === "practice";
+  const tries = addTry(stage, isRight, givenAnswer);
+  if (isPractice && tries.feedback === "wrong") {
     return {
-      session: {
-        ...session,
-        stage: {
-          ...stage,
-          wrongAnswerCount,
-          feedback:
-            wrongAnswerCount >= wrongAnswersBeforeShowing
-              ? "answer-shown"
-              : "wrong",
-        },
-      },
+      session: { ...session, stage: { ...stage, ...tries } },
       answered: undefined,
     };
   }
   const isInTime = !isPastDeadline(session, now);
-  const wrongAnswerCount =
-    session.way === "practice" ? stage.wrongAnswerCount : isRight ? 0 : 1;
+  const { wrongAnswerCount } = tries;
   const outcome = buildOutcome(
     question,
     isRight && wrongAnswerCount === 0,
     isInTime,
     millisecondsTaken,
   );
-  const moved = moveOnFromQuestion(
-    session,
-    [...session.outcomes, outcome],
-    stage.index,
-    now,
-  );
-  const practiceFeedback: CheckSession =
-    session.way === "practice" && moved.stage.kind === "answering"
-      ? { ...moved, stage: { ...moved.stage, feedback: "right" } }
-      : moved;
+  const outcomes = [...session.outcomes, outcome];
   return {
-    session: practiceFeedback,
+    session: isPractice
+      ? { ...session, outcomes, stage: { ...stage, ...tries } }
+      : moveOnFromQuestion(session, outcomes, stage.index, now),
     answered: session.format.isParentMarked
       ? undefined
       : {
@@ -276,6 +280,7 @@ export const answerCheckQuestion = (
     session,
     isCheckAnswerRight(question, givenAnswer),
     now,
+    givenAnswer.trim(),
   );
 };
 
@@ -285,37 +290,28 @@ export const markReadAloudQuestion = (
   now: number,
 ): CheckStep => settleQuestion(session, isReadRight, now);
 
-export const moveOnFromShownAnswer = (
+/** On to the next question, once the Child has read why the answer is right. */
+export const moveOnFromSettledQuestion = (
   session: CheckSession,
   now: number,
-): CheckStep => {
+): CheckSession => {
   const { stage } = session;
-  const question = findCurrentCheckQuestion(session);
-  if (
-    stage.kind !== "answering" ||
-    stage.feedback !== "answer-shown" ||
-    question === undefined
-  ) {
-    return { session, answered: undefined };
+  if (!isCheckQuestionSettled(session)) {
+    return session;
   }
-  const outcome = buildOutcome(question, false, true, now - stage.startedAt);
-  return {
-    session: moveOnFromQuestion(
-      session,
-      [...session.outcomes, outcome],
-      stage.index,
-      now,
-    ),
-    answered: {
-      question,
-      isRightFirstTime: false,
-      wrongAnswerCount: stage.wrongAnswerCount,
-      checkAnswer: {
-        checkWay: session.way,
-        millisecondsTaken: outcome.millisecondsTaken,
-      },
-    },
-  };
+  if (stage.kind === "warming-up") {
+    const nextIndex = stage.index + 1;
+    return {
+      ...session,
+      stage:
+        nextIndex >= session.warmUp.length
+          ? { kind: "ready-to-start" }
+          : { kind: "warming-up", index: nextIndex, ...noTriesYet },
+    };
+  }
+  return stage.kind === "answering"
+    ? moveOnFromQuestion(session, session.outcomes, stage.index, now)
+    : session;
 };
 
 export const startCheckAfterWarmUp = (

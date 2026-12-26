@@ -16,27 +16,37 @@
         {
           "ask": "Research an artist, then...?",
           "answer": "Try their technique",
-          "distractors": ["Frame your work", "Evaluate it", "Sign your name"]
+          "distractors": ["Frame your work", "Evaluate it", "Sign your name"],
+          "whyRight": "Research tells you how an artist worked, but trying the technique yourself shows you how it feels and what it can do. That practical knowledge is what you carry into your own designs.",
+          "whyNot": "Framing, evaluating and signing all belong to the end of a project, when a finished piece exists. Straight after research you have gathered ideas but have not yet made anything."
         },
         {
           "ask": "Make a mood board, then...?",
           "answer": "Sketch first ideas",
-          "distractors": ["Varnish it", "Frame it", "Sell it"]
+          "distractors": ["Varnish it", "Frame it", "Sell it"],
+          "whyRight": "A mood board sets the colours, textures and feeling of a project. First sketches turn that general mood into actual shapes and layouts that you can compare and develop.",
+          "whyNot": "Varnishing protects finished paintwork, framing displays a finished piece, and selling comes later still. A mood board is only a starting point, so none of those steps make sense yet."
         },
         {
           "ask": "Draw several thumbnail sketches, then...?",
           "answer": "Choose the best idea",
-          "distractors": ["Throw them away", "Frame them", "Varnish them"]
+          "distractors": ["Throw them away", "Frame them", "Varnish them"],
+          "whyRight": "Thumbnails are small and quick so that you can explore several compositions cheaply. Comparing them side by side shows which arrangement is strongest and worth developing further.",
+          "whyNot": "Throwing them away would waste the comparison you made them for. Framing and varnishing are ways of finishing final artwork, whereas thumbnails are only rough plans."
         },
         {
           "ask": "Choose your best idea, then...?",
           "answer": "Refine it in detail",
-          "distractors": ["Start a new topic", "Rip it out", "Forget it"]
+          "distractors": ["Start a new topic", "Rip it out", "Forget it"],
+          "whyRight": "To refine means to improve something through small, careful changes. A chosen idea is still rough, so you work on its proportions, details and composition before the final piece.",
+          "whyNot": "Starting a new topic, ripping the page out or forgetting the idea would throw away the choice you have just made. A good idea only becomes strong work if you keep developing it."
         },
         {
           "ask": "Refine the idea and test materials, then...?",
           "answer": "Make the final piece",
-          "distractors": ["Make a mood board", "Research again", "Rip it out"]
+          "distractors": ["Make a mood board", "Research again", "Rip it out"],
+          "whyRight": "By this stage the design is settled and you know how the materials behave. That preparation means you can make the final piece with confidence and fewer surprises.",
+          "whyNot": "Mood boards and research belong at the beginning, when you are still searching for ideas. Ripping the work out would destroy the plan that all your testing has led to."
         },
         {
           "ask": "Make the final piece, then...?",
@@ -45,17 +55,27 @@
             "Make a mood board",
             "Do thumbnails",
             "Pick an artist"
-          ]
+          ],
+          "whyRight": "Reflecting means thinking back over the whole process. Evaluating means judging what succeeded and what you would change, which gives you a clear target for your next project.",
+          "whyNot": "Choosing an artist, making a mood board and drawing thumbnails are all planning stages. They come at the start of a project, before there is a finished piece to judge."
         },
         {
           "ask": "Draw light construction lines, then shapes, then...?",
           "answer": "Add tone and detail",
-          "distractors": ["Rub everything out", "Draw a frame", "Start again"]
+          "distractors": ["Rub everything out", "Draw a frame", "Start again"],
+          "whyRight": "Drawings usually work from general to specific. Light lines fix the proportions, shapes build the structure, and only then do tone and detail turn those shapes into convincing forms.",
+          "whyNot": "Rubbing everything out or starting again would lose the structure you have carefully built. A frame does nothing to develop the drawing itself, so it is not the next stage."
         },
         {
           "ask": "Do a 30-second pose, then a 2-minute pose, then...?",
           "answer": "A 10-minute pose",
-          "distractors": ["A 5-second pose", "No more poses", "A 1-second pose"]
+          "distractors": [
+            "A 5-second pose",
+            "No more poses",
+            "A 1-second pose"
+          ],
+          "whyRight": "The poses get longer each time. Quick ones warm up your eye and capture movement, and a 10-minute pose then gives you time to study proportion, tone and detail.",
+          "whyNot": "One-second and five-second poses are shorter, so they break the pattern of increasing time and allow almost no drawing. Stopping there would waste the warm-up."
         }
       ]
     },
@@ -73,42 +93,62 @@
         {
           "ask": "Using more than one material in an artwork is...?",
           "answer": "Mixed media",
-          "distractors": ["Monochrome", "Still life", "Impasto"]
+          "distractors": ["Monochrome", "Still life", "Impasto"],
+          "whyRight": "Mixed media combines materials, such as ink with collage, or pastel over watercolour. Each material brings its own texture and effect, so together they can do more than one alone.",
+          "whyNot": "Monochrome means using a single colour. Still life is a type of subject, showing objects that do not move. Impasto is thickly applied paint, which is only one technique."
         },
         {
           "ask": "The material an artist works with is their...?",
           "answer": "Medium",
-          "distractors": ["Genre", "Frame", "Subject"]
+          "distractors": ["Genre", "Frame", "Subject"],
+          "whyRight": "In art, medium means the material or method used, such as oil paint, clay or photography. The plural is media, which is why combining several is called mixed media.",
+          "whyNot": "Genre is the category of the work, such as portrait or landscape. The subject is what the work shows. The frame is the border that surrounds a finished picture."
         },
         {
           "ask": "Improving an idea step by step is called...?",
           "answer": "Refining",
-          "distractors": ["Erasing", "Tracing", "Framing"]
+          "distractors": ["Erasing", "Tracing", "Framing"],
+          "whyRight": "Refining means making a series of small improvements. An artist might adjust the composition, then the colours, then the details, testing each change before moving on.",
+          "whyNot": "Erasing only removes marks. Tracing copies lines that already exist without improving them. Framing presents a finished piece, so it happens once the refining is over."
         },
         {
           "ask": "The range of colours chosen for an artwork is its...?",
           "answer": "Colour palette",
-          "distractors": ["Colour wheel", "Tonal scale", "Viewfinder"]
+          "distractors": ["Colour wheel", "Tonal scale", "Viewfinder"],
+          "whyRight": "A palette is the board on which paint is mixed, and the word is also used for the set of colours an artist selects. A limited palette can make a whole artwork feel unified.",
+          "whyNot": "A colour wheel shows how all the hues are related, not one artist's choice. A tonal scale runs from light to dark. A viewfinder is a card window for choosing a composition."
         },
         {
           "ask": "Which sketchbook note evaluates the work best?",
           "answer": "More tone adds depth",
-          "distractors": ["I like it", "It is finished", "Blue is my favourite"]
+          "distractors": [
+            "I like it",
+            "It is finished",
+            "Blue is my favourite"
+          ],
+          "whyRight": "This comment identifies a technique, tone, and explains its effect, depth. Because it links a cause to a result, the artist can use it to make decisions in later work.",
+          "whyNot": "'I like it' and 'Blue is my favourite' are opinions with no reasons, so they do not show what works. 'It is finished' describes a stage of the project, not the quality of the piece."
         },
         {
           "ask": "Placing very different things side by side is...?",
           "answer": "Juxtaposition",
-          "distractors": ["Proportion", "Symmetry", "Perspective"]
+          "distractors": ["Proportion", "Symmetry", "Perspective"],
+          "whyRight": "Juxtaposition places contrasting things together so that each one makes you notice the other more. Surrealists used it to create strange meetings between everyday objects.",
+          "whyNot": "Proportion is about the size of parts compared with each other. Symmetry means that both sides match. Perspective is a way of showing depth on a flat surface."
         },
         {
           "ask": "Why keep failed experiments in a sketchbook?",
           "answer": "To learn from them",
-          "distractors": ["To fill pages", "To show off", "To copy later"]
+          "distractors": ["To fill pages", "To show off", "To copy later"],
+          "whyRight": "A failed experiment is evidence of what a material will not do, or of what needs changing. With a note beside it, you can avoid the same problem or adapt the idea later.",
+          "whyNot": "Filling pages adds nothing if you do not think about what is on them. Failed tests are not chosen to impress people, and there is little reason to copy something that did not work."
         },
         {
           "ask": "Copying part of an artist's work to learn their style is an?",
           "answer": "Artist study",
-          "distractors": ["Original", "Forgery", "Self-portrait"]
+          "distractors": ["Original", "Forgery", "Self-portrait"],
+          "whyRight": "In an artist study you copy a section of a work to discover how the artist handled line, colour or brushwork. It is openly labelled as practice, and you then use what you learnt in your own way.",
+          "whyNot": "An original is the artist's own new work. A forgery is a copy made to deceive people into thinking it is genuine. A self-portrait is an artist's picture of themselves."
         }
       ]
     },
@@ -126,42 +166,58 @@
         {
           "ask": "Strong contrast between light and dark in a painting is...?",
           "answer": "Chiaroscuro",
-          "distractors": ["Impasto", "Sgraffito", "Pointillism"]
+          "distractors": ["Impasto", "Sgraffito", "Pointillism"],
+          "whyRight": "The Italian words chiaro and scuro mean light and dark. Painters such as Caravaggio and Rembrandt used chiaroscuro to make figures look solid and scenes feel dramatic.",
+          "whyNot": "Impasto is thickly applied paint. Sgraffito means scratching through a layer to reveal another colour. Pointillism builds a picture from dots of pure colour. None of them is defined by contrast of light."
         },
         {
           "ask": "The shadow an object throws onto the table is a...?",
           "answer": "Cast shadow",
-          "distractors": ["Highlight", "Reflected light", "Mid-tone"]
+          "distractors": ["Highlight", "Reflected light", "Mid-tone"],
+          "whyRight": "A cast shadow falls on another surface because the object blocks the light. Its direction and length show where the light comes from, and it anchors the object to the table.",
+          "whyNot": "A highlight is the brightest spot on the object. Reflected light is a faint glow within its shaded side. A mid-tone is a value between light and dark. All of these appear on the object itself."
         },
         {
           "ask": "Faint light bouncing back into the shadow side is...?",
           "answer": "Reflected light",
-          "distractors": ["Cast shadow", "Highlight", "Vanishing point"]
+          "distractors": ["Cast shadow", "Highlight", "Vanishing point"],
+          "whyRight": "Light bounces off nearby surfaces, such as a tabletop, and faintly brightens the edge of the shaded side. Including it makes a drawn sphere look round instead of flat.",
+          "whyNot": "A cast shadow is the dark shape thrown onto another surface. A highlight is where light strikes most directly, not in the shaded side. A vanishing point belongs to perspective, not to light."
         },
         {
           "ask": "The brightest spot on a shiny object is the...?",
           "answer": "Highlight",
-          "distractors": ["Cast shadow", "Mid-tone", "Core shadow"]
+          "distractors": ["Cast shadow", "Mid-tone", "Core shadow"],
+          "whyRight": "A highlight appears where a shiny surface reflects the light source straight towards your eyes. Artists often leave white paper or add a touch of white paint there to suggest shine.",
+          "whyNot": "A cast shadow is the dark shape thrown onto another surface. A core shadow is the darkest band on the object itself. A mid-tone lies between the lightest and darkest values."
         },
         {
           "ask": "Which Italian painter was famous for dramatic dark scenes?",
           "answer": "Caravaggio",
-          "distractors": ["Monet", "Seurat", "Matisse"]
+          "distractors": ["Monet", "Seurat", "Matisse"],
+          "whyRight": "Caravaggio worked in Italy around 1600. He set brightly lit figures against almost black backgrounds, like actors under a spotlight, and many later painters copied this effect.",
+          "whyNot": "Monet, Seurat and Matisse were all French and worked around 300 years later. Monet and Seurat explored daylight and colour, while Matisse is known for bold, bright shapes."
         },
         {
           "ask": "Shadows fall on the side of an object...?",
           "answer": "Away from the light",
-          "distractors": ["Facing the light", "On top only", "Nowhere"]
+          "distractors": ["Facing the light", "On top only", "Nowhere"],
+          "whyRight": "Light travels in straight lines, so an object blocks it from reaching the far side. That side stays darker, and the shadow stretches in the opposite direction to the light source.",
+          "whyNot": "The side facing the light is the brightest. The top is dark only if the light comes from below. Shadows cannot be nowhere when a solid object blocks a light source."
         },
         {
           "ask": "A smooth change from light to dark is a...?",
           "answer": "Gradient",
-          "distractors": ["Collage", "Pattern", "Outline"]
+          "distractors": ["Collage", "Pattern", "Outline"],
+          "whyRight": "In a gradient, each tone blends gradually into the next with no visible steps. This makes curved surfaces look rounded, because light fades gently across a curve.",
+          "whyNot": "A collage is made by sticking materials to a surface. A pattern is made of repeated elements. An outline marks the edge of a shape, with no change from light to dark inside it."
         },
         {
           "ask": "Another word for how light or dark something is?",
           "answer": "Tone",
-          "distractors": ["Hue", "Texture", "Line"]
+          "distractors": ["Hue", "Texture", "Line"],
+          "whyRight": "Tone, which is sometimes called value, describes lightness or darkness whatever the colour is. A black-and-white photograph shows only tones, yet you can still recognise everything in it.",
+          "whyNot": "Hue is the name of a colour, such as red. Texture is how a surface feels or appears to feel. Line is a mark that travels between points, although many lines together can create tone."
         }
       ]
     },
@@ -179,27 +235,37 @@
         {
           "ask": "In two-point perspective, upright edges are drawn...?",
           "answer": "Vertical",
-          "distractors": ["Diagonal", "Curved", "Horizontal"]
+          "distractors": ["Diagonal", "Curved", "Horizontal"],
+          "whyRight": "In two-point perspective you look straight ahead, so upright edges stay parallel to your page. Only the edges that go back into the distance slope towards the two vanishing points.",
+          "whyNot": "Diagonal lines are used for the receding sides, not the uprights. Straight walls have no curved edges. Horizontal lines run from side to side, so they cannot show the height of a building."
         },
         {
           "ask": "A box drawn below the horizon line shows its...?",
           "answer": "Top",
-          "distractors": ["Underside", "Inside", "Back"]
+          "distractors": ["Underside", "Inside", "Back"],
+          "whyRight": "The horizon line represents your eye level. Anything below it is lower than your eyes, so you look down on it and see its top, as you do with a box on the floor.",
+          "whyNot": "You would see the underside only if the box were above your eye level. The inside is hidden when a box is closed and solid, and the back always faces away from you."
         },
         {
           "ask": "A box drawn above the horizon line shows its...?",
           "answer": "Underside",
-          "distractors": ["Top", "Inside", "Back"]
+          "distractors": ["Top", "Inside", "Back"],
+          "whyRight": "The horizon line represents your eye level. A box above it is higher than your eyes, so you look up at it and see its underside, like a cupboard high on a wall.",
+          "whyNot": "The top becomes visible only when the box is below your eye level. The inside is hidden when a box is closed and solid, and the back always faces away from you."
         },
         {
           "ask": "Distant hills looking paler and bluer is called...?",
           "answer": "Aerial perspective",
-          "distractors": ["Foreshortening", "Chiaroscuro", "Proportion"]
+          "distractors": ["Foreshortening", "Chiaroscuro", "Proportion"],
+          "whyRight": "The air between you and distant hills scatters light, so they lose contrast and look paler and bluer. Painters copy this effect to create depth without needing any vanishing points.",
+          "whyNot": "Foreshortening makes a form pointing towards you look shorter. Chiaroscuro is strong contrast between light and dark, which is almost the opposite effect. Proportion compares the sizes of parts."
         },
         {
           "ask": "An arm pointing at you looks shorter. This is...?",
           "answer": "Foreshortening",
-          "distractors": ["Aerial perspective", "Symmetry", "Impasto"]
+          "distractors": ["Aerial perspective", "Symmetry", "Impasto"],
+          "whyRight": "When a form points towards you, you see it end-on, so its length is squashed while the nearest part looks large. Drawing the hand big and the arm short makes the pose convincing.",
+          "whyNot": "Aerial perspective shows distance through paler, bluer colours. Symmetry means that both sides match. Impasto is thickly applied paint. None of them changes how long an arm appears."
         },
         {
           "ask": "Three-point perspective adds a third point that is...?",
@@ -208,17 +274,23 @@
             "In the foreground",
             "Off the paper left",
             "In the middle"
-          ]
+          ],
+          "whyRight": "When you look steeply up or down at a building, its upright edges also seem to close together. They meet at a third vanishing point, high above the horizon or far below it.",
+          "whyNot": "The first two points already sit on the horizon, to the left and right, so another point off to the left would not affect the uprights. A point in the middle or foreground could not make them narrow with height."
         },
         {
           "ask": "'Trompe l'oeil' is French for...?",
           "answer": "Fool the eye",
-          "distractors": ["Paint the light", "Draw the sea", "Open air"]
+          "distractors": ["Paint the light", "Draw the sea", "Open air"],
+          "whyRight": "The French words mean to deceive the eye. Trompe l'oeil paintings use accurate perspective, shadow and detail so that a flat wall might seem to have a real window in it.",
+          "whyNot": "Painting the light and drawing the sea describe subjects, not a trick. Open air is what the French phrase en plein air means, which is used for painting outdoors, so it is easy to mix up."
         },
         {
           "ask": "Making a flat drawing look 3D creates an...?",
           "answer": "Illusion of depth",
-          "distractors": ["Repeat pattern", "Colour scheme", "Mood board"]
+          "distractors": ["Repeat pattern", "Colour scheme", "Mood board"],
+          "whyRight": "An illusion is something that seems real but is not. Perspective, overlapping, tone and changes of size persuade your brain that a flat page goes back into space.",
+          "whyNot": "A repeat pattern usually makes a surface look flat and decorative. A colour scheme is a chosen set of colours. A mood board is a collection of ideas. None of them has to suggest depth."
         }
       ]
     },
@@ -236,42 +308,58 @@
         {
           "ask": "Which paint is see-through and built up in thin layers?",
           "answer": "Watercolour",
-          "distractors": ["Gouache", "Acrylic", "Poster paint"]
+          "distractors": ["Gouache", "Acrylic", "Poster paint"],
+          "whyRight": "Watercolour is transparent, so light passes through and reflects off the white paper. Artists build richer colour by letting one thin layer dry and then adding another over it.",
+          "whyNot": "Gouache and poster paint are opaque, so they cover what lies beneath. Acrylic can be thinned with water, but it is usually used as a thicker paint that covers well."
         },
         {
           "ask": "Which paint is water-based, opaque and matt?",
           "answer": "Gouache",
-          "distractors": ["Watercolour", "Oil paint", "Ink"]
+          "distractors": ["Watercolour", "Oil paint", "Ink"],
+          "whyRight": "Gouache is similar to watercolour but contains more pigment and often a white filler. That makes it opaque, so it covers what is underneath, and it dries to a flat, matt finish.",
+          "whyNot": "Watercolour is water-based too, but it is transparent. Oil paint is mixed with oil, not water, and often looks glossy. Ink is a thin liquid that is usually transparent."
         },
         {
           "ask": "Which paint dries fast and is waterproof once dry?",
           "answer": "Acrylic",
-          "distractors": ["Watercolour", "Oil paint", "Gouache"]
+          "distractors": ["Watercolour", "Oil paint", "Gouache"],
+          "whyRight": "Acrylic paint contains a type of plastic. As the water evaporates, the plastic forms a tough film that water cannot dissolve, so you can paint over it without disturbing it.",
+          "whyNot": "Watercolour and gouache dry quickly but can be softened again with water, so they are not waterproof. Oil paint resists water once it is dry, but it dries very slowly."
         },
         {
           "ask": "Which paint dries very slowly, so it can be blended for days?",
           "answer": "Oil paint",
-          "distractors": ["Acrylic", "Watercolour", "Gouache"]
+          "distractors": ["Acrylic", "Watercolour", "Gouache"],
+          "whyRight": "Oil paint hardens by reacting slowly with oxygen in the air instead of losing water. It stays workable for days, which allows very smooth blending and later changes.",
+          "whyNot": "Acrylic, watercolour and gouache are all water-based. They dry as soon as their water evaporates, often within minutes, so there is little time to blend them."
         },
         {
           "ask": "Which is best for fine, permanent lines?",
           "answer": "Pen and ink",
-          "distractors": ["Charcoal", "Soft pastel", "Chalk"]
+          "distractors": ["Charcoal", "Soft pastel", "Chalk"],
+          "whyRight": "A nib makes a thin, controlled line, and permanent ink soaks into the paper so it does not rub off. That is why pen and ink suits detailed illustration.",
+          "whyNot": "Charcoal, soft pastel and chalk are all powdery. They leave broad, soft marks that smudge easily, so they are better for bold tone than for fine, lasting lines."
         },
         {
           "ask": "Which is best for a thin, spidery figure sculpture?",
           "answer": "Wire",
-          "distractors": ["Plaster block", "Cotton wool", "Wet sand"]
+          "distractors": ["Plaster block", "Cotton wool", "Wet sand"],
+          "whyRight": "Wire is thin yet strong, and it holds its shape when bent. It works almost like a drawn line in space, so it suits long, slender limbs.",
+          "whyNot": "A plaster block is solid, and thin parts carved from it would snap. Cotton wool is too soft to stand up. Wet sand is heavy and crumbles, so it cannot form narrow shapes."
         },
         {
           "ask": "Which powder sets hard when mixed with water, for casting?",
           "answer": "Plaster",
-          "distractors": ["Charcoal", "Glitter", "Flour"]
+          "distractors": ["Charcoal", "Glitter", "Flour"],
+          "whyRight": "Mixing plaster with water starts a chemical reaction that turns the runny mixture solid. While it is liquid it fills every detail of a mould, so it makes accurate casts.",
+          "whyNot": "Charcoal powder and glitter do not react with water, so they never set. Flour and water make a paste for papier-mâché, but it is a glue, not a strong casting material."
         },
         {
           "ask": "Which drawing sticks are powdery and very easy to blend?",
           "answer": "Soft pastels",
-          "distractors": ["Biros", "4H pencils", "Fine liners"]
+          "distractors": ["Biros", "4H pencils", "Fine liners"],
+          "whyRight": "Soft pastels are almost pure pigment held together with very little binder. The loose powder sits on the surface, so you can blend it with a finger to make smooth changes of colour.",
+          "whyNot": "Biros and fine liners use ink that soaks in or dries, so it cannot be blended for long. 4H pencils are hard and leave pale, thin lines that barely smudge."
         }
       ]
     },
@@ -289,32 +377,44 @@
         {
           "ask": "In a lino print, the parts you cut away print as...?",
           "answer": "Blank (no ink)",
-          "distractors": ["The darkest ink", "Gold", "Bright red"]
+          "distractors": ["The darkest ink", "Gold", "Bright red"],
+          "whyRight": "Lino printing is relief printing, so the roller inks only the raised surface. The areas you cut away sit below it, collect no ink and leave the paper showing.",
+          "whyNot": "The darkest ink comes from the raised areas, which is the opposite. Gold or bright red would appear only if you rolled that colour on, and even then the cut parts would stay blank."
         },
         {
           "ask": "Which tool is used to cut lino?",
           "answer": "Lino cutter",
-          "distractors": ["Brayer", "Paintbrush", "Palette knife"]
+          "distractors": ["Brayer", "Paintbrush", "Palette knife"],
+          "whyRight": "A lino cutter has a small, sharp, V-shaped or U-shaped blade that scoops out grooves. Different blades make fine lines or clear away wide areas.",
+          "whyNot": "A brayer rolls ink onto the finished block. A paintbrush applies paint. A palette knife mixes or spreads paint, and its blunt edge would not cut lino."
         },
         {
           "ask": "Using acid to bite lines into a metal plate is called...?",
           "answer": "Etching",
-          "distractors": ["Screen printing", "Collagraph", "Monoprint"]
+          "distractors": ["Screen printing", "Collagraph", "Monoprint"],
+          "whyRight": "The metal plate is coated with wax, and the artist draws through it with a needle. Acid then eats into the bare lines, making grooves that hold ink for printing.",
+          "whyNot": "Screen printing pushes ink through a mesh. A collagraph is printed from textured materials glued to a board. A monoprint is a single print from a smooth plate. None of them needs acid."
         },
         {
           "ask": "Pushing ink through a fine mesh is called...?",
           "answer": "Screen printing",
-          "distractors": ["Etching", "Lino printing", "Collage"]
+          "distractors": ["Etching", "Lino printing", "Collage"],
+          "whyRight": "Parts of the mesh are blocked by a stencil, and a rubber blade called a squeegee pushes ink through the open parts. Andy Warhol used this method to repeat images quickly.",
+          "whyNot": "Etching uses acid to cut lines into metal. Lino printing presses paper onto a carved, inked block. Collage involves gluing materials down and does not use ink and mesh."
         },
         {
           "ask": "A print made from a block of glued textured materials is a?",
           "answer": "Collagraph",
-          "distractors": ["Etching", "Mosaic", "Woodcut"]
+          "distractors": ["Etching", "Mosaic", "Woodcut"],
+          "whyRight": "The name combines collage with graph, meaning something drawn or written. String, card or fabric is glued to a board, sealed and inked, and each texture then prints differently.",
+          "whyNot": "An etching is printed from a metal plate marked by acid. A mosaic is a picture made from small tiles, not a print. A woodcut is carved into wood, so nothing is glued on."
         },
         {
           "ask": "Cutting more from one block between each colour is a...?",
           "answer": "Reduction print",
-          "distractors": ["Monoprint", "Collagraph", "Photomontage"]
+          "distractors": ["Monoprint", "Collagraph", "Photomontage"],
+          "whyRight": "You print one colour, cut away more of the same block, then print the next colour on top. The block is gradually reduced, so you can never go back and print the earlier stages again.",
+          "whyNot": "A monoprint makes a single image from a smooth plate. A collagraph builds a block up by gluing materials on, instead of cutting away. A photomontage is made from combined photographs."
         },
         {
           "ask": "When cutting lino, you should always cut...?",
@@ -323,7 +423,9 @@
             "Towards your hand",
             "Very fast",
             "With your eyes shut"
-          ]
+          ],
+          "whyRight": "Lino blades are very sharp and can slip suddenly. If you push away from yourself and keep your other hand behind the blade, a slip cuts lino instead of skin.",
+          "whyNot": "Cutting towards your hand puts your fingers in the path of the blade. Working very fast makes slips more likely. You must always watch the blade, so your eyes need to stay open."
         },
         {
           "ask": "What does '3/20' written on a print mean?",
@@ -332,12 +434,16 @@
             "3 cm by 20 cm",
             "3 colours used",
             "Made on 3 Feb 2020"
-          ]
+          ],
+          "whyRight": "Printmakers number a limited edition. The second number is how many prints were made altogether, and the first shows which one this is, so 3/20 is the third in a set of twenty.",
+          "whyNot": "It looks like a measurement or a date, which makes it easy to misread, but sizes and dates are written in other ways. The number of colours used is not part of the edition number."
         },
         {
           "ask": "Which Dutch master made many etchings as well as paintings?",
           "answer": "Rembrandt",
-          "distractors": ["Monet", "Hokusai", "Kandinsky"]
+          "distractors": ["Monet", "Hokusai", "Kandinsky"],
+          "whyRight": "Rembrandt worked in the Dutch Republic in the 1600s and made around 300 etchings. He used webs of fine lines to create the same rich light and shadow as in his paintings.",
+          "whyNot": "Monet was a French Impressionist. Hokusai was Japanese and is famous for woodblock prints, not etchings. Kandinsky was born in Russia and is known for abstract art."
         }
       ]
     },
@@ -355,42 +461,58 @@
         {
           "ask": "When arms hang down, the elbows line up with the waist.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The upper arm is about as long as the distance from the shoulder to the waist, so the elbow sits close to waist level. This is a useful check when you draw a standing figure.",
+          "whyNot": "False would put the elbows clearly higher or lower than the waist, making the arms look too short or too long. People vary a little, but this guide works for most bodies."
         },
         {
           "ask": "A hand is about as long as the face.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "If you place the heel of your hand on your chin, your fingertips reach to around the middle of your forehead or your hairline. Artists use this to avoid drawing hands too small.",
+          "whyNot": "False is a common belief, because hands look smaller than they are when we draw them. Checking against your own face shows that the two lengths are very similar."
         },
         {
           "ask": "Knees are about halfway between the hips and the feet.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The thigh and the lower leg, including the foot's height, are roughly equal in length. The knee joins them, so it falls about halfway down the leg.",
+          "whyNot": "False would make either the thigh or the lower leg much longer than the other. Bodies vary slightly, but legs drawn that way soon look out of proportion."
         },
         {
           "ask": "When arms hang down, the wrists line up with the shoulders.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "When arms hang down, the wrists reach roughly the level of the hips or the top of the thighs. The shoulders are where the arms begin, so the wrists end up a whole arm's length lower.",
+          "whyNot": "True would leave no length for the arm at all, because the shoulder is at the top of it. Wrists are level with the shoulders only when the arms are stretched out sideways."
         },
         {
           "ask": "A foot is about as long as the forearm.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The foot is roughly the length of the forearm, measured from the elbow to the wrist. It surprises many people, and it reminds artists to draw feet large enough to support the body.",
+          "whyNot": "False seems likely because feet look small from the front, where foreshortening hides their length. Seen from the side, a foot is much longer than most people expect."
         },
         {
           "ask": "On an adult's face, the eyes are near the very top of the head.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Adult eyes sit about halfway between the top of the skull and the chin. The forehead and the skull beneath the hair take up far more space than we usually notice.",
+          "whyNot": "True is a common mistake, because we concentrate on the features and forget the size of the skull. Eyes drawn near the top leave no room for the forehead and brain."
         },
         {
           "ask": "A line of action shows the flow and movement of a pose.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A line of action is a single sweeping curve that often follows the spine from head to foot. Drawing it first gives the figure energy, and the details are then built around it.",
+          "whyNot": "False would mean the line has some other job, such as an outline or shading. It is not a visible edge of the body but a guide to the direction of the whole pose."
         },
         {
           "ask": "Life drawing means drawing from a real person.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "In life drawing a model poses in front of the artist. Seeing a real body teaches proportion, balance and the way weight shifts, which a flat photograph can hide.",
+          "whyNot": "False would describe working from imagination, a photograph or another picture. The word life is the clue: the subject is a living person who is there in the room."
         }
       ]
     },
@@ -408,22 +530,30 @@
         {
           "ask": "I painted 'The Night Watch' in Amsterdam in 1642. Who am I?",
           "answer": "Rembrandt",
-          "distractors": ["Johannes Vermeer", "Jan van Eyck", "J.M.W. Turner"]
+          "distractors": ["Johannes Vermeer", "Jan van Eyck", "J.M.W. Turner"],
+          "whyRight": "'The Night Watch' shows a company of city guards in action instead of standing in neat rows. Rembrandt used dramatic light to pick out the main figures from the dark.",
+          "whyNot": "Vermeer was Dutch too, but he painted quiet rooms in Delft. Van Eyck worked about 200 years earlier in what is now Belgium. Turner was an English painter of light, sea and storms."
         },
         {
           "ask": "I painted 'Girl with a Pearl Earring'. Who am I?",
           "answer": "Johannes Vermeer",
-          "distractors": ["Rembrandt", "Diego Velázquez", "Hans Holbein"]
+          "distractors": ["Rembrandt", "Diego Velázquez", "Hans Holbein"],
+          "whyRight": "Vermeer painted this girl in Delft in about 1665. Soft light touches her face and the pearl, and her turned head makes it seem as if she has just noticed you.",
+          "whyNot": "Rembrandt was Dutch too, but he is known for darker, dramatic scenes. Velázquez painted the Spanish royal family. Holbein painted Henry VIII and his court over a century earlier."
         },
         {
           "ask": "I painted 'The Hay Wain', a scene on the River Stour. Who am I?",
           "answer": "John Constable",
-          "distractors": ["J.M.W. Turner", "Thomas Gainsborough", "Rembrandt"]
+          "distractors": ["J.M.W. Turner", "Thomas Gainsborough", "Rembrandt"],
+          "whyRight": "John Constable grew up near the River Stour in Suffolk and painted its fields and mills with great affection. 'The Hay Wain' shows a cart standing in the shallow water.",
+          "whyNot": "Turner painted landscapes too, but he is known for wild seas and glowing light. Gainsborough also came from Suffolk, though he is best known for portraits. Rembrandt was Dutch."
         },
         {
           "ask": "I painted stormy seas and 'The Fighting Temeraire'. Who am I?",
           "answer": "J.M.W. Turner",
-          "distractors": ["John Constable", "Johannes Vermeer", "Hans Holbein"]
+          "distractors": ["John Constable", "Johannes Vermeer", "Hans Holbein"],
+          "whyRight": "Turner was fascinated by light, weather and the power of the sea. 'The Fighting Temeraire' shows an old warship being towed away by a small steam tug at sunset.",
+          "whyNot": "Constable lived at the same time, but he preferred the calm Suffolk countryside. Vermeer painted quiet rooms in Delft. Holbein painted portraits at the court of Henry VIII."
         },
         {
           "ask": "I painted portraits of King Henry VIII. Who am I?",
@@ -432,22 +562,30 @@
             "Thomas Gainsborough",
             "Diego Velázquez",
             "Jan van Eyck"
-          ]
+          ],
+          "whyRight": "Hans Holbein was a German artist who became the king's painter in the 1530s. His image of Henry standing with his feet wide apart shaped how we still picture the king today.",
+          "whyNot": "Gainsborough painted fashionable people in the 1700s. Velázquez worked for the king of Spain in the 1600s. Van Eyck died about 50 years before Henry VIII was even born."
         },
         {
           "ask": "I painted 'The Blue Boy'. Who am I?",
           "answer": "Thomas Gainsborough",
-          "distractors": ["John Constable", "Hans Holbein", "Rembrandt"]
+          "distractors": ["John Constable", "Hans Holbein", "Rembrandt"],
+          "whyRight": "Thomas Gainsborough painted this full-length portrait in about 1770. The boy's shining blue satin suit stands out against a dark, brownish landscape.",
+          "whyNot": "Constable is known for the Suffolk countryside. Holbein painted Tudor portraits more than 200 years earlier. Rembrandt was a Dutch painter of the 1600s."
         },
         {
           "ask": "I am a Spanish court painter who painted 'Las Meninas'. Who am I?",
           "answer": "Diego Velázquez",
-          "distractors": ["Johannes Vermeer", "Jan van Eyck", "J.M.W. Turner"]
+          "distractors": ["Johannes Vermeer", "Jan van Eyck", "J.M.W. Turner"],
+          "whyRight": "Velázquez painted 'Las Meninas', meaning the ladies-in-waiting, in 1656. It shows a young princess with her attendants, and the artist cleverly included himself at work on a huge canvas.",
+          "whyNot": "Vermeer was Dutch and painted quiet rooms. Van Eyck worked in what is now Belgium about 200 years earlier. Turner was English and is known for seas and skies. None worked at the Spanish court."
         },
         {
           "ask": "I painted 'The Arnolfini Portrait' in 1434. Who am I?",
           "answer": "Jan van Eyck",
-          "distractors": ["Diego Velázquez", "Rembrandt", "John Constable"]
+          "distractors": ["Diego Velázquez", "Rembrandt", "John Constable"],
+          "whyRight": "Van Eyck painted this couple in the city of Bruges with astonishing detail in oil paint. A small curved mirror on the back wall even reflects the whole room.",
+          "whyNot": "Velázquez and Rembrandt both worked in the 1600s, about 200 years after this date. Constable worked in the 1800s and is known for English landscapes, not early oil portraits."
         }
       ]
     },
@@ -469,38 +607,52 @@
             "William Morris",
             "Alec Issigonis",
             "Christopher Wren"
-          ]
+          ],
+          "whyRight": "Harry Beck first drew his map in 1931, using ideas from electrical diagrams. He used straight lines and even spacing, because passengers need to know the order of stations, not exact distances.",
+          "whyNot": "William Morris designed wallpaper and fabric. Alec Issigonis designed the Mini car. Christopher Wren designed St Paul's Cathedral, long before the Underground existed."
         },
         {
           "ask": "Who designed Britain's red telephone box?",
           "answer": "Giles Gilbert Scott",
           "distractors": ["Harry Beck", "Josiah Wedgwood", "Clarice Cliff"],
-          "model": "red-telephone-box"
+          "model": "red-telephone-box",
+          "whyRight": "Giles Gilbert Scott won a competition to design the telephone box in the 1920s. He was an architect, which is why its domed roof and neat windows look like a tiny building.",
+          "whyNot": "Harry Beck designed the London Underground map. Josiah Wedgwood ran a famous pottery in the 1700s. Clarice Cliff painted bright, modern pottery in the 1920s and 1930s."
         },
         {
           "ask": "Who designed the Glasgow School of Art building?",
           "answer": "Mackintosh",
-          "distractors": ["Wren", "Hadid", "Paxton"]
+          "distractors": ["Wren", "Hadid", "Paxton"],
+          "whyRight": "Charles Rennie Mackintosh designed the school, which was completed in 1909. It combined Scottish tradition with modern shapes, although serious fires in 2014 and 2018 badly damaged it.",
+          "whyNot": "Wren designed St Paul's Cathedral in the 1600s. Hadid designed the London Aquatics Centre. Paxton designed the Crystal Palace, which was built in London in 1851."
         },
         {
           "ask": "Margaret Calvert helped to design Britain's...?",
           "answer": "Road signs",
-          "distractors": ["Bank notes", "Stamps", "Football kits"]
+          "distractors": ["Bank notes", "Stamps", "Football kits"],
+          "whyRight": "Margaret Calvert worked with Jock Kinneir in the 1950s and 1960s to create one clear system of signs. Simple pictures and easy-to-read lettering let drivers understand them at speed.",
+          "whyNot": "Bank notes, stamps and football kits all need designers too, but they are looked at closely. Calvert's best-known work solved a different problem: being understood from a moving car."
         },
         {
           "ask": "Clarice Cliff was famous for brightly painted...?",
           "answer": "Pottery",
-          "distractors": ["Cars", "Bridges", "Wallpaper"]
+          "distractors": ["Cars", "Bridges", "Wallpaper"],
+          "whyRight": "Clarice Cliff worked in the Staffordshire potteries, and her Bizarre ware became popular from the late 1920s. Its strong colours and geometric shapes suited the Art Deco style of the time.",
+          "whyNot": "Cars and bridges are usually designed by engineers and need very different skills. Wallpaper is linked with William Morris. Cliff's patterns decorated plates, jugs and teapots."
         },
         {
           "ask": "Wedgwood's famous blue-and-white pottery is called...?",
           "answer": "Jasperware",
-          "distractors": ["Lino", "Bisque", "Tesserae"]
+          "distractors": ["Lino", "Bisque", "Tesserae"],
+          "whyRight": "Josiah Wedgwood developed jasperware in the 1770s. It is matt stoneware, often pale blue, decorated with white figures in relief that were inspired by ancient Greece and Rome.",
+          "whyNot": "Lino is a material that is carved for printing. Bisque is any clay that has been fired once without glaze. Tesserae are the small pieces used to make a mosaic."
         },
         {
           "ask": "Which small car did Alec Issigonis design?",
           "answer": "The Mini",
-          "distractors": ["The Beetle", "The Model T", "The Land Rover"]
+          "distractors": ["The Beetle", "The Model T", "The Land Rover"],
+          "whyRight": "Alec Issigonis designed the Mini, launched in 1959. He turned the engine sideways and placed the wheels at the corners, which left a surprising amount of room inside a tiny car.",
+          "whyNot": "The Beetle was a German car developed by Ferdinand Porsche. The Model T was made by Henry Ford's company in the USA. The Land Rover is a British vehicle for rough ground."
         },
         {
           "ask": "Zaha Hadid's flowing buildings earned her the nickname...?",
@@ -509,7 +661,9 @@
             "Lady of the Lines",
             "Duchess of Domes",
             "Queen of Squares"
-          ]
+          ],
+          "whyRight": "Hadid's buildings sweep and bend instead of relying on plain boxes. Strong modern materials and computer design made those flowing curves possible, and they earned her the nickname.",
+          "whyNot": "Lines and squares suggest straight edges, which is the opposite of her flowing style. Domes are curved, but they are only one kind of shape, and her nickname was about curves in general."
         }
       ]
     },
@@ -527,47 +681,65 @@
         {
           "ask": "Ai Weiwei filled Tate Modern with millions of porcelain...?",
           "answer": "Sunflower seeds",
-          "distractors": ["Pebbles", "Marbles", "Teacups"]
+          "distractors": ["Pebbles", "Marbles", "Teacups"],
+          "whyRight": "In 2010 Ai Weiwei covered the floor with about 100 million porcelain seeds, each made and painted by skilled workers in China. They look identical but are all different, like people in a crowd.",
+          "whyNot": "Pebbles, marbles and teacups can all be found in large numbers too. However, sunflower seeds had a special meaning for him, as a shared snack and a symbol from his childhood in China."
         },
         {
           "ask": "El Anatsui makes shimmering wall hangings from...?",
           "answer": "Bottle tops",
-          "distractors": ["Feathers", "Sweet wrappers", "Leaves"]
+          "distractors": ["Feathers", "Sweet wrappers", "Leaves"],
+          "whyRight": "El Anatsui, who was born in Ghana, flattens thousands of bottle tops and joins them with copper wire. The metal hangs in folds like rich cloth, turning waste into something precious.",
+          "whyNot": "Feathers and leaves would decay and are not metal. Sweet wrappers do shine, but they are thin and tear easily. Only the metal tops give his hangings their weight and folds."
         },
         {
           "ask": "Banksy is famous for which kind of art?",
           "answer": "Street art",
-          "distractors": ["Pottery", "Weaving", "Oil portraits"]
+          "distractors": ["Pottery", "Weaving", "Oil portraits"],
+          "whyRight": "Banksy's work appears on walls and other public places, often sprayed quickly through stencils. Street art reaches everyone who passes, and his usually makes a joke or a point about society.",
+          "whyNot": "Pottery and weaving are crafts that are normally made in a studio. Oil portraits are traditionally painted for homes or galleries. Banksy is known for using the street itself as a gallery."
         },
         {
           "ask": "Kehinde Wiley painted the official portrait of which president?",
           "answer": "Barack Obama",
-          "distractors": ["Abraham Lincoln", "George Washington", "Joe Biden"]
+          "distractors": ["Abraham Lincoln", "George Washington", "Joe Biden"],
+          "whyRight": "Kehinde Wiley's portrait was unveiled in 2018. It shows Barack Obama seated in front of bright leaves and flowers, some of which stand for places in his life, such as Hawaii and Chicago.",
+          "whyNot": "George Washington and Abraham Lincoln were presidents in the 1700s and 1800s, long before Wiley was born. Joe Biden was Obama's vice-president and became president later."
         },
         {
           "ask": "Tate Modern in London is inside a former...?",
           "answer": "Power station",
-          "distractors": ["Railway station", "Royal palace", "Prison"]
+          "distractors": ["Railway station", "Royal palace", "Prison"],
+          "whyRight": "Bankside Power Station made electricity until 1981. It reopened as Tate Modern in 2000, and the vast Turbine Hall that once held machinery now displays enormous artworks.",
+          "whyNot": "A railway station is a sensible guess, because the Musée d'Orsay in Paris used to be one. The building was never a palace or a prison, and its tall chimney is a clue to its real past."
         },
         {
           "ask": "Frida Kahlo was married to which Mexican painter?",
           "answer": "Diego Rivera",
-          "distractors": ["Pablo Picasso", "Salvador Dalí", "Diego Velázquez"]
+          "distractors": ["Pablo Picasso", "Salvador Dalí", "Diego Velázquez"],
+          "whyRight": "Diego Rivera was famous for huge murals about the history and people of Mexico. He and Kahlo married in 1929, and although they divorced, they married again in 1940.",
+          "whyNot": "Picasso, Dalí and Velázquez were all Spanish, not Mexican. Velázquez shares the first name Diego, which makes him easy to mix up, but he lived in the 1600s."
         },
         {
           "ask": "Hokusai's 'Great Wave' belongs to a series of views of...?",
           "answer": "Mount Fuji",
-          "distractors": ["Mount Everest", "Tokyo Tower", "The Moon"]
+          "distractors": ["Mount Everest", "Tokyo Tower", "The Moon"],
+          "whyRight": "The series is called 'Thirty-Six Views of Mount Fuji'. In this print the mountain is small and far away beneath the curling wave, so many people do not spot it at first.",
+          "whyNot": "Mount Everest is on the border of Nepal and China, not in Japan. Tokyo Tower was built in 1958, over 100 years after the print. The Moon is not the subject of this series."
         },
         {
           "ask": "Hepworth's sculpture 'Single Form' stands outside the UN in?",
           "answer": "New York",
-          "distractors": ["London", "Paris", "St Ives"]
+          "distractors": ["London", "Paris", "St Ives"],
+          "whyRight": "The United Nations has its headquarters in New York. 'Single Form' was unveiled there in 1964 in memory of Dag Hammarskjöld, a UN leader who had been Hepworth's friend.",
+          "whyNot": "London has other works by Hepworth, and St Ives is where she lived and worked, so both are easy mix-ups. Paris is home to UNESCO, a part of the UN, but not to its headquarters."
         },
         {
           "ask": "Yayoi Kusama's mirrored rooms are called '... Mirror Rooms'?",
           "answer": "Infinity",
-          "distractors": ["Rainbow", "Dotty", "Magic"]
+          "distractors": ["Rainbow", "Dotty", "Magic"],
+          "whyRight": "Infinity means going on without end. Mirrors on the walls reflect the lights and dots, then reflect the reflections, so a small room seems to stretch away for ever.",
+          "whyNot": "Rainbow describes colours, and dotty describes her favourite pattern, but neither explains what the mirrors do. Magic may be how the rooms feel, but it is not part of their title."
         }
       ]
     }

@@ -105,6 +105,19 @@ describe("isMahjongMatch", () => {
 });
 
 describe("reshuffleMahjong", () => {
+  it("lays the tiles out flat when they are stacked so that no pair can come free", () => {
+    const [first] = dealFor(1, 3);
+    const stacked = [
+      { ...first, id: 0, slot: { x: 4, y: 2, layer: 2 } },
+      { ...first, id: 1, slot: { x: 3, y: 1, layer: 1 } },
+    ];
+    expect(findMatchingFreePair(stacked)).toBeUndefined();
+
+    const shuffled = reshuffleMahjong(stacked, buildRandom(2));
+
+    expect(findMatchingFreePair(shuffled)).toBeDefined();
+  });
+
   it("keeps the same tiles and places, and leaves a board that can still be cleared", () => {
     const tiles = dealFor(5, 4).slice(0, 12);
     const evenTiles = tiles.filter(

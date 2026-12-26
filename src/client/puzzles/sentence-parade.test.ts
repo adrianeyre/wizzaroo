@@ -230,8 +230,10 @@ describe("buildParade", () => {
 describe("checking the next wagon", () => {
   const round: ParadeRound = {
     prompt: "Mum said: Come here.",
+    why: "",
     orders: listSentenceOrders({
       prompt: "",
+      why: "",
       sentence: "[“Come here,”] said Mum.",
       alternatives: ["[“Come here,”] Mum said."],
     }),
@@ -257,6 +259,7 @@ describe("checking the next wagon", () => {
     const [data] = paradeSentencesByYear[1];
     const jamRound: ParadeRound = {
       prompt: data.prompt,
+      why: "",
       orders: listSentenceOrders(data),
       wagons: [],
     };

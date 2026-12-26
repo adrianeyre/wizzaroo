@@ -17,48 +17,64 @@
           "ask": "Why is a whale classified as a mammal, not a fish?",
           "answer": "It feeds young milk",
           "distractors": ["It has fins", "It lives in the sea", "It can swim"],
-          "model": "whale"
+          "model": "whale",
+          "whyRight": "All mammals feed their young on milk, and whales do too. They also breathe air through lungs and give birth to live young, unlike most fish.",
+          "whyNot": "Fins, swimming and living in the sea are features that whales share with fish. They show how a whale is adapted to water, but they can't tell the two groups apart."
         },
         {
           "ask": "Why is a bat classified as a mammal, not a bird?",
           "answer": "It has fur",
           "distractors": ["It can fly", "It has wings", "It eats insects"],
-          "model": "bat"
+          "model": "bat",
+          "whyRight": "Fur or hair is a feature of mammals, and no bird has it. Bats also give birth to live young and feed them milk.",
+          "whyNot": "Flying, having wings and eating insects are all true of many birds as well. Bats and birds evolved wings separately, so these features don't show which group a bat belongs to."
         },
         {
           "ask": "Why is a penguin classified as a bird?",
           "answer": "It has feathers",
           "distractors": ["It can swim", "It cannot fly", "It lives in cold"],
-          "model": "penguin"
+          "model": "penguin",
+          "whyRight": "Every bird has feathers, and no other living animal does. Penguins also have beaks and lay eggs with hard shells.",
+          "whyNot": "Many animals that aren't birds can swim, can't fly or live in cold places. Seals do all three. These facts describe a penguin's life, but not the feature that defines birds."
         },
         {
           "ask": "Why is a spider not classified as an insect?",
           "answer": "It has eight legs",
-          "distractors": ["It is small", "It has no backbone", "It eats flies"]
+          "distractors": ["It is small", "It has no backbone", "It eats flies"],
+          "whyRight": "Insects have six legs and three body parts. A spider has eight legs and two body parts, so it belongs to a different group, the arachnids.",
+          "whyNot": "Many insects are small too, and insects also have no backbone. Some insects even eat flies. These features are shared, so they can't separate spiders from insects."
         },
         {
           "ask": "Why is a snake classified as a reptile?",
           "answer": "Dry, scaly skin",
           "distractors": ["It has no legs", "It is long", "It eats mice"],
-          "model": "snake"
+          "model": "snake",
+          "whyRight": "Reptiles have dry, scaly skin and breathe with lungs. Snakes have both, and most lay eggs, so they fit the reptile group.",
+          "whyNot": "Worms have no legs, eels are long and owls eat mice, yet none of them is a reptile. Most other reptiles have legs, so being legless can't define the group."
         },
         {
           "ask": "Why is a frog classified as an amphibian?",
           "answer": "Starts as a tadpole",
           "distractors": ["It can jump", "It is green", "It eats flies"],
-          "model": "frog"
+          "model": "frog",
+          "whyRight": "Amphibians usually begin life in water, breathing through gills. A frog starts as a tadpole and then changes into an adult that breathes with lungs and through its damp skin.",
+          "whyNot": "Kangaroos jump, many lizards are green and spiders eat flies, but none of them is an amphibian. Not every frog is green either, so these aren't reliable features."
         },
         {
           "ask": "Why is a fern not classified as a flowering plant?",
           "answer": "It makes spores",
           "distractors": ["It is green", "It has leaves", "It has roots"],
-          "model": "fern"
+          "model": "fern",
+          "whyRight": "Flowering plants reproduce using flowers and seeds. Ferns never have flowers, and reproduce with tiny spores, often found under their leaves.",
+          "whyNot": "Being green and having leaves and roots are all true of flowering plants as well. Shared features can't explain why a fern is put in a different group."
         },
         {
           "ask": "Why is a pine tree classified as a conifer?",
           "answer": "It makes cones",
           "distractors": ["It is tall", "It has a trunk", "It has roots"],
-          "model": "pine-tree"
+          "model": "pine-tree",
+          "whyRight": "Conifers carry their seeds in cones instead of inside fruits. A pine tree makes cones, so it belongs with the conifers. The word conifer means \"cone-bearer\".",
+          "whyNot": "Oak and apple trees are tall, with trunks and roots, but they are flowering plants. These features are shared by most trees, so they can't pick out a conifer."
         },
         {
           "ask": "Why is a mushroom not classified as a plant?",
@@ -68,12 +84,16 @@
             "It is small",
             "It grows in grass"
           ],
-          "model": "mushroom"
+          "model": "mushroom",
+          "whyRight": "Plants use sunlight to make their own food. A mushroom can't do this. It is a fungus, and it feeds on dead or living material around it.",
+          "whyNot": "Many mushrooms are colourful, some are large, and plenty of real plants are small or grow in grass. None of these features explains the difference between a fungus and a plant."
         },
         {
           "ask": "Why are insects, spiders and worms all classified as invertebrates?",
           "answer": "No backbone",
-          "distractors": ["No legs", "They are small", "They live in soil"]
+          "distractors": ["No legs", "They are small", "They live in soil"],
+          "whyRight": "An invertebrate is any animal without a backbone. Insects, spiders and worms look very different, but none of them has one.",
+          "whyNot": "Insects and spiders do have legs. Some invertebrates are huge, such as the giant squid, and many don't live in soil. Only the missing backbone is shared by them all."
         }
       ]
     },
@@ -91,7 +111,9 @@
         {
           "ask": "Which evidence best shows that living things have changed over millions of years?",
           "answer": "Fossils",
-          "distractors": ["Weather reports", "Road maps", "Old clocks"]
+          "distractors": ["Weather reports", "Road maps", "Old clocks"],
+          "whyRight": "Fossils are the preserved remains or traces of living things from long ago. Comparing older and younger ones shows how living things have changed over millions of years.",
+          "whyNot": "Weather reports, road maps and old clocks were all made by people, in fairly recent times. They tell us nothing about living things from millions of years ago."
         },
         {
           "ask": "Fossil sea shells are found high up on mountains. What does this suggest?",
@@ -101,7 +123,9 @@
             "Birds dropped them",
             "Snails live there"
           ],
-          "model": "fossil"
+          "model": "fossil",
+          "whyRight": "Sea shells form where sea creatures live. Finding them as fossils on a mountain suggests that the rock formed under the sea, and was slowly pushed up over millions of years.",
+          "whyNot": "Fossils are inside the rock itself, so the shells didn't climb there or get dropped by birds. Land snails do live on mountains, but these are the shells of sea creatures."
         },
         {
           "ask": "Dinosaur fossils are found in much older rock than human fossils. What does this show?",
@@ -110,23 +134,31 @@
             "Humans came first",
             "They lived together",
             "Dinosaurs are alive"
-          ]
+          ],
+          "whyRight": "Deeper, older layers of rock formed first. Dinosaur fossils are in much older layers than human ones, so dinosaurs lived long before people did.",
+          "whyNot": "If humans came first, their fossils would be in the older rock. If they had lived together, both would be found in rock of the same age. Fossils in old rock don't show that dinosaurs are alive now."
         },
         {
           "ask": "Darwin saw finches with different beaks on different islands. Which idea did this support?",
           "answer": "Evolution",
           "distractors": ["Gravity", "Magnetism", "The water cycle"],
-          "model": "finch"
+          "model": "finch",
+          "whyRight": "Each beak suited the food on its island. This supports the idea that the finches came from shared ancestors and changed over many generations, which is evolution.",
+          "whyNot": "Gravity is the pull towards the Earth, magnetism is a force between some metals, and the water cycle explains rain. None of them can explain why living things differ."
         },
         {
           "ask": "Some people once thought the Earth was flat. Which evidence refutes this?",
           "answer": "Photos from space",
-          "distractors": ["Flat fields", "A flat map", "Calm seas"]
+          "distractors": ["Flat fields", "A flat map", "Calm seas"],
+          "whyRight": "Refute means show that an idea is wrong. Photos taken from space show the Earth is round, like a ball, which is direct evidence against a flat Earth.",
+          "whyNot": "Fields and calm seas look flat only because the Earth is so big that we see a tiny part of it. A flat map is a drawing on paper, and doesn't show the Earth's real shape."
         },
         {
           "ask": "Archaeopteryx fossils have feathers and teeth. They link birds to which group?",
           "answer": "Dinosaurs",
-          "distractors": ["Fish", "Insects", "Mammals"]
+          "distractors": ["Fish", "Insects", "Mammals"],
+          "whyRight": "Archaeopteryx had feathers like a bird, but teeth and a long bony tail like a small dinosaur. This mixture is evidence that birds evolved from dinosaurs.",
+          "whyNot": "Fish have fins and gills, insects have six legs and no backbone, and mammals have fur or hair. Archaeopteryx's skeleton doesn't match any of them as it does a small dinosaur's."
         },
         {
           "ask": "Fossils of early horses show small animals with several toes. What does this suggest?",
@@ -136,7 +168,9 @@
             "Toes grow back",
             "It was a dog"
           ],
-          "model": "early-horse"
+          "model": "early-horse",
+          "whyRight": "Modern horses are large, with a single hoof on each foot. The fossils show smaller ancestors with several toes, so horses have changed over millions of years.",
+          "whyNot": "The fossils differ from modern horses, so horses clearly have changed. They don't show toes growing back, and scientists can tell from the teeth and bones that these weren't dogs."
         },
         {
           "ask": "When is a scientific idea best supported?",
@@ -145,7 +179,9 @@
             "Many people like it",
             "A famous person says",
             "It sounds sensible"
-          ]
+          ],
+          "whyRight": "Science relies on evidence from observations and tests that other people can check. The more evidence agrees with an idea, the better supported it is.",
+          "whyNot": "Popular ideas have often turned out to be wrong, and famous people make mistakes too. An idea can sound sensible, like the Sun circling the Earth, and still not match the evidence."
         },
         {
           "ask": "Mary Anning found fossils of sea creatures that no longer live. What did they help show?",
@@ -154,7 +190,9 @@
             "Fossils are fake",
             "Dragons existed",
             "Rocks are alive"
-          ]
+          ],
+          "whyRight": "The creatures Mary Anning found, such as ichthyosaurs, were unlike anything alive. They helped to show that whole species can die out, which is called extinction.",
+          "whyNot": "Her fossils were real and were studied by scientists. They came from sea reptiles, not dragons. Fossils are found in rock, but rock itself isn't alive."
         },
         {
           "ask": "Peppered moths became darker when soot covered tree bark. Which idea does this support?",
@@ -164,7 +202,9 @@
             "Moths like the dark",
             "Gravity"
           ],
-          "model": "peppered-moth"
+          "model": "peppered-moth",
+          "whyRight": "Dark moths were harder for birds to spot on sooty bark, so more of them survived and had dark young. Over generations, dark moths became common. That is natural selection.",
+          "whyNot": "Moths can't paint or choose their own colour, and liking the dark wouldn't change it. Gravity pulls on dark and pale moths alike, so it can't explain the change."
         }
       ]
     }

@@ -16,49 +16,67 @@
         {
           "ask": "Which tool holds wood steady against the table while sawing?",
           "answer": "Bench hook",
-          "distractors": ["Whisk", "Hole punch", "Stapler"]
+          "distractors": ["Whisk", "Hole punch", "Stapler"],
+          "whyRight": "A bench hook has one lip that hooks over the table edge and another that the wood rests against. As you saw, your push presses the wood against the lip, so it cannot slide.",
+          "whyNot": "A whisk beats air into food. A hole punch cuts holes in paper, and a stapler joins sheets together. None of them can grip a piece of wood."
         },
         {
           "ask": "Which saw cuts curves in thin wood?",
           "answer": "Coping saw",
-          "distractors": ["Junior hacksaw", "Bread knife", "Ruler"]
+          "distractors": ["Junior hacksaw", "Bread knife", "Ruler"],
+          "whyRight": "A coping saw has a very thin blade held tight in a U-shaped frame. The narrow blade can turn as it cuts, so it can follow a curved line.",
+          "whyNot": "A junior hacksaw has a deeper, stiffer blade that is made for straight cuts. A bread knife is for food, and a ruler has no cutting teeth at all."
         },
         {
           "ask": "Which pointed tool makes a starter hole in wood?",
           "answer": "Bradawl",
-          "distractors": ["Sandpaper", "Glue gun", "Ruler"]
+          "distractors": ["Sandpaper", "Glue gun", "Ruler"],
+          "whyRight": "You push and twist the bradawl's point into the wood to make a small hole. The hole guides a screw or drill bit, so it does not slip and the wood is less likely to split.",
+          "whyNot": "Sandpaper rubs surfaces smooth. A glue gun joins parts with melted glue. A ruler helps you measure where the hole goes, but it cannot make one."
         },
         {
           "ask": "Which tool checks that a corner is a right angle?",
           "answer": "Try square",
-          "distractors": ["Tape measure", "Bench hook", "Glue gun"]
+          "distractors": ["Tape measure", "Bench hook", "Glue gun"],
+          "whyRight": "A right angle is a square corner of 90 degrees. A try square has a metal blade fixed at exactly 90 degrees, so any gap between it and the wood shows that the corner is not square.",
+          "whyNot": "A tape measure tells you length, not angle. A bench hook holds wood while you saw it. A glue gun joins parts together."
         },
         {
           "ask": "Which scissors give fabric a zigzag edge to stop fraying?",
           "answer": "Pinking shears",
-          "distractors": ["Nail scissors", "Hacksaw", "Hole punch"]
+          "distractors": ["Nail scissors", "Hacksaw", "Hole punch"],
+          "whyRight": "Fabric frays when loose threads pull away from a cut edge. Pinking shears cut in a zigzag, which leaves only short threads at each point, so they cannot unravel far.",
+          "whyNot": "Nail scissors make a tiny straight or curved cut. A hacksaw is for metal, plastic or thin wood. A hole punch only makes round holes."
         },
         {
           "ask": "Which tool smooths the cut end of a dowel?",
           "answer": "Sandpaper",
           "distractors": ["Bench hook", "Hole punch", "Try square"],
-          "model": "dowel"
+          "model": "dowel",
+          "whyRight": "Sawing leaves the end of a dowel rough and splintery. The hard grains on sandpaper wear away the rough wood until it is smooth.",
+          "whyNot": "A bench hook holds the dowel while you saw it. A hole punch makes holes in paper and card. A try square checks right angles."
         },
         {
           "ask": "Which glue joins wood strongly but dries slowly?",
           "answer": "PVA glue",
-          "distractors": ["Glue stick", "Water", "Sticky putty"]
+          "distractors": ["Glue stick", "Water", "Sticky putty"],
+          "whyRight": "PVA soaks into the surface of the wood and makes a strong bond as its water dries out. That takes time, so the parts are often clamped together while they set.",
+          "whyNot": "A glue stick is quick, but it is only strong enough for paper. Water does not bond wood. Sticky putty is made to peel off again, so the join would be weak."
         },
         {
           "ask": "A craft knife should always be used with a...",
           "answer": "Cutting mat",
           "distractors": ["Plate", "Pillow", "Thimble"],
-          "model": "craft-knife"
+          "model": "craft-knife",
+          "whyRight": "A cutting mat is tough and does not let the blade slip easily. It protects the table, and many mats have a grid that helps you to cut straight.",
+          "whyNot": "A plate is hard and slippery, so the blade could skid. A pillow is soft and would be cut. A thimble protects a finger while you sew, but it is no surface for cutting."
         },
         {
           "ask": "Which tool drills a round hole for an axle in wood?",
           "answer": "Hand drill",
-          "distractors": ["Hacksaw", "File", "Sandpaper"]
+          "distractors": ["Hacksaw", "File", "Sandpaper"],
+          "whyRight": "A hand drill turns a round bit as you wind the handle. The spinning bit cuts out a neat round hole that an axle can fit through.",
+          "whyNot": "A hacksaw makes straight cuts. A file and sandpaper wear away the surface to shape or smooth it. None of them bores a hole."
         }
       ]
     },
@@ -76,47 +94,65 @@
         {
           "ask": "Which stitch is a simple in-and-out line?",
           "answer": "Running stitch",
-          "distractors": ["Blanket stitch", "Back stitch", "Cross stitch"]
+          "distractors": ["Blanket stitch", "Back stitch", "Cross stitch"],
+          "whyRight": "In a running stitch the needle goes in and out along the fabric in one direction. It leaves a dashed line with small gaps between the stitches.",
+          "whyNot": "Blanket stitch loops over the edge of the fabric. Back stitch goes backwards each time, so there are no gaps. Cross stitch makes little X shapes."
         },
         {
           "ask": "Which stitch is stronger, with each stitch going back on itself?",
           "answer": "Back stitch",
-          "distractors": ["Running stitch", "Blanket stitch", "Tacking"]
+          "distractors": ["Running stitch", "Blanket stitch", "Tacking"],
+          "whyRight": "In back stitch, the needle goes back to the end of the last stitch before moving on. The line has no gaps, so the seam is strong and does not pull open easily.",
+          "whyNot": "Running stitch leaves gaps, so it is weaker. Blanket stitch is mainly for finishing edges. Tacking uses long, loose stitches that are taken out later."
         },
         {
           "ask": "Which stitch neatly finishes and decorates an edge?",
           "answer": "Blanket stitch",
-          "distractors": ["Running stitch", "Back stitch", "Tacking"]
+          "distractors": ["Running stitch", "Back stitch", "Tacking"],
+          "whyRight": "Each blanket stitch loops round the edge of the fabric. The loops cover the edge, help to stop it fraying and make an attractive border.",
+          "whyNot": "Running stitch and back stitch make lines that hold seams together, but they do not wrap round the edge. Tacking only holds fabric for a short time."
         },
         {
           "ask": "Which fabric does not fray when it is cut?",
           "answer": "Felt",
-          "distractors": ["Cotton", "Hessian", "Denim"]
+          "distractors": ["Cotton", "Hessian", "Denim"],
+          "whyRight": "Felt is made by pressing and matting fibres together. It is not woven from long threads, so there is nothing to unravel at a cut edge.",
+          "whyNot": "Cotton cloth, hessian and denim are all woven, with threads going over and under each other. When you cut them, the threads at the edge can work loose."
         },
         {
           "ask": "The gap between the fabric edge and the stitching is the...",
           "answer": "Seam allowance",
-          "distractors": ["Button", "Thimble", "Zip"]
+          "distractors": ["Button", "Thimble", "Zip"],
+          "whyRight": "A seam is the line where two pieces of fabric are joined. The allowance is the extra strip left beside it, often about 1 cm, so the stitches do not pull out of the edge.",
+          "whyNot": "A button and a zip are both fastenings that open and close. A thimble is a cap that protects your finger when you sew."
         },
         {
           "ask": "What protects your finger when sewing?",
           "answer": "Thimble",
-          "distractors": ["Needle", "Pin", "Bobbin"]
+          "distractors": ["Needle", "Pin", "Bobbin"],
+          "whyRight": "A thimble is a small, hard cap for your fingertip. It lets you push the needle through thick fabric without the end digging into you.",
+          "whyNot": "A needle and a pin are the sharp things you need protecting from. A bobbin is a small reel that holds thread in a sewing machine."
         },
         {
           "ask": "Which fastening is easiest for a young child?",
           "answer": "Velcro",
-          "distractors": ["Tiny buttons", "Hook and eye", "Laces"]
+          "distractors": ["Tiny buttons", "Hook and eye", "Laces"],
+          "whyRight": "Velcro has tiny hooks on one side and soft loops on the other. A child only has to press it shut or pull it open, so no tricky finger work is needed.",
+          "whyNot": "Tiny buttons must be pushed through small holes. A hook and eye is small and fiddly to line up. Laces need a bow or knot, which takes a lot of practice."
         },
         {
           "ask": "Which fabric is best for a waterproof bag?",
           "answer": "Coated nylon",
-          "distractors": ["Felt", "Cotton", "Wool"]
+          "distractors": ["Felt", "Cotton", "Wool"],
+          "whyRight": "Nylon is a strong, light fabric. The coating fills the gaps between its threads, so water runs off and does not soak through.",
+          "whyNot": "Felt, cotton and wool all have spaces between their fibres. They soak up water, so the things in the bag would get wet."
         },
         {
           "ask": "Which fabric is soft and warm for a hat?",
           "answer": "Fleece",
-          "distractors": ["Hessian", "Netting", "Oilcloth"]
+          "distractors": ["Hessian", "Netting", "Oilcloth"],
+          "whyRight": "Fleece has a fluffy surface that traps lots of air. The trapped air slows down heat leaving your head, and the fabric feels gentle on your skin.",
+          "whyNot": "Hessian is rough and scratchy, like a sack. Netting is full of holes that let the warmth out. Oilcloth keeps rain off, but it is stiff and not cosy."
         }
       ]
     },
@@ -134,29 +170,39 @@
         {
           "ask": "A cup for someone with shaky hands needs...",
           "answer": "A lid and big handle",
-          "distractors": ["A thin glass", "No handle", "Sharp edges"]
+          "distractors": ["A thin glass", "No handle", "Sharp edges"],
+          "whyRight": "Shaky hands can spill a drink or drop a cup. A lid keeps the liquid in, and a big handle gives the whole hand something to hold.",
+          "whyNot": "A thin glass could slip and smash. A cup with no handle is harder to grip. Sharp edges could cut the person using it."
         },
         {
           "ask": "A torch for a toddler should be...",
           "answer": "Chunky and tough",
           "distractors": ["Tiny and fragile", "Very heavy", "Sharp-edged"],
-          "model": "torch"
+          "model": "torch",
+          "whyRight": "Toddlers have small hands that grip with the whole fist, and they often drop things. A chunky shape is easy to hold, and a tough body survives a fall.",
+          "whyNot": "A tiny, fragile torch could break into small parts that a toddler might swallow. A very heavy one is hard to lift. Sharp edges could hurt them."
         },
         {
           "ask": "A key ring for a runner should be...",
           "answer": "Light",
           "distractors": ["Heavy", "Huge", "Noisy"],
-          "model": "key-ring"
+          "model": "key-ring",
+          "whyRight": "A runner carries everything with them as they move. A light key ring takes less effort to carry and does not bounce about so much.",
+          "whyNot": "A heavy or huge key ring would swing about and slow the runner down. A noisy one would jangle with every step."
         },
         {
           "ask": "A bag for cycling at night needs...",
           "answer": "Reflective strips",
-          "distractors": ["Dark colours", "No straps", "Glass beads"]
+          "distractors": ["Dark colours", "No straps", "Glass beads"],
+          "whyRight": "Reflective strips bounce light from car headlights back to the driver. That makes the cyclist much easier to see in the dark.",
+          "whyNot": "Dark colours are hard to see at night. A bag with no straps could not be worn while riding. Glass beads could break if the rider fell."
         },
         {
           "ask": "Which is a measurable design criterion?",
           "answer": "Holds 500 ml",
-          "distractors": ["Looks cool", "Is nice", "Feels good"]
+          "distractors": ["Looks cool", "Is nice", "Feels good"],
+          "whyRight": "A measurable criterion can be tested with a number. You can pour in 500 ml of water and see whether it fits, so everyone will agree on the result.",
+          "whyNot": "Looking cool, being nice and feeling good are opinions. People may disagree about them, so there is nothing you can measure exactly."
         },
         {
           "ask": "Why look at existing products first?",
@@ -165,7 +211,9 @@
             "To copy them exactly",
             "To waste time",
             "To avoid users"
-          ]
+          ],
+          "whyRight": "Existing products show you how other designers have solved a problem. You can see what works, spot what does not, and use that to start your own ideas.",
+          "whyNot": "Copying exactly would not give you a new design, and it can be unfair to the first designer. The research saves time and does not waste it. It helps you to understand users, not avoid them."
         },
         {
           "ask": "Which survey question helps you design a lunchbox?",
@@ -174,17 +222,23 @@
             "Do you like rain?",
             "Who is your hero?",
             "What is 3 × 3?"
-          ]
+          ],
+          "whyRight": "A lunchbox has to hold the right amount of food. Knowing how much someone eats helps you to choose its size.",
+          "whyNot": "Whether someone likes rain, who their hero is and what 3 × 3 makes do not tell you about their lunch. A survey question should help you to make a design decision."
         },
         {
           "ask": "'Innovative' means the product is...",
           "answer": "New and original",
-          "distractors": ["Old and copied", "Very cheap", "Very heavy"]
+          "distractors": ["Old and copied", "Very cheap", "Very heavy"],
+          "whyRight": "To innovate means to bring in something new. An innovative product solves a problem in a way that people have not seen before.",
+          "whyNot": "Something old and copied is the opposite of innovative. The cost and the weight of a product do not tell you whether the idea is new."
         },
         {
           "ask": "A bird feeder must keep seed dry. Which criterion fits?",
           "answer": "Has a roof",
-          "distractors": ["Made of paper", "Has no base", "Is very small"]
+          "distractors": ["Made of paper", "Has no base", "Is very small"],
+          "whyRight": "A roof stops rain falling on the seed, so it stays dry. That matches exactly what the feeder has to do.",
+          "whyNot": "Paper would go soggy and tear. With no base, the seed would fall straight out. Making the feeder very small does not keep the rain off."
         }
       ]
     },
@@ -202,48 +256,66 @@
         {
           "ask": "A pulley is a wheel with a groove for a rope or belt.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The groove is a channel that runs round the edge of the wheel. It keeps the rope or belt in place, so it does not slip off as the pulley turns.",
+          "whyNot": "It is easy to mix up a pulley with a gear or a plain wheel. A gear has teeth and a plain wheel has a flat edge, but a pulley has a groove for a rope or belt."
         },
         {
           "ask": "Two pulleys joined by a straight belt turn the same way.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A straight belt runs over the top of both wheels in the same direction. It pulls both of them round the same way.",
+          "whyNot": "You may be thinking of two gears that touch, which turn opposite ways. Pulleys do not touch each other, and an uncrossed belt keeps the direction the same."
         },
         {
           "ask": "Crossing the belt makes the pulleys turn opposite ways.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A crossed belt makes a figure of eight. It goes over the top of one wheel and under the other, so the second wheel is pulled round the opposite way.",
+          "whyNot": "An open belt would turn both wheels the same way. The cross in the middle swaps the sides of the belt, and that reverses the direction."
         },
         {
           "ask": "A small pulley driving a large pulley makes the large one turn faster.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The large pulley has a longer edge, so the belt has further to go to turn it once. The small wheel spins several times for each turn of the large one, so the large one turns more slowly.",
+          "whyNot": "It is easy to think that bigger means faster. In fact a large pulley driving a small one gives more speed, while a small one driving a large one gives less speed but more turning force."
         },
         {
           "ask": "A pulley system can help lift heavy loads.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "With a pulley, you can pull down to lift something up, which is easier for your body. Using several pulleys together shares the load, so you need less force.",
+          "whyNot": "One pulley may look too simple to help with something heavy. Even so, cranes use sets of pulleys to lift huge loads."
         },
         {
           "ask": "Flags are often raised up flagpoles using a pulley.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "flagpole"
+          "model": "flagpole",
+          "whyRight": "There is a pulley at the top of the pole with a rope looped over it. When you pull down on one side of the rope, the flag on the other side goes up.",
+          "whyNot": "Nobody needs to climb the pole to put up the flag. The pulley changes the direction of the pull, so it can be raised from the ground."
         },
         {
           "ask": "A belt that is too loose will grip the pulleys well.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A belt works by gripping, and that grip is called friction. A loose belt does not press on the wheels, so it slips round without turning them.",
+          "whyNot": "A slack belt may look as if it would move more easily. Without enough friction it cannot pass the movement on, so the belt needs to be snug but not too tight."
         },
         {
           "ask": "The pulley turned by the motor is called the driver.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The driver is the wheel where the movement starts. It drives the belt, and the belt turns the second wheel, which is called the driven or follower pulley.",
+          "whyNot": "The driver is not a person here, and it is not the wheel at the far end. The wheel at the far end is moved by the belt, so it is the driven pulley."
         },
         {
           "ask": "Pulleys have teeth that lock together.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Wheels with teeth that lock together are called gears. A pulley has a smooth groove, and a belt or rope runs round it.",
+          "whyNot": "Gears and pulleys both pass on turning movement, so they are often muddled. Gears mesh tooth to tooth, but pulleys need a belt to link them."
         }
       ]
     },
@@ -261,27 +333,37 @@
         {
           "ask": "What does a circuit need for a bulb to light?",
           "answer": "A complete loop",
-          "distractors": ["A gap", "A magnet", "Plastic wires"]
+          "distractors": ["A gap", "A magnet", "Plastic wires"],
+          "whyRight": "Electricity must be able to flow out of the battery, through the bulb and back again. That path has to be complete, with no breaks.",
+          "whyNot": "A gap stops the flow, so the bulb goes out. A simple bulb circuit does not need a magnet. Plastic is an insulator, so wires need metal inside to carry the electricity."
         },
         {
           "ask": "Which component makes a sound?",
           "answer": "Buzzer",
-          "distractors": ["Bulb", "Switch", "Cell"]
+          "distractors": ["Bulb", "Switch", "Cell"],
+          "whyRight": "A buzzer changes electrical energy into sound. When the circuit is complete, you hear it buzz.",
+          "whyNot": "A bulb gives out light. A switch opens and closes the circuit. A cell provides the electricity."
         },
         {
           "ask": "Which component makes things spin?",
           "answer": "Motor",
-          "distractors": ["Buzzer", "Bulb", "Switch"]
+          "distractors": ["Buzzer", "Bulb", "Switch"],
+          "whyRight": "A motor changes electrical energy into movement. Its shaft turns round, so it can spin a fan or drive a wheel.",
+          "whyNot": "A buzzer makes sound and a bulb makes light. A switch only controls whether the electricity can flow."
         },
         {
           "ask": "What does a switch do?",
           "answer": "Turns it on and off",
-          "distractors": ["Stores energy", "Makes light", "Spins a wheel"]
+          "distractors": ["Stores energy", "Makes light", "Spins a wheel"],
+          "whyRight": "A switch can make or close a gap in the circuit. When it is closed the electricity flows, and when it is open the flow stops.",
+          "whyNot": "A battery stores the energy. A bulb makes light. A motor spins a wheel. The switch only controls when they work."
         },
         {
           "ask": "Which metal is used inside wires?",
           "answer": "Copper",
-          "distractors": ["Plastic", "Wood", "Rubber"]
+          "distractors": ["Plastic", "Wood", "Rubber"],
+          "whyRight": "Copper is a very good conductor, which means electricity passes through it easily. It also bends well, so it can be made into long, thin wires.",
+          "whyNot": "Plastic, wood and rubber are not metals at all. They are insulators, so electricity cannot pass through them easily."
         },
         {
           "ask": "Why are wires coated in plastic?",
@@ -291,23 +373,31 @@
             "It makes light",
             "It is a conductor"
           ],
-          "model": "insulated-wire"
+          "model": "insulated-wire",
+          "whyRight": "An insulator does not let electricity pass through it easily. The plastic keeps the electricity in the wire and protects anyone who touches it.",
+          "whyNot": "Plastic is not magnetic and it does not make light. A conductor lets electricity through, so a conducting cover would be dangerous."
         },
         {
           "ask": "What gives the power in a torch circuit?",
           "answer": "Battery",
           "distractors": ["Bulb", "Switch", "Buzzer"],
-          "model": "torch"
+          "model": "torch",
+          "whyRight": "Chemicals inside a battery store energy. When the torch is switched on, the battery pushes electricity round the circuit.",
+          "whyNot": "A bulb uses the energy to make light. A switch turns the circuit on or off. A buzzer uses energy to make sound, and most torches do not have one."
         },
         {
           "ask": "In a series circuit, adding another bulb makes them...",
           "answer": "Dimmer",
-          "distractors": ["Brighter", "Change colour", "Spin"]
+          "distractors": ["Brighter", "Change colour", "Spin"],
+          "whyRight": "In a series circuit, all the parts are in one loop. An extra bulb makes it harder for the electricity to flow, so less flows through each bulb and they all glow less brightly.",
+          "whyNot": "More bulbs may sound like more light, but the battery has not changed, so they are not brighter. The bulbs do not change colour. A motor spins, but a bulb does not."
         },
         {
           "ask": "Which switch works only while you press it?",
           "answer": "Push switch",
-          "distractors": ["Toggle switch", "Slide switch", "Rocker switch"]
+          "distractors": ["Toggle switch", "Slide switch", "Rocker switch"],
+          "whyRight": "A push switch closes the circuit while your finger holds it down. When you let go, a spring opens it again, just like a doorbell.",
+          "whyNot": "Toggle, slide and rocker switches all stay where you put them. Once they are on, they stay on until you move them back."
         }
       ]
     },
@@ -325,49 +415,67 @@
         {
           "ask": "Which bridge hangs its road from cables?",
           "answer": "Suspension bridge",
-          "distractors": ["Beam bridge", "Arch bridge", "Log bridge"]
+          "distractors": ["Beam bridge", "Arch bridge", "Log bridge"],
+          "whyRight": "Suspend means to hang. Strong cables run over tall towers, and the road hangs from them, so this bridge can cross very wide gaps.",
+          "whyNot": "A beam bridge rests flat on supports at each end. An arch bridge is held up by a curve. A log bridge is just a simple beam made from a tree trunk."
         },
         {
           "ask": "Which is the simplest bridge, like a plank across a stream?",
           "answer": "Beam bridge",
-          "distractors": ["Suspension bridge", "Arch bridge", "Truss bridge"]
+          "distractors": ["Suspension bridge", "Arch bridge", "Truss bridge"],
+          "whyRight": "A beam is a straight, stiff piece that rests on something at each end. A plank across a stream works in exactly this way.",
+          "whyNot": "A suspension bridge needs towers and cables. An arch bridge needs a carefully built curve. A truss bridge needs a frame made of many triangles."
         },
         {
           "ask": "Which bridge uses a curve that pushes out onto its ends?",
           "answer": "Arch bridge",
-          "distractors": ["Beam bridge", "Truss bridge", "Rope bridge"]
+          "distractors": ["Beam bridge", "Truss bridge", "Rope bridge"],
+          "whyRight": "The weight on an arch travels round the curve to both ends. The ends push outwards and down on strong supports, which push back and hold it up.",
+          "whyNot": "A beam bridge is flat and presses straight down. A truss bridge uses straight bars in triangles. A rope bridge hangs in a curve, but it pulls on its ends and does not push."
         },
         {
           "ask": "Which bridge uses a frame of triangles to stiffen it?",
           "answer": "Truss bridge",
-          "distractors": ["Beam bridge", "Arch bridge", "Log bridge"]
+          "distractors": ["Beam bridge", "Arch bridge", "Log bridge"],
+          "whyRight": "A truss is a framework of straight bars joined into triangles. Triangles do not change shape under a load, so the bridge is stiff but not too heavy.",
+          "whyNot": "A beam bridge is one solid piece laid across a gap. An arch bridge uses a curve. A log bridge is a tree trunk acting as a beam."
         },
         {
           "ask": "Why do many bridges use triangles?",
           "answer": "They are rigid",
-          "distractors": ["They are round", "They are bendy", "They are soft"]
+          "distractors": ["They are round", "They are bendy", "They are soft"],
+          "whyRight": "Rigid means it does not change shape when a force pushes on it. A triangle's three sides hold each other in place, so its corners cannot shift.",
+          "whyNot": "A triangle has straight sides, so it is not round. Bendy or soft shapes would sag under traffic, and that is just what engineers want to avoid."
         },
         {
           "ask": "When a beam bridge bends under a load, its top is...",
           "answer": "Squashed",
           "distractors": ["Stretched", "Twisted", "Melted"],
-          "model": "beam-bridge"
+          "model": "beam-bridge",
+          "whyRight": "As the beam sags, its top surface curves inwards and gets slightly shorter. That squashing force is called compression.",
+          "whyNot": "The stretching happens on the bottom of the beam, not the top. A load pressing straight down does not twist it. Melting needs heat, not weight."
         },
         {
           "ask": "When a beam bridge bends under a load, its bottom is...",
           "answer": "Stretched",
           "distractors": ["Squashed", "Twisted", "Melted"],
-          "model": "beam-bridge"
+          "model": "beam-bridge",
+          "whyRight": "As the beam sags, its bottom surface curves outwards and gets slightly longer. That stretching force is called tension.",
+          "whyNot": "The squashing happens on the top of the beam. A load pressing straight down does not twist it, and weight does not make a beam melt."
         },
         {
           "ask": "A pillar under the middle of a beam bridge makes it...",
           "answer": "Stronger",
-          "distractors": ["Weaker", "Bendier", "Wobblier"]
+          "distractors": ["Weaker", "Bendier", "Wobblier"],
+          "whyRight": "The pillar holds up the middle, which is where a beam sags the most. It splits one long gap into two shorter ones, and short beams bend less.",
+          "whyNot": "A support does not make a bridge weaker, bendier or wobblier. Those things happen when the gap is long and there is nothing under the middle."
         },
         {
           "ask": "Folding a card strip into an L-shape makes a beam...",
           "answer": "Stiffer",
-          "distractors": ["Floppier", "Wetter", "Shorter"]
+          "distractors": ["Floppier", "Wetter", "Shorter"],
+          "whyRight": "The fold gives the strip an upright side as well as a flat one. The upright side is hard to bend downwards, so the beam stays straighter under a load.",
+          "whyNot": "A flat strip is the floppy one. Folding does not add any water. The fold runs along the strip, so it gets narrower but not shorter."
         }
       ]
     },
@@ -386,54 +494,72 @@
           "ask": "I invented a reading system of raised dots for blind people. Who am I?",
           "answer": "Louis Braille",
           "distractors": ["Thomas Edison", "James Dyson", "Percy Shaw"],
-          "model": "braille-page"
+          "model": "braille-page",
+          "whyRight": "Louis Braille lost his sight as a child in France. As a teenager in the 1820s he worked out a code of raised dots that people read with their fingertips, and it is named after him.",
+          "whyNot": "Thomas Edison worked on electric light and sound recording. James Dyson designed a new vacuum cleaner. Percy Shaw invented cat's eyes for roads."
         },
         {
           "ask": "I invented a bagless vacuum cleaner that uses a cyclone. Who am I?",
           "answer": "James Dyson",
           "distractors": ["Louis Braille", "Mary Anderson", "Thomas Edison"],
-          "model": "vacuum-cleaner"
+          "model": "vacuum-cleaner",
+          "whyRight": "James Dyson noticed that his vacuum cleaner lost suction when its bag clogged. He made 5,127 prototypes of a cleaner that spins the dust out of the air instead.",
+          "whyNot": "Louis Braille created a reading code of dots. Mary Anderson patented a windscreen wiper. Thomas Edison is known for his light bulb, and he lived long before Dyson."
         },
         {
           "ask": "I patented a windscreen wiper in 1903. Who am I?",
           "answer": "Mary Anderson",
           "distractors": ["James Dyson", "Louis Braille", "Percy Shaw"],
-          "model": "windscreen-wiper"
+          "model": "windscreen-wiper",
+          "whyRight": "Mary Anderson saw a tram driver struggling to see through snow in New York. She designed a rubber blade on an arm that the driver could move with a lever from inside.",
+          "whyNot": "James Dyson is known for vacuum cleaners. Louis Braille created a reading code for blind people. Percy Shaw also made driving safer, but with cat's eyes in the road."
         },
         {
           "ask": "I invented cat's eyes road studs in Halifax. Who am I?",
           "answer": "Percy Shaw",
           "distractors": ["Thomas Edison", "James Dyson", "Louis Braille"],
-          "model": "cats-eye"
+          "model": "cats-eye",
+          "whyRight": "Percy Shaw came from Halifax in Yorkshire and patented his idea in 1934. The studs reflect headlights, just as a cat's eyes do, so drivers can see the middle of the road at night.",
+          "whyNot": "Thomas Edison worked on electric light bulbs in America. James Dyson designed vacuum cleaners. Louis Braille created raised dots for reading."
         },
         {
           "ask": "I made a long-lasting electric light bulb in 1879. Who am I?",
           "answer": "Thomas Edison",
           "distractors": ["Percy Shaw", "Mary Anderson", "Tim Berners-Lee"],
-          "model": "bulb"
+          "model": "bulb",
+          "whyRight": "Edison and his team tested thousands of materials for the thin thread inside the bulb. In 1879 they found one that glowed for many hours. Joseph Swan was making bulbs in England at about the same time.",
+          "whyNot": "Percy Shaw invented road studs that reflect light but do not make it. Mary Anderson patented a windscreen wiper. Tim Berners-Lee invented the World Wide Web over 100 years later."
         },
         {
           "ask": "I invented the World Wide Web in 1989. Who am I?",
           "answer": "Tim Berners-Lee",
-          "distractors": ["Thomas Edison", "Louis Braille", "Percy Shaw"]
+          "distractors": ["Thomas Edison", "Louis Braille", "Percy Shaw"],
+          "whyRight": "Tim Berners-Lee is a British scientist who was working at CERN in Switzerland. He wanted scientists to share information easily, so he designed web pages joined by links.",
+          "whyNot": "Thomas Edison and Louis Braille both lived before computers like ours existed. Percy Shaw is known for cat's eyes on roads, not for computers."
         },
         {
           "ask": "I built the SS Great Britain and the Great Western Railway. Who am I?",
           "answer": "Isambard K. Brunel",
           "distractors": ["James Dyson", "Tim Berners-Lee", "Thomas Edison"],
-          "model": "steamship"
+          "model": "steamship",
+          "whyRight": "Isambard Kingdom Brunel was a great engineer in Victorian times. He planned the railway from London to Bristol and designed huge iron ships such as the SS Great Britain.",
+          "whyNot": "James Dyson is a modern designer of vacuum cleaners. Tim Berners-Lee invented the World Wide Web. Thomas Edison worked on electric light in America."
         },
         {
           "ask": "I invented a dishwasher in the 1880s. Who am I?",
           "answer": "Josephine Cochrane",
           "distractors": ["Mary Anderson", "Louis Braille", "Percy Shaw"],
-          "model": "dishwasher"
+          "model": "dishwasher",
+          "whyRight": "Josephine Cochrane wanted to stop her fine china getting chipped when it was washed by hand. Her machine held the dishes in wire racks and sprayed them with hot, soapy water.",
+          "whyNot": "Mary Anderson was another American inventor, but she patented a windscreen wiper. Louis Braille created a reading code. Percy Shaw invented cat's eyes for roads."
         },
         {
           "ask": "I showed the first working television in 1926. Who am I?",
           "answer": "John Logie Baird",
           "distractors": ["Thomas Edison", "Percy Shaw", "James Dyson"],
-          "model": "old-television"
+          "model": "old-television",
+          "whyRight": "John Logie Baird was a Scottish engineer. In January 1926 he showed scientists in London moving pictures of faces sent by his machine.",
+          "whyNot": "Thomas Edison is known for light bulbs and sound recording. Percy Shaw invented cat's eyes. James Dyson designed vacuum cleaners and was not born until 1947."
         }
       ]
     },
@@ -456,13 +582,17 @@
             "It is magnetic",
             "It is see-through"
           ],
-          "model": "kettle"
+          "model": "kettle",
+          "whyRight": "Plastic is a thermal insulator, which means heat passes through it slowly. The handle stays cool enough to hold even when the water inside is boiling.",
+          "whyNot": "A material that conducts heat would burn your hand. Plastic is not magnetic. Some plastic is see-through, but that would not make a handle safer to hold."
         },
         {
           "ask": "Why is the base of a saucepan made of metal?",
           "answer": "Conducts heat well",
           "distractors": ["Stops heat", "Is see-through", "Is bendy"],
-          "model": "saucepan"
+          "model": "saucepan",
+          "whyRight": "Metal is a good thermal conductor, so heat passes through it quickly. The heat from the hob travels through the base and into the food.",
+          "whyNot": "If the base stopped heat, the food would stay cold. Metal is not see-through. A bendy base would wobble on the hob and could spill."
         },
         {
           "ask": "Why do many torches have rubber grips?",
@@ -472,25 +602,33 @@
             "Makes it heavier",
             "Holds batteries"
           ],
-          "model": "torch"
+          "model": "torch",
+          "whyRight": "Rubber makes a lot of friction with your skin, even when it is wet. That helps you to keep hold of the torch in the rain or with cold hands.",
+          "whyNot": "The bulb and battery decide how bright the torch is. A grip is not there to add weight. The batteries are held inside the case, not by the grip."
         },
         {
           "ask": "Why do drinks bottles have screw tops?",
           "answer": "Stops leaks",
           "distractors": ["Makes it heavier", "Keeps it warm", "Looks pretty"],
-          "model": "drink-bottle"
+          "model": "drink-bottle",
+          "whyRight": "The thread is the spiral ridge inside the top. As you twist it, the top pulls down tightly onto the bottle and seals it, so liquid cannot escape.",
+          "whyNot": "A small top adds very little weight. It does not keep a drink warm, because that needs insulation. It may look neat, but sealing the bottle is its main purpose."
         },
         {
           "ask": "Who is a booster seat designed for?",
           "answer": "Young children",
           "distractors": ["Adults", "Pets", "Pilots"],
-          "model": "booster-seat"
+          "model": "booster-seat",
+          "whyRight": "A car's seat belt is made to fit an adult. A booster seat lifts a child up so that the belt crosses the chest and hips and not the neck.",
+          "whyNot": "Adults are already tall enough for the belt. Pets travel in a special harness or crate. Pilots have their own seats in an aeroplane."
         },
         {
           "ask": "Why do trainers have patterned soles?",
           "answer": "Better grip",
           "distractors": ["Make noise", "Keep feet wet", "Weigh more"],
-          "model": "trainer"
+          "model": "trainer",
+          "whyRight": "The ridges and grooves press into the ground and increase friction. That stops your feet from slipping when you run or turn.",
+          "whyNot": "Noise is not useful to a runner. Trainers should help to keep your feet dry. Extra weight would make running harder, so designers try to avoid it."
         },
         {
           "ask": "Which question asks about a product's user?",
@@ -499,19 +637,25 @@
             "What is it made of?",
             "How much is it?",
             "How is it joined?"
-          ]
+          ],
+          "whyRight": "The user is the person who will use the product. Asking who it is for makes you think about their age, size and needs.",
+          "whyNot": "Asking what it is made of is about materials. Asking how much it is tells you the cost. Asking how it is joined is about the way it was made."
         },
         {
           "ask": "Why do umbrellas have a folding frame?",
           "answer": "To fit in a bag",
           "distractors": ["To get wet", "To be heavier", "To catch wind"],
-          "model": "umbrella"
+          "model": "umbrella",
+          "whyRight": "The thin metal ribs of the frame are hinged, so they fold in along the pole. The umbrella becomes small enough to carry until you need it.",
+          "whyNot": "An umbrella is meant to keep you dry, not get you wet. Designers try to keep it light. Catching the wind is a problem, because it can turn an umbrella inside out."
         },
         {
           "ask": "Why is a pencil sharpener blade made of hard steel?",
           "answer": "It stays sharp",
           "distractors": ["It is soft", "It bends easily", "It is cheap paper"],
-          "model": "pencil-sharpener"
+          "model": "pencil-sharpener",
+          "whyRight": "A blade must keep a thin, sharp edge while it shaves wood again and again. Hard steel wears down very slowly, so it keeps cutting cleanly.",
+          "whyNot": "A soft blade would go blunt quickly. One that bends easily could not slice the wood neatly. Steel is a metal, not paper."
         }
       ]
     },
@@ -530,55 +674,73 @@
           "ask": "Which Eatwell group does salmon belong in?",
           "answer": "Protein",
           "distractors": ["Dairy", "Starchy carbs", "Oils and spreads"],
-          "model": "salmon"
+          "model": "salmon",
+          "whyRight": "Salmon is a fish, and fish is rich in protein. Protein helps your body to grow and to repair itself.",
+          "whyNot": "Dairy foods are made from milk. Starchy carbs are foods such as rice and bread. Salmon does contain healthy oils, but the oils and spreads group is for things like cooking oil."
         },
         {
           "ask": "Which Eatwell group does wholemeal pasta belong in?",
           "answer": "Starchy carbs",
           "distractors": ["Protein", "Fruit and veg", "Dairy"],
-          "model": "pasta"
+          "model": "pasta",
+          "whyRight": "Pasta is made from wheat and is full of starch, which your body turns into energy. Wholemeal pasta uses the whole grain, so it has more fibre too.",
+          "whyNot": "Pasta has a little protein, but starch is its main part. It is made from a grain, so it is not in fruit and veg. Dairy foods are made from milk."
         },
         {
           "ask": "Which Eatwell group does spinach belong in?",
           "answer": "Fruit and veg",
           "distractors": ["Protein", "Dairy", "Starchy carbs"],
-          "model": "spinach"
+          "model": "spinach",
+          "whyRight": "Spinach is a leafy green vegetable. It gives you vitamins and fibre, and it counts towards your 5 a day.",
+          "whyNot": "Protein foods are things like fish, eggs and beans. Dairy foods are made from milk. Starchy carbs are foods such as potatoes, bread and rice."
         },
         {
           "ask": "Which Eatwell group does cheddar belong in?",
           "answer": "Dairy",
           "distractors": ["Protein", "Oils and spreads", "Fruit and veg"],
-          "model": "cheese"
+          "model": "cheese",
+          "whyRight": "Cheddar is a cheese, and cheese is made from milk. The dairy group gives you calcium for strong bones and teeth.",
+          "whyNot": "Cheddar does contain protein and fat, but the guide sorts it by the milk it is made from. It does not come from a plant, so it is not fruit or veg."
         },
         {
           "ask": "Which Eatwell group does olive oil belong in?",
           "answer": "Oils and spreads",
           "distractors": ["Dairy", "Protein", "Starchy carbs"],
-          "model": "olive-oil"
+          "model": "olive-oil",
+          "whyRight": "Olive oil is pressed from olives and is almost all fat. Plant oils like this are healthier than many other fats, but we only need small amounts.",
+          "whyNot": "Dairy foods come from milk. Oil has no protein, so it is not in that group. Starchy carbs are foods such as bread and rice, and oil contains no starch."
         },
         {
           "ask": "Which Eatwell group does couscous belong in?",
           "answer": "Starchy carbs",
           "distractors": ["Fruit and veg", "Dairy", "Protein"],
-          "model": "couscous"
+          "model": "couscous",
+          "whyRight": "Couscous is made from tiny balls of wheat flour. Like pasta and bread, it is full of starch that gives you energy.",
+          "whyNot": "It may look like small seeds, but it is made from a grain and is not a fruit or vegetable. Dairy foods come from milk. Protein foods are things like fish, eggs and beans."
         },
         {
           "ask": "Which Eatwell group does tofu belong in?",
           "answer": "Protein",
           "distractors": ["Starchy carbs", "Dairy", "Oils and spreads"],
-          "model": "tofu"
+          "model": "tofu",
+          "whyRight": "Tofu is made from soya beans. It is rich in protein, so many people eat it in place of meat.",
+          "whyNot": "Tofu has very little starch, so it is not a starchy carb. It looks a bit like white cheese, but there is no milk in it. It is not an oil or a spread."
         },
         {
           "ask": "Which Eatwell group do raisins belong in?",
           "answer": "Fruit and veg",
           "distractors": ["Starchy carbs", "Oils and spreads", "Dairy"],
-          "model": "raisin"
+          "model": "raisin",
+          "whyRight": "Raisins are grapes that have been dried. They are still fruit, and a small handful counts as one of your 5 a day.",
+          "whyNot": "They are sweet, but they do not belong with starchy foods like bread. They contain hardly any fat, so they are not oils and spreads. Dairy foods are made from milk."
         },
         {
           "ask": "Which Eatwell group does yoghurt belong in?",
           "answer": "Dairy",
           "distractors": ["Fruit and veg", "Starchy carbs", "Oils and spreads"],
-          "model": "yoghurt"
+          "model": "yoghurt",
+          "whyRight": "Yoghurt is made by adding friendly bacteria to warm milk, which makes it thick. Foods made from milk belong in the dairy group and give you calcium.",
+          "whyNot": "Some yoghurts have fruit stirred in, but the main part is still milk. Yoghurt is not a starchy food like bread. It is not an oil or a spread either."
         }
       ]
     },
@@ -596,49 +758,67 @@
         {
           "ask": "Cooking food in water bubbling at 100 °C is...",
           "answer": "Boiling",
-          "distractors": ["Baking", "Grilling", "Frying"]
+          "distractors": ["Baking", "Grilling", "Frying"],
+          "whyRight": "Water boils at 100 °C at sea level, and big bubbles rise all the way to the top. We boil foods such as pasta and potatoes in it.",
+          "whyNot": "Baking uses the dry heat of an oven. Grilling uses strong heat from above. Frying uses hot oil and not water."
         },
         {
           "ask": "Cooking in an oven with dry heat, like bread, is...",
           "answer": "Baking",
-          "distractors": ["Boiling", "Steaming", "Simmering"]
+          "distractors": ["Boiling", "Steaming", "Simmering"],
+          "whyRight": "Hot, dry air surrounds the food in an oven. It cooks the inside and turns the outside golden, as it does with bread and cakes.",
+          "whyNot": "Boiling and simmering both cook food in hot liquid. Steaming uses the hot, wet steam that rises from boiling water. None of them uses dry heat."
         },
         {
           "ask": "Cooking gently in liquid just below boiling is...",
           "answer": "Simmering",
-          "distractors": ["Grilling", "Roasting", "Baking"]
+          "distractors": ["Grilling", "Roasting", "Baking"],
+          "whyRight": "When a liquid simmers, only small bubbles rise and it stays just under boiling point. This is gentle, so soups and stews cook without breaking up.",
+          "whyNot": "Grilling uses strong heat from above. Roasting and baking both use the dry heat of an oven. None of them cooks food in a liquid."
         },
         {
           "ask": "Cooking food under strong heat from above is...",
           "answer": "Grilling",
-          "distractors": ["Boiling", "Steaming", "Simmering"]
+          "distractors": ["Boiling", "Steaming", "Simmering"],
+          "whyRight": "A grill glows red hot above the food, and the heat shines straight down on it. It quickly browns the top, as with cheese on toast.",
+          "whyNot": "Boiling and simmering cook food in a hot liquid. Steaming cooks it in the steam above boiling water. None of them uses heat from above."
         },
         {
           "ask": "Cooking food over the steam from boiling water is...",
           "answer": "Steaming",
-          "distractors": ["Grilling", "Frying", "Roasting"]
+          "distractors": ["Grilling", "Frying", "Roasting"],
+          "whyRight": "The food sits in a basket above the water and does not touch it. The hot steam cooks it, and vegetables keep more of their vitamins this way.",
+          "whyNot": "Grilling uses strong, dry heat from above. Frying cooks food in hot oil. Roasting uses the dry heat of an oven."
         },
         {
           "ask": "Cooking food in a little hot oil in a pan is...",
           "answer": "Frying",
-          "distractors": ["Boiling", "Steaming", "Baking"]
+          "distractors": ["Boiling", "Steaming", "Baking"],
+          "whyRight": "Oil can get much hotter than boiling water. The hot oil cooks the outside of the food quickly and makes it brown and crisp.",
+          "whyNot": "Boiling cooks food in bubbling water. Steaming uses the steam above the water. Baking uses the dry heat of an oven."
         },
         {
           "ask": "What makes bread dough rise?",
           "answer": "Yeast",
           "distractors": ["Salt", "Oil", "Pepper"],
-          "model": "bread-dough"
+          "model": "bread-dough",
+          "whyRight": "Yeast is a tiny living thing that feeds on sugars in the dough. It gives off bubbles of carbon dioxide gas, which push the dough up.",
+          "whyNot": "Salt adds flavour and actually slows yeast down. Oil makes the dough softer. Pepper only adds a hot taste. None of them makes gas bubbles."
         },
         {
           "ask": "Which of these is a savoury dish?",
           "answer": "Vegetable soup",
-          "distractors": ["Jelly", "Fruit cake", "Ice cream"]
+          "distractors": ["Jelly", "Fruit cake", "Ice cream"],
+          "whyRight": "Savoury food tastes salty, herby or spicy and is not sweet. Vegetable soup is a good example, and it is usually eaten as a main part of a meal.",
+          "whyNot": "Jelly, fruit cake and ice cream all contain a lot of sugar. They are sweet dishes, so we often have them as puddings or treats."
         },
         {
           "ask": "What should you use to take a hot tray out of the oven?",
           "answer": "Oven gloves",
           "distractors": ["Bare hands", "A tea bag", "A plastic bag"],
-          "model": "baking-tray"
+          "model": "baking-tray",
+          "whyRight": "Oven gloves are thick and padded, so they are good thermal insulators. They slow the heat down and give you time to put the tray down safely.",
+          "whyNot": "Bare hands would be burned at once. A tea bag is tiny and gives no protection. A plastic bag could melt onto the hot tray and your skin."
         }
       ]
     }

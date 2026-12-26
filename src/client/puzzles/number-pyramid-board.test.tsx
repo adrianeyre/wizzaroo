@@ -139,6 +139,17 @@ const buildRest = (pyramid: NumberPyramid, firstWrong: boolean) => {
   expect(known.every((value) => value !== undefined)).toBe(true);
 };
 
+const finishPuzzle = () => {
+  const finish = [...document.querySelectorAll("button")].find(
+    ({ textContent }) => textContent === "Finish",
+  );
+  if (finish === undefined) {
+    throw new Error("no Finish button");
+  }
+  expect(onSolved).not.toHaveBeenCalled();
+  click(finish);
+};
+
 beforeEach(() => {
   Reflect.set(globalThis, "IS_REACT_ACT_ENVIRONMENT", true);
   const container = document.createElement("div");
@@ -192,6 +203,7 @@ describe("NumberPyramidBoard", () => {
       expect(records.slice(1).every((record) => record.isRightFirstTime)).toBe(
         true,
       );
+      finishPuzzle();
       expect(onSolved).toHaveBeenCalledTimes(1);
       expect(listFinishedRecords()).toEqual([
         {

@@ -21,29 +21,39 @@
             "Big drum boom",
             "Fast loud shaking"
           ],
-          "model": "cloud"
+          "model": "cloud",
+          "whyRight": "The first drops of rain are small and soft. Quiet finger taps make a gentle pitter-patter just like them.",
+          "whyNot": "A cymbal crash is more like lightning. A big drum boom is more like thunder. Fast, loud shaking sounds like heavy rain, not the first drops."
         },
         {
           "ask": "Which sound is best for a rumble of thunder?",
           "answer": "Loud, low drum",
           "distractors": ["Quiet high bell", "Soft triangle", "Gentle shaker"],
-          "model": "storm-cloud"
+          "model": "storm-cloud",
+          "whyRight": "Thunder is a deep, booming sound. A big drum makes low, loud sounds, so it rumbles like thunder.",
+          "whyNot": "A quiet high bell and a soft triangle are light and tinkly. A gentle shaker sounds more like soft rain. Thunder is loud and low."
         },
         {
           "ask": "Which sound could show a sudden flash of lightning?",
           "answer": "Cymbal crash",
           "distractors": ["Soft shaker", "Gentle hum", "Slow woodblock"],
-          "model": "lightning-bolt"
+          "model": "lightning-bolt",
+          "whyRight": "Lightning comes all of a sudden and is very bright. A cymbal crash is quick, loud and surprising too.",
+          "whyNot": "A soft shaker, a gentle hum and a slow woodblock are all calm sounds. They would not make anyone jump like lightning does."
         },
         {
           "ask": "How should the music change as the storm gets closer?",
           "answer": "Get louder",
-          "distractors": ["Get quieter", "Stop", "Get slower"]
+          "distractors": ["Get quieter", "Stop", "Get slower"],
+          "whyRight": "When a storm is far away, it sounds quiet. As it comes closer, the wind and thunder sound louder, so the music does too.",
+          "whyNot": "Getting quieter would make the storm sound as if it is going away. Stopping would mean it is over. Getting slower would make it sound calmer."
         },
         {
           "ask": "How should the music change as the storm goes away?",
           "answer": "Get quieter",
-          "distractors": ["Get louder", "Get faster", "Add more drums"]
+          "distractors": ["Get louder", "Get faster", "Add more drums"],
+          "whyRight": "Sounds are quieter when they are far away. So quieter music makes the storm sound as if it is leaving.",
+          "whyNot": "Getting louder and adding more drums would bring the storm closer. Getting faster would make it more exciting, not calmer."
         },
         {
           "ask": "Which sounds could you combine for wind and rain?",
@@ -52,31 +62,41 @@
             "Birdsong and bells",
             "A ticking clock",
             "Happy singing"
-          ]
+          ],
+          "whyRight": "A shaker sounds like falling rain. A whoosh made with your mouth sounds like wind. Together they make a rainy, windy day.",
+          "whyNot": "Birdsong and bells sound like a sunny morning. A ticking clock sounds like a quiet room. Happy singing sounds like a party."
         },
         {
           "ask": "Which music fits a sleeping baby?",
           "answer": "Quiet and slow",
           "distractors": ["Loud and fast", "Loud and high", "Crashing drums"],
-          "model": "baby"
+          "model": "baby",
+          "whyRight": "A baby needs calm sounds to stay asleep. Quiet, slow music is gentle, like a lullaby.",
+          "whyNot": "Loud music and crashing drums would wake the baby up. Fast music makes us want to move, not rest."
         },
         {
           "ask": "Which tempo fits a rabbit running away from a fox?",
           "answer": "Fast",
           "distractors": ["Slow", "Very slow", "Stopping"],
-          "model": "rabbit"
+          "model": "rabbit",
+          "whyRight": "Tempo means how fast or slow the music is. The rabbit is running for its life, so the music should be fast.",
+          "whyNot": "Slow or very slow music sounds like creeping or resting. If the music was stopping, it would sound as if the rabbit was standing still."
         },
         {
           "ask": "Which pitch fits a big, heavy elephant?",
           "answer": "Low",
           "distractors": ["High", "Very high", "Squeaky"],
-          "model": "elephant"
+          "model": "elephant",
+          "whyRight": "Pitch means how high or low a sound is. Low sounds feel big and heavy, just like an elephant.",
+          "whyNot": "High, very high and squeaky sounds feel small and light. They would fit a mouse or a little bird better."
         },
         {
           "ask": "Which sound fits a tiny mouse creeping by?",
           "answer": "High and quiet",
           "distractors": ["Low and loud", "Low and slow", "Booming"],
-          "model": "mouse"
+          "model": "mouse",
+          "whyRight": "A mouse is tiny, so a high sound fits. It is creeping, so the sound should be quiet too.",
+          "whyNot": "Low sounds feel big and heavy, like an elephant or a bear. Loud or booming sounds do not fit an animal that is creeping."
         }
       ]
     }

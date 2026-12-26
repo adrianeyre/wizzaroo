@@ -16,52 +16,72 @@
         {
           "ask": "'By the time we arrived, the film ___.'",
           "answer": "had started",
-          "distractors": ["has started", "starts", "will start"]
+          "distractors": ["has started", "starts", "will start"],
+          "whyRight": "Two things happened in the past: the film started, and then we arrived. The past perfect, 'had' plus a past participle, shows which one happened first.",
+          "whyNot": "'Has started' links the past to the present, but 'arrived' keeps the whole sentence in the past. 'Starts' is present tense, and 'will start' looks ahead to the future."
         },
         {
           "ask": "Which sentence uses the past perfect?",
           "answer": "She had left.",
-          "distractors": ["She has left.", "She left.", "She was leaving."]
+          "distractors": ["She has left.", "She left.", "She was leaving."],
+          "whyRight": "The past perfect is made with 'had' and a past participle. Here the past participle is 'left', so 'had left' shows that she went before some other moment in the past.",
+          "whyNot": "'She has left' is the present perfect, because it uses 'has'. 'She left' is the simple past, with no helper verb. 'She was leaving' is the past progressive, which shows an action in progress."
         },
         {
           "ask": "'He ___ her before, so he waved.'",
           "answer": "had seen",
-          "distractors": ["has seen", "sees", "had saw"]
+          "distractors": ["has seen", "sees", "had saw"],
+          "whyRight": "He waved because of something that had happened even earlier. 'Had seen' puts the seeing before the waving.",
+          "whyNot": "'Has seen' and 'sees' belong with the present, but 'waved' is in the past. 'Had saw' starts well, but after 'had' we need the past participle 'seen', not the simple past 'saw'."
         },
         {
           "ask": "'After we ___ dinner, we played a game.'",
           "answer": "had eaten",
-          "distractors": ["had ate", "have eaten", "eat"]
+          "distractors": ["had ate", "have eaten", "eat"],
+          "whyRight": "Dinner finished before the game began. 'Had eaten' uses 'had' with the past participle 'eaten' to show that it was the earlier action.",
+          "whyNot": "'Had ate' uses the simple past 'ate', but 'had' needs 'eaten'. 'Have eaten' links to the present, which clashes with 'played'. 'Eat' is in the present tense."
         },
         {
           "ask": "'They had finished.' Which tense is this?",
           "answer": "past perfect",
-          "distractors": ["present perfect", "simple past", "past progressive"]
+          "distractors": ["present perfect", "simple past", "past progressive"],
+          "whyRight": "'Had' followed by a past participle, here 'finished', always makes the past perfect. It tells us the action was complete before another past moment.",
+          "whyNot": "The present perfect would be 'they have finished'. The simple past would be 'they finished', with no helper verb. The past progressive would be 'they were finishing'."
         },
         {
           "ask": "'Until last winter, I ___ snow.'",
           "answer": "had never seen",
-          "distractors": ["have never seen", "never see", "had never saw"]
+          "distractors": ["have never seen", "never see", "had never saw"],
+          "whyRight": "'Until last winter' sets a point in the past. The past perfect describes everything before that point, when snow was still something new to me.",
+          "whyNot": "'Have never seen' would mean that I still haven't seen snow now. 'Never see' is in the present tense. 'Had never saw' needs the past participle 'seen' instead of 'saw'."
         },
         {
           "ask": "'The ground was wet because it ___ in the night.'",
           "answer": "had rained",
-          "distractors": ["has rained", "rains", "will rain"]
+          "distractors": ["has rained", "rains", "will rain"],
+          "whyRight": "The rain came first, and the wet ground was the result. Because 'was' is already in the past, 'had rained' steps one stage further back.",
+          "whyNot": "'Has rained' links to now, so it would match 'the ground is wet'. 'Rains' is in the present. 'Will rain' is in the future, and later rain could not have made the ground wet already."
         },
         {
           "ask": "Keep the tense: 'She opened the box and ___ a key.'",
           "answer": "found",
-          "distractors": ["finds", "has found", "is finding"]
+          "distractors": ["finds", "has found", "is finding"],
+          "whyRight": "'Opened' is in the simple past, so the next action in the same story should match it. The simple past of 'find' is 'found'.",
+          "whyNot": "'Finds' and 'is finding' suddenly jump into the present. 'Has found' is the present perfect, so it also pulls the reader out of the past. Mixing tenses makes a story confusing to follow."
         },
         {
           "ask": "'When I got home, Mum ___ a cake, so it was ready.'",
           "answer": "had baked",
-          "distractors": ["has baked", "bakes", "had bake"]
+          "distractors": ["has baked", "bakes", "had bake"],
+          "whyRight": "The cake was ready when I arrived, so the baking must have finished earlier. 'Had baked' shows that it came before 'got home'.",
+          "whyNot": "'Has baked' and 'bakes' belong with the present, but 'got' and 'was' are in the past. 'Had bake' is missing the -ed ending that makes the past participle 'baked'."
         },
         {
           "ask": "Which is the past perfect of 'write'?",
           "answer": "had written",
-          "distractors": ["had wrote", "has written", "writed"]
+          "distractors": ["had wrote", "has written", "writed"],
+          "whyRight": "The past perfect needs 'had' and a past participle. 'Write' is an irregular verb, and its past participle is 'written'.",
+          "whyNot": "'Had wrote' uses the simple past 'wrote' instead of 'written'. 'Has written' is the present perfect, because of 'has'. 'Writed' treats 'write' as a regular verb, but it doesn't take -ed."
         }
       ]
     },
@@ -79,52 +99,72 @@
         {
           "ask": "Which word shows possibility? '___ it will snow tomorrow.'",
           "answer": "Perhaps",
-          "distractors": ["Nearby", "Yesterday", "Quickly"]
+          "distractors": ["Nearby", "Yesterday", "Quickly"],
+          "whyRight": "'Perhaps' is an adverb of possibility. It tells the reader that snow might fall, but nobody can be sure.",
+          "whyNot": "'Nearby' shows place, not possibility. 'Yesterday' shows time, and it doesn't fit with 'will' or 'tomorrow'. 'Quickly' shows the manner in which something happens."
         },
         {
           "ask": "Which adverb shows the MOST certainty?",
           "answer": "definitely",
-          "distractors": ["perhaps", "maybe", "possibly"]
+          "distractors": ["perhaps", "maybe", "possibly"],
+          "whyRight": "'Definitely' means there is no doubt at all. On a scale of possibility it sits right at the top, close to 'certainly'.",
+          "whyNot": "'Perhaps', 'maybe' and 'possibly' all mean that something might happen or might not. They leave room for doubt, so they belong much lower on the scale."
         },
         {
           "ask": "Which adverb shows the LEAST certainty?",
           "answer": "possibly",
-          "distractors": ["certainly", "definitely", "surely"]
+          "distractors": ["certainly", "definitely", "surely"],
+          "whyRight": "'Possibly' means that something could happen, but it may well not. It leaves the most room for doubt.",
+          "whyNot": "'Certainly' and 'definitely' mean there is no doubt. 'Surely' shows that the speaker feels confident and expects you to agree. All three are much stronger than 'possibly'."
         },
         {
           "ask": "'Surely you remember?' What does 'surely' show?",
           "answer": "how certain",
-          "distractors": ["where", "when", "how fast"]
+          "distractors": ["where", "when", "how fast"],
+          "whyRight": "'Surely' is an adverb of possibility. The speaker feels almost certain that you remember, and expects you to say yes.",
+          "whyNot": "To show where, we would use a word such as 'here'. To show when, we could use 'yesterday' or 'soon'. To show how fast, we could use 'quickly'. 'Surely' gives none of that information."
         },
         {
           "ask": "Which is an adverbial of place?",
           "answer": "nearby",
-          "distractors": ["later", "perhaps", "secondly"]
+          "distractors": ["later", "perhaps", "secondly"],
+          "whyRight": "An adverbial of place answers the question 'where?'. 'Nearby' tells us that something is a short distance away.",
+          "whyNot": "'Later' is an adverbial of time, because it answers 'when?'. 'Perhaps' shows possibility. 'Secondly' shows the order of points or events."
         },
         {
           "ask": "'Under the old bridge, a troll waited.' What does the adverbial show?",
           "answer": "place",
-          "distractors": ["time", "possibility", "number"]
+          "distractors": ["time", "possibility", "number"],
+          "whyRight": "'Under the old bridge' answers the question 'where did the troll wait?'. It comes at the front of the sentence, so it is a fronted adverbial, followed by a comma.",
+          "whyNot": "An adverbial of time would answer 'when?', such as 'At midnight'. One of possibility would be a word like 'Perhaps'. One of number would answer 'how often?', such as 'Twice'."
         },
         {
           "ask": "Which adverbial of place fits? '___, a fox was watching.'",
           "answer": "Behind the shed",
-          "distractors": ["Later that day", "Perhaps", "Firstly"]
+          "distractors": ["Later that day", "Perhaps", "Firstly"],
+          "whyRight": "We need words that tell us where the fox was. 'Behind the shed' gives its position, and it helps the reader to picture the scene.",
+          "whyNot": "'Later that day' tells us when, not where. 'Perhaps' shows that something is possible. 'Firstly' puts ideas in order."
         },
         {
           "ask": "'Clearly, the plan had failed.' Which word shows certainty?",
           "answer": "Clearly",
-          "distractors": ["plan", "had", "failed"]
+          "distractors": ["plan", "had", "failed"],
+          "whyRight": "'Clearly' shows that the writer has no doubt about the failure. It comments on the whole sentence, so it is set off by a comma at the start.",
+          "whyNot": "'Plan' is a noun, naming what failed. 'Had' and 'failed' work together as the past perfect verb. They say what happened, but not how sure the writer is."
         },
         {
           "ask": "Which pair are both adverbs of possibility?",
           "answer": "maybe, probably",
-          "distractors": ["nearby, later", "here, there", "soon, now"]
+          "distractors": ["nearby, later", "here, there", "soon, now"],
+          "whyRight": "'Maybe' and 'probably' both tell us how likely something is. 'Probably' is the stronger of the two, but neither is completely certain.",
+          "whyNot": "'Nearby' and 'later' show place and time. 'Here' and 'there' both show place. 'Soon' and 'now' both show time. None of those pairs tells us how likely something is."
         },
         {
           "ask": "'In the distance, a bell rang.' Find the adverbial of place.",
           "answer": "In the distance",
-          "distractors": ["a bell", "rang", "a bell rang"]
+          "distractors": ["a bell", "rang", "a bell rang"],
+          "whyRight": "'In the distance' tells us where the bell was ringing. It is a fronted adverbial, so it comes first and is followed by a comma.",
+          "whyNot": "'A bell' is the subject, the thing making the sound. 'Rang' is the verb. 'A bell rang' is the main clause, which makes sense by itself but doesn't say where."
         }
       ]
     },
@@ -142,52 +182,72 @@
         {
           "ask": "What does 'defrost' mean?",
           "answer": "remove the ice",
-          "distractors": ["add more ice", "freeze again", "frost too much"]
+          "distractors": ["add more ice", "freeze again", "frost too much"],
+          "whyRight": "The prefix 'de-' often means remove or undo, and frost is a thin layer of ice. So when you defrost a freezer, you get rid of its ice.",
+          "whyNot": "Adding more ice is the opposite of defrosting. 'Freeze again' would be 'refreeze', because 're-' means again. 'Too much' would need the prefix 'over-'."
         },
         {
           "ask": "What does 'oversleep' mean?",
           "answer": "sleep too long",
-          "distractors": ["sleep badly", "not sleep", "sleep again"]
+          "distractors": ["sleep badly", "not sleep", "sleep again"],
+          "whyRight": "The prefix 'over-' often means too much or too long. If you oversleep, you wake up later than you meant to.",
+          "whyNot": "Sleeping badly is about how well you sleep, not how long. Not sleeping is the opposite problem. 'Sleep again' would need the prefix 're-', which means again."
         },
         {
           "ask": "Add a prefix to 'cook' to mean 'cook too much'.",
           "answer": "overcook",
-          "distractors": ["decook", "recook", "miscook"]
+          "distractors": ["decook", "recook", "miscook"],
+          "whyRight": "'Over-' means too much, so food that is overcooked has been heated for too long and may be dry or burnt.",
+          "whyNot": "'De-' means remove or undo, but cooking can't be undone, so 'decook' isn't a real word. 'Recook' would mean to cook again. 'Mis-' means wrongly, so 'miscook' would suggest cooking badly in any way."
         },
         {
           "ask": "Add a prefix to 'code' to mean 'work out a secret code'.",
           "answer": "decode",
-          "distractors": ["overcode", "miscode", "encode"]
+          "distractors": ["overcode", "miscode", "encode"],
+          "whyRight": "'De-' means undo. When you decode a message, you undo the code to find the meaning hidden inside.",
+          "whyNot": "'Encode' is the opposite, because it means to put a message into code. 'Miscode' would mean to code something wrongly. 'Overcode' isn't a word you would normally find in a dictionary."
         },
         {
           "ask": "What does the prefix 'de-' often mean?",
           "answer": "remove or undo",
-          "distractors": ["too much", "again", "before"]
+          "distractors": ["too much", "again", "before"],
+          "whyRight": "Look at words you know: 'defrost' means take away the frost, and 'decode' means undo a code. In both, 'de-' removes or reverses something.",
+          "whyNot": "'Too much' is the meaning of 'over-', as in 'overcook'. 'Again' is the meaning of 're-', as in 'rebuild'. 'Before' is the meaning of 'pre-', as in 'preheat'."
         },
         {
           "ask": "What does the prefix 'over-' often mean?",
           "answer": "too much",
-          "distractors": ["remove", "again", "not"]
+          "distractors": ["remove", "again", "not"],
+          "whyRight": "'Overeat', 'overfill' and 'overcook' all describe doing something more than you should. That shared meaning comes from the prefix 'over-'.",
+          "whyNot": "'Remove' fits 'de-', as in 'defrost'. 'Again' fits 're-', as in 'replay'. 'Not' fits prefixes such as 'un-' and 'in-', as in 'unkind' and 'invisible'."
         },
         {
           "ask": "'The river overflowed.' What happened?",
           "answer": "it spilled over",
-          "distractors": ["it dried up", "it froze", "it slowed down"]
+          "distractors": ["it dried up", "it froze", "it slowed down"],
+          "whyRight": "The river had more water than its banks could hold, so it flowed over the top. Heavy rain often causes this, and it can lead to flooding.",
+          "whyNot": "If it dried up, there would be too little water, not too much. If it froze, the water would turn to ice. If it slowed down, it would still be flowing between its banks."
         },
         {
           "ask": "Which word means 'to remove the errors from a program'?",
           "answer": "debug",
-          "distractors": ["overbug", "rebug", "misbug"]
+          "distractors": ["overbug", "rebug", "misbug"],
+          "whyRight": "Programmers call a mistake in a program a 'bug'. The prefix 'de-' means remove, so debugging is finding the mistakes and fixing them.",
+          "whyNot": "'Overbug' would suggest too many bugs. 'Rebug' would suggest putting bugs in again, and 'misbug' would suggest doing it wrongly. None of them is a standard word, and none means remove."
         },
         {
           "ask": "If you overestimate, your guess is ___.",
           "answer": "too high",
-          "distractors": ["too low", "exactly right", "undone"]
+          "distractors": ["too low", "exactly right", "undone"],
+          "whyRight": "'Over-' means too much, and to estimate is to make a sensible guess. So if you guess 100 sweets when there are only 60, you have overestimated.",
+          "whyNot": "A guess that is too low is an underestimate, because 'under-' means too little. If it were exactly right, there would be no need for a prefix. 'Undone' relates to prefixes such as 'un-' and 'de-'."
         },
         {
           "ask": "Which word means 'to turn off', as in an alarm?",
           "answer": "deactivate",
-          "distractors": ["overactivate", "reactivate", "misactivate"]
+          "distractors": ["overactivate", "reactivate", "misactivate"],
+          "whyRight": "To activate something is to switch it on. Adding 'de-' reverses the meaning, so 'deactivate' means to switch it off.",
+          "whyNot": "'Reactivate' means to switch something on again, because 're-' means again. 'Overactivate' would mean to activate too much. 'Misactivate' would mean to activate wrongly."
         }
       ]
     },
@@ -205,52 +265,72 @@
         {
           "ask": "Pick the right spelling: to get something given to you.",
           "answer": "receive",
-          "distractors": ["recieve", "receeve", "resieve"]
+          "distractors": ["recieve", "receeve", "resieve"],
+          "whyRight": "After c, the long 'ee' sound is usually spelt ei. That gives us 'receive', along with 'ceiling' and 'deceive'.",
+          "whyNot": "'Recieve' has the i and e the wrong way round, which is a very common slip. 'Receeve' spells the sound with ee instead of ei. 'Resieve' has an s where the c should be, and the vowels are swapped too."
         },
         {
           "ask": "Pick the right spelling: the top surface inside a room.",
           "answer": "ceiling",
-          "distractors": ["cieling", "seiling", "ceilling"]
+          "distractors": ["cieling", "seiling", "ceilling"],
+          "whyRight": "The 'ee' sound comes straight after c, so it is spelt ei. The c itself sounds like 's' because an e follows it.",
+          "whyNot": "'Cieling' has the i and e swapped. 'Seiling' starts with s, which sounds right, but the word begins with c. 'Ceilling' has one l too many."
         },
         {
           "ask": "Pick the right spelling: to trick someone.",
           "answer": "deceive",
-          "distractors": ["decieve", "deseive", "deceeve"]
+          "distractors": ["decieve", "deseive", "deceeve"],
+          "whyRight": "This follows the same pattern as 'receive': after c, the 'ee' sound is spelt ei. The related noun is 'deceit', which also has cei.",
+          "whyNot": "'Decieve' has the i and e swapped. 'Deseive' uses s instead of c for the soft sound. 'Deceeve' has ee instead of ei."
         },
         {
           "ask": "Pick the right spelling: not smooth.",
           "answer": "rough",
-          "distractors": ["ruff", "rugh", "rouf"]
+          "distractors": ["ruff", "rugh", "rouf"],
+          "whyRight": "The letters ough can make several sounds. In 'rough', 'tough' and 'enough' they sound like 'uff'.",
+          "whyNot": "'Ruff' is a real word, but it means a frilly collar like those worn in Tudor times. 'Rugh' is missing the o. 'Rouf' has an f, but the final sound is spelt gh."
         },
         {
           "ask": "Pick the right spelling: 'Even ___ it rained, we went out.'",
           "answer": "though",
-          "distractors": ["tho", "thogh", "thow"]
+          "distractors": ["tho", "thogh", "thow"],
+          "whyRight": "Here the letters ough make a long 'oh' sound, as they do in 'dough'. 'Even though' introduces something surprising in the sentence.",
+          "whyNot": "'Tho' is a shortened form sometimes used in text messages, not the standard spelling. 'Thogh' is missing the u. 'Thow' uses ow for the sound, but this word needs ough."
         },
         {
           "ask": "Pick the right spelling: the past tense of 'think'.",
           "answer": "thought",
-          "distractors": ["thort", "thougt", "thawt"]
+          "distractors": ["thort", "thougt", "thawt"],
+          "whyRight": "'Think' is an irregular verb, so it doesn't add -ed. The letters ough make an 'or' sound here, just as in 'bought' and 'brought'.",
+          "whyNot": "'Thort' and 'thawt' spell the sound we hear, but not the word. 'Thougt' is very close, but it is missing the silent h after the g."
         },
         {
           "ask": "Pick the right spelling: a soldier in armour on a horse.",
           "answer": "knight",
-          "distractors": ["nite", "night", "knite"]
+          "distractors": ["nite", "night", "knite"],
+          "whyRight": "'Knight' has a silent k at the start and a silent gh in the middle. Long ago people really did pronounce the k, and the spelling has kept it.",
+          "whyNot": "'Night' is a homophone: it sounds the same but means the time when it is dark. 'Nite' is an informal spelling of that word. 'Knite' has the silent k but is missing the igh."
         },
         {
           "ask": "Pick the right spelling: very serious and grave.",
           "answer": "solemn",
-          "distractors": ["solem", "sollem", "solumn"]
+          "distractors": ["solem", "sollem", "solumn"],
+          "whyRight": "'Solemn' ends with a silent n. You can hear that n in the related word 'solemnity', which is a clever way to remember it.",
+          "whyNot": "'Solem' is missing the silent n. 'Sollem' has a double l and no n. 'Solumn' has the n, but it needs an e in the middle, not a u."
         },
         {
           "ask": "Pick the right spelling: a sacred song or hymn.",
           "answer": "psalm",
-          "distractors": ["sarm", "salm", "psarm"]
+          "distractors": ["sarm", "salm", "psarm"],
+          "whyRight": "'Psalm' begins with a silent p and also has a silent l. It comes from Greek, which gave us other ps words, such as 'psychology'.",
+          "whyNot": "'Sarm' only spells the sounds we hear, so both silent letters are missing. 'Salm' is missing the silent p. 'Psarm' has the p, but it has r where the silent l should be."
         },
         {
           "ask": "Pick the right spelling: land with water all around it.",
           "answer": "island",
-          "distractors": ["iland", "ilend", "islend"]
+          "distractors": ["iland", "ilend", "islend"],
+          "whyRight": "'Island' has a silent s. A helpful trick is that it contains the words 'is' and 'land': an island is land.",
+          "whyNot": "'Iland' is missing the silent s. 'Ilend' is missing the s and ends in lend. 'Islend' has the s, but it should finish with 'land'."
         }
       ]
     },
@@ -268,32 +348,44 @@
         {
           "ask": "Which book lists words with similar meanings?",
           "answer": "a thesaurus",
-          "distractors": ["a dictionary", "an atlas", "a glossary"]
+          "distractors": ["a dictionary", "an atlas", "a glossary"],
+          "whyRight": "A thesaurus groups together synonyms, which are words with similar meanings. Writers use one to find a more precise or interesting word.",
+          "whyNot": "A dictionary is mainly for meanings and spellings. An atlas is a book of maps. A glossary is a short list at the end of a book that explains its tricky words."
         },
         {
           "ask": "You look up 'big' in a thesaurus. Which synonym might you find?",
           "answer": "enormous",
-          "distractors": ["tiny", "quickly", "small"]
+          "distractors": ["tiny", "quickly", "small"],
+          "whyRight": "Synonyms have similar meanings. 'Enormous' means very big, so it belongs with 'big', and it makes the idea stronger.",
+          "whyNot": "'Tiny' and 'small' are antonyms of 'big', because they mean the opposite. 'Quickly' is an adverb about speed, so it isn't connected with size at all."
         },
         {
           "ask": "Which word could replace 'said' for someone shouting angrily?",
           "answer": "bellowed",
-          "distractors": ["whispered", "mumbled", "sighed"]
+          "distractors": ["whispered", "mumbled", "sighed"],
+          "whyRight": "To bellow is to shout in a deep, loud voice, so it suits an angry character. One well-chosen verb can show both the volume and the feeling.",
+          "whyNot": "'Whispered' means spoke very quietly. 'Mumbled' means spoke unclearly, perhaps from shyness. 'Sighed' suggests sadness, tiredness or relief. None of them is loud enough for shouting."
         },
         {
           "ask": "A thesaurus gives words for 'happy'. Which one fits?",
           "answer": "cheerful",
-          "distractors": ["gloomy", "furious", "weary"]
+          "distractors": ["gloomy", "furious", "weary"],
+          "whyRight": "'Cheerful' means happy and full of good spirits, so it is a synonym for 'happy'.",
+          "whyNot": "'Gloomy' means sad or dark, so it is almost the opposite. 'Furious' means extremely angry. 'Weary' means very tired. They all describe feelings, but not happy ones."
         },
         {
           "ask": "Which of these comes first in a dictionary?",
           "answer": "persist",
-          "distractors": ["person", "perspire", "persuade"]
+          "distractors": ["person", "perspire", "persuade"],
+          "whyRight": "All four words begin with pers, so compare the fifth letter. In 'persist' it is i, which comes before o, p and u in the alphabet.",
+          "whyNot": "The fifth letter is o in 'person', p in 'perspire' and u in 'persuade'. All of these come after i, so those words appear later, in that order."
         },
         {
           "ask": "Which of these comes last in a dictionary?",
           "answer": "stretch",
-          "distractors": ["stream", "street", "strength"]
+          "distractors": ["stream", "street", "strength"],
+          "whyRight": "All four words begin with stre, so compare the fifth letter. In 'stretch' it is t, which comes latest in the alphabet, after a, e and n.",
+          "whyNot": "The fifth letter is a in 'stream', e in 'street' and n in 'strength'. They all come before t, so those words appear earlier, in that order."
         },
         {
           "ask": "A dictionary shows 'bow' twice, as a noun and as a verb. What does this show?",
@@ -302,22 +394,30 @@
             "it is spelt wrongly",
             "it is a rhyme",
             "it is very old"
-          ]
+          ],
+          "whyRight": "Dictionaries make separate entries or numbered meanings when one spelling has more than one use. A bow can be a knot with loops, and to bow is to bend forward politely.",
+          "whyNot": "Dictionaries show correct spellings, so it isn't a mistake. Rhymes are found in a rhyming dictionary. Being listed twice tells you about the word's uses, not about its age."
         },
         {
           "ask": "Which antonym of 'ancient' might a thesaurus give?",
           "answer": "modern",
-          "distractors": ["old", "antique", "historic"]
+          "distractors": ["old", "antique", "historic"],
+          "whyRight": "An antonym is a word with the opposite meaning. 'Ancient' means from very long ago, so its opposite is 'modern', meaning from recent times.",
+          "whyNot": "'Old' and 'antique' are close in meaning to 'ancient', so they are synonyms. 'Historic' describes something important in history, so it also looks back to the past."
         },
         {
           "ask": "Which book would you use to check how to spell 'necessary'?",
           "answer": "a dictionary",
-          "distractors": ["a thesaurus", "an atlas", "a calculator"]
+          "distractors": ["a thesaurus", "an atlas", "a calculator"],
+          "whyRight": "A dictionary lists words alphabetically with their correct spelling and meaning. Look under 'nec' and you will find that 'necessary' has one c and two s's.",
+          "whyNot": "A thesaurus is for finding words with similar meanings, not mainly for checking spellings. An atlas contains maps. A calculator works with numbers."
         },
         {
           "ask": "A thesaurus suggests words for 'walk'. Which shows walking slowly?",
           "answer": "stroll",
-          "distractors": ["sprint", "dash", "race"]
+          "distractors": ["sprint", "dash", "race"],
+          "whyRight": "To stroll is to walk in a slow, relaxed way, perhaps through a park. Synonyms often have small differences like this, called shades of meaning.",
+          "whyNot": "'Sprint' means to run as fast as you can. 'Dash' means to go somewhere in a hurry. 'Race' means to move at high speed, often against others. All three are fast."
         }
       ]
     },
@@ -339,56 +439,80 @@
             "The sun will shine.",
             "It will be calm.",
             "Snow will melt."
-          ]
+          ],
+          "whyRight": "Dark clouds and a howling wind are signs of bad weather on the way. Putting the two clues together leads us to predict a storm.",
+          "whyNot": "The sun is unlikely to shine through dark, gathering clouds. A howling wind is the opposite of calm. There is no mention of snow or of warmth that might melt it."
         },
         {
           "ask": "'Ella packed her bucket, spade and swimsuit.' Where is she probably going?",
           "answer": "the beach",
           "distractors": ["school", "the shops", "bed"],
-          "model": "bucket-and-spade"
+          "model": "bucket-and-spade",
+          "whyRight": "A bucket and spade are for building sandcastles, and a swimsuit is for the sea. All three clues point to the same place.",
+          "whyNot": "You would take books or a lunch box to school, and a bag or money to the shops. You would wear pyjamas in bed. A bucket and spade wouldn't be much use in any of those places."
         },
         {
           "ask": "'Leo's stomach rumbled as he smelt baking bread.' What might he do next?",
           "answer": "eat something",
           "distractors": ["go to sleep", "go swimming", "sing a song"],
-          "model": "bread"
+          "model": "bread",
+          "whyRight": "A rumbling stomach is a sign of hunger, and the smell of baking bread would make it worse. So the most likely next step is to find some food.",
+          "whyNot": "Nothing suggests that Leo is tired, so sleep doesn't fit. There is no mention of a pool or of music, so swimming and singing would be guesses without evidence."
         },
         {
           "ask": "'The ice on the pond creaked under Jack's boots.' What might happen?",
           "answer": "the ice may crack",
-          "distractors": ["it will snow", "he will fly", "the pond will dry"]
+          "distractors": ["it will snow", "he will fly", "the pond will dry"],
+          "whyRight": "Creaking is a warning that the ice is too weak for Jack's weight. The writer uses the sound to build tension before something goes wrong. This is why you should never walk on a frozen pond.",
+          "whyNot": "The clue is about the ice, not the sky, so there is no evidence of snow. People can't fly. A pond wouldn't suddenly dry up, as there is water beneath the ice."
         },
         {
           "ask": "'Mia yawned and her eyelids drooped.' What will she probably do?",
           "answer": "go to sleep",
-          "distractors": ["run a race", "eat breakfast", "laugh loudly"]
+          "distractors": ["run a race", "eat breakfast", "laugh loudly"],
+          "whyRight": "Yawning and drooping eyelids are both signs of tiredness. The writer shows us how Mia feels without saying the word 'tired', and we predict what tired people do.",
+          "whyNot": "Running a race needs energy, which Mia clearly lacks. Nothing mentions food or the morning, so breakfast isn't supported. She doesn't seem amused, so loud laughter doesn't fit either."
         },
         {
           "ask": "'The dog stared at its lead and wagged its tail.' What does it want?",
           "answer": "a walk",
           "distractors": ["a bath", "a nap", "a toy"],
-          "model": "dog-lead"
+          "model": "dog-lead",
+          "whyRight": "Dogs wear a lead when they go out, and a wagging tail often shows excitement. Together, these clues tell us the dog is hoping to go outside.",
+          "whyNot": "A bath would need clues such as water or soap. A dog that wanted a nap would be lying down quietly. If it wanted a toy, it would be staring at the toy instead of the lead."
         },
         {
           "ask": "'Sam hid the pieces of the vase under the rug.' What has probably happened?",
           "answer": "he broke the vase",
-          "distractors": ["he bought a vase", "he made a vase", "he won a vase"]
+          "distractors": [
+            "he bought a vase",
+            "he made a vase",
+            "he won a vase"
+          ],
+          "whyRight": "The vase is in pieces, and hiding them suggests that Sam feels guilty and is worried about being found out. The best explanation is that he broke it.",
+          "whyNot": "If he had bought, made or won a vase, he would probably be pleased and want to show it off. None of those explains why it is in pieces or why he hid it."
         },
         {
           "ask": "'The candle flickered, then the room went dark.' What happened?",
           "answer": "the candle went out",
-          "distractors": ["the sun rose", "a light came on", "it got hotter"]
+          "distractors": ["the sun rose", "a light came on", "it got hotter"],
+          "whyRight": "Flickering shows that the flame was weak. The room then went dark, so the candle must have been the only light and it stopped burning.",
+          "whyNot": "If the sun had risen or a light had come on, the room would have become brighter, not darker. A candle going out wouldn't make a room hotter."
         },
         {
           "ask": "'The crowd held their breath as the striker ran up to the ball.' What comes next?",
           "answer": "a kick at goal",
           "distractors": ["a song", "a nap", "a dance"],
-          "model": "football"
+          "model": "football",
+          "whyRight": "A striker is a footballer whose job is to score. The crowd are holding their breath in suspense, so we can predict a shot, perhaps a penalty.",
+          "whyNot": "A song or a dance might come later if the striker scores, but not while everyone is silent and waiting. Nobody would take a nap at such an exciting moment."
         },
         {
           "ask": "'Grandad checked his watch again and tapped his foot.' How does he feel?",
           "answer": "impatient",
-          "distractors": ["relaxed", "sleepy", "joyful"]
+          "distractors": ["relaxed", "sleepy", "joyful"],
+          "whyRight": "Checking a watch 'again' and tapping a foot are signs of someone who is tired of waiting. The writer shows the feeling through actions instead of naming it.",
+          "whyNot": "A relaxed person wouldn't keep checking the time. A sleepy person might yawn or close their eyes. A joyful person would probably smile. The clues don't show any of those things."
         }
       ]
     },
@@ -406,55 +530,75 @@
         {
           "ask": "In Greek myth, who flew too close to the sun?",
           "answer": "Icarus",
-          "distractors": ["Zeus", "Perseus", "Theseus"]
+          "distractors": ["Zeus", "Perseus", "Theseus"],
+          "whyRight": "Icarus escaped from Crete on wings made of feathers and wax by his father, Daedalus. He ignored a warning and flew too high, so the wax melted and he fell into the sea.",
+          "whyNot": "Zeus was the king of the gods. Perseus was the hero who defeated Medusa. Theseus was the hero who defeated the Minotaur. None of them is known for flying too near the sun."
         },
         {
           "ask": "Which creature lived in the labyrinth in the Greek myth?",
           "answer": "the Minotaur",
           "distractors": ["Medusa", "a dragon", "a cyclops"],
-          "model": "labyrinth"
+          "model": "labyrinth",
+          "whyRight": "The Minotaur had a man's body and a bull's head. King Minos of Crete kept it in the labyrinth, a huge maze, until Theseus defeated it.",
+          "whyNot": "Medusa was a Gorgon with snakes for hair, whose stare turned people to stone. A cyclops was a one-eyed giant, and Odysseus met one in a cave. Dragons appear in other myths, but not in this maze."
         },
         {
           "ask": "In the legend, who pulled the sword from the stone?",
           "answer": "Arthur",
           "distractors": ["Merlin", "Robin Hood", "Lancelot"],
-          "model": "sword-in-stone"
+          "model": "sword-in-stone",
+          "whyRight": "The legend says that only the true king could pull out the sword. Many strong knights failed, but young Arthur succeeded and became King of Britain.",
+          "whyNot": "Merlin was the wizard who advised Arthur. Lancelot was one of his knights at the Round Table. Robin Hood belongs to a different legend, set in Sherwood Forest."
         },
         {
           "ask": "Stories about Anansi the spider come from which continent?",
           "answer": "Africa",
           "distractors": ["Asia", "Europe", "Antarctica"],
-          "model": "spider"
+          "model": "spider",
+          "whyRight": "Anansi stories began with the Akan people of Ghana, in West Africa. Enslaved Africans carried the tales to the Caribbean, where Anansi is still a favourite trickster.",
+          "whyNot": "Asia and Europe have trickster tales of their own, but Anansi didn't begin there. Antarctica has no native people, so it has no traditional folk tales."
         },
         {
           "ask": "Thor, the god of thunder, belongs to which myths?",
           "answer": "Norse",
-          "distractors": ["Greek", "Roman", "Egyptian"]
+          "distractors": ["Greek", "Roman", "Egyptian"],
+          "whyRight": "Thor was a god of the Norse people, who lived in Scandinavia, and the Vikings told stories about him. He carried a hammer called Mjolnir, and Thursday is named after him.",
+          "whyNot": "Other peoples had their own gods of thunder and storms. For the Greeks it was Zeus, and for the Romans it was Jupiter. Egyptian myths have gods such as Ra and Osiris."
         },
         {
           "ask": "In a playscript, the notes that tell actors what to do are called ___.",
           "answer": "stage directions",
-          "distractors": ["speech marks", "a narrator", "the chorus"]
+          "distractors": ["speech marks", "a narrator", "the chorus"],
+          "whyRight": "Stage directions tell actors how to move, speak or behave, such as '(whispering)' or '(exits left)'. They are often in brackets or italics, because they aren't meant to be spoken aloud.",
+          "whyNot": "Speech marks are used in stories, but not usually in playscripts. A narrator is a person who tells the story to the audience. A chorus is a group of performers who speak or sing together."
         },
         {
           "ask": "In a playscript, where is a character's name written?",
           "answer": "before their line",
-          "distractors": ["at the end", "in a footnote", "in the title"]
+          "distractors": ["at the end", "in a footnote", "in the title"],
+          "whyRight": "The name comes first, usually at the left and often followed by a colon. It lets each actor see at once whose turn it is to speak.",
+          "whyNot": "If the name were at the end or in a footnote, the actors wouldn't know who was speaking until too late. The title gives the name of the play, not the speaker of each line."
         },
         {
           "ask": "In the Hindu story of Rama and Sita, who is the demon king?",
           "answer": "Ravana",
-          "distractors": ["Hanuman", "Lakshmana", "Rama"]
+          "distractors": ["Hanuman", "Lakshmana", "Rama"],
+          "whyRight": "Ravana is the demon king of Lanka, often shown with ten heads. He kidnaps Sita, and Rama goes to rescue her. The story is remembered by many Hindus at Diwali.",
+          "whyNot": "Rama is the prince and hero. Lakshmana is his loyal brother. Hanuman is the monkey god who helps to find Sita. All three are on the same side, against Ravana."
         },
         {
           "ask": "In the Old English poem, which monster does Beowulf fight first?",
           "answer": "Grendel",
-          "distractors": ["Medusa", "the Minotaur", "Fenrir"]
+          "distractors": ["Medusa", "the Minotaur", "Fenrir"],
+          "whyRight": "Grendel attacks the Danish king's great hall at night, so Beowulf comes to stop him. After that he fights Grendel's mother, and many years later a dragon.",
+          "whyNot": "Medusa and the Minotaur are both monsters from Greek myths. Fenrir is a giant wolf from Norse myths. None of them appears as Beowulf's first enemy."
         },
         {
           "ask": "Which Chinese story explains the order of the zodiac animals?",
           "answer": "The Great Race",
-          "distractors": ["The Lion King", "Anansi", "Beowulf"]
+          "distractors": ["The Lion King", "Anansi", "Beowulf"],
+          "whyRight": "In the story, the Jade Emperor holds a race for the animals, and the order in which they finish becomes the order of the years. The clever rat comes first by riding on the ox.",
+          "whyNot": "'The Lion King' is a modern film set in Africa. Anansi is the spider from West African stories. 'Beowulf' is an Old English poem about a warrior and monsters."
         }
       ]
     },
@@ -472,7 +616,9 @@
         {
           "ask": "Which line of speech best shows that a character is nervous?",
           "answer": "\"I-I'm not sure...\"",
-          "distractors": ["\"Let's go!\"", "\"Ha! Easy!\"", "\"I love it.\""]
+          "distractors": ["\"Let's go!\"", "\"Ha! Easy!\"", "\"I love it.\""],
+          "whyRight": "The repeated 'I' shows a stammer, and the dots, called an ellipsis, show the voice trailing away. Together they let us hear the character's worry.",
+          "whyNot": "'Let's go!' sounds eager. 'Ha! Easy!' sounds confident, or even boastful. 'I love it.' shows pleasure. None of them has any hesitation in it."
         },
         {
           "ask": "Which line of speech moves the action on?",
@@ -481,12 +627,16 @@
             "\"Nice day.\"",
             "\"I like cake.\"",
             "\"Hello there.\""
-          ]
+          ],
+          "whyRight": "It tells us that danger is near and that the characters must do something straight away. Good dialogue can push the plot forward like this.",
+          "whyNot": "'Nice day.' and 'Hello there.' are just polite chat, so nothing changes. 'I like cake.' tells us a little about the character, but it doesn't lead to any action."
         },
         {
           "ask": "Which reporting verb best shows that a character is angry?",
           "answer": "snapped",
-          "distractors": ["whispered", "giggled", "sighed"]
+          "distractors": ["whispered", "giggled", "sighed"],
+          "whyRight": "'Snapped' means spoke in a sharp, cross way. The verb shows the reader the anger without needing to add an adverb.",
+          "whyNot": "'Whispered' tells us the voice was very quiet, and might suggest a secret. 'Giggled' shows amusement. 'Sighed' suggests sadness, tiredness or relief."
         },
         {
           "ask": "Which is punctuated correctly?",
@@ -495,17 +645,23 @@
             "\"Stop! she cried.\"",
             "Stop! \"she cried.\"",
             "\"Stop!\" She cried."
-          ]
+          ],
+          "whyRight": "The inverted commas go around only the spoken word and its exclamation mark. The reporting clause 'she cried' carries on the same sentence, so 'she' has a small s.",
+          "whyNot": "One puts 'she cried' inside the inverted commas, as if she had said it aloud. One puts the marks around 'she cried' instead of 'Stop!'. One gives 'She' a capital letter, but it isn't a new sentence."
         },
         {
           "ask": "Keep the tense: 'Ali grabbed the map and ___ towards the cave.'",
           "answer": "ran",
-          "distractors": ["runs", "is running", "will run"]
+          "distractors": ["runs", "is running", "will run"],
+          "whyRight": "'Grabbed' is in the simple past, so the second verb should match. The simple past of 'run' is 'ran'.",
+          "whyNot": "'Runs' and 'is running' are both in the present, so the story would jump from then to now. 'Will run' is in the future, but Ali grabs the map and runs as part of the same past event."
         },
         {
           "ask": "Keep the tense: 'The wind howls as Kit ___ the door.'",
           "answer": "opens",
-          "distractors": ["opened", "had opened", "will open"]
+          "distractors": ["opened", "had opened", "will open"],
+          "whyRight": "'Howls' is in the present tense, so this story is being told as if it is happening now. 'Opens' matches it.",
+          "whyNot": "'Opened' is the simple past and 'had opened' is the past perfect, so both move back in time. 'Will open' moves forward. The word 'as' tells us that the two actions happen together."
         },
         {
           "ask": "Which sentence keeps the tense consistent?",
@@ -514,22 +670,30 @@
             "She runs and hid.",
             "She ran and hides.",
             "She run and hid."
-          ]
+          ],
+          "whyRight": "'Ran' and 'hid' are both in the simple past. They are irregular verbs, so neither ends in -ed, but their tenses match.",
+          "whyNot": "'She runs and hid' begins in the present and moves to the past. 'She ran and hides' does the reverse. 'She run and hid' has the wrong form, because we say 'she runs' or 'she ran'."
         },
         {
           "ask": "When a new character starts to speak, you should start a ___.",
           "answer": "new line",
-          "distractors": ["new chapter", "new title", "new poem"]
+          "distractors": ["new chapter", "new title", "new poem"],
+          "whyRight": "Starting a new line for each new speaker helps the reader to follow who is talking. It means you don't need 'he said' or 'she said' every time.",
+          "whyNot": "A new chapter marks a big change in the story, not a change of speaker. A title is the name of the whole piece. A poem is a different kind of writing altogether."
         },
         {
           "ask": "Which reporting clause best shows that a character is tired?",
           "answer": "she yawned",
-          "distractors": ["she yelled", "she giggled", "she snapped"]
+          "distractors": ["she yelled", "she giggled", "she snapped"],
+          "whyRight": "We yawn when we are sleepy, so 'she yawned' shows tiredness through an action. The reader can work out the feeling for themselves.",
+          "whyNot": "'She yelled' suggests loud anger or excitement. 'She giggled' shows that something is funny. 'She snapped' shows that she is cross."
         },
         {
           "ask": "'I'm fine,' he muttered, staring at the floor. How does he really feel?",
           "answer": "upset",
-          "distractors": ["excited", "proud", "fine"]
+          "distractors": ["excited", "proud", "fine"],
+          "whyRight": "His words say one thing, but his actions say another. Muttering and staring at the floor suggest that he is unhappy and trying to hide it.",
+          "whyNot": "Someone excited would probably speak quickly and brightly. Someone proud would stand tall and look up. 'Fine' is what he claims, but his behaviour tells us not to believe it."
         }
       ]
     }

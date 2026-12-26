@@ -346,7 +346,11 @@ describe("SiteHeader and SettingsPage", () => {
       });
       expect(spoken).toEqual([]);
       act(() => {
-        setVoiceDownload({ state: "failed" });
+        setVoiceDownload({
+          state: "failed",
+          problem: "download",
+          reason: "the download was cut short",
+        });
       });
       expect(spoken).toEqual([]);
       vi.unstubAllGlobals();
@@ -455,7 +459,11 @@ describe("SiteHeader and SettingsPage", () => {
       expect(findCard()?.getAttribute("aria-busy")).toBe("true");
 
       act(() => {
-        setVoiceDownload({ state: "failed" });
+        setVoiceDownload({
+          state: "failed",
+          problem: "download",
+          reason: "the download was cut short",
+        });
       });
       expect(findProgress()).toBeNull();
       expect(findButtonNamed(`Hear ${voice.name}`).disabled).toBe(false);

@@ -16,52 +16,72 @@
         {
           "ask": "Which word is the number 7?",
           "answer": "seven",
-          "distractors": ["eight", "six", "eleven"]
+          "distractors": ["eight", "six", "eleven"],
+          "whyRight": "The word seven says the number 7. Count and hear it: five, six, seven.",
+          "whyNot": "Six is 6, one less than 7. Eight is 8, one more than 7. Eleven is 11, which is much bigger."
         },
         {
           "ask": "Which word is the number 12?",
           "answer": "twelve",
-          "distractors": ["twenty", "eleven", "two"]
+          "distractors": ["twenty", "eleven", "two"],
+          "whyRight": "Twelve is 12. It is one ten and two more ones. It comes just after eleven.",
+          "whyNot": "Two is only 2, with no ten. Eleven is 11, one less than 12. Twenty is 20, which is two tens."
         },
         {
           "ask": "Which word is the number 15?",
           "answer": "fifteen",
-          "distractors": ["fifty", "five", "sixteen"]
+          "distractors": ["fifty", "five", "sixteen"],
+          "whyRight": "Fifteen is 15. The end part, teen, means there is one ten. Then there are 5 more.",
+          "whyNot": "Five is 5, with no ten. Sixteen is 16, one more than 15. Fifty sounds close, but it is 50, which is five tens."
         },
         {
           "ask": "What number is 'nineteen'?",
           "answer": "19",
-          "distractors": ["90", "9", "18"]
+          "distractors": ["90", "9", "18"],
+          "whyRight": "Nineteen is one ten and nine more. We write 1 for the ten, then 9. That makes 19.",
+          "whyNot": "9 is just nine, with no ten. 18 is eighteen, one less. 90 is ninety, which sounds close but is nine tens."
         },
         {
           "ask": "What number is 'thirteen'?",
           "answer": "13",
-          "distractors": ["30", "3", "31"]
+          "distractors": ["30", "3", "31"],
+          "whyRight": "Thirteen is one ten and three more. We write 1 for the ten, then 3. That makes 13.",
+          "whyNot": "3 is just three, with no ten. 30 is thirty, which sounds close. 31 has the 3 and the 1 the wrong way round."
         },
         {
           "ask": "Which is the correct spelling of 8?",
           "answer": "eight",
-          "distractors": ["eihgt", "ate", "eigth"]
+          "distractors": ["eihgt", "ate", "eigth"],
+          "whyRight": "The number 8 is spelled e, i, g, h, t. The g and h stay quiet when we say it.",
+          "whyNot": "Ate sounds the same, but it means you ate some food. The other two have the right letters in a mixed-up order."
         },
         {
           "ask": "Which word is the number 20?",
           "answer": "twenty",
-          "distractors": ["twelve", "two", "twentee"]
+          "distractors": ["twelve", "two", "twentee"],
+          "whyRight": "Twenty is 20. That is two tens. It starts with tw, just like two, and ends in ty.",
+          "whyNot": "Two is only 2. Twelve is 12, which is one ten and two. Twentee sounds right, but the end is spelled with ty."
         },
         {
           "ask": "What number is 'eleven'?",
           "answer": "11",
-          "distractors": ["7", "12", "1"]
+          "distractors": ["7", "12", "1"],
+          "whyRight": "Eleven is one ten and one more. We write it with two ones, so it looks like 11.",
+          "whyNot": "1 is just one, with no ten. 12 is twelve, one more than eleven. 7 is seven, which sounds a bit like eleven."
         },
         {
           "ask": "Which word is the number 4?",
           "answer": "four",
-          "distractors": ["for", "fore", "fourteen"]
+          "distractors": ["for", "fore", "fourteen"],
+          "whyRight": "Four is how we spell the number 4. It has four letters too: f, o, u, r.",
+          "whyNot": "For sounds the same, but we use it to say a gift is for you. Fore means at the front. Fourteen is 14."
         },
         {
           "ask": "Which word is the number 17?",
           "answer": "seventeen",
-          "distractors": ["seventy", "seven", "sixteen"]
+          "distractors": ["seventy", "seven", "sixteen"],
+          "whyRight": "Seventeen is 17. The end part, teen, means there is one ten. Then there are 7 more.",
+          "whyNot": "Seven is 7, with no ten. Sixteen is 16, one less than 17. Seventy sounds close, but it is 70, which is seven tens."
         }
       ]
     },
@@ -79,53 +99,73 @@
         {
           "ask": "Which number is more than 9?",
           "answer": "12",
-          "distractors": ["5", "9", "7"]
+          "distractors": ["5", "9", "7"],
+          "whyRight": "More than 9 means it comes after 9 when we count. Count on: 9, 10, 11, 12. So 12 is more.",
+          "whyNot": "5 and 7 come before 9 when we count, so they are less. 9 is the same as 9, so it is not more."
         },
         {
           "ask": "Which number is less than 6?",
           "answer": "4",
-          "distractors": ["6", "8", "10"]
+          "distractors": ["6", "8", "10"],
+          "whyRight": "Less than 6 means it comes before 6 when we count. We say 4, then 5, then 6. So 4 is less.",
+          "whyNot": "6 is the same as 6, so it is not less. 8 and 10 come after 6 when we count, so they are more."
         },
         {
           "ask": "Which is the most: 3, 11, 8 or 5?",
           "answer": "11",
-          "distractors": ["3", "8", "5"]
+          "distractors": ["3", "8", "5"],
+          "whyRight": "Count up and we say 3, 5, 8, then 11. We say 11 last, so it is the most.",
+          "whyNot": "3, 5 and 8 all come before 11 when we count. The number 11 has a ten in it. The others do not."
         },
         {
           "ask": "Which is the least: 14, 9, 17 or 12?",
           "answer": "9",
-          "distractors": ["14", "17", "12"]
+          "distractors": ["14", "17", "12"],
+          "whyRight": "Count up and we say 9, 12, 14, then 17. We say 9 first, so it is the least.",
+          "whyNot": "12, 14 and 17 all have a ten in them. 9 is smaller than ten, so all three are more than 9."
         },
         {
           "ask": "Which is equal to 10?",
           "answer": "5 + 5",
-          "distractors": ["5 + 4", "6 + 5", "3 + 6"]
+          "distractors": ["5 + 4", "6 + 5", "3 + 6"],
+          "whyRight": "Hold up 5 fingers on one hand and 5 on the other. That is all 10 fingers. So 5 + 5 is 10.",
+          "whyNot": "5 + 4 makes 9, and 3 + 6 makes 9 too. They are one too few. 6 + 5 makes 11, which is one too many."
         },
         {
           "ask": "Sam has 6 sweets. Mia has 9 sweets. Who has fewer?",
           "answer": "Sam",
           "distractors": ["Mia", "They are equal", "Nobody"],
-          "model": "sweet"
+          "model": "sweet",
+          "whyRight": "Fewer means not as many. Sam has 6 and Mia has 9. 6 comes before 9, so Sam has fewer.",
+          "whyNot": "Mia has 9 sweets, so she has more. 6 and 9 are not the same, so they are not equal. That means somebody does have fewer."
         },
         {
           "ask": "Ali has 7 stickers. Jo has 7 stickers. What is true?",
           "answer": "They are equal",
-          "distractors": ["Ali has more", "Jo has more", "Ali has fewer"]
+          "distractors": ["Ali has more", "Jo has more", "Ali has fewer"],
+          "whyRight": "Ali has 7 and Jo has 7. The numbers are the same. Equal means the same amount.",
+          "whyNot": "To have more or fewer, the numbers must be different. Ali and Jo both have 7, so nobody has more and nobody has fewer."
         },
         {
           "ask": "Which number is more than 12 but less than 15?",
           "answer": "14",
-          "distractors": ["12", "15", "11"]
+          "distractors": ["12", "15", "11"],
+          "whyRight": "Count on from 12: 13, 14, 15. 14 comes after 12 and before 15, so it is in between.",
+          "whyNot": "11 comes before 12, so it is too small. 12 is not more than 12. 15 is not less than 15."
         },
         {
           "ask": "Which group has the most?",
           "answer": "9 dogs",
-          "distractors": ["4 cats", "6 fish", "2 hens"]
+          "distractors": ["4 cats", "6 fish", "2 hens"],
+          "whyRight": "Look at the numbers: 2, 4, 6 and 9. 9 comes last when we count, so 9 dogs is the most.",
+          "whyNot": "2 hens, 4 cats and 6 fish are all fewer than 9. The size of the animal does not matter. We look at how many."
         },
         {
           "ask": "Which number is 1 less than 20?",
           "answer": "19",
-          "distractors": ["21", "18", "10"]
+          "distractors": ["21", "18", "10"],
+          "whyRight": "1 less means count back one step. Start at 20 and step back to 19.",
+          "whyNot": "21 is 1 more than 20. 18 is 2 less, which is one step too far. 10 is 10 less than 20."
         }
       ]
     },
@@ -143,52 +183,72 @@
         {
           "ask": "98, 99, 100, ... What comes next?",
           "answer": "101",
-          "distractors": ["200", "110", "1000"]
+          "distractors": ["200", "110", "1000"],
+          "whyRight": "The numbers go up by 1 each time. One more than 100 is one hundred and one, or 101.",
+          "whyNot": "110 is 10 more than 100. 200 is a whole hundred more. 1000 is one thousand. Each one jumps too far."
         },
         {
           "ask": "103, 102, 101, ... What comes next?",
           "answer": "100",
-          "distractors": ["99", "1000", "104"]
+          "distractors": ["99", "1000", "104"],
+          "whyRight": "The numbers go down by 1 each time. One less than 101 is 100.",
+          "whyNot": "99 is two less than 101, so it misses out 100. 104 is going up, not down. 1000 has one 0 too many."
         },
         {
           "ask": "97, 98, 99, ... What comes next?",
           "answer": "100",
-          "distractors": ["910", "101", "90"]
+          "distractors": ["910", "101", "90"],
+          "whyRight": "The numbers go up by 1. After 99 we have ten tens. That is one hundred, or 100.",
+          "whyNot": "101 misses out 100. 90 goes back to the start of the nineties. 910 is nine hundred and ten, which is far too big."
         },
         {
           "ask": "Count back: 101, 100, 99, ... What comes next?",
           "answer": "98",
-          "distractors": ["97", "100", "89"]
+          "distractors": ["97", "100", "89"],
+          "whyRight": "We are counting back 1 each time. One less than 99 is 98.",
+          "whyNot": "97 is two less than 99, so it misses out 98. 100 is going up again. 89 is ten less than 99."
         },
         {
           "ask": "105, 106, 107, ... What comes next?",
           "answer": "108",
-          "distractors": ["109", "106", "117"]
+          "distractors": ["109", "106", "117"],
+          "whyRight": "The numbers go up by 1 each time. One more than 107 is 108.",
+          "whyNot": "109 is two more, so it misses out 108. 106 is one step back. 117 is ten more than 107."
         },
         {
           "ask": "89, 90, 91, ... What comes next?",
           "answer": "92",
-          "distractors": ["93", "90", "82"]
+          "distractors": ["93", "90", "82"],
+          "whyRight": "The numbers go up by 1 each time. One more than 91 is 92.",
+          "whyNot": "93 is two more, so it misses out 92. 90 is one step back. 82 is in the eighties, and we have passed those."
         },
         {
           "ask": "Count back: 112, 111, 110, ... What comes next?",
           "answer": "109",
-          "distractors": ["100", "111", "119"]
+          "distractors": ["100", "111", "119"],
+          "whyRight": "We are counting back 1 each time. One less than 110 is 109.",
+          "whyNot": "111 is going up again. 100 is ten less than 110, which is too big a jump. 119 is bigger than 110, so it goes the wrong way."
         },
         {
           "ask": "What number comes just before 100?",
           "answer": "99",
-          "distractors": ["101", "90", "98"]
+          "distractors": ["101", "90", "98"],
+          "whyRight": "Just before means one step back. One step back from 100 is 99.",
+          "whyNot": "101 comes just after 100. 98 is two steps back. 90 is ten steps back."
         },
         {
           "ask": "What number comes just after 109?",
           "answer": "110",
-          "distractors": ["1010", "100", "119"]
+          "distractors": ["1010", "100", "119"],
+          "whyRight": "Just after means one more. 109 and one more makes eleven tens, which is 110.",
+          "whyNot": "100 is where these numbers began, so it goes back. 119 is ten more than 109. 1010 is one thousand and ten, which is far too big."
         },
         {
           "ask": "Count back: 120, 119, 118, ... What comes next?",
           "answer": "117",
-          "distractors": ["116", "119", "108"]
+          "distractors": ["116", "119", "108"],
+          "whyRight": "We are counting back 1 each time. One less than 118 is 117.",
+          "whyNot": "119 is going up again. 116 is two less, so it misses out 117. 108 is ten less than 118."
         }
       ]
     },
@@ -206,53 +266,73 @@
         {
           "ask": "Which of these is the heaviest?",
           "answer": "Elephant",
-          "distractors": ["Mouse", "Feather", "Apple"]
+          "distractors": ["Mouse", "Feather", "Apple"],
+          "whyRight": "Heaviest means it weighs the most. An elephant is so heavy that nobody could lift it.",
+          "whyNot": "You can hold an apple, a mouse or a feather in your hand. They are all light. An elephant weighs much, much more."
         },
         {
           "ask": "Which of these is the lightest?",
           "answer": "Feather",
-          "distractors": ["Brick", "Bag of potatoes", "Dog"]
+          "distractors": ["Brick", "Bag of potatoes", "Dog"],
+          "whyRight": "Lightest means it weighs the least. A feather is so light that you can blow it away.",
+          "whyNot": "You can feel a brick pull your hand down. A dog and a bag of potatoes are heavy to lift. A feather is much lighter."
         },
         {
           "ask": "A jug has no water in it at all. It is...",
           "answer": "empty",
-          "distractors": ["full", "half full", "heavy"]
+          "distractors": ["full", "half full", "heavy"],
+          "whyRight": "Empty means there is nothing inside. This jug has no water at all, so it is empty.",
+          "whyNot": "Full means water up to the top. Half full means water up to the middle. Heavy means hard to lift, but this jug has no water to weigh it down."
         },
         {
           "ask": "A cup is filled right up to the top. It is...",
           "answer": "full",
-          "distractors": ["empty", "half full", "light"]
+          "distractors": ["empty", "half full", "light"],
+          "whyRight": "Full means there is no room for any more. This cup is filled right to the top.",
+          "whyNot": "Empty means nothing inside. Half full means filled up to the middle. Light is about how much it weighs, not how much is in it."
         },
         {
           "ask": "A bath is filled up to the middle. It is...",
           "answer": "half full",
-          "distractors": ["full", "empty", "quarter full"]
+          "distractors": ["full", "empty", "quarter full"],
+          "whyRight": "The middle is half of the way up. So a bath filled to the middle is half full.",
+          "whyNot": "Full means right up to the top. Empty means no water at all. Quarter full is less than half, so the water would be lower down."
         },
         {
           "ask": "Which animal is the quickest?",
           "answer": "Cheetah",
-          "distractors": ["Snail", "Tortoise", "Slug"]
+          "distractors": ["Snail", "Tortoise", "Slug"],
+          "whyRight": "Quickest means the fastest. A cheetah runs faster than any other animal on land.",
+          "whyNot": "A snail, a slug and a tortoise all move very slowly. A cheetah would leave them far behind."
         },
         {
           "ask": "Tom runs a race in 10 seconds. Ann takes 15 seconds. Who is quicker?",
           "answer": "Tom",
-          "distractors": ["Ann", "They are equal", "Nobody"]
+          "distractors": ["Ann", "They are equal", "Nobody"],
+          "whyRight": "Quicker means it takes less time. 10 seconds is less than 15 seconds. So Tom gets there first.",
+          "whyNot": "Ann takes 15 seconds. That is a bigger number, but it means she is slower. 10 and 15 are different, so they are not equal, and one of them must be quicker."
         },
         {
           "ask": "Which meal happens earliest in the day?",
           "answer": "Breakfast",
-          "distractors": ["Lunch", "Tea", "Supper"]
+          "distractors": ["Lunch", "Tea", "Supper"],
+          "whyRight": "Earliest means first. We eat breakfast in the morning, soon after we wake up.",
+          "whyNot": "Lunch is in the middle of the day. Tea comes after that. Supper is in the evening, near bedtime."
         },
         {
           "ask": "On a balance, the side with the books goes down. Which is heavier?",
           "answer": "The books",
           "distractors": ["The feathers", "Both the same", "Neither"],
-          "model": "balance-scale"
+          "model": "balance-scale",
+          "whyRight": "On a balance, the heavier side goes down. The books went down, so the books are heavier.",
+          "whyNot": "The feathers' side went up, so they are lighter. If both were the same, the balance would stay level. It did tip, so one side is heavier."
         },
         {
           "ask": "Which is later in the same afternoon?",
           "answer": "5 o'clock",
-          "distractors": ["3 o'clock", "2 o'clock", "1 o'clock"]
+          "distractors": ["3 o'clock", "2 o'clock", "1 o'clock"],
+          "whyRight": "Later means it comes after. In the afternoon the clock goes 1, 2, 3, 4, 5. So 5 o'clock is later.",
+          "whyNot": "1 o'clock, 2 o'clock and 3 o'clock all come before 5 o'clock. They are earlier in the afternoon."
         }
       ]
     },
@@ -270,50 +350,68 @@
         {
           "ask": "Which coin is worth the most?",
           "answer": "£2",
-          "distractors": ["£1", "50p", "20p"]
+          "distractors": ["£1", "50p", "20p"],
+          "whyRight": "A £2 coin is worth two pounds. That is the same as two £1 coins.",
+          "whyNot": "£1 is only half as much as £2. 50p and 20p are pence, and both are less than one pound. 50 looks big, but pounds are worth more than pence."
         },
         {
           "ask": "Which coin is worth the least?",
           "answer": "1p",
-          "distractors": ["2p", "5p", "10p"]
+          "distractors": ["2p", "5p", "10p"],
+          "whyRight": "1p is one penny. No coin is worth less than one penny.",
+          "whyNot": "2p is two pennies. 5p is five pennies. 10p is ten pennies. They are all worth more than 1p."
         },
         {
           "ask": "Which of these is a note, not a coin?",
           "answer": "£5",
-          "distractors": ["£2", "£1", "50p"]
+          "distractors": ["£2", "£1", "50p"],
+          "whyRight": "Notes are flat and bend like paper. The £5 note is the smallest note we use.",
+          "whyNot": "£2, £1 and 50p are all coins. They are round or nearly round, and made of hard metal."
         },
         {
           "ask": "How many pence is a £1 coin worth?",
           "answer": "100p",
           "distractors": ["10p", "1p", "50p"],
-          "model": "pound-coin"
+          "model": "pound-coin",
+          "whyRight": "One pound is the same as 100 pennies. So a £1 coin is worth 100p.",
+          "whyNot": "1p is just one penny. The 1 in £1 means one pound. 10p is far too small. 50p is only half of a pound."
         },
         {
           "ask": "Which coin is worth more than 20p?",
           "answer": "50p",
-          "distractors": ["10p", "5p", "2p"]
+          "distractors": ["10p", "5p", "2p"],
+          "whyRight": "50 is bigger than 20. So a 50p coin is worth more than a 20p coin.",
+          "whyNot": "10p, 5p and 2p are all less than 20p. The numbers 10, 5 and 2 all come before 20 when we count."
         },
         {
           "ask": "Which coin is worth the same as two 5p coins?",
           "answer": "10p",
           "distractors": ["5p", "2p", "20p"],
-          "model": "five-pence-coin"
+          "model": "five-pence-coin",
+          "whyRight": "Add the two coins: 5p + 5p = 10p. So one 10p coin is worth the same.",
+          "whyNot": "5p is just one of the coins. 2p tells how many coins there are, not what they are worth. 20p would be four 5p coins."
         },
         {
           "ask": "Which note is worth the most?",
           "answer": "£50",
-          "distractors": ["£20", "£10", "£5"]
+          "distractors": ["£20", "£10", "£5"],
+          "whyRight": "50 is bigger than 5, 10 and 20. So the £50 note is worth the most.",
+          "whyNot": "£5, £10 and £20 are all less than £50. The bigger the number on the note, the more it is worth."
         },
         {
           "ask": "Which coin is worth the same as two £1 coins?",
           "answer": "£2",
           "distractors": ["£1", "50p", "20p"],
-          "model": "pound-coin"
+          "model": "pound-coin",
+          "whyRight": "Add the two coins: £1 + £1 = £2. So one £2 coin is worth the same.",
+          "whyNot": "£1 is only one of the coins. 50p and 20p are both less than one pound, so they are too small."
         },
         {
           "ask": "Which coin is worth less than 5p?",
           "answer": "2p",
-          "distractors": ["10p", "20p", "50p"]
+          "distractors": ["10p", "20p", "50p"],
+          "whyRight": "2 is smaller than 5. So a 2p coin is worth less than a 5p coin.",
+          "whyNot": "10p, 20p and 50p are all more than 5p. The numbers 10, 20 and 50 all come after 5 when we count."
         }
       ]
     },
@@ -331,52 +429,72 @@
         {
           "ask": "Monday, Tuesday, Wednesday, ... What comes next?",
           "answer": "Thursday",
-          "distractors": ["Friday", "Monday", "Sunday"]
+          "distractors": ["Friday", "Monday", "Sunday"],
+          "whyRight": "The days go in order. After Wednesday we always say Thursday.",
+          "whyNot": "Friday comes after Thursday, so it is one day too far. Monday is where we started. Sunday comes at the end of the week."
         },
         {
           "ask": "What day comes after Saturday?",
           "answer": "Sunday",
-          "distractors": ["Friday", "Monday", "Thursday"]
+          "distractors": ["Friday", "Monday", "Thursday"],
+          "whyRight": "Saturday and Sunday are the weekend. Saturday comes first, then Sunday.",
+          "whyNot": "Friday is the day before Saturday. Monday comes after Sunday, so it is one day too far. Thursday is two days before Saturday."
         },
         {
           "ask": "What day comes before Friday?",
           "answer": "Thursday",
-          "distractors": ["Saturday", "Wednesday", "Monday"]
+          "distractors": ["Saturday", "Wednesday", "Monday"],
+          "whyRight": "Before means one day back. We say Wednesday, Thursday, Friday. So Thursday is just before Friday.",
+          "whyNot": "Saturday comes after Friday. Wednesday is two days before Friday. Monday is right back near the start of the week."
         },
         {
           "ask": "January, February, March, ... What comes next?",
           "answer": "April",
-          "distractors": ["May", "June", "December"]
+          "distractors": ["May", "June", "December"],
+          "whyRight": "The months go in order. We say January, February, March, April.",
+          "whyNot": "May comes after April, so it is one month too far. June comes after May. December is the last month of the year."
         },
         {
           "ask": "Which month comes after December?",
           "answer": "January",
-          "distractors": ["November", "February", "June"]
+          "distractors": ["November", "February", "June"],
+          "whyRight": "December is the last month. Then a new year begins, and it starts with January.",
+          "whyNot": "November comes just before December. February is the second month of the new year. June is in the middle of the year."
         },
         {
           "ask": "If today is Tuesday, what day was yesterday?",
           "answer": "Monday",
-          "distractors": ["Wednesday", "Sunday", "Thursday"]
+          "distractors": ["Wednesday", "Sunday", "Thursday"],
+          "whyRight": "Yesterday means the day before today. Step back one day from Tuesday and you get Monday.",
+          "whyNot": "Wednesday is tomorrow, not yesterday. Sunday is two days back. Thursday is two days after Tuesday."
         },
         {
           "ask": "If today is Sunday, what day is tomorrow?",
           "answer": "Monday",
-          "distractors": ["Saturday", "Tuesday", "Friday"]
+          "distractors": ["Saturday", "Tuesday", "Friday"],
+          "whyRight": "Tomorrow means the day after today. After Sunday, a new school week starts with Monday.",
+          "whyNot": "Saturday was yesterday. Tuesday is two days after Sunday, so it is one day too far. Friday is two days before Sunday."
         },
         {
           "ask": "Planting a seed: what do you do first?",
           "answer": "Dig a hole",
-          "distractors": ["Water it", "Watch it grow", "Pick the flower"]
+          "distractors": ["Water it", "Watch it grow", "Pick the flower"],
+          "whyRight": "The seed needs a place to go. So first we dig a hole, then we pop the seed in.",
+          "whyNot": "We water the seed after it is in the soil. Then we watch it grow. We can only pick a flower at the very end."
         },
         {
           "ask": "How many days are in a week?",
           "answer": "7",
-          "distractors": ["5", "12", "10"]
+          "distractors": ["5", "12", "10"],
+          "whyRight": "Count the days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. That makes 7.",
+          "whyNot": "5 is just the school days, without the weekend. 12 is how many months are in a year. 10 is too many."
         },
         {
           "ask": "Which part of the day comes first?",
           "answer": "Morning",
-          "distractors": ["Afternoon", "Evening", "Night"]
+          "distractors": ["Afternoon", "Evening", "Night"],
+          "whyRight": "Morning is when we wake up and have breakfast. It comes before the other parts of the day.",
+          "whyNot": "Afternoon comes after lunch. Evening comes after the afternoon, when it starts to get dark. Night comes last, when we sleep."
         }
       ]
     },
@@ -394,47 +512,65 @@
         {
           "ask": "I have 3 straight sides and 3 corners. What am I?",
           "answer": "Triangle",
-          "distractors": ["Square", "Circle", "Rectangle"]
+          "distractors": ["Square", "Circle", "Rectangle"],
+          "whyRight": "A triangle always has 3 straight sides and 3 corners. Tri means three.",
+          "whyNot": "A square and a rectangle both have 4 sides and 4 corners. A circle is round, so it has no straight sides or corners."
         },
         {
           "ask": "I am round and have no corners. What am I?",
           "answer": "Circle",
-          "distractors": ["Square", "Triangle", "Rectangle"]
+          "distractors": ["Square", "Triangle", "Rectangle"],
+          "whyRight": "A circle is round all the way. Run your finger around a plate and you will not feel a corner.",
+          "whyNot": "A square and a rectangle have 4 corners each. A triangle has 3 corners. Corners are pointy, not round."
         },
         {
           "ask": "I have 4 equal sides and 4 square corners. What am I?",
           "answer": "Square",
-          "distractors": ["Triangle", "Circle", "Oval"]
+          "distractors": ["Triangle", "Circle", "Oval"],
+          "whyRight": "A square has 4 sides that are all the same length. It has 4 square corners too.",
+          "whyNot": "A triangle has only 3 sides. A circle and an oval are both curved, so they have no corners at all."
         },
         {
           "ask": "I have 4 sides: 2 long and 2 short, and 4 square corners. What am I?",
           "answer": "Rectangle",
-          "distractors": ["Square", "Triangle", "Circle"]
+          "distractors": ["Square", "Triangle", "Circle"],
+          "whyRight": "A rectangle has 4 sides and 4 square corners. Here 2 sides are long and 2 are short, like a door.",
+          "whyNot": "A square has 4 sides too, but they are all the same length. A triangle has only 3 sides. A circle has no corners."
         },
         {
           "ask": "I have no straight sides at all. Which shape am I?",
           "answer": "Circle",
-          "distractors": ["Square", "Triangle", "Rectangle"]
+          "distractors": ["Square", "Triangle", "Rectangle"],
+          "whyRight": "A circle is made with one curved line. It has no straight parts at all.",
+          "whyNot": "A square and a rectangle have 4 straight sides. A triangle has 3 straight sides."
         },
         {
           "ask": "A bicycle wheel is shaped like me. What am I?",
           "answer": "Circle",
-          "distractors": ["Square", "Triangle", "Rectangle"]
+          "distractors": ["Square", "Triangle", "Rectangle"],
+          "whyRight": "A wheel is a circle. It has no corners, so it can roll along smoothly.",
+          "whyNot": "A square, a triangle and a rectangle all have corners. A wheel with corners would go bump, bump, bump."
         },
         {
           "ask": "A door is usually shaped like me. What am I?",
           "answer": "Rectangle",
-          "distractors": ["Circle", "Triangle", "Oval"]
+          "distractors": ["Circle", "Triangle", "Oval"],
+          "whyRight": "A door has 2 long sides and 2 short sides. It has 4 square corners. That makes a rectangle.",
+          "whyNot": "A circle and an oval are curved, but a door has straight sides. A triangle has only 3 corners, and a door has 4."
         },
         {
           "ask": "I am the only one of these with 3 corners. What am I?",
           "answer": "Triangle",
-          "distractors": ["Square", "Rectangle", "Circle"]
+          "distractors": ["Square", "Rectangle", "Circle"],
+          "whyRight": "Count the corners of a triangle: 1, 2, 3. It always has 3 corners.",
+          "whyNot": "A square has 4 corners and a rectangle has 4 corners. That is one too many. A circle has no corners."
         },
         {
           "ask": "I am a rectangle with all 4 sides the same length. What am I?",
           "answer": "Square",
-          "distractors": ["Triangle", "Circle", "Oval"]
+          "distractors": ["Triangle", "Circle", "Oval"],
+          "whyRight": "A square is a special rectangle. It has 4 square corners, and all its sides are the same length.",
+          "whyNot": "A triangle has only 3 sides. A circle and an oval are curved, so they have no straight sides or corners."
         }
       ]
     }

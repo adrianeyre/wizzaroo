@@ -22,43 +22,57 @@
           "ask": "Which street did the Great Fire start in?",
           "answer": "Pudding Lane",
           "wrong": ["Baker Street", "Downing Street", "Abbey Road"],
-          "fact": "Pudding Lane was a narrow street near London Bridge."
+          "fact": "Pudding Lane was a narrow street near London Bridge.",
+          "whyRight": "The fire began in a bakery on this street. The houses there were so close together that the flames soon spread.",
+          "whyNot": "Baker Street sounds right because a baker was involved, but it was built later. Downing Street is where the Prime Minister lives, and Abbey Road is known for the Beatles."
         },
         {
           "ask": "What kind of shop did the fire start in?",
           "answer": "A baker's shop",
           "wrong": ["A butcher's shop", "A toy shop", "A sweet shop"],
-          "fact": "It began in Thomas Farriner's bakery, where the oven fire had not been put out."
+          "fact": "It began in Thomas Farriner's bakery, where the oven fire had not been put out.",
+          "whyRight": "Bakers need very hot ovens to make bread. A spark from the oven could easily set the wooden shop alight.",
+          "whyNot": "A butcher cuts meat, and toy shops and sweet shops sell things. None of them needs a big fire burning like a baker does."
         },
         {
           "ask": "In what year was the Great Fire?",
           "answer": "1666",
           "wrong": ["1066", "1966", "1605"],
-          "fact": "The fire began early on Sunday 2 September 1666."
+          "fact": "The fire began early on Sunday 2 September 1666.",
+          "whyRight": "This was in Stuart times, when Charles II was king. The three sixes make the date easy to remember.",
+          "whyNot": "1066 was the Battle of Hastings, and 1605 was the Gunpowder Plot. In 1966 England won the football World Cup."
         },
         {
           "ask": "Who was king at the time?",
           "answer": "Charles II",
           "wrong": ["Henry VIII", "William I", "George V"],
-          "fact": "King Charles II helped the firefighters by passing buckets of water himself."
+          "fact": "King Charles II helped the firefighters by passing buckets of water himself.",
+          "whyRight": "Charles II became king in 1660, six years before the fire. So he was on the throne when London burned.",
+          "whyNot": "William I was king 600 years earlier, and Henry VIII was king in Tudor times. George V was king about 100 years ago."
         },
         {
           "ask": "What were most houses made of?",
           "answer": "Wood",
           "wrong": ["Stone", "Glass", "Plastic"],
-          "fact": "Wooden houses were packed close together, so flames jumped easily from one to the next."
+          "fact": "Wooden houses were packed close together, so flames jumped easily from one to the next.",
+          "whyRight": "Wood was cheap and easy to build with. It also burns well, which is why the fire grew so big.",
+          "whyNot": "Stone does not burn, but it cost a lot of money. Glass was only used for windows, and plastic had not been invented."
         },
         {
           "ask": "What blew the flames across the city?",
           "answer": "A strong wind",
           "wrong": ["Heavy snow", "Thick fog", "A rainstorm"],
-          "fact": "The summer had been hot and dry, and a strong east wind fanned the fire."
+          "fact": "The summer had been hot and dry, and a strong east wind fanned the fire.",
+          "whyRight": "Wind gives a fire more air and carries sparks along. That made the flames move quickly from street to street.",
+          "whyNot": "Snow and rain are wet, so they would have helped to put the fire out. Fog is still and damp, so it cannot push flames along."
         },
         {
           "ask": "How long did the fire burn?",
           "answer": "About four days",
           "wrong": ["One hour", "One month", "One year"],
-          "fact": "The fire started on a Sunday and was almost out by the Thursday."
+          "fact": "The fire started on a Sunday and was almost out by the Thursday.",
+          "whyRight": "The fire kept finding more wooden houses to burn. It slowed down when the wind dropped and gaps were made between the houses.",
+          "whyNot": "One hour is too short for a fire that burned most of the city. In a month or a year there would have been nothing left to burn."
         },
         {
           "ask": "Which great church burned down?",
@@ -68,31 +82,41 @@
             "York Minster",
             "Canterbury Cathedral"
           ],
-          "fact": "The heat was so great that lead from the roof ran down the streets like a river."
+          "fact": "The heat was so great that lead from the roof ran down the streets like a river.",
+          "whyRight": "St Paul's stood in the middle of the city, right where the fire spread. The one we see today was built afterwards by Christopher Wren.",
+          "whyNot": "The fire stopped before it got to Westminster Abbey. York Minster and Canterbury Cathedral are in other cities, far away."
         },
         {
           "ask": "Who wrote a famous diary about the fire?",
           "answer": "Samuel Pepys",
           "wrong": ["Charles Dickens", "Guy Fawkes", "Florence Nightingale"],
-          "fact": "Pepys wrote down what he saw each day, so we know a lot about the fire."
+          "fact": "Pepys wrote down what he saw each day, so we know a lot about the fire.",
+          "whyRight": "Pepys lived in London and saw the fire with his own eyes. A diary written at the time is a very good clue about the past.",
+          "whyNot": "Charles Dickens wrote stories 200 years later. Guy Fawkes was part of the Gunpowder Plot, and Florence Nightingale was a nurse in Victorian times."
         },
         {
           "ask": "About how many houses burned down?",
           "answer": "Over 13,000",
           "wrong": ["Ten", "About 50", "One million"],
-          "fact": "Around 13,200 houses and 87 churches were lost, and many people had no home."
+          "fact": "Around 13,200 houses and 87 churches were lost, and many people had no home.",
+          "whyRight": "The fire burned for days in a crowded city. Street after street was lost, so the number is very big.",
+          "whyNot": "Ten or 50 houses would only be a street or two. One million is too many, because London did not have that many houses then."
         },
         {
           "ask": "Which river did people escape on?",
           "answer": "The Thames",
           "wrong": ["The Nile", "The Severn", "The Amazon"],
-          "fact": "People piled their things into boats on the River Thames to get away."
+          "fact": "People piled their things into boats on the River Thames to get away.",
+          "whyRight": "The Thames runs through the middle of London. The fire could not burn on water, so a boat was a safe place to be.",
+          "whyNot": "The Nile is in Egypt and the Amazon is in South America. The Severn is in Wales and the west of England, not in London."
         },
         {
           "ask": "What tall column helps us remember the fire?",
           "answer": "The Monument",
           "wrong": ["Big Ben", "Nelson's Column", "The London Eye"],
-          "fact": "The Monument is 61 metres tall, the same as its distance from where the fire began."
+          "fact": "The Monument is 61 metres tall, the same as its distance from where the fire began.",
+          "whyRight": "A monument is something built to help us remember. This one stands close to where the fire began.",
+          "whyNot": "Big Ben is a bell in a clock tower. Nelson's Column remembers a sea captain, and the London Eye is a big modern wheel."
         }
       ]
     },
@@ -118,62 +142,86 @@
         {
           "ask": "Leather buckets of water",
           "answer": "In 1666",
-          "fact": "People stood in a long line, passing buckets from the river to the fire."
+          "fact": "People stood in a long line, passing buckets from the river to the fire.",
+          "whyRight": "There were no hoses joined to water pipes. Buckets were the simplest way to carry water, and leather was strong and did not leak much.",
+          "whyNot": "Firefighters today use long hoses that spray lots of water very fast. A leather bucket would be much too slow."
         },
         {
           "ask": "Long hooks to pull down houses",
           "answer": "In 1666",
-          "fact": "Pulling houses down made a gap, so the fire had nothing more to burn."
+          "fact": "Pulling houses down made a gap, so the fire had nothing more to burn.",
+          "whyRight": "It was very hard to put out a big fire with buckets. Taking away the wood in its path was a better way to stop it.",
+          "whyNot": "Today strong hoses can put water right on to the flames. Firefighters do not need to pull down rows of houses with hooks."
         },
         {
           "ask": "A hand squirt",
           "answer": "In 1666",
-          "fact": "A squirt was like a giant syringe that held only a few litres of water."
+          "fact": "A squirt was like a giant syringe that held only a few litres of water.",
+          "whyRight": "People had to fill it and push the water out by hand. It was one of the few tools they had for spraying water.",
+          "whyNot": "Today a pump on the fire engine pushes out far more water. A tiny squirt would not be much help."
         },
         {
           "ask": "Church bells ringing as a warning",
           "answer": "In 1666",
-          "fact": "Bells were rung backwards, from the lowest note up, to warn of a fire."
+          "fact": "Bells were rung backwards, from the lowest note up, to warn of a fire.",
+          "whyRight": "There were no phones or sirens. Bells were loud, so people all over the city could hear them.",
+          "whyNot": "Today we have smoke alarms, sirens and phones to warn us. We do not need to ring church bells for a fire."
         },
         {
           "ask": "Gunpowder to make fire breaks",
           "answer": "In 1666",
-          "fact": "Soldiers blew up some houses to make big gaps that the fire could not cross."
+          "fact": "Soldiers blew up some houses to make big gaps that the fire could not cross.",
+          "whyRight": "A fire break is a gap with nothing to burn. Gunpowder made the gaps much faster than pulling houses down by hand.",
+          "whyNot": "Firefighters in our towns today use water and foam to stop a house fire. They do not blow up the houses next door."
         },
         {
           "ask": "Saving things by burying them",
           "answer": "In 1666",
-          "fact": "Samuel Pepys buried his wine and his Parmesan cheese in his garden!"
+          "fact": "Samuel Pepys buried his wine and his Parmesan cheese in his garden!",
+          "whyRight": "People could not carry everything away. Soil does not burn, so things under the ground had a chance of staying safe.",
+          "whyNot": "Today we leave our things behind and get out quickly. Firefighters tell us that people matter more than objects."
         },
         {
           "ask": "A fire engine with a siren",
           "answer": "Today",
-          "fact": "Fire engines carry ladders, hoses and their own tank of water."
+          "fact": "Fire engines carry ladders, hoses and their own tank of water.",
+          "whyRight": "The siren tells other cars to move out of the way. The engine can then reach the fire in minutes.",
+          "whyNot": "In 1666 there were no motors and no electric sirens. People had to carry water to the fire themselves."
         },
         {
           "ask": "A smoke alarm in the house",
           "answer": "Today",
-          "fact": "A smoke alarm beeps loudly to wake people up if there is smoke at night."
+          "fact": "A smoke alarm beeps loudly to wake people up if there is smoke at night.",
+          "whyRight": "It has a sensor that notices smoke, and a battery to make the noise. Both are modern inventions.",
+          "whyNot": "In 1666 there was no electricity in homes. People had to see or smell the smoke, or hear someone shout."
         },
         {
           "ask": "Calling 999",
           "answer": "Today",
-          "fact": "The 999 number began in London in 1937, the first of its kind in the world."
+          "fact": "The 999 number began in London in 1937, the first of its kind in the world.",
+          "whyRight": "You need a phone to call 999. The person who answers can send help straight away.",
+          "whyNot": "In 1666 telephones had not been invented, and London had no fire brigade to call. People shouted and rang bells instead."
         },
         {
           "ask": "A breathing mask and air tank",
           "answer": "Today",
-          "fact": "Firefighters carry their own air so they can breathe inside smoky buildings."
+          "fact": "Firefighters carry their own air so they can breathe inside smoky buildings.",
+          "whyRight": "Smoke is dangerous to breathe in. A tank of clean air lets firefighters go inside to help people.",
+          "whyNot": "In 1666 no one had air tanks. People could only stay back from the smoke or cover their faces with cloth."
         },
         {
           "ask": "A fireproof uniform and helmet",
           "answer": "Today",
-          "fact": "Their special kit protects firefighters from heat and flames."
+          "fact": "Their special kit protects firefighters from heat and flames.",
+          "whyRight": "The cloth is made in a special way so that it does not catch fire easily. The helmet protects the head from falling things.",
+          "whyNot": "In 1666 people fought the fire in their everyday clothes. Wool and linen could not keep them safe from flames."
         },
         {
           "ask": "A camera that sees through smoke",
           "answer": "Today",
-          "fact": "A thermal camera shows warm things, so firefighters can find people in thick smoke."
+          "fact": "A thermal camera shows warm things, so firefighters can find people in thick smoke.",
+          "whyRight": "This camera uses electricity and a small computer. It sees heat, and heat still shows up when smoke hides everything else.",
+          "whyNot": "In 1666 there were no cameras of any kind. People could only use their eyes, and smoke made it very hard to see."
         }
       ]
     },
@@ -279,73 +327,97 @@
           "ask": "Who was the first person to walk on the Moon?",
           "answer": "Neil Armstrong",
           "wrong": ["Buzz Aldrin", "Yuri Gagarin", "Tim Peake"],
-          "fact": "Neil Armstrong stepped onto the Moon on 20 July 1969."
+          "fact": "Neil Armstrong stepped onto the Moon on 20 July 1969.",
+          "whyRight": "Neil was the leader of the mission. He climbed down the ladder first, so his boots touched the Moon first.",
+          "whyNot": "Buzz Aldrin was there too, but he came down second. Yuri Gagarin was the first person in space, and Tim Peake went to the space station."
         },
         {
           "ask": "In what year did people land on the Moon?",
           "answer": "1969",
           "wrong": ["1666", "1903", "2020"],
-          "fact": "No one had ever stood on another world before."
+          "fact": "No one had ever stood on another world before.",
+          "whyRight": "This was when your grandparents or great-grandparents may have been young. Rockets were at last strong enough to get there.",
+          "whyNot": "1666 was the Great Fire of London, and 1903 was the first plane flight. By 2020 the first Moon walk was more than 50 years in the past."
         },
         {
           "ask": "Who was the second person on the Moon?",
           "answer": "Buzz Aldrin",
           "wrong": ["Michael Collins", "Tim Peake", "Yuri Gagarin"],
-          "fact": "Buzz Aldrin followed Neil down the ladder about 20 minutes later."
+          "fact": "Buzz Aldrin followed Neil down the ladder about 20 minutes later.",
+          "whyRight": "Buzz landed in the same craft as Neil Armstrong. Neil went out first, and then it was his turn.",
+          "whyNot": "Michael Collins stayed in space and did not land. Yuri Gagarin and Tim Peake went to space on other trips, but not to the Moon."
         },
         {
           "ask": "Who stayed flying around the Moon?",
           "answer": "Michael Collins",
           "wrong": ["Buzz Aldrin", "Neil Armstrong", "Helen Sharman"],
-          "fact": "Michael Collins flew the command module, ready to take the crew home."
+          "fact": "Michael Collins flew the command module, ready to take the crew home.",
+          "whyRight": "Somebody had to look after the spacecraft that would take them all home. That was his important job.",
+          "whyNot": "Buzz Aldrin and Neil Armstrong were down on the Moon. Helen Sharman was the first British person in space, many years later."
         },
         {
           "ask": "What was the mission called?",
           "answer": "Apollo 11",
           "wrong": ["Rocket One", "Star Ship 7", "Moon Bus 3"],
-          "fact": "Apollo was the name of a Greek god, and this was the 11th Apollo mission."
+          "fact": "Apollo was the name of a Greek god, and this was the 11th Apollo mission.",
+          "whyRight": "Each trip in the Apollo project had its own number. The earlier ones tested the rockets and practised for the landing.",
+          "whyNot": "Rocket One, Star Ship 7 and Moon Bus 3 sound fun, but they are made-up names. They were not real space missions."
         },
         {
           "ask": "What was the landing craft called?",
           "answer": "The Eagle",
           "wrong": ["The Owl", "The Robin", "The Swan"],
-          "fact": "When it landed, Neil said, \"The Eagle has landed.\""
+          "fact": "When it landed, Neil said, \"The Eagle has landed.\"",
+          "whyRight": "The eagle is the special bird of the USA. The crew chose it because they were flying for their country.",
+          "whyNot": "The owl, the robin and the swan are birds as well. None of them was picked as the name of the landing craft."
         },
         {
           "ask": "Which giant rocket blasted them off?",
           "answer": "Saturn V",
           "wrong": ["Jupiter X", "Mars 2", "Pluto 9"],
-          "fact": "Saturn V was taller than Big Ben's tower and very, very loud."
+          "fact": "Saturn V was taller than Big Ben's tower and very, very loud.",
+          "whyRight": "The Moon is very far away, so a huge rocket was needed. The V is a Roman number that means five.",
+          "whyNot": "Jupiter, Mars and Pluto are names from space too. But Jupiter X, Mars 2 and Pluto 9 were not the rocket that took people to the Moon."
         },
         {
           "ask": "Which country sent them to the Moon?",
           "answer": "The USA",
           "wrong": ["France", "India", "Brazil"],
-          "fact": "The mission was run by NASA, the American space agency."
+          "fact": "The mission was run by NASA, the American space agency.",
+          "whyRight": "Neil, Buzz and Michael were all American. The rocket took off from Florida, which is in the USA.",
+          "whyNot": "France, India and Brazil are all real countries, but they have not sent people to the Moon. India has landed a robot craft there."
         },
         {
           "ask": "What did they put up on the Moon?",
           "answer": "A flag",
           "wrong": ["A tent", "A bike", "A snowman"],
-          "fact": "They also left a sign that said they came in peace for all people."
+          "fact": "They also left a sign that said they came in peace for all people.",
+          "whyRight": "Explorers often leave a flag to show where they have been. It was the flag of the USA.",
+          "whyNot": "A tent would not keep people safe, as there is no air. They took no bike, and there is no snow on the Moon for a snowman."
         },
         {
           "ask": "What did they bring back to Earth?",
           "answer": "Moon rocks",
           "wrong": ["Moon cheese", "Aliens", "Ice cream"],
-          "fact": "They collected about 22 kilograms of rock and dust for scientists to study."
+          "fact": "They collected about 22 kilograms of rock and dust for scientists to study.",
+          "whyRight": "Rocks are clues about how the Moon was made. Scientists needed real pieces to look at closely.",
+          "whyNot": "The Moon being made of cheese is only an old joke. No aliens live there, and there is no ice cream shop!"
         },
         {
           "ask": "How did people at home watch the landing?",
           "answer": "On television",
           "wrong": ["On a tablet", "On a phone", "At the theatre"],
-          "fact": "About 600 million people watched the fuzzy black-and-white pictures live."
+          "fact": "About 600 million people watched the fuzzy black-and-white pictures live.",
+          "whyRight": "A camera on the landing craft sent pictures to Earth by radio waves. Families sat together to watch them.",
+          "whyNot": "Tablets and phones with screens had not been invented yet. A theatre is where you watch plays and shows."
         },
         {
           "ask": "Finish Neil's words: One small step for…?",
           "answer": "Man",
           "wrong": ["Mice", "Me", "My dog"],
-          "fact": "He went on: \"…one giant leap for mankind.\""
+          "fact": "He went on: \"…one giant leap for mankind.\"",
+          "whyRight": "Neil meant one person taking one little step. His next words said it was a very big step for all people.",
+          "whyNot": "Mice and dogs were not with him. He did not say me, because he wanted to speak for everybody."
         }
       ]
     },
@@ -375,73 +447,97 @@
             "The Smith brothers",
             "The Wright sisters"
           ],
-          "fact": "Before planes, people could only fly in balloons and gliders."
+          "fact": "Before planes, people could only fly in balloons and gliders.",
+          "whyRight": "Powered means it had an engine to push it along. The brothers tested wings for years until their plane worked.",
+          "whyNot": "The Grimm brothers collected fairy tales. The Smith brothers and the Wright sisters were not the ones who built the plane."
         },
         {
           "ask": "What were the two brothers called?",
           "answer": "Orville and Wilbur",
           "wrong": ["Tom and Jerry", "Jack and Jill", "Ben and Bill"],
-          "fact": "Wilbur was the older brother, and Orville was four years younger."
+          "fact": "Wilbur was the older brother, and Orville was four years younger.",
+          "whyRight": "These are their real first names. Their family name was Wright, so we call them the Wright brothers.",
+          "whyNot": "Tom and Jerry are a cartoon cat and mouse. Jack and Jill are in a nursery rhyme, and Ben and Bill were not the brothers' names."
         },
         {
           "ask": "In what year was the first flight?",
           "answer": "1903",
           "wrong": ["1666", "1969", "1805"],
-          "fact": "The first flight was on a cold, windy day: 17 December 1903."
+          "fact": "The first flight was on a cold, windy day: 17 December 1903.",
+          "whyRight": "Engines were a new idea then, and they were at last light enough for a plane. This was over 120 years ago.",
+          "whyNot": "1666 was the Great Fire of London, and 1805 was the Battle of Trafalgar. In 1969 people were already flying to the Moon."
         },
         {
           "ask": "Where did they fly?",
           "answer": "Kitty Hawk",
           "wrong": ["Hollywood", "New York", "Paris"],
-          "fact": "The windy sand dunes near Kitty Hawk, in the USA, were good for flying and soft landings."
+          "fact": "The windy sand dunes near Kitty Hawk, in the USA, were good for flying and soft landings.",
+          "whyRight": "A strong wind helps to lift the wings of a plane. That is why the brothers travelled so far from home to this place.",
+          "whyNot": "Hollywood is famous for films. New York and Paris are busy cities, with too many buildings for testing a plane."
         },
         {
           "ask": "What was their plane called?",
           "answer": "The Wright Flyer",
           "wrong": ["The Spitfire", "Concorde", "The Jumbo Jet"],
-          "fact": "The Flyer was made of wood and cloth, with two long wings."
+          "fact": "The Flyer was made of wood and cloth, with two long wings.",
+          "whyRight": "The name joins their family name, Wright, with the word flyer. It tells you who made it and what it did.",
+          "whyNot": "The Spitfire was a fighter plane in the Second World War. Concorde and the Jumbo Jet were big fast planes built even later."
         },
         {
           "ask": "How long did the first flight last?",
           "answer": "12 seconds",
           "wrong": ["12 hours", "12 days", "12 minutes"],
-          "fact": "In 12 seconds the plane flew about 37 metres, less than a jumbo jet's length."
+          "fact": "In 12 seconds the plane flew about 37 metres, less than a jumbo jet's length.",
+          "whyRight": "This was the very first try, so it was only a short hop. It still proved that a plane with an engine could fly.",
+          "whyNot": "The numbers all say 12, so look at the time word. Minutes, hours and days are all much too long for that first little plane."
         },
         {
           "ask": "What kind of shop did the brothers run?",
           "answer": "A bicycle shop",
           "wrong": ["A sweet shop", "A toy shop", "A shoe shop"],
-          "fact": "Fixing bikes taught them a lot about balance and building machines."
+          "fact": "Fixing bikes taught them a lot about balance and building machines.",
+          "whyRight": "The money from the shop paid for their flying tests. They also used tools and parts from the shop.",
+          "whyNot": "Sweets, toys and shoes would not have taught them about chains and wheels. Those skills helped them to build a plane."
         },
         {
           "ask": "Which brother flew first?",
           "answer": "Orville",
           "wrong": ["Wilbur", "Their sister", "Their dad"],
-          "fact": "The brothers tossed a coin to choose, and Wilbur won, but his first try failed."
+          "fact": "The brothers tossed a coin to choose, and Wilbur won, but his first try failed.",
+          "whyRight": "Wilbur had a go a few days before, but the plane did not stay up. So the next turn went to his brother.",
+          "whyNot": "Wilbur's first try did not work, so he was not first. Their sister and dad helped the family but did not fly the plane that day."
         },
         {
           "ask": "What toy gave them the idea of flying?",
           "answer": "A toy helicopter",
           "wrong": ["A toy boat", "A teddy", "A yo-yo"],
-          "fact": "Their dad gave them a little flying toy powered by a rubber band."
+          "fact": "Their dad gave them a little flying toy powered by a rubber band.",
+          "whyRight": "It rose up in the air when its blades spun round. The boys wanted to know how it worked, so they made their own.",
+          "whyNot": "A boat floats on water, and a teddy cannot fly. A yo-yo goes up and down on a string but does not lift itself into the air."
         },
         {
           "ask": "What made the plane go?",
           "answer": "An engine",
           "wrong": ["A horse", "Pedals", "A balloon"],
-          "fact": "They built a light petrol engine with their mechanic, Charlie Taylor."
+          "fact": "They built a light petrol engine with their mechanic, Charlie Taylor.",
+          "whyRight": "The engine turned two propellers, which are spinning blades. They pushed the plane forward through the air.",
+          "whyNot": "A horse is far too heavy, and pedals were not strong enough. A balloon floats with gas or hot air, but the Flyer had wings."
         },
         {
           "ask": "How did the pilot ride the Flyer?",
           "answer": "Lying down",
           "wrong": ["Standing up", "Upside down", "In a seat"],
-          "fact": "The pilot lay flat on his tummy on the bottom wing."
+          "fact": "The pilot lay flat on his tummy on the bottom wing.",
+          "whyRight": "Lying flat let the air slide over him easily. He moved his hips from side to side to help steer.",
+          "whyNot": "Standing up or being upside down would make it hard to steer. Later planes had seats, but this first one did not."
         },
         {
           "ask": "How many flights did they make that day?",
           "answer": "Four",
           "wrong": ["One", "Ten", "Fifty"],
-          "fact": "The longest of the four flights that day lasted 59 seconds."
+          "fact": "The longest of the four flights that day lasted 59 seconds.",
+          "whyRight": "The brothers took turns, two flights each. They got a little better each time, until the wind broke the plane.",
+          "whyNot": "They did not stop after just one. Ten or fifty flights would not fit in, because the plane was damaged after the last flight."
         }
       ]
     },
@@ -467,62 +563,86 @@
         {
           "ask": "Born in the city of Florence, Italy",
           "answer": "Florence Nightingale",
-          "fact": "Her parents named her after the city where she was born in 1820."
+          "fact": "Her parents named her after the city where she was born in 1820.",
+          "whyRight": "The clue is the name of the city. It is the same as her first name.",
+          "whyNot": "Mary Seacole was born on the island of Jamaica. That is far away from Italy, across the Atlantic Ocean."
         },
         {
           "ask": "Ran the army hospital at Scutari",
           "answer": "Florence Nightingale",
-          "fact": "The British government asked her to take charge of the nurses there."
+          "fact": "The British government asked her to take charge of the nurses there.",
+          "whyRight": "Scutari was where hurt British soldiers were taken by ship. Florence was in charge of the nursing there.",
+          "whyNot": "Mary Seacole did not work for the army. She set up her own place much nearer to the fighting."
         },
         {
           "ask": "Called the Lady with the Lamp",
           "answer": "Florence Nightingale",
-          "fact": "She walked the wards at night with a lamp to check on the soldiers."
+          "fact": "She walked the wards at night with a lamp to check on the soldiers.",
+          "whyRight": "Soldiers remembered the light of her lamp in the dark. It made them feel that someone was looking after them.",
+          "whyNot": "Mary Seacole was much loved too, but soldiers had a different name for her. They called her Mother Seacole."
         },
         {
           "ask": "Made clever charts with numbers",
           "answer": "Florence Nightingale",
-          "fact": "Her charts helped show that clean hospitals saved lives."
+          "fact": "Her charts helped show that clean hospitals saved lives.",
+          "whyRight": "Florence was very good at maths. She turned numbers into pictures so that important people would understand them.",
+          "whyNot": "Mary Seacole is remembered for her medicines and her book. It was not Mary who made the famous charts."
         },
         {
           "ask": "Started a nursing school in London",
           "answer": "Florence Nightingale",
-          "fact": "Her school opened in 1860 at St Thomas' Hospital."
+          "fact": "Her school opened in 1860 at St Thomas' Hospital.",
+          "whyRight": "After the war, people gave money to thank Florence. She used it to teach new nurses the right way to work.",
+          "whyNot": "Mary Seacole did not start a school. She came back from the war with very little money."
         },
         {
           "ask": "Took 38 nurses to the war",
           "answer": "Florence Nightingale",
-          "fact": "She set off with her team of nurses in 1854."
+          "fact": "She set off with her team of nurses in 1854.",
+          "whyRight": "The government asked Florence to lead a team. It was the first time a group of women nurses had been sent to help the army like this.",
+          "whyNot": "Mary Seacole asked to join the nurses but was turned away. She made the journey without that team."
         },
         {
           "ask": "Born in Kingston, Jamaica",
           "answer": "Mary Seacole",
-          "fact": "Mary was born in 1805. Her mother was Jamaican and her father was Scottish."
+          "fact": "Mary was born in 1805. Her mother was Jamaican and her father was Scottish.",
+          "whyRight": "Jamaica is a warm island in the Caribbean. Mary grew up there and learned to care for people.",
+          "whyNot": "Florence Nightingale was born in Italy and grew up in England. She did not come from Jamaica."
         },
         {
           "ask": "Used herbal remedies",
           "answer": "Mary Seacole",
-          "fact": "Mary learned to make medicines from plants from her mother, who was a healer."
+          "fact": "Mary learned to make medicines from plants from her mother, who was a healer.",
+          "whyRight": "Herbal remedies are medicines made from plants. Mary used them to help people with bad illnesses.",
+          "whyNot": "Florence Nightingale is known for keeping hospitals clean. Making medicine from plants was Mary's special skill."
         },
         {
           "ask": "Built the British Hotel",
           "answer": "Mary Seacole",
-          "fact": "Near Balaclava she opened a place where soldiers could get food, rest and care."
+          "fact": "Near Balaclava she opened a place where soldiers could get food, rest and care.",
+          "whyRight": "It was part shop, part kitchen and part place to rest. Mary built it close to the fighting so soldiers could reach it.",
+          "whyNot": "Florence Nightingale worked in an army hospital that was already there. She did not build a hotel."
         },
         {
           "ask": "Paid her own way to the war",
           "answer": "Mary Seacole",
-          "fact": "When she was not chosen to go, Mary travelled to the Crimea with her own money."
+          "fact": "When she was not chosen to go, Mary travelled to the Crimea with her own money.",
+          "whyRight": "Mary really wanted to help, even though people said no. So she used her own savings to get there.",
+          "whyNot": "Florence Nightingale was sent by the government. She did not have to pay for the journey all by herself."
         },
         {
           "ask": "Called Mother Seacole by soldiers",
           "answer": "Mary Seacole",
-          "fact": "The soldiers loved her kindness and her good food."
+          "fact": "The soldiers loved her kindness and her good food.",
+          "whyRight": "She looked after the soldiers as a kind mother would. The name also has her own surname in it.",
+          "whyNot": "Florence Nightingale had a different name from the soldiers. She was known as the Lady with the Lamp."
         },
         {
           "ask": "Wrote Wonderful Adventures",
           "answer": "Mary Seacole",
-          "fact": "Her book about her life came out in 1857 and sold many copies."
+          "fact": "Her book about her life came out in 1857 and sold many copies.",
+          "whyRight": "Mary had travelled to many countries, so she had lots of stories to tell. The full title has the words Mrs Seacole in it.",
+          "whyNot": "Florence Nightingale wrote books too, but hers were about nursing. This book is the story of Mary's own life."
         }
       ]
     },
@@ -548,73 +668,97 @@
           "ask": "On what date was the plot found out?",
           "answer": "5 November",
           "wrong": ["25 December", "1 April", "14 February"],
-          "fact": "That is why Bonfire Night is on 5 November every year."
+          "fact": "That is why Bonfire Night is on 5 November every year.",
+          "whyRight": "Guards found the gunpowder just in time, late at night. The old rhyme starts by telling us to remember this date.",
+          "whyNot": "25 December is Christmas Day, and 1 April is April Fools' Day. 14 February is Valentine's Day."
         },
         {
           "ask": "In what year was the Gunpowder Plot?",
           "answer": "1605",
           "wrong": ["1066", "1666", "1969"],
-          "fact": "The plot was over 400 years ago, in the time of the Stuart kings."
+          "fact": "The plot was over 400 years ago, in the time of the Stuart kings.",
+          "whyRight": "It came 61 years before the Great Fire of London. King James had been on the English throne for only two years.",
+          "whyNot": "1066 was the Battle of Hastings, and 1666 was the Great Fire of London. 1969 was when people first walked on the Moon."
         },
         {
           "ask": "Who was caught guarding the gunpowder?",
           "answer": "Guy Fawkes",
           "wrong": ["Robin Hood", "Samuel Pepys", "King James"],
-          "fact": "Guy Fawkes knew a lot about gunpowder from his time as a soldier."
+          "fact": "Guy Fawkes knew a lot about gunpowder from his time as a soldier.",
+          "whyRight": "His job was to stay with the gunpowder and light it. That is why he was the one the guards found there.",
+          "whyNot": "Robin Hood is a hero in old stories. Samuel Pepys wrote a diary later on, and King James was the person they wanted to hurt."
         },
         {
           "ask": "Who was the king in 1605?",
           "answer": "James I",
           "wrong": ["Charles II", "Henry VIII", "William I"],
-          "fact": "James was already King of Scotland when he became King of England too."
+          "fact": "James was already King of Scotland when he became King of England too.",
+          "whyRight": "James became king when Queen Elizabeth I died in 1603. That was just two years before the plot.",
+          "whyNot": "Henry VIII and William I were kings long before 1605. Charles II was James's grandson, so he came later."
         },
         {
           "ask": "What did the plotters want to blow up?",
           "answer": "Parliament",
           "wrong": ["A castle", "A bridge", "A ship"],
-          "fact": "The plotters were Catholics who were angry about harsh laws against them."
+          "fact": "The plotters were Catholics who were angry about harsh laws against them.",
+          "whyRight": "The King was going to be there for a special day. The plotters wanted to get rid of him and his lords all at once.",
+          "whyNot": "They were not after a castle, a bridge or a ship. The King and his lords were going to meet at Parliament."
         },
         {
           "ask": "Where was the gunpowder hidden?",
           "answer": "In a cellar",
           "wrong": ["In a tree", "In a boat", "On a roof"],
-          "fact": "It was under the House of Lords, covered with piles of firewood."
+          "fact": "It was under the House of Lords, covered with piles of firewood.",
+          "whyRight": "A cellar is a room under a building. The gunpowder had to be right below the place where the King would sit.",
+          "whyNot": "A tree or a roof would be easy for people to see. A boat on the river would be too far from the King."
         },
         {
           "ask": "Who was the leader of the plot?",
           "answer": "Robert Catesby",
           "wrong": ["Samuel Pepys", "Walter Raleigh", "Francis Drake"],
-          "fact": "Robert Catesby planned the plot and asked others to join him."
+          "fact": "Robert Catesby planned the plot and asked others to join him.",
+          "whyRight": "The plan was his idea, so he was in charge. Guy Fawkes is more famous only because he was the one caught.",
+          "whyNot": "Samuel Pepys wrote about the Great Fire. Walter Raleigh and Francis Drake were explorers in the time of Elizabeth I."
         },
         {
           "ask": "What gave the secret plan away?",
           "answer": "A letter",
           "wrong": ["A song", "A dream", "A phone call"],
-          "fact": "A letter warned Lord Monteagle to stay away from Parliament, and he told the King's men."
+          "fact": "A letter warned Lord Monteagle to stay away from Parliament, and he told the King's men.",
+          "whyRight": "Someone wanted to save a lord from being hurt. But the warning let the King's men know that something was wrong.",
+          "whyNot": "No song or dream told the secret. It could not be a phone call, because phones were not invented for another 270 years or so."
         },
         {
           "ask": "How many barrels of gunpowder were there?",
           "answer": "36",
           "wrong": ["1", "3", "500"],
-          "fact": "That was enough gunpowder to destroy the whole building."
+          "fact": "That was enough gunpowder to destroy the whole building.",
+          "whyRight": "The plotters wanted a very big explosion, so they needed a lot. They brought the barrels in bit by bit.",
+          "whyNot": "One or three barrels would not be enough for such a big building. 500 would be too many to hide in the cellar."
         },
         {
           "ask": "What do people light on 5 November?",
           "answer": "Bonfires",
           "wrong": ["Pumpkins", "Christmas lights", "Birthday candles"],
-          "fact": "People lit bonfires in 1605 to celebrate that the King was safe."
+          "fact": "People lit bonfires in 1605 to celebrate that the King was safe.",
+          "whyRight": "A bonfire is a big fire outdoors. We still light them on this night to remember the plot.",
+          "whyNot": "We light up pumpkins at Halloween and Christmas lights in December. Birthday candles go on a cake."
         },
         {
           "ask": "What lights up the sky on Bonfire Night?",
           "answer": "Fireworks",
           "wrong": ["Rainbows", "Kites", "Balloons"],
-          "fact": "Fireworks remind us of the gunpowder that never went off."
+          "fact": "Fireworks remind us of the gunpowder that never went off.",
+          "whyRight": "Fireworks have a kind of gunpowder inside. It burns with a bang and makes bright colours.",
+          "whyNot": "A rainbow needs sunshine and rain. Kites and balloons can fly, but they do not light up the dark sky."
         },
         {
           "ask": "Who still searches Parliament's cellars?",
           "answer": "The King's guards",
           "wrong": ["Firefighters", "Teachers", "Postmen"],
-          "fact": "Before the State Opening of Parliament, the Yeomen of the Guard search the cellars."
+          "fact": "Before the State Opening of Parliament, the Yeomen of the Guard search the cellars.",
+          "whyRight": "It is now a tradition, which means something we do every time in the same way. It reminds people of how the plot was stopped.",
+          "whyNot": "Firefighters put out fires, teachers teach, and postmen bring letters. Keeping the King safe is the job of his guards."
         }
       ]
     },
@@ -640,62 +784,86 @@
         {
           "ask": "Set sail in 1492",
           "answer": "Columbus",
-          "fact": "Christopher Columbus was from Genoa in Italy, but his trip was paid for by Spain."
+          "fact": "Christopher Columbus was from Genoa in Italy, but his trip was paid for by Spain.",
+          "whyRight": "The number 1492 is more than 500 years ago. People travelled far by sailing ship then.",
+          "whyNot": "Neil Armstrong was born in 1930. He lived hundreds of years after 1492."
         },
         {
           "ask": "Took three ships",
           "answer": "Columbus",
-          "fact": "His three ships were the Niña, the Pinta and the Santa María."
+          "fact": "His three ships were the Niña, the Pinta and the Santa María.",
+          "whyRight": "A sea journey needed ships to carry sailors, food and water. Going with three was safer than going with one.",
+          "whyNot": "Neil Armstrong went to the Moon in one spacecraft. He did not need ships that sail on the sea."
         },
         {
           "ask": "Led the ship Santa María",
           "answer": "Columbus",
-          "fact": "The Santa María was the biggest of his three wooden ships."
+          "fact": "The Santa María was the biggest of his three wooden ships.",
+          "whyRight": "The leader sailed on the main ship. Its name is Spanish, because Spain paid for the journey.",
+          "whyNot": "Neil Armstrong's landing craft was called Eagle. The Santa María was a wooden ship, not a spacecraft."
         },
         {
           "ask": "Set off from Spain",
           "answer": "Columbus",
-          "fact": "He sailed west across the Atlantic Ocean for over two months."
+          "fact": "He sailed west across the Atlantic Ocean for over two months.",
+          "whyRight": "The King and Queen of Spain gave him the money. So his ships left from a Spanish port.",
+          "whyNot": "Neil Armstrong set off from Florida in the USA. His rocket went up, not across the sea."
         },
         {
           "ask": "Thought he had reached Asia",
           "answer": "Columbus",
-          "fact": "He had really reached islands in the Caribbean, where people already lived."
+          "fact": "He had really reached islands in the Caribbean, where people already lived.",
+          "whyRight": "He did not know that America was in the way. His maps did not show it, so he made a mistake about where he was.",
+          "whyNot": "Neil Armstrong knew just where he was going. He could see the Moon, and people on Earth helped him by radio."
         },
         {
           "ask": "Used the wind and stars to travel",
           "answer": "Columbus",
-          "fact": "Sailors used the stars and a compass to find their way across the sea."
+          "fact": "Sailors used the stars and a compass to find their way across the sea.",
+          "whyRight": "His ships had sails and no engines, so the wind pushed them along. There were no satellites to show the way.",
+          "whyNot": "Neil Armstrong's rocket had powerful engines. There is no wind in space to push a craft along."
         },
         {
           "ask": "Flew into space in 1969",
           "answer": "Neil Armstrong",
-          "fact": "Neil Armstrong was an American pilot and astronaut."
+          "fact": "Neil Armstrong was an American pilot and astronaut.",
+          "whyRight": "Rockets that can go to space were first made in the last 100 years. The date 1969 fits with that.",
+          "whyNot": "Columbus lived about 500 years ago. There were no rockets then, so he could only travel on land and sea."
         },
         {
           "ask": "Travelled in a giant rocket",
           "answer": "Neil Armstrong",
-          "fact": "The Saturn V rocket took three days to reach the Moon."
+          "fact": "The Saturn V rocket took three days to reach the Moon.",
+          "whyRight": "Only a very strong rocket can push away from the Earth. That is how astronauts leave our planet.",
+          "whyNot": "Columbus travelled in wooden ships with sails. Rockets like this were not made for hundreds of years."
         },
         {
           "ask": "First to walk on the Moon",
           "answer": "Neil Armstrong",
-          "fact": "His footprints are still there, because there is no wind on the Moon."
+          "fact": "His footprints are still there, because there is no wind on the Moon.",
+          "whyRight": "Being first is why he is so famous. No explorer before him had ever stood there.",
+          "whyNot": "Columbus explored by sea and never left the Earth. In his time, people could only look up at the Moon."
         },
         {
           "ask": "Wore a spacesuit and helmet",
           "answer": "Neil Armstrong",
-          "fact": "The spacesuit gave him air to breathe and kept him safe from heat and cold."
+          "fact": "The spacesuit gave him air to breathe and kept him safe from heat and cold.",
+          "whyRight": "There is no air on the Moon. An astronaut needs a special suit just to stay alive there.",
+          "whyNot": "Columbus was a sailor and breathed the sea air. He wore everyday clothes from his time."
         },
         {
           "ask": "Talked to Earth by radio",
           "answer": "Neil Armstrong",
-          "fact": "Mission Control in Houston, USA, could hear him from the Moon."
+          "fact": "Mission Control in Houston, USA, could hear him from the Moon.",
+          "whyRight": "Radio waves can travel through empty space. That let him talk to people who were very far away.",
+          "whyNot": "Radio was not invented until 400 years after Columbus. He could not talk to Spain until he sailed home."
         },
         {
           "ask": "Landed in a craft called Eagle",
           "answer": "Neil Armstrong",
-          "fact": "Neil steered the Eagle past big rocks to find a safe landing place."
+          "fact": "Neil steered the Eagle past big rocks to find a safe landing place.",
+          "whyRight": "Eagle was made just for landing on the Moon. It had legs with wide feet to stand on the dust.",
+          "whyNot": "Columbus's main ship was the Santa María. His ships stopped by dropping an anchor in the sea."
         }
       ]
     },
@@ -721,62 +889,86 @@
         {
           "ask": "Became queen in 1837",
           "answer": "Queen Victoria",
-          "fact": "Victoria was just 18 years old when she became queen."
+          "fact": "Victoria was just 18 years old when she became queen.",
+          "whyRight": "The year 1837 is nearly 200 years ago. The time when she was queen is called the Victorian age.",
+          "whyNot": "Elizabeth II became queen in 1952. She was Victoria's great-great-granddaughter, so she came much later."
         },
         {
           "ask": "Married Prince Albert",
           "answer": "Queen Victoria",
-          "fact": "Prince Albert helped to bring the Christmas tree tradition to Britain."
+          "fact": "Prince Albert helped to bring the Christmas tree tradition to Britain.",
+          "whyRight": "Victoria and Albert were married in 1840. The Royal Albert Hall in London is named after him.",
+          "whyNot": "Elizabeth II had a husband with a different name. She married Prince Philip in 1947."
         },
         {
           "ask": "Had nine children",
           "answer": "Queen Victoria",
-          "fact": "Her children married into royal families all over Europe."
+          "fact": "Her children married into royal families all over Europe.",
+          "whyRight": "Big families were common in Victorian times. She had five girls and four boys.",
+          "whyNot": "Elizabeth II had four children. They are Charles, Anne, Andrew and Edward."
         },
         {
           "ask": "Was Empress of India",
           "answer": "Queen Victoria",
-          "fact": "She was given this title in 1876, when Britain ruled India."
+          "fact": "She was given this title in 1876, when Britain ruled India.",
+          "whyRight": "An empire is a group of lands ruled by one country. Britain ruled many lands when Victoria was queen.",
+          "whyNot": "India became free to rule itself in 1947. That was before Elizabeth II became queen, so she was never its empress."
         },
         {
           "ask": "Wore black for 40 years",
           "answer": "Queen Victoria",
-          "fact": "She wore black for the rest of her life after Albert died in 1861."
+          "fact": "She wore black for the rest of her life after Albert died in 1861.",
+          "whyRight": "Wearing black was a way to show you were sad that someone had died. Victoria missed her husband very much.",
+          "whyNot": "Elizabeth II was known for her bright coats and hats. She liked people in the crowd to be able to see her."
         },
         {
           "ask": "Took her first train ride in 1842",
           "answer": "Queen Victoria",
-          "fact": "Railways spread all over Britain while Victoria was queen."
+          "fact": "Railways spread all over Britain while Victoria was queen.",
+          "whyRight": "Trains were a new and exciting way to travel then. The date 1842 is in Victorian times.",
+          "whyNot": "Elizabeth II was not born until 1926. By then trains had been running for about 100 years."
         },
         {
           "ask": "Crowned in 1953",
           "answer": "Elizabeth II",
-          "fact": "Her coronation was shown on TV, and many families bought a TV to watch it."
+          "fact": "Her coronation was shown on TV, and many families bought a TV to watch it.",
+          "whyRight": "She became queen in 1952 when her father died. The crowning took more than a year to plan.",
+          "whyNot": "Victoria was crowned in 1838. There were no televisions then to show it to people at home."
         },
         {
           "ask": "Married Prince Philip",
           "answer": "Elizabeth II",
-          "fact": "They were married for 73 years."
+          "fact": "They were married for 73 years.",
+          "whyRight": "Elizabeth and Philip were married in 1947, before she was queen. He was called the Duke of Edinburgh.",
+          "whyNot": "Queen Victoria's husband was Prince Albert. She lived long before Prince Philip was born."
         },
         {
           "ask": "Loved her corgi dogs",
           "answer": "Elizabeth II",
-          "fact": "She had more than 30 corgis during her life."
+          "fact": "She had more than 30 corgis during her life.",
+          "whyRight": "She was given a corgi called Susan when she turned 18. Many of her later dogs came from Susan's family.",
+          "whyNot": "Queen Victoria loved dogs too, but she is not known for corgis. Her favourite as a girl was a spaniel called Dash."
         },
         {
           "ask": "Was queen for 70 years",
           "answer": "Elizabeth II",
-          "fact": "She reigned longer than any other British king or queen, even Victoria."
+          "fact": "She reigned longer than any other British king or queen, even Victoria.",
+          "whyRight": "She was queen from 1952 to 2022. If you count on from 1952 to 2022, you get 70 years.",
+          "whyNot": "Victoria was queen from 1837 to 1901. That is a very long time too, but it is only 63 years."
         },
         {
           "ask": "Had a Platinum Jubilee",
           "answer": "Elizabeth II",
-          "fact": "In 2022 people held street parties to celebrate her 70 years as queen."
+          "fact": "In 2022 people held street parties to celebrate her 70 years as queen.",
+          "whyRight": "A jubilee is a party for a king or queen who has ruled for a long time. The word platinum is used for 70 years.",
+          "whyNot": "Queen Victoria had a Golden Jubilee for 50 years and a Diamond Jubilee for 60 years. She did not reach 70."
         },
         {
           "ask": "Sent her first email in 1976",
           "answer": "Elizabeth II",
-          "fact": "She was one of the first heads of state to send an email."
+          "fact": "She was one of the first heads of state to send an email.",
+          "whyRight": "You need a computer to send an email. Computers were made while she was queen.",
+          "whyNot": "Victoria died in 1901, long before computers. People sent letters and telegrams in her time."
         }
       ]
     },

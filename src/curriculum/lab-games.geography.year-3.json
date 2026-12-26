@@ -16,27 +16,37 @@
         {
           "ask": "Hundreds of years ago, where did most people in Britain live?",
           "answer": "In the countryside",
-          "distractors": ["In big cities", "On boats", "In tower blocks"]
+          "distractors": ["In big cities", "On boats", "In tower blocks"],
+          "whyRight": "Long ago, most people worked on the land, growing food and looking after animals. So they lived in small villages in the countryside, close to the fields.",
+          "whyNot": "Cities were much smaller then, so only a few people lived in them. Some people worked on boats, but not most. Tower blocks were not built until the 1900s."
         },
         {
           "ask": "In the Industrial Revolution, many people moved from farms to where?",
           "answer": "Factory towns",
-          "distractors": ["Islands", "Mountains", "Deserts"]
+          "distractors": ["Islands", "Mountains", "Deserts"],
+          "whyRight": "In the Industrial Revolution, new machines were put into big factories. People moved to the towns around them to find work.",
+          "whyNot": "Islands, mountains and deserts had few factories, so there was little new work there. Britain has no hot, sandy deserts at all."
         },
         {
           "ask": "Why were many early settlements built next to rivers?",
           "answer": "For fresh water",
-          "distractors": ["To stay dry", "To avoid people", "For the snow"]
+          "distractors": ["To stay dry", "To avoid people", "For the snow"],
+          "whyRight": "A settlement is a place where people live. Early people had no taps, so a river gave them water for drinking, cooking and washing.",
+          "whyNot": "Rivers can flood, so they are not the best way to stay dry. They also brought people together, as boats used them. Snow falls in many places, not just by rivers."
         },
         {
           "ask": "Why did many villages grow into towns around a market?",
           "answer": "To buy and sell",
-          "distractors": ["To hide away", "To go skiing", "To see the sea"]
+          "distractors": ["To hide away", "To go skiing", "To see the sea"],
+          "whyRight": "A market brought people from all around to buy and sell food, animals and cloth. Some stayed to live and work there, so the village grew.",
+          "whyNot": "A busy market is a poor place to hide away. Skiing needs snowy slopes, and seeing the sea needs a coast. A market gives you neither of these."
         },
         {
           "ask": "A tiny settlement of a few houses, with no shop or church, is called a what?",
           "answer": "Hamlet",
-          "distractors": ["City", "Town", "Village"]
+          "distractors": ["City", "Town", "Village"],
+          "whyRight": "A hamlet is the smallest kind of settlement. It has just a few houses and usually no shop or church.",
+          "whyNot": "A village is a bit bigger and often has a shop or a church. A town has many shops and schools. A city is bigger still."
         },
         {
           "ask": "When a town grows bigger, what often happens to the fields around it?",
@@ -45,28 +55,38 @@
             "They get bigger",
             "They turn into sea",
             "Nothing changes"
-          ]
+          ],
+          "whyRight": "More people need more homes. Builders often use the fields at the edge of a town, so the town spreads out.",
+          "whyNot": "The fields get smaller, not bigger, because buildings cover them. Building houses does not make sea. Something does change, as farmland becomes a place to live."
         },
         {
           "ask": "Many old coal mines in Britain have closed. What has some of that land become?",
           "answer": "Parks and housing",
-          "distractors": ["Deserts", "Volcanoes", "New oceans"]
+          "distractors": ["Deserts", "Volcanoes", "New oceans"],
+          "whyRight": "When a mine closes, the land can be cleaned up and used again. Some old mines are now parks, and some have new homes on them.",
+          "whyNot": "Deserts, volcanoes and oceans are made by nature over a very long time. Closing a mine cannot make any of them."
         },
         {
           "ask": "An old factory is turned into flats. What has changed?",
           "answer": "Land use",
           "distractors": ["Climate", "Weather", "Rock type"],
-          "model": "factory"
+          "model": "factory",
+          "whyRight": "Land use means what people use a place for. Here it changed from making things to giving people homes.",
+          "whyNot": "Climate and weather are about sunshine, rain and wind. Rock type is what the ground is made of. A new use for a building does not change any of these."
         },
         {
           "ask": "What do we call land used for growing crops and keeping animals?",
           "answer": "Farmland",
-          "distractors": ["Industrial", "Residential", "Leisure"]
+          "distractors": ["Industrial", "Residential", "Leisure"],
+          "whyRight": "Farmland is land used to grow crops, such as wheat, and to keep animals, such as sheep. The word 'farm' is a good clue.",
+          "whyNot": "Industrial land has factories. Residential land has people's homes. Leisure land is for fun, such as parks and sports pitches."
         },
         {
           "ask": "Land covered mostly by people's homes is called what kind of land use?",
           "answer": "Residential",
-          "distractors": ["Farmland", "Industrial", "Woodland"]
+          "distractors": ["Farmland", "Industrial", "Woodland"],
+          "whyRight": "'Residential' comes from 'resident', which means a person who lives in a place. So residential land is where the homes are.",
+          "whyNot": "Farmland is for crops and animals. Industrial land is for factories. Woodland is covered in trees."
         }
       ]
     }

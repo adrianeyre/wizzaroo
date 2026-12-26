@@ -59,6 +59,7 @@ const domTests = [
   "src/client/crystal-cave-games.test.tsx",
   "src/client/history-world.test.tsx",
   "src/client/world-map-islands*.test.tsx",
+  "src/client/islands/island-quest-hud.test.tsx",
   "src/client/islands/island-scene.test.tsx",
   "src/client/islands/island-explore-*.test.tsx",
   "src/client/islands/by-island/*.test.tsx",

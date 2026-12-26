@@ -15,7 +15,9 @@
             "weather": "sunny"
           },
           "answer": "Sunny",
-          "wrongAnswers": ["Rainy", "Snowy", "Foggy"]
+          "wrongAnswers": ["Rainy", "Snowy", "Foggy"],
+          "whyRight": "The big yellow Sun is shining. The sky is bright blue.",
+          "whyNot": "Rainy days have falling drops. Snowy days have white flakes. Foggy days are grey and hard to see through."
         },
         {
           "ask": "What is the weather like today?",
@@ -23,7 +25,9 @@
             "weather": "rainy"
           },
           "answer": "Rainy",
-          "wrongAnswers": ["Sunny", "Snowy", "Foggy"]
+          "wrongAnswers": ["Sunny", "Snowy", "Foggy"],
+          "whyRight": "Drops of water are falling from grey clouds. That is rain.",
+          "whyNot": "On a sunny day the Sun shines and it is dry. Snow falls as white flakes. Fog hangs in the air like a cloud."
         },
         {
           "ask": "What is the weather doing now?",
@@ -31,7 +35,9 @@
             "weather": "snowy"
           },
           "answer": "Snowy",
-          "wrongAnswers": ["Sunny", "Rainy", "Foggy"]
+          "wrongAnswers": ["Sunny", "Rainy", "Foggy"],
+          "whyRight": "Soft white flakes are falling. They make the ground white.",
+          "whyNot": "Sunny means the Sun is shining. Rain falls as drops of water, not flakes. Fog does not fall. It hangs in the air."
         },
         {
           "ask": "Which word fits this weather?",
@@ -39,7 +45,9 @@
             "weather": "cloudy"
           },
           "answer": "Cloudy",
-          "wrongAnswers": ["Sunny", "Snowy", "Rainy"]
+          "wrongAnswers": ["Sunny", "Snowy", "Rainy"],
+          "whyRight": "Big clouds fill the sky. They hide the Sun.",
+          "whyNot": "When it is sunny, we can see the Sun. When it is snowy or rainy, something falls from the clouds. Here nothing is falling."
         },
         {
           "ask": "Which word matches this weather?",
@@ -47,7 +55,9 @@
             "weather": "windy"
           },
           "answer": "Windy",
-          "wrongAnswers": ["Snowy", "Foggy", "Rainy"]
+          "wrongAnswers": ["Snowy", "Foggy", "Rainy"],
+          "whyRight": "The air is moving fast. Look how it pushes things about. That is wind.",
+          "whyNot": "Snow is white flakes. Rain is drops of water. Fog is still and grey, but here the air is rushing by."
         },
         {
           "ask": "What is the weather like outside?",
@@ -55,7 +65,9 @@
             "weather": "foggy"
           },
           "answer": "Foggy",
-          "wrongAnswers": ["Sunny", "Snowy", "Windy"]
+          "wrongAnswers": ["Sunny", "Snowy", "Windy"],
+          "whyRight": "Thick grey mist is all around. It is hard to see far away.",
+          "whyNot": "On a sunny day we can see a long way. Snow falls in white flakes. Wind blows fog away."
         },
         {
           "ask": "Look at the sky. What weather is it?",
@@ -63,7 +75,9 @@
             "weather": "stormy"
           },
           "answer": "Stormy",
-          "wrongAnswers": ["Sunny", "Snowy", "Foggy"]
+          "wrongAnswers": ["Sunny", "Snowy", "Foggy"],
+          "whyRight": "The sky is dark and lightning flashes. That is a storm.",
+          "whyNot": "Sunny skies are bright and blue. Snow is soft and white. Fog is misty, with no flashes of lightning."
         },
         {
           "ask": "What has come out in the sky?",
@@ -71,7 +85,9 @@
             "weather": "rainbow"
           },
           "answer": "A rainbow",
-          "wrongAnswers": ["Snowflakes", "Thick fog", "Lightning"]
+          "wrongAnswers": ["Snowflakes", "Thick fog", "Lightning"],
+          "whyRight": "A rainbow is a curve of many colours. We see one when Sun and rain come together.",
+          "whyNot": "Snowflakes are small and white. Fog is grey. Lightning is a quick, bright flash, not a big curve of colours."
         },
         {
           "ask": "What will keep you dry today?",
@@ -79,7 +95,9 @@
             "weather": "rainy"
           },
           "answer": "An umbrella",
-          "wrongAnswers": ["Sun cream", "Sunglasses", "A sledge"]
+          "wrongAnswers": ["Sun cream", "Sunglasses", "A sledge"],
+          "whyRight": "It is raining. An umbrella stops the drops landing on you.",
+          "whyNot": "Sun cream and sunglasses are for sunny days. A sledge is for sliding on snow. They will not stop the rain."
         },
         {
           "ask": "What should you wear today?",
@@ -87,7 +105,9 @@
             "weather": "sunny"
           },
           "answer": "A sun hat",
-          "wrongAnswers": ["A woolly hat", "A raincoat", "Snow boots"]
+          "wrongAnswers": ["A woolly hat", "A raincoat", "Snow boots"],
+          "whyRight": "The Sun is hot and bright. A sun hat gives your head some shade.",
+          "whyNot": "A woolly hat and snow boots are for cold days. A raincoat is for wet days. You would feel too hot in them."
         },
         {
           "ask": "What could you make outside today?",
@@ -95,7 +115,9 @@
             "weather": "snowy"
           },
           "answer": "A snowman",
-          "wrongAnswers": ["A sandcastle", "A paddling pool", "A daisy chain"]
+          "wrongAnswers": ["A sandcastle", "A paddling pool", "A daisy chain"],
+          "whyRight": "There is lots of snow. You can roll it into big snowballs to make a snowman.",
+          "whyNot": "A sandcastle needs sand. A paddling pool is for hot days. Daisies for a chain are hidden under the snow."
         },
         {
           "ask": "What would be fun to fly today?",
@@ -103,7 +125,9 @@
             "weather": "windy"
           },
           "answer": "A kite",
-          "wrongAnswers": ["A sledge", "A snowman", "A paddling pool"]
+          "wrongAnswers": ["A sledge", "A snowman", "A paddling pool"],
+          "whyRight": "The wind is strong. It can lift a kite up into the sky.",
+          "whyNot": "A sledge and a snowman both need snow. A paddling pool is for a hot day. None of them fly in the wind."
         }
       ]
     },
@@ -121,7 +145,9 @@
             "season": "spring"
           },
           "answer": "Spring",
-          "wrongAnswers": ["Summer", "Autumn", "Winter"]
+          "wrongAnswers": ["Summer", "Autumn", "Winter"],
+          "whyRight": "The tree has pink blossom and flowers are growing. That happens in spring.",
+          "whyNot": "In summer the tree has green leaves. In autumn the leaves turn orange. In winter the branches are bare."
         },
         {
           "ask": "What season is it?",
@@ -129,7 +155,9 @@
             "season": "summer"
           },
           "answer": "Summer",
-          "wrongAnswers": ["Spring", "Autumn", "Winter"]
+          "wrongAnswers": ["Spring", "Autumn", "Winter"],
+          "whyRight": "The tree is full of green leaves. The Sun is bright. That is summer.",
+          "whyNot": "In spring the tree has pink blossom. In autumn its leaves are orange. In winter it has no leaves."
         },
         {
           "ask": "What season is it?",
@@ -137,7 +165,9 @@
             "season": "autumn"
           },
           "answer": "Autumn",
-          "wrongAnswers": ["Spring", "Summer", "Winter"]
+          "wrongAnswers": ["Spring", "Summer", "Winter"],
+          "whyRight": "The leaves are red and orange. Some lie on the ground. That happens in autumn.",
+          "whyNot": "Spring trees have pink blossom. Summer trees have green leaves. Winter trees have no leaves left."
         },
         {
           "ask": "What season is it?",
@@ -145,7 +175,9 @@
             "season": "winter"
           },
           "answer": "Winter",
-          "wrongAnswers": ["Spring", "Summer", "Autumn"]
+          "wrongAnswers": ["Spring", "Summer", "Autumn"],
+          "whyRight": "The tree is bare. All its leaves have gone. That is winter.",
+          "whyNot": "In spring we see blossom. In summer we see green leaves. In autumn we see orange leaves."
         },
         {
           "ask": "Which season is this?",
@@ -154,7 +186,9 @@
             "weather": "snowy"
           },
           "answer": "Winter",
-          "wrongAnswers": ["Spring", "Summer", "Autumn"]
+          "wrongAnswers": ["Spring", "Summer", "Autumn"],
+          "whyRight": "The tree has no leaves and it is snowing. Winter is the coldest season.",
+          "whyNot": "Spring has blossom. Summer is warm with green leaves. Autumn has orange leaves on the tree."
         },
         {
           "ask": "Which season do you see?",
@@ -163,7 +197,9 @@
             "weather": "sunny"
           },
           "answer": "Summer",
-          "wrongAnswers": ["Spring", "Autumn", "Winter"]
+          "wrongAnswers": ["Spring", "Autumn", "Winter"],
+          "whyRight": "The Sun is out and the leaves are green. Summer is warm and bright.",
+          "whyNot": "Spring has pink blossom. Autumn has orange leaves. Winter has bare trees."
         },
         {
           "ask": "The leaves are falling. Which season is it?",
@@ -172,7 +208,9 @@
             "weather": "windy"
           },
           "answer": "Autumn",
-          "wrongAnswers": ["Spring", "Summer", "Winter"]
+          "wrongAnswers": ["Spring", "Summer", "Winter"],
+          "whyRight": "Leaves turn red and orange in autumn. Then the wind blows them down.",
+          "whyNot": "In spring new leaves grow. In summer they stay green on the tree. By winter they have all gone."
         },
         {
           "ask": "The tree has new blossom. What season is it?",
@@ -181,7 +219,9 @@
             "weather": "rainy"
           },
           "answer": "Spring",
-          "wrongAnswers": ["Summer", "Autumn", "Winter"]
+          "wrongAnswers": ["Summer", "Autumn", "Winter"],
+          "whyRight": "Blossom is the flowers on a tree. It opens in spring, when plants start to grow.",
+          "whyNot": "In summer the blossom has gone and leaves are green. In autumn leaves fall. In winter the branches are bare."
         },
         {
           "ask": "Which season comes after winter?",
@@ -189,7 +229,9 @@
             "season": "winter"
           },
           "answer": "Spring",
-          "wrongAnswers": ["Summer", "Autumn", "Winter"]
+          "wrongAnswers": ["Summer", "Autumn", "Winter"],
+          "whyRight": "The seasons go round in order. Winter ends, the days get warmer, and spring begins.",
+          "whyNot": "Summer comes after spring. Autumn comes after summer. Winter cannot come after itself."
         },
         {
           "ask": "Which season comes after summer?",
@@ -197,7 +239,9 @@
             "season": "summer"
           },
           "answer": "Autumn",
-          "wrongAnswers": ["Spring", "Summer", "Winter"]
+          "wrongAnswers": ["Spring", "Summer", "Winter"],
+          "whyRight": "After hot summer, the days get cooler. The leaves start to fall. That is autumn.",
+          "whyNot": "Spring comes before summer. Winter comes after autumn. Summer cannot come after itself."
         },
         {
           "ask": "Which season is usually hottest in the UK?",
@@ -205,7 +249,9 @@
             "weather": "sunny"
           },
           "answer": "Summer",
-          "wrongAnswers": ["Spring", "Autumn", "Winter"]
+          "wrongAnswers": ["Spring", "Autumn", "Winter"],
+          "whyRight": "In summer the Sun is high in the sky. The days are long and warm.",
+          "whyNot": "Spring and autumn are in the middle, not too hot or too cold. Winter is the coldest season."
         },
         {
           "ask": "Which season is usually coldest in the UK?",
@@ -213,7 +259,9 @@
             "weather": "snowy"
           },
           "answer": "Winter",
-          "wrongAnswers": ["Spring", "Summer", "Autumn"]
+          "wrongAnswers": ["Spring", "Summer", "Autumn"],
+          "whyRight": "In winter the Sun stays low in the sky. The days are short and cold.",
+          "whyNot": "Summer is the hottest season. Spring and autumn are milder. That means not too hot and not too cold."
         }
       ]
     },
@@ -231,7 +279,9 @@
             "highlight": "england"
           },
           "answer": "England",
-          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"],
+          "whyRight": "England is the biggest UK country. It is at the bottom of the map, with Wales on its left.",
+          "whyNot": "Scotland is at the top. Wales is on the left side of England. Northern Ireland is across the sea."
         },
         {
           "ask": "Which country is glowing?",
@@ -239,7 +289,9 @@
             "highlight": "scotland"
           },
           "answer": "Scotland",
-          "wrongAnswers": ["England", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["England", "Wales", "Northern Ireland"],
+          "whyRight": "Scotland is at the top of the map. It is above England.",
+          "whyNot": "England is below Scotland. Wales is lower down, on the left. Northern Ireland is across the sea."
         },
         {
           "ask": "Which UK country is lit up?",
@@ -247,7 +299,9 @@
             "highlight": "wales"
           },
           "answer": "Wales",
-          "wrongAnswers": ["England", "Scotland", "Northern Ireland"]
+          "wrongAnswers": ["England", "Scotland", "Northern Ireland"],
+          "whyRight": "Wales is on the left side of England. It sticks out into the sea.",
+          "whyNot": "England is bigger and sits next to Wales. Scotland is at the top. Northern Ireland is across the sea."
         },
         {
           "ask": "Which UK country is lit up?",
@@ -255,7 +309,9 @@
             "highlight": "northern-ireland"
           },
           "answer": "Northern Ireland",
-          "wrongAnswers": ["England", "Scotland", "Wales"]
+          "wrongAnswers": ["England", "Scotland", "Wales"],
+          "whyRight": "Northern Ireland is across the sea from the other three countries.",
+          "whyNot": "England, Scotland and Wales are all joined together. They share one big island. Northern Ireland is on a different island."
         },
         {
           "ask": "London is at the pin. Which country is it in?",
@@ -266,7 +322,9 @@
             }
           },
           "answer": "England",
-          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"],
+          "whyRight": "London is a very big city in England. It is the capital of England.",
+          "whyNot": "Edinburgh is the capital of Scotland. Cardiff is the capital of Wales. Belfast is the capital of Northern Ireland."
         },
         {
           "ask": "Edinburgh is at the pin. Which country is it in?",
@@ -277,7 +335,9 @@
             }
           },
           "answer": "Scotland",
-          "wrongAnswers": ["England", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["England", "Wales", "Northern Ireland"],
+          "whyRight": "Edinburgh is the capital city of Scotland. The pin is near the top of the map.",
+          "whyNot": "England is lower down the map. Wales is on the left of England. Northern Ireland is across the sea."
         },
         {
           "ask": "Cardiff is at the pin. Which country is it in?",
@@ -288,7 +348,9 @@
             }
           },
           "answer": "Wales",
-          "wrongAnswers": ["England", "Scotland", "Northern Ireland"]
+          "wrongAnswers": ["England", "Scotland", "Northern Ireland"],
+          "whyRight": "Cardiff is the capital city of Wales. It is by the sea.",
+          "whyNot": "London is the capital of England. Edinburgh is the capital of Scotland. Belfast is the capital of Northern Ireland."
         },
         {
           "ask": "Belfast is at the pin. Which country is it in?",
@@ -299,7 +361,9 @@
             }
           },
           "answer": "Northern Ireland",
-          "wrongAnswers": ["England", "Scotland", "Wales"]
+          "wrongAnswers": ["England", "Scotland", "Wales"],
+          "whyRight": "Belfast is the capital city of Northern Ireland. The pin is across the sea.",
+          "whyNot": "London is in England. Edinburgh is in Scotland. Cardiff is in Wales. They are all on the other island."
         },
         {
           "ask": "Ben Nevis is the UK's tallest mountain. Which country is it in?",
@@ -310,7 +374,9 @@
             }
           },
           "answer": "Scotland",
-          "wrongAnswers": ["England", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["England", "Wales", "Northern Ireland"],
+          "whyRight": "Ben Nevis is in Scotland. Scotland has lots of high mountains.",
+          "whyNot": "England, Wales and Northern Ireland have mountains too. Theirs are not as tall as Ben Nevis."
         },
         {
           "ask": "Which country is the mountain Yr Wyddfa (Snowdon) in?",
@@ -321,7 +387,9 @@
             }
           },
           "answer": "Wales",
-          "wrongAnswers": ["England", "Scotland", "Northern Ireland"]
+          "wrongAnswers": ["England", "Scotland", "Northern Ireland"],
+          "whyRight": "Yr Wyddfa is the tallest mountain in Wales. Its name is in Welsh.",
+          "whyNot": "The tallest mountain in Scotland is Ben Nevis. England and Northern Ireland have other mountains."
         },
         {
           "ask": "The Giant's Causeway is at the pin. Which country is it in?",
@@ -332,7 +400,9 @@
             }
           },
           "answer": "Northern Ireland",
-          "wrongAnswers": ["England", "Scotland", "Wales"]
+          "wrongAnswers": ["England", "Scotland", "Wales"],
+          "whyRight": "The Giant's Causeway is on the coast of Northern Ireland. It has thousands of stone steps.",
+          "whyNot": "The pin is across the sea on the left. England, Scotland and Wales are all on the other big island."
         },
         {
           "ask": "Stonehenge is at the pin. Which country is it in?",
@@ -343,7 +413,9 @@
             }
           },
           "answer": "England",
-          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"],
+          "whyRight": "Stonehenge is a ring of huge old stones. It stands in the south of England.",
+          "whyNot": "Scotland is at the top of the map. Wales is on the left of England. Northern Ireland is across the sea."
         }
       ]
     },
@@ -363,7 +435,9 @@
             "points": 4
           },
           "answer": "Castle",
-          "wrongAnswers": ["Lighthouse", "Windmill", "Cave"]
+          "wrongAnswers": ["Lighthouse", "Windmill", "Cave"],
+          "whyRight": "In front means the way Wizz is looking. Wizz is looking right at the castle.",
+          "whyNot": "The lighthouse is on Wizz's right. The windmill is behind Wizz. The cave is not in front."
         },
         {
           "ask": "What is behind Wizz?",
@@ -373,7 +447,9 @@
             "points": 4
           },
           "answer": "Windmill",
-          "wrongAnswers": ["Castle", "Palm tree", "Bridge"]
+          "wrongAnswers": ["Castle", "Palm tree", "Bridge"],
+          "whyRight": "Behind means at Wizz's back. The windmill is at Wizz's back.",
+          "whyNot": "The bridge is on Wizz's right. The castle and the palm tree are not behind Wizz."
         },
         {
           "ask": "What is on Wizz's left?",
@@ -383,7 +459,9 @@
             "points": 4
           },
           "answer": "Palm tree",
-          "wrongAnswers": ["Volcano", "Lighthouse", "Treasure chest"]
+          "wrongAnswers": ["Volcano", "Lighthouse", "Treasure chest"],
+          "whyRight": "Wizz is looking up the island. The palm tree is on the left side.",
+          "whyNot": "The lighthouse is on the right. The treasure chest is in front. The volcano is not on the left."
         },
         {
           "ask": "What is on Wizz's right?",
@@ -393,7 +471,9 @@
             "points": 4
           },
           "answer": "Lighthouse",
-          "wrongAnswers": ["Cave", "Castle", "Windmill"]
+          "wrongAnswers": ["Cave", "Castle", "Windmill"],
+          "whyRight": "Wizz is looking up the island. The lighthouse is on the right side.",
+          "whyNot": "The cave is behind Wizz. The castle and the windmill are not on the right side."
         },
         {
           "ask": "Where is the cave from Wizz?",
@@ -403,7 +483,9 @@
             "points": 4
           },
           "answer": "Right",
-          "wrongAnswers": ["Left", "In front", "Behind"]
+          "wrongAnswers": ["Left", "In front", "Behind"],
+          "whyRight": "Wizz is looking up the island. The cave is on the right side.",
+          "whyNot": "The volcano is on Wizz's left. The windmill is in front. The palm tree is behind. The cave is not in those places."
         },
         {
           "ask": "Where is the volcano from Wizz?",
@@ -413,7 +495,9 @@
             "points": 4
           },
           "answer": "Left",
-          "wrongAnswers": ["Right", "In front", "Behind"]
+          "wrongAnswers": ["Right", "In front", "Behind"],
+          "whyRight": "Wizz is looking up the island. The volcano is on the left side.",
+          "whyNot": "The lighthouse is on Wizz's right. The treasure chest is in front. The castle is behind."
         },
         {
           "ask": "Where is the bridge?",
@@ -423,7 +507,9 @@
             "points": 4
           },
           "answer": "In front",
-          "wrongAnswers": ["Behind", "Left", "Right"]
+          "wrongAnswers": ["Behind", "Left", "Right"],
+          "whyRight": "Wizz is looking right at the bridge. That means it is in front.",
+          "whyNot": "The castle is behind Wizz. The windmill is on the left. The lighthouse is on the right."
         },
         {
           "ask": "Where is the treasure chest?",
@@ -433,7 +519,9 @@
             "points": 4
           },
           "answer": "Behind",
-          "wrongAnswers": ["In front", "Left", "Right"]
+          "wrongAnswers": ["In front", "Left", "Right"],
+          "whyRight": "The treasure chest is at Wizz's back. That means it is behind.",
+          "whyNot": "The cave is in front of Wizz. The bridge is on the left. The volcano is on the right."
         },
         {
           "ask": "Which is nearest to Wizz?",
@@ -444,7 +532,9 @@
             "distance": "near"
           },
           "answer": "Treasure chest",
-          "wrongAnswers": ["Volcano", "Castle", "Lighthouse"]
+          "wrongAnswers": ["Volcano", "Castle", "Lighthouse"],
+          "whyRight": "Nearest means the closest one. Wizz only needs a few steps to reach the treasure chest.",
+          "whyNot": "The castle and the lighthouse are further away. Wizz would walk more steps to them. The volcano is not close by."
         },
         {
           "ask": "Which is furthest from Wizz?",
@@ -455,7 +545,9 @@
             "distance": "far"
           },
           "answer": "Volcano",
-          "wrongAnswers": ["Treasure chest", "Palm tree", "Bridge"]
+          "wrongAnswers": ["Treasure chest", "Palm tree", "Bridge"],
+          "whyRight": "Furthest means the longest way away. The volcano is right at the edge of the island.",
+          "whyNot": "The palm tree is closer to Wizz. The treasure chest and the bridge are not the furthest things."
         },
         {
           "ask": "What is closest to Wizz?",
@@ -466,7 +558,9 @@
             "distance": "near"
           },
           "answer": "Lighthouse",
-          "wrongAnswers": ["Windmill", "Cave", "Bridge"]
+          "wrongAnswers": ["Windmill", "Cave", "Bridge"],
+          "whyRight": "Closest means the same as nearest. The lighthouse is just a few steps from Wizz.",
+          "whyNot": "The windmill is further away. The cave and the bridge are not close to Wizz."
         },
         {
           "ask": "What is the furthest thing from Wizz?",
@@ -477,7 +571,9 @@
             "distance": "far"
           },
           "answer": "Castle",
-          "wrongAnswers": ["Palm tree", "Volcano", "Treasure chest"]
+          "wrongAnswers": ["Palm tree", "Volcano", "Treasure chest"],
+          "whyRight": "Furthest means the longest way away. Wizz has the most steps to walk to the castle.",
+          "whyNot": "The volcano and the treasure chest are closer to Wizz. The palm tree is not the furthest thing."
         }
       ]
     },
@@ -495,7 +591,9 @@
             "feature": "beach"
           },
           "answer": "Beach",
-          "wrongAnswers": ["Forest", "Mountain", "River"]
+          "wrongAnswers": ["Forest", "Mountain", "River"],
+          "whyRight": "A beach is flat land next to the sea. This one has soft yellow sand.",
+          "whyNot": "A forest is full of trees. A mountain is very high and rocky. A river is water flowing over land."
         },
         {
           "ask": "What is this called?",
@@ -503,7 +601,9 @@
             "feature": "cliff"
           },
           "answer": "Cliff",
-          "wrongAnswers": ["Forest", "River", "Lake"]
+          "wrongAnswers": ["Forest", "River", "Lake"],
+          "whyRight": "A cliff is a steep wall of rock. It goes straight up from the sea.",
+          "whyNot": "A forest is lots of trees. A river is flowing water. A lake is still water with land around it."
         },
         {
           "ask": "Lots of trees grow here. What is it?",
@@ -511,7 +611,9 @@
             "feature": "forest"
           },
           "answer": "Forest",
-          "wrongAnswers": ["Beach", "River", "Cliff"]
+          "wrongAnswers": ["Beach", "River", "Cliff"],
+          "whyRight": "A forest is a big place where many trees grow close together.",
+          "whyNot": "A beach has sand or stones. A river is flowing water. A cliff is a steep wall of rock."
         },
         {
           "ask": "What is this low, round bump of land?",
@@ -519,7 +621,9 @@
             "feature": "hill"
           },
           "answer": "Hill",
-          "wrongAnswers": ["Lake", "Beach", "River"]
+          "wrongAnswers": ["Lake", "Beach", "River"],
+          "whyRight": "A hill is land that goes up in a bump. It is lower than a mountain.",
+          "whyNot": "A lake and a river are made of water. A beach is flat sand or stones by the sea."
         },
         {
           "ask": "This is very high and rocky. What is it?",
@@ -527,7 +631,9 @@
             "feature": "mountain"
           },
           "answer": "Mountain",
-          "wrongAnswers": ["Beach", "Lake", "River"]
+          "wrongAnswers": ["Beach", "Lake", "River"],
+          "whyRight": "A mountain is the highest kind of land. The top can have snow on it.",
+          "whyNot": "A beach is low and flat. A lake and a river are water, not rocky land."
         },
         {
           "ask": "Water flows along here. What is it?",
@@ -535,7 +641,9 @@
             "feature": "river"
           },
           "answer": "River",
-          "wrongAnswers": ["Mountain", "Cliff", "Beach"]
+          "wrongAnswers": ["Mountain", "Cliff", "Beach"],
+          "whyRight": "A river is water that flows along the land. It runs down to the sea or a lake.",
+          "whyNot": "A mountain is high, rocky land. A cliff is a steep wall of rock. A beach is sand or stones by the sea."
         },
         {
           "ask": "What is this big area of salty water?",
@@ -543,7 +651,9 @@
             "feature": "sea"
           },
           "answer": "Sea",
-          "wrongAnswers": ["Forest", "Hill", "Mountain"]
+          "wrongAnswers": ["Forest", "Hill", "Mountain"],
+          "whyRight": "The sea is very big and its water is salty. It has waves too.",
+          "whyNot": "A forest is full of trees. A hill and a mountain are high land. They are not water."
         },
         {
           "ask": "What is this low land between hills?",
@@ -551,7 +661,9 @@
             "feature": "valley"
           },
           "answer": "Valley",
-          "wrongAnswers": ["Beach", "Island", "Sea"]
+          "wrongAnswers": ["Beach", "Island", "Sea"],
+          "whyRight": "A valley is the low part between hills. Rivers often flow along the bottom.",
+          "whyNot": "A beach is beside the sea. An island has water all around it. The sea is water, not land."
         },
         {
           "ask": "What is this water with land all around it?",
@@ -559,7 +671,9 @@
             "feature": "lake"
           },
           "answer": "Lake",
-          "wrongAnswers": ["Mountain", "Cliff", "Forest"]
+          "wrongAnswers": ["Mountain", "Cliff", "Forest"],
+          "whyRight": "A lake is a big pool of still water. You can walk all the way round it on land.",
+          "whyNot": "A mountain is high land. A cliff is a steep wall of rock. A forest is lots of trees."
         },
         {
           "ask": "This land has water all around it. What is it?",
@@ -567,7 +681,9 @@
             "feature": "island"
           },
           "answer": "Island",
-          "wrongAnswers": ["Valley", "River", "Waterfall"]
+          "wrongAnswers": ["Valley", "River", "Waterfall"],
+          "whyRight": "An island is land with water on every side. You need a boat or a bridge to get there.",
+          "whyNot": "A valley is low land between hills. A river and a waterfall are both moving water, not land."
         },
         {
           "ask": "What is this called?",
@@ -575,7 +691,9 @@
             "feature": "waterfall"
           },
           "answer": "Waterfall",
-          "wrongAnswers": ["Beach", "Forest", "Island"]
+          "wrongAnswers": ["Beach", "Forest", "Island"],
+          "whyRight": "The river falls over a high edge. The water drops down with a splash.",
+          "whyNot": "A beach is sand or stones by the sea. A forest is lots of trees. An island is land with water around it."
         },
         {
           "ask": "Where could you build a sandcastle?",
@@ -583,7 +701,9 @@
             "feature": "beach"
           },
           "answer": "Beach",
-          "wrongAnswers": ["Mountain", "Forest", "Waterfall"]
+          "wrongAnswers": ["Mountain", "Forest", "Waterfall"],
+          "whyRight": "You need wet sand to build a sandcastle. A beach has lots of sand.",
+          "whyNot": "A mountain is rocky. A forest floor is soil and leaves. A waterfall would wash your castle away."
         }
       ]
     },
@@ -601,7 +721,9 @@
             "feature": "house"
           },
           "answer": "House",
-          "wrongAnswers": ["Farm", "Lighthouse", "Church"]
+          "wrongAnswers": ["Farm", "Lighthouse", "Church"],
+          "whyRight": "A house is a home. People live, sleep and eat there.",
+          "whyNot": "A farm has fields and animals. A lighthouse is a tall tower by the sea. A church is where some people go to pray."
         },
         {
           "ask": "What is this place?",
@@ -609,7 +731,9 @@
             "feature": "farm"
           },
           "answer": "Farm",
-          "wrongAnswers": ["Factory", "Office", "Harbour"]
+          "wrongAnswers": ["Factory", "Office", "Harbour"],
+          "whyRight": "A farm is where people grow food and look after animals.",
+          "whyNot": "A factory is where things are made. An office is where people work at desks. A harbour is where boats stay."
         },
         {
           "ask": "Things are made here. What is it?",
@@ -617,7 +741,9 @@
             "feature": "factory"
           },
           "answer": "Factory",
-          "wrongAnswers": ["House", "Church", "Lighthouse"]
+          "wrongAnswers": ["House", "Church", "Lighthouse"],
+          "whyRight": "A factory is a big building with machines. The machines help people make things.",
+          "whyNot": "People live in a house. Some people pray in a church. A lighthouse shines a light for ships."
         },
         {
           "ask": "People work at desks here. What is it?",
@@ -625,7 +751,9 @@
             "feature": "office"
           },
           "answer": "Office",
-          "wrongAnswers": ["Farm", "Lighthouse", "Church"]
+          "wrongAnswers": ["Farm", "Lighthouse", "Church"],
+          "whyRight": "An office is a place to work. People there use desks, computers and phones.",
+          "whyNot": "Farm workers grow food outside. A lighthouse shines a light for ships. A church is where some people go to pray."
         },
         {
           "ask": "What is this building?",
@@ -633,7 +761,9 @@
             "feature": "shop"
           },
           "answer": "Shop",
-          "wrongAnswers": ["Farm", "Lighthouse", "Harbour"]
+          "wrongAnswers": ["Farm", "Lighthouse", "Harbour"],
+          "whyRight": "A shop has things to buy. It has a big window so you can look inside.",
+          "whyNot": "A farm grows food. A lighthouse shines a light for ships. A harbour is where boats stay."
         },
         {
           "ask": "Children learn here. What is it?",
@@ -641,7 +771,9 @@
             "feature": "school"
           },
           "answer": "School",
-          "wrongAnswers": ["Farm", "Lighthouse", "Factory"]
+          "wrongAnswers": ["Farm", "Lighthouse", "Factory"],
+          "whyRight": "A school is where children go to learn with their teachers.",
+          "whyNot": "A farm is for growing food. A lighthouse helps ships. A factory is where things are made."
         },
         {
           "ask": "What is this building called?",
@@ -649,7 +781,9 @@
             "feature": "church"
           },
           "answer": "Church",
-          "wrongAnswers": ["Shop", "Farm", "Factory"]
+          "wrongAnswers": ["Shop", "Farm", "Factory"],
+          "whyRight": "A church is where Christians go to pray and sing. Many churches have a tall tower.",
+          "whyNot": "A shop is for buying things. A farm is for growing food. A factory is for making things."
         },
         {
           "ask": "Big ships load and unload here. What is it?",
@@ -657,7 +791,9 @@
             "feature": "port"
           },
           "answer": "Port",
-          "wrongAnswers": ["Farm", "School", "Office"]
+          "wrongAnswers": ["Farm", "School", "Office"],
+          "whyRight": "A port is a place by the water for big ships. Things are taken on and off the ships there.",
+          "whyNot": "A farm is on land and grows food. Children learn in a school. People work at desks in an office."
         },
         {
           "ask": "Boats are kept safe here. What is it?",
@@ -665,7 +801,9 @@
             "feature": "harbour"
           },
           "answer": "Harbour",
-          "wrongAnswers": ["Farm", "Church", "Factory"]
+          "wrongAnswers": ["Farm", "Church", "Factory"],
+          "whyRight": "A harbour is calm water by the land. Its walls keep out the big waves.",
+          "whyNot": "A farm keeps animals, not boats. A church is where some people pray. A factory makes things."
         },
         {
           "ask": "What is this tall building by the sea?",
@@ -673,7 +811,9 @@
             "feature": "lighthouse"
           },
           "answer": "Lighthouse",
-          "wrongAnswers": ["Farm", "Shop", "School"]
+          "wrongAnswers": ["Farm", "Shop", "School"],
+          "whyRight": "A lighthouse has a bright light at the top. It helps ships stay away from rocks.",
+          "whyNot": "A farm has fields and barns. A shop sells things. A school is where children learn. They do not have a big light for ships."
         },
         {
           "ask": "Where might you see cows and crops?",
@@ -681,7 +821,9 @@
             "feature": "farm"
           },
           "answer": "Farm",
-          "wrongAnswers": ["Office", "Church", "Lighthouse"]
+          "wrongAnswers": ["Office", "Church", "Lighthouse"],
+          "whyRight": "Farmers keep cows for milk and meat. They grow crops, like wheat, in fields.",
+          "whyNot": "People work at desks in an office. Some people pray in a church. A lighthouse shines a light by the sea."
         },
         {
           "ask": "Where could you buy some bread?",
@@ -689,7 +831,9 @@
             "feature": "shop"
           },
           "answer": "Shop",
-          "wrongAnswers": ["Lighthouse", "Church", "Harbour"]
+          "wrongAnswers": ["Lighthouse", "Church", "Harbour"],
+          "whyRight": "A shop is where we pay for things to take home. Many shops sell bread.",
+          "whyNot": "A lighthouse shines a light for ships. A church is where some people pray. A harbour is for boats."
         }
       ]
     },
@@ -707,7 +851,9 @@
             "biome": "desert"
           },
           "answer": "Desert",
-          "wrongAnswers": ["Rainforest", "Icy polar land", "Coral reef"]
+          "wrongAnswers": ["Rainforest", "Icy polar land", "Coral reef"],
+          "whyRight": "A desert is very dry. This one has sand and a cactus.",
+          "whyNot": "A rainforest is wet and full of trees. Icy polar land is white and frozen. A coral reef is under the sea."
         },
         {
           "ask": "What kind of place is this?",
@@ -715,7 +861,9 @@
             "biome": "polar"
           },
           "answer": "Icy polar land",
-          "wrongAnswers": ["Desert", "Rainforest", "Coral reef"]
+          "wrongAnswers": ["Desert", "Rainforest", "Coral reef"],
+          "whyRight": "This land is covered in ice and snow. It is one of the coldest places on Earth.",
+          "whyNot": "A hot desert has sand, not snow. A rainforest is hot with lots of trees. A coral reef is under warm sea."
         },
         {
           "ask": "What kind of place is this?",
@@ -723,7 +871,9 @@
             "biome": "rainforest"
           },
           "answer": "Rainforest",
-          "wrongAnswers": ["Desert", "Icy polar land", "Coral reef"]
+          "wrongAnswers": ["Desert", "Icy polar land", "Coral reef"],
+          "whyRight": "Lots of tall green trees grow close together. It rains there a lot.",
+          "whyNot": "A desert is dry with few plants. Icy polar land has no trees. A coral reef is under the sea."
         },
         {
           "ask": "How does it feel here?",
@@ -731,7 +881,9 @@
             "biome": "desert"
           },
           "answer": "Hot and dry",
-          "wrongAnswers": ["Cold and icy", "Cold and wet", "Hot and wet"]
+          "wrongAnswers": ["Cold and icy", "Cold and wet", "Hot and wet"],
+          "whyRight": "The Sun makes the sand very hot. It hardly ever rains here.",
+          "whyNot": "There is no ice, so it is not cold and icy. It hardly ever rains, so it is not wet."
         },
         {
           "ask": "How does it feel here?",
@@ -739,7 +891,9 @@
             "biome": "polar"
           },
           "answer": "Cold and icy",
-          "wrongAnswers": ["Hot and dry", "Hot and wet", "Warm and sunny"]
+          "wrongAnswers": ["Hot and dry", "Hot and wet", "Warm and sunny"],
+          "whyRight": "Ice and snow cover the ground. They only stay if it is very cold.",
+          "whyNot": "Hot and dry is like a sandy desert. Hot and wet is like a rainforest. Warm Sun would melt this ice."
         },
         {
           "ask": "What is the weather like here?",
@@ -747,7 +901,9 @@
             "biome": "rainforest"
           },
           "answer": "Hot and wet",
-          "wrongAnswers": ["Cold and icy", "Hot and dry", "Cold and snowy"]
+          "wrongAnswers": ["Cold and icy", "Hot and dry", "Cold and snowy"],
+          "whyRight": "It is hot all year and it rains a lot. That helps the trees grow so big.",
+          "whyNot": "Cold, icy and snowy places do not have tall jungle trees. Hot and dry places have few plants."
         },
         {
           "ask": "What should you wear here?",
@@ -755,7 +911,9 @@
             "biome": "polar"
           },
           "answer": "A thick coat",
-          "wrongAnswers": ["Shorts", "A swimsuit", "Flip-flops"]
+          "wrongAnswers": ["Shorts", "A swimsuit", "Flip-flops"],
+          "whyRight": "It is freezing cold here. A thick coat keeps you warm.",
+          "whyNot": "Shorts, a swimsuit and flip-flops are for hot days. You would get very cold in them here."
         },
         {
           "ask": "What should you wear here?",
@@ -763,7 +921,9 @@
             "biome": "desert"
           },
           "answer": "A sun hat",
-          "wrongAnswers": ["A thick coat", "Woolly mittens", "Snow boots"]
+          "wrongAnswers": ["A thick coat", "Woolly mittens", "Snow boots"],
+          "whyRight": "The Sun is very strong here. A sun hat gives your head some shade.",
+          "whyNot": "A thick coat, woolly mittens and snow boots keep you warm. Here you need to keep cool."
         },
         {
           "ask": "Which animal lives here?",
@@ -771,7 +931,9 @@
             "biome": "desert"
           },
           "answer": "Camel",
-          "wrongAnswers": ["Polar bear", "Penguin", "Seal"]
+          "wrongAnswers": ["Polar bear", "Penguin", "Seal"],
+          "whyRight": "Camels can live in hot, dry deserts. They can go a long time without a drink.",
+          "whyNot": "Polar bears live on cold ice. Penguins and seals swim in the sea to catch fish. They could not live in this dry desert."
         },
         {
           "ask": "Which animal lives here?",
@@ -779,7 +941,9 @@
             "biome": "rainforest"
           },
           "answer": "Monkey",
-          "wrongAnswers": ["Polar bear", "Penguin", "Camel"]
+          "wrongAnswers": ["Polar bear", "Penguin", "Camel"],
+          "whyRight": "Monkeys climb the tall trees. They find fruit and leaves to eat there.",
+          "whyNot": "Polar bears live on cold ice. Penguins swim in the sea. Camels live in dry deserts."
         },
         {
           "ask": "Which animal could you see in this hot place?",
@@ -787,7 +951,9 @@
             "biome": "savanna"
           },
           "answer": "Giraffe",
-          "wrongAnswers": ["Polar bear", "Penguin", "Walrus"]
+          "wrongAnswers": ["Polar bear", "Penguin", "Walrus"],
+          "whyRight": "Giraffes live in hot, grassy places in Africa. They eat leaves from the tall trees.",
+          "whyNot": "Polar bears and walruses live in the icy far north. Penguins swim in the sea to catch fish. None of them live on hot grassland like this."
         },
         {
           "ask": "What covers the ground here?",
@@ -795,7 +961,9 @@
             "biome": "polar"
           },
           "answer": "Ice and snow",
-          "wrongAnswers": ["Hot sand", "Tall trees", "Green grass"]
+          "wrongAnswers": ["Hot sand", "Tall trees", "Green grass"],
+          "whyRight": "It is so cold here that water freezes into ice. Snow stays on the ground.",
+          "whyNot": "Hot sand is in some deserts. Tall trees and lots of green grass need warmer places to grow."
         }
       ]
     },
@@ -813,7 +981,9 @@
             "highlight": "africa"
           },
           "answer": "Land",
-          "wrongAnswers": ["Sea", "Ocean", "Lake"]
+          "wrongAnswers": ["Sea", "Ocean", "Lake"],
+          "whyRight": "The gold part is a big piece of land called Africa. People live and walk on it.",
+          "whyNot": "A sea, an ocean and a lake are all water. Water is the blue part of the globe."
         },
         {
           "ask": "What is the gold part of the globe?",
@@ -821,7 +991,9 @@
             "highlight": "pacific-ocean"
           },
           "answer": "Ocean",
-          "wrongAnswers": ["Land", "Desert", "Forest"]
+          "wrongAnswers": ["Land", "Desert", "Forest"],
+          "whyRight": "The gold part is a huge area of salty water. It is the Pacific Ocean.",
+          "whyNot": "Land is where people walk and live. A desert and a forest are places on land, not water."
         },
         {
           "ask": "What is shining gold here?",
@@ -829,7 +1001,9 @@
             "highlight": "asia"
           },
           "answer": "Land",
-          "wrongAnswers": ["Sea", "Ocean", "River"]
+          "wrongAnswers": ["Sea", "Ocean", "River"],
+          "whyRight": "The gold part is land. It is called Asia, and lots of people live there.",
+          "whyNot": "A sea, an ocean and a river are all made of water. The gold part is land."
         },
         {
           "ask": "What is shining gold here?",
@@ -837,7 +1011,9 @@
             "highlight": "atlantic-ocean"
           },
           "answer": "Ocean",
-          "wrongAnswers": ["Land", "Desert", "Mountain"]
+          "wrongAnswers": ["Land", "Desert", "Mountain"],
+          "whyRight": "The gold part is a huge area of water. It is the Atlantic Ocean.",
+          "whyNot": "Land is where people walk and live. A desert and a mountain are both on land."
         },
         {
           "ask": "What is under the red pin?",
@@ -848,7 +1024,9 @@
             }
           },
           "answer": "Land",
-          "wrongAnswers": ["Sea", "Ocean", "Lake"]
+          "wrongAnswers": ["Sea", "Ocean", "Lake"],
+          "whyRight": "The pin is in Africa. Africa is land, so you could stand there.",
+          "whyNot": "A sea, an ocean and a lake are all water. You would need a boat or a swim there."
         },
         {
           "ask": "What is under the red pin?",
@@ -859,7 +1037,9 @@
             }
           },
           "answer": "Sea",
-          "wrongAnswers": ["Land", "Desert", "Forest"]
+          "wrongAnswers": ["Land", "Desert", "Forest"],
+          "whyRight": "The pin is on the blue part of the globe. Blue shows salty sea water.",
+          "whyNot": "A desert and a forest are both on land. There is only water under this pin."
         },
         {
           "ask": "What is under the red pin?",
@@ -870,7 +1050,9 @@
             }
           },
           "answer": "Sea",
-          "wrongAnswers": ["Land", "Desert", "Mountain"]
+          "wrongAnswers": ["Land", "Desert", "Mountain"],
+          "whyRight": "The pin is on the blue part of the globe. Blue shows the sea.",
+          "whyNot": "A desert and a mountain are both on land. This pin has only water under it."
         },
         {
           "ask": "What is under the red pin?",
@@ -881,7 +1063,9 @@
             }
           },
           "answer": "Land",
-          "wrongAnswers": ["Sea", "Ocean", "Lake"]
+          "wrongAnswers": ["Sea", "Ocean", "Lake"],
+          "whyRight": "The pin is in South America. That is land with lots of trees.",
+          "whyNot": "A sea, an ocean and a lake are all water. This pin is stuck in dry land."
         },
         {
           "ask": "The pin is on the UK. What is all around the UK?",
@@ -892,7 +1076,9 @@
             }
           },
           "answer": "Sea",
-          "wrongAnswers": ["Desert", "Jungle", "Mountains"]
+          "wrongAnswers": ["Desert", "Jungle", "Mountains"],
+          "whyRight": "The UK is on islands. Islands have water all around them.",
+          "whyNot": "There is no desert or jungle around the UK. The UK has some mountains, but they are not all around it."
         },
         {
           "ask": "What do we call a really big sea?",
@@ -900,7 +1086,9 @@
             "highlight": "indian-ocean"
           },
           "answer": "An ocean",
-          "wrongAnswers": ["A pond", "A puddle", "A stream"]
+          "wrongAnswers": ["A pond", "A puddle", "A stream"],
+          "whyRight": "An ocean is the biggest kind of sea. It takes days to sail across one.",
+          "whyNot": "A pond is small, with ducks on it. A puddle is tiny. A stream is a little river."
         },
         {
           "ask": "What do we call a really big piece of land?",
@@ -908,7 +1096,9 @@
             "highlight": "africa"
           },
           "answer": "A continent",
-          "wrongAnswers": ["A garden", "A pond", "A street"]
+          "wrongAnswers": ["A garden", "A pond", "A street"],
+          "whyRight": "A continent is a huge piece of land. Africa is a continent with many countries in it.",
+          "whyNot": "A garden is small and next to a home. A pond is water. A street is a road with houses."
         },
         {
           "ask": "What covers most of planet Earth?",
@@ -916,7 +1106,9 @@
             "highlight": "pacific-ocean"
           },
           "answer": "Water",
-          "wrongAnswers": ["Sand", "Grass", "Trees"]
+          "wrongAnswers": ["Sand", "Grass", "Trees"],
+          "whyRight": "Most of the globe is blue. Blue shows water, and there is more water than land.",
+          "whyNot": "Sand, grass and trees are all found on land. Land covers a smaller part of Earth."
         }
       ]
     },
@@ -934,7 +1126,9 @@
             "symbol": "house"
           },
           "answer": "House",
-          "wrongAnswers": ["Tree", "Pond", "Road"]
+          "wrongAnswers": ["Tree", "Pond", "Road"],
+          "whyRight": "From above, you see the roof of the house. It has a small chimney and a path.",
+          "whyNot": "A tree looks round and green. A pond looks blue. A road looks long and grey."
         },
         {
           "ask": "What is this, seen from above?",
@@ -942,7 +1136,9 @@
             "symbol": "tree"
           },
           "answer": "Tree",
-          "wrongAnswers": ["House", "Road", "Bridge"]
+          "wrongAnswers": ["House", "Road", "Bridge"],
+          "whyRight": "From above, you see the top of the tree. It looks like a round, green, leafy ball.",
+          "whyNot": "A house has a roof with straight sides. A road is long and grey. A bridge goes over water."
         },
         {
           "ask": "Cars drive along this. What is it?",
@@ -950,7 +1146,9 @@
             "symbol": "road"
           },
           "answer": "Road",
-          "wrongAnswers": ["Pond", "Tree", "House"]
+          "wrongAnswers": ["Pond", "Tree", "House"],
+          "whyRight": "A road is a long grey strip. The white lines help the drivers.",
+          "whyNot": "A pond is water, so cars would get wet. A tree is round and green. A house does not go on and on like a road."
         },
         {
           "ask": "What is this on the map?",
@@ -958,7 +1156,9 @@
             "symbol": "river"
           },
           "answer": "River",
-          "wrongAnswers": ["House", "Tree", "Field"]
+          "wrongAnswers": ["House", "Tree", "Field"],
+          "whyRight": "A river looks like a long blue line. It bends as it flows.",
+          "whyNot": "A house has a roof. A tree is round and green. A field is a big patch of grass or crops."
         },
         {
           "ask": "Ducks swim here. What is it?",
@@ -966,7 +1166,9 @@
             "symbol": "pond"
           },
           "answer": "Pond",
-          "wrongAnswers": ["Road", "House", "Bridge"]
+          "wrongAnswers": ["Road", "House", "Bridge"],
+          "whyRight": "A pond is a small pool of water. Ducks love to swim on it.",
+          "whyNot": "A road is for cars. A house is for people. A bridge goes over water, so ducks swim under it."
         },
         {
           "ask": "This helps you cross water. What is it?",
@@ -974,7 +1176,9 @@
             "symbol": "bridge"
           },
           "answer": "Bridge",
-          "wrongAnswers": ["Tree", "Pond", "Field"]
+          "wrongAnswers": ["Tree", "Pond", "Field"],
+          "whyRight": "A bridge goes over the water. You can cross and keep your feet dry.",
+          "whyNot": "A tree and a field do not help you cross. A pond is water, so you would have to swim."
         },
         {
           "ask": "What is this, seen from the sky?",
@@ -982,7 +1186,9 @@
             "symbol": "field"
           },
           "answer": "Field",
-          "wrongAnswers": ["House", "Bridge", "Pond"]
+          "wrongAnswers": ["House", "Bridge", "Pond"],
+          "whyRight": "From the sky, fields look like patches of green, yellow and brown. Hedges grow around them.",
+          "whyNot": "A house has a roof. A bridge goes across water. A pond is a small blue pool."
         },
         {
           "ask": "Children play here. What is it?",
@@ -990,7 +1196,9 @@
             "symbol": "playground"
           },
           "answer": "Playground",
-          "wrongAnswers": ["River", "Pond", "Bridge"]
+          "wrongAnswers": ["River", "Pond", "Bridge"],
+          "whyRight": "A playground has things like swings and a slide. Children go there to have fun.",
+          "whyNot": "A river and a pond are water, so they are not safe for play. A bridge is for crossing over."
         },
         {
           "ask": "What building is this on the map?",
@@ -998,7 +1206,9 @@
             "symbol": "school"
           },
           "answer": "School",
-          "wrongAnswers": ["Tree", "River", "Pond"]
+          "wrongAnswers": ["Tree", "River", "Pond"],
+          "whyRight": "This building has a playground next to it. That helps us know it is a school.",
+          "whyNot": "A tree is a plant, not a building. A river and a pond are water."
         },
         {
           "ask": "What place does this map show?",
@@ -1006,7 +1216,9 @@
             "symbol": "parking"
           },
           "answer": "Car park",
-          "wrongAnswers": ["Tree", "River", "Pond"]
+          "wrongAnswers": ["Tree", "River", "Pond"],
+          "whyRight": "The letter P stands for parking. Cars can stop and stay here.",
+          "whyNot": "A tree would be round and green. A river and a pond would be blue."
         },
         {
           "ask": "Trains run along this. What is it?",
@@ -1014,7 +1226,9 @@
             "symbol": "railway-line"
           },
           "answer": "Railway line",
-          "wrongAnswers": ["Tree", "Pond", "Field"]
+          "wrongAnswers": ["Tree", "Pond", "Field"],
+          "whyRight": "The black line shows the track. Trains run along its metal rails.",
+          "whyNot": "A tree is a plant. A pond is a pool of water. A field is a patch of grass or crops. Trains cannot run on them."
         },
         {
           "ask": "A bird flies over. What does it see?",
@@ -1022,7 +1236,9 @@
             "symbol": "pond"
           },
           "answer": "Pond",
-          "wrongAnswers": ["House", "Tree", "Road"]
+          "wrongAnswers": ["House", "Tree", "Road"],
+          "whyRight": "The bird sees a small blue pool with land around it. That is a pond.",
+          "whyNot": "A house would show its roof. A tree would look round and green. A road would be long and grey."
         }
       ]
     },
@@ -1059,7 +1275,9 @@
             ]
           },
           "answer": "Sunny",
-          "wrongAnswers": ["Rainy", "Cloudy", "Windy"]
+          "wrongAnswers": ["Rainy", "Cloudy", "Windy"],
+          "whyRight": "Most means the biggest number. The sunny tower is tallest, with 8 days.",
+          "whyNot": "Cloudy has 6 days. Rainy has 5 days. Windy has 3 days. They are all less than 8."
         },
         {
           "ask": "Which weather did we have least?",
@@ -1086,7 +1304,9 @@
             ]
           },
           "answer": "Windy",
-          "wrongAnswers": ["Sunny", "Rainy", "Cloudy"]
+          "wrongAnswers": ["Sunny", "Rainy", "Cloudy"],
+          "whyRight": "Least means the smallest number. The windy tower is shortest, with 3 days.",
+          "whyNot": "Rainy has 5 days. Cloudy has 6 days. Sunny has 8 days. They are all more than 3."
         },
         {
           "ask": "How many rainy days were there?",
@@ -1113,7 +1333,9 @@
             ]
           },
           "answer": "5",
-          "wrongAnswers": ["3", "6", "8"]
+          "wrongAnswers": ["3", "6", "8"],
+          "whyRight": "Find the tower called Rainy. Go to its top and read the number. It is 5.",
+          "whyNot": "3 is the number of windy days. 6 is for cloudy days. 8 is for sunny days."
         },
         {
           "ask": "Which weather did we have most?",
@@ -1140,7 +1362,9 @@
             ]
           },
           "answer": "Cloudy",
-          "wrongAnswers": ["Rainy", "Snowy", "Sunny"]
+          "wrongAnswers": ["Rainy", "Snowy", "Sunny"],
+          "whyRight": "Most means the biggest number. The cloudy tower is tallest, with 9 days.",
+          "whyNot": "Rainy has 7 days. Sunny has 4 days. Snowy has 2 days. They are all less than 9."
         },
         {
           "ask": "How many snowy days were there?",
@@ -1167,7 +1391,9 @@
             ]
           },
           "answer": "2",
-          "wrongAnswers": ["3", "4", "7"]
+          "wrongAnswers": ["3", "4", "7"],
+          "whyRight": "Find the tower called Snowy. It is the shortest one. It shows 2 days.",
+          "whyNot": "4 is the number of sunny days. 7 is for rainy days. No tower shows 3."
         },
         {
           "ask": "How many more rainy days than sunny days?",
@@ -1194,7 +1420,9 @@
             ]
           },
           "answer": "3",
-          "wrongAnswers": ["2", "4", "11"]
+          "wrongAnswers": ["2", "4", "11"],
+          "whyRight": "There were 7 rainy days and 4 sunny days. 7 take away 4 is 3.",
+          "whyNot": "2 is one too few and 4 is one too many. 11 is what you get if you add 7 and 4."
         },
         {
           "ask": "How many sunny days were there?",
@@ -1221,7 +1449,9 @@
             ]
           },
           "answer": "12",
-          "wrongAnswers": ["10", "5", "13"]
+          "wrongAnswers": ["10", "5", "13"],
+          "whyRight": "Find the tower called Sunny. It is the tallest one. It shows 12 days.",
+          "whyNot": "5 is the number of cloudy days. 10 is too few. 13 is one too many."
         },
         {
           "ask": "Which weather did we have least?",
@@ -1248,7 +1478,9 @@
             ]
           },
           "answer": "Stormy",
-          "wrongAnswers": ["Sunny", "Cloudy", "Rainy"]
+          "wrongAnswers": ["Sunny", "Cloudy", "Rainy"],
+          "whyRight": "Least means the smallest number. There was only 1 stormy day.",
+          "whyNot": "Rainy has 3 days. Cloudy has 5 days. Sunny has 12 days. They are all more than 1."
         },
         {
           "ask": "How many more sunny days than cloudy days?",
@@ -1275,7 +1507,9 @@
             ]
           },
           "answer": "7",
-          "wrongAnswers": ["5", "6", "17"]
+          "wrongAnswers": ["5", "6", "17"],
+          "whyRight": "There were 12 sunny days and 5 cloudy days. 12 take away 5 is 7.",
+          "whyNot": "5 is just the cloudy days. 6 is one too few. 17 is what you get if you add 12 and 5."
         },
         {
           "ask": "Which weather did we have on 6 days?",
@@ -1302,7 +1536,9 @@
             ]
           },
           "answer": "Windy",
-          "wrongAnswers": ["Rainy", "Foggy", "Sunny"]
+          "wrongAnswers": ["Rainy", "Foggy", "Sunny"],
+          "whyRight": "Find 6 at the top of a tower. Then look at its name. It says Windy.",
+          "whyNot": "Rainy has 8 days. Foggy has 2 days. Sunny has 4 days."
         },
         {
           "ask": "How many rainy and foggy days altogether?",
@@ -1329,7 +1565,9 @@
             ]
           },
           "answer": "10",
-          "wrongAnswers": ["8", "6", "12"]
+          "wrongAnswers": ["8", "6", "12"],
+          "whyRight": "Altogether means add. There were 8 rainy days and 2 foggy days. 8 add 2 is 10.",
+          "whyNot": "8 is just the rainy days. 6 is 8 take away 2. 12 is 8 add 4, which uses the sunny days."
         },
         {
           "ask": "Which weather did we have most?",
@@ -1356,7 +1594,9 @@
             ]
           },
           "answer": "Rainy",
-          "wrongAnswers": ["Windy", "Foggy", "Sunny"]
+          "wrongAnswers": ["Windy", "Foggy", "Sunny"],
+          "whyRight": "Most means the biggest number. The rainy tower is tallest, with 8 days.",
+          "whyNot": "Windy has 6 days. Sunny has 4 days. Foggy has 2 days. They are all less than 8."
         }
       ]
     }

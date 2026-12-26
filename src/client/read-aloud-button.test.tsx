@@ -289,7 +289,9 @@ describe("ReadAloudButton leaving the page", () => {
     vi.mocked(stopPiper).mockClear();
 
     // The Game says its line as it opens, and the screen before it, with its buttons, leaves.
-    expect(readLineInChosenVoice("Which is bigger?", "voice-over")).toBe(true);
+    expect(
+      readLineInChosenVoice("Which is bigger?", "voice-over", () => undefined),
+    ).toBe(true);
     vi.mocked(stopPiper).mockClear();
     show(null);
 
@@ -369,11 +371,32 @@ describe("ReadAloudButton while its voice downloads", () => {
     expect(findProgress()).not.toBeNull();
 
     act(() => {
-      setVoiceDownload({ state: "failed" });
+      setVoiceDownload({
+        state: "failed",
+        problem: "download",
+        reason: "the download was cut short",
+      });
     });
     expect(utterances.map(({ text }) => text)).toEqual(["Hello there"]);
     expect(speakWithPiper).not.toHaveBeenCalled();
     expect(findProgress()).toBeNull();
+  });
+
+  it("says why it can't read, rather than falling silent, on a device with no voice of its own", () => {
+    show(<ReadAloudButton text="Hello there" />);
+    pressReadAloud();
+    act(() => {
+      setVoiceDownload({
+        state: "failed",
+        problem: "download",
+        reason: "the download was cut short",
+      });
+    });
+
+    expect(document.querySelector(".read-aloud-problem")?.textContent).toBe(
+      `The ${voice.name} voice couldn't finish downloading. Check the internet, then try again: it carries on from where it stopped.`,
+    );
+    expect(document.querySelector("button")?.disabled).toBe(false);
   });
 
   it("shows nothing extra once the device has the voice", () => {

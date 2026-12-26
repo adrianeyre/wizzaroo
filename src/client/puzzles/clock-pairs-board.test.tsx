@@ -119,8 +119,20 @@ const matchRemainingPairs = (cards: readonly ClockCard[]) => {
   }
 };
 
+const finishPuzzle = () => {
+  const finish = [...document.querySelectorAll("button")].find(
+    ({ textContent }) => textContent === "Finish",
+  );
+  if (finish === undefined) {
+    throw new Error("no Finish button");
+  }
+  expect(onSolved).not.toHaveBeenCalled();
+  click(finish);
+};
+
 const expectSolvedOnce = (yearGroup: YearGroup) => {
   const skillId = findPuzzleSkillId("clock-pairs", yearGroup);
+  finishPuzzle();
   expect(onSolved).toHaveBeenCalledTimes(1);
   expect(listQuestionRecords()).toHaveLength(pairCountByYear[yearGroup]);
   expect(

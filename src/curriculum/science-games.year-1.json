@@ -16,49 +16,65 @@
           "ask": "A frog",
           "answer": "Amphibian",
           "distractors": ["Fish", "Reptile", "Mammal"],
-          "model": "frog"
+          "model": "frog",
+          "whyRight": "A frog has soft, damp skin. It starts life in water and can live on land too. That makes it an amphibian.",
+          "whyNot": "Fish have fins and stay in water. Reptiles have dry, scaly skin. Mammals have hair or fur."
         },
         {
           "ask": "A goldfish",
           "answer": "Fish",
           "distractors": ["Amphibian", "Reptile", "Bird"],
-          "model": "goldfish"
+          "model": "goldfish",
+          "whyRight": "A goldfish has fins and scales. It lives in water and breathes with gills. That makes it a fish.",
+          "whyNot": "Amphibians have damp skin and can go on land. Reptiles breathe air. Birds have feathers and wings."
         },
         {
           "ask": "A snake",
           "answer": "Reptile",
           "distractors": ["Amphibian", "Mammal", "Fish"],
-          "model": "snake"
+          "model": "snake",
+          "whyRight": "A snake has dry skin covered in scales. Animals like this are reptiles.",
+          "whyNot": "Amphibians have soft, damp skin. Mammals have hair or fur. Fish have fins and live in water."
         },
         {
           "ask": "A robin",
           "answer": "Bird",
           "distractors": ["Mammal", "Reptile", "Amphibian"],
-          "model": "robin"
+          "model": "robin",
+          "whyRight": "A robin has feathers, wings and a beak. All birds have these.",
+          "whyNot": "Mammals have hair or fur. Reptiles have dry scales. Amphibians have damp skin. None of them have feathers."
         },
         {
           "ask": "A cow",
           "answer": "Mammal",
           "distractors": ["Bird", "Reptile", "Fish"],
-          "model": "cow"
+          "model": "cow",
+          "whyRight": "A cow has hair and feeds its calf with milk. Mammals do this.",
+          "whyNot": "Birds have feathers. Reptiles have dry scales. Fish have fins. A cow has none of these."
         },
         {
           "ask": "A newt",
           "answer": "Amphibian",
           "distractors": ["Reptile", "Fish", "Mammal"],
-          "model": "newt"
+          "model": "newt",
+          "whyRight": "A newt has soft, damp skin. It lays its eggs in water and can walk on land. That makes it an amphibian.",
+          "whyNot": "A newt looks like a lizard, but reptiles have dry scales. Fish have fins and no legs. Mammals have hair or fur."
         },
         {
           "ask": "A crocodile",
           "answer": "Reptile",
           "distractors": ["Amphibian", "Mammal", "Fish"],
-          "model": "crocodile"
+          "model": "crocodile",
+          "whyRight": "A crocodile has tough, scaly skin and lays its eggs on land. That makes it a reptile.",
+          "whyNot": "Amphibians have soft, damp skin. Mammals have hair or fur. Fish breathe in water, but a crocodile must breathe air."
         },
         {
           "ask": "A penguin",
           "answer": "Bird",
           "distractors": ["Fish", "Mammal", "Reptile"],
-          "model": "penguin"
+          "model": "penguin",
+          "whyRight": "A penguin has feathers, a beak and wings. It is a bird, even though it cannot fly.",
+          "whyNot": "Penguins swim well, but fish have gills and penguins breathe air. Mammals have fur. Reptiles have dry scales."
         }
       ]
     },
@@ -76,42 +92,58 @@
         {
           "ask": "Which one is a material, not an object?",
           "answer": "Wood",
-          "distractors": ["Chair", "Table", "Door"]
+          "distractors": ["Chair", "Table", "Door"],
+          "whyRight": "A material is what things are made from. We can make lots of things from wood.",
+          "whyNot": "A chair, a table and a door are all objects. They are things we use. Each one can be made from wood."
         },
         {
           "ask": "Which one is an object, not a material?",
           "answer": "Spoon",
-          "distractors": ["Metal", "Plastic", "Glass"]
+          "distractors": ["Metal", "Plastic", "Glass"],
+          "whyRight": "An object is a thing we can use. We use a spoon to eat.",
+          "whyNot": "Metal, plastic and glass are all materials. They are what things are made from. A spoon can be made from metal or plastic."
         },
         {
           "ask": "Which one is NOT made of metal?",
           "answer": "Wooden spoon",
-          "distractors": ["Coin", "Key", "Paper clip"]
+          "distractors": ["Coin", "Key", "Paper clip"],
+          "whyRight": "A wooden spoon is made of wood. Wood comes from trees. It is not a metal.",
+          "whyNot": "A coin, a key and a paper clip are all made of metal. They are hard and often shiny."
         },
         {
           "ask": "Which one is NOT made of glass?",
           "answer": "Plastic cup",
-          "distractors": ["Window", "Jam jar", "Mirror"]
+          "distractors": ["Window", "Jam jar", "Mirror"],
+          "whyRight": "A plastic cup is made of plastic. It may be see-through, but it is not glass.",
+          "whyNot": "Windows and jam jars are made of glass. A mirror is glass too, with a shiny layer at the back."
         },
         {
           "ask": "Which one is NOT made of wood?",
           "answer": "Metal fork",
-          "distractors": ["Log", "Wooden chair", "Cricket bat"]
+          "distractors": ["Log", "Wooden chair", "Cricket bat"],
+          "whyRight": "A metal fork is made of metal. It is hard, cold and shiny.",
+          "whyNot": "A log is a piece of a tree, so it is wood. A wooden chair and a cricket bat are made of wood too."
         },
         {
           "ask": "Which one is NOT made of rock?",
           "answer": "Teddy bear",
-          "distractors": ["Pebble", "Stone wall", "Boulder"]
+          "distractors": ["Pebble", "Stone wall", "Boulder"],
+          "whyRight": "A teddy bear is made of soft cloth and stuffing. Rock is hard.",
+          "whyNot": "A pebble is a small rock. A boulder is a very big rock. A stone wall is built from pieces of rock."
         },
         {
           "ask": "Which one is NOT see-through?",
           "answer": "Wooden door",
-          "distractors": ["Glass window", "Clear water", "Clear plastic bag"]
+          "distractors": ["Glass window", "Clear water", "Clear plastic bag"],
+          "whyRight": "Light cannot get through wood. So you cannot see through a wooden door.",
+          "whyNot": "You can see through a glass window, clear water and a clear plastic bag. They all let light through."
         },
         {
           "ask": "Which one is NOT bendy?",
           "answer": "Stone",
-          "distractors": ["Rubber band", "Sheet of paper", "Sock"]
+          "distractors": ["Rubber band", "Sheet of paper", "Sock"],
+          "whyRight": "Stone is hard and stiff. It will not bend in your hands.",
+          "whyNot": "A rubber band, a sheet of paper and a sock all bend easily. You can fold each one."
         }
       ]
     },
@@ -130,45 +162,61 @@
           "ask": "You use your eyes to see.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "eye"
+          "model": "eye",
+          "whyRight": "Eyes are for seeing. Light goes into your eyes and you see things.",
+          "whyNot": "If you shut your eyes, you cannot see. That shows your eyes do the seeing."
         },
         {
           "ask": "You use your ears to taste.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "ear"
+          "model": "ear",
+          "whyRight": "Ears are for hearing sounds. You taste food with your tongue.",
+          "whyNot": "You taste with your tongue, not your ears. Your ears hear the crunch, but your tongue gets the taste."
         },
         {
           "ask": "You use your nose to smell.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "nose"
+          "model": "nose",
+          "whyRight": "Your nose picks up smells in the air. You can sniff a flower or warm toast.",
+          "whyNot": "If you hold your nose, it is hard to smell things. That shows your nose does the smelling."
         },
         {
           "ask": "Your tongue helps you hear.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "tongue"
+          "model": "tongue",
+          "whyRight": "Your tongue is for tasting food. Your ears are for hearing.",
+          "whyNot": "Your tongue helps you talk and taste. It cannot hear sounds. Your ears do that."
         },
         {
           "ask": "You can feel things with your skin.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Your skin tells you if things are hot, cold, soft or rough. That is your sense of touch.",
+          "whyNot": "You can feel a tickle on your arm or a cold floor on your feet. Your skin is doing that."
         },
         {
           "ask": "Your elbow is part of your leg.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Your elbow is the bendy part in the middle of your arm.",
+          "whyNot": "Elbows and knees both bend, so they are easy to mix up. The bendy part of your leg is your knee."
         },
         {
           "ask": "Your knee is part of your leg.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Your knee is the bendy part in the middle of your leg. It bends when you sit down.",
+          "whyNot": "Knees are not on your arms. The bendy part of your arm is your elbow. Your knee is on your leg."
         },
         {
           "ask": "Your toes are on your hands.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Your toes are on the ends of your feet. Fingers are on your hands.",
+          "whyNot": "Fingers and toes look a bit alike. Fingers are on your hands. Toes are on your feet."
         }
       ]
     },
@@ -187,45 +235,61 @@
           "ask": "Cows eat grass. Cows are ___.",
           "answer": "Herbivores",
           "distractors": ["Carnivores", "Omnivores", "Fish"],
-          "model": "cow"
+          "model": "cow",
+          "whyRight": "Herbivores eat only plants. Grass is a plant.",
+          "whyNot": "Carnivores eat other animals. Omnivores eat plants and animals. A cow has no fins, so it is not a fish."
         },
         {
           "ask": "Lions eat meat. Lions are ___.",
           "answer": "Carnivores",
           "distractors": ["Herbivores", "Omnivores", "Birds"],
-          "model": "lion"
+          "model": "lion",
+          "whyRight": "Carnivores eat other animals. Lions hunt animals for their meat.",
+          "whyNot": "Herbivores eat only plants. Omnivores eat plants and animals. Birds have feathers, but lions have fur."
         },
         {
           "ask": "Foxes eat meat and berries. Foxes are ___.",
           "answer": "Omnivores",
           "distractors": ["Herbivores", "Carnivores", "Reptiles"],
-          "model": "fox"
+          "model": "fox",
+          "whyRight": "Omnivores eat both plants and animals. Berries come from plants and meat comes from animals.",
+          "whyNot": "Herbivores eat only plants. Carnivores eat only animals. Reptiles have scales, but a fox has fur."
         },
         {
           "ask": "Sharks eat fish and seals. Sharks are ___.",
           "answer": "Carnivores",
           "distractors": ["Herbivores", "Omnivores", "Mammals"],
-          "model": "shark"
+          "model": "shark",
+          "whyRight": "Carnivores eat other animals. Fish and seals are both animals.",
+          "whyNot": "Herbivores eat only plants. Omnivores eat plants too. Sharks are fish, so they are not mammals."
         },
         {
           "ask": "A herbivore eats only ___.",
           "answer": "Plants",
-          "distractors": ["Meat", "Fish", "Insects"]
+          "distractors": ["Meat", "Fish", "Insects"],
+          "whyRight": "A herbivore is a plant eater. Cows and rabbits are herbivores.",
+          "whyNot": "Meat comes from animals. Fish and insects are animals too. Herbivores do not eat animals."
         },
         {
           "ask": "An omnivore eats plants and ___.",
           "answer": "Animals",
-          "distractors": ["Grass", "Leaves", "Seeds"]
+          "distractors": ["Grass", "Leaves", "Seeds"],
+          "whyRight": "An omnivore eats both plants and animals. Many people are omnivores.",
+          "whyNot": "Grass, leaves and seeds all come from plants. The missing word has to be the other kind of food."
         },
         {
           "ask": "A fish uses its ___ to swim.",
           "answer": "Fins",
-          "distractors": ["Wings", "Legs", "Beak"]
+          "distractors": ["Wings", "Legs", "Beak"],
+          "whyRight": "Fins push and steer a fish through the water. Fins are flat, like little paddles.",
+          "whyNot": "Wings are for birds and insects. Fish have no legs to walk on. A beak is a bird's mouth."
         },
         {
           "ask": "A bird's body is covered in ___.",
           "answer": "Feathers",
-          "distractors": ["Fur", "Scales", "Spikes"]
+          "distractors": ["Fur", "Scales", "Spikes"],
+          "whyRight": "Feathers keep a bird warm and dry. They help many birds to fly too.",
+          "whyNot": "Fur covers animals like cats. Scales cover the bodies of fish and snakes. Spikes cover a hedgehog's back."
         }
       ]
     },
@@ -243,42 +307,62 @@
         {
           "ask": "Spring → Summer → Autumn → ?",
           "answer": "Winter",
-          "distractors": ["Spring", "Summer", "Autumn"]
+          "distractors": ["Spring", "Summer", "Autumn"],
+          "whyRight": "The seasons always go in the same order. Winter comes after autumn.",
+          "whyNot": "Spring and summer have already been, and autumn has just finished. The only season left is winter."
         },
         {
           "ask": "Summer → Autumn → Winter → ?",
           "answer": "Spring",
-          "distractors": ["Summer", "Autumn", "Winter"]
+          "distractors": ["Summer", "Autumn", "Winter"],
+          "whyRight": "The seasons go round and round. After cold winter, spring comes again.",
+          "whyNot": "Summer comes after spring, so it is too soon. Autumn comes after summer. Winter has just finished."
         },
         {
           "ask": "Autumn → Winter → Spring → ?",
           "answer": "Summer",
-          "distractors": ["Spring", "Autumn", "Winter"]
+          "distractors": ["Spring", "Autumn", "Winter"],
+          "whyRight": "Summer comes after spring. The days get longer and warmer.",
+          "whyNot": "Spring has just finished. Autumn comes after summer, so it is too soon. Winter comes after autumn."
         },
         {
           "ask": "Winter → Spring → Summer → ?",
           "answer": "Autumn",
-          "distractors": ["Spring", "Summer", "Winter"]
+          "distractors": ["Spring", "Summer", "Winter"],
+          "whyRight": "Autumn comes after summer. The days get shorter and cooler.",
+          "whyNot": "Summer has just finished. Winter comes after autumn, so it is too soon. Spring comes after winter."
         },
         {
           "ask": "Bare tree in winter → Buds in spring → Green leaves in summer → ?",
           "answer": "Leaves change colour",
-          "distractors": ["New buds grow", "Blossom opens", "Leaves stay green"]
+          "distractors": [
+            "New buds grow",
+            "Blossom opens",
+            "Leaves stay green"
+          ],
+          "whyRight": "Autumn comes after summer. Many leaves turn red, orange and brown, then fall.",
+          "whyNot": "New buds and blossom come in spring. Leaves stay green in summer. After summer, many leaves change colour."
         },
         {
           "ask": "Short days in winter → Longer days in spring → ?",
           "answer": "Longest days",
-          "distractors": ["Shortest days", "Short days", "No daylight"]
+          "distractors": ["Shortest days", "Short days", "No daylight"],
+          "whyRight": "Summer comes after spring. Summer has the most daylight, so its days are the longest.",
+          "whyNot": "The shortest days are in winter. In spring the days grow longer, not shorter. We have some daylight every day here."
         },
         {
           "ask": "Long days in summer → Shorter days in autumn → ?",
           "answer": "Shortest days",
-          "distractors": ["Longest days", "Longer days", "No night at all"]
+          "distractors": ["Longest days", "Longer days", "No night at all"],
+          "whyRight": "Winter comes after autumn. Winter has the least daylight, so its days are the shortest.",
+          "whyNot": "The longest days are in summer. Days get longer in spring. Winter nights are very long, so there is lots of night."
         },
         {
           "ask": "Hot summer → Cool autumn → ?",
           "answer": "Cold winter",
-          "distractors": ["Hot summer", "Warm spring", "Cool autumn"]
+          "distractors": ["Hot summer", "Warm spring", "Cool autumn"],
+          "whyRight": "Winter comes after autumn. It is the coldest season.",
+          "whyNot": "Summer and autumn have already been. Warm spring comes after winter, so it is too soon."
         }
       ]
     },
@@ -296,42 +380,58 @@
         {
           "ask": "I am yellow. I grow on lawns. My seeds float away like fluff. What am I?",
           "answer": "Dandelion",
-          "distractors": ["Daisy", "Rose", "Sunflower"]
+          "distractors": ["Daisy", "Rose", "Sunflower"],
+          "whyRight": "A dandelion has a yellow flower. Then it turns into a fluffy ball of seeds that blow away.",
+          "whyNot": "A daisy has white petals. A rose grows on a prickly bush. A sunflower is very tall and has big seeds."
         },
         {
           "ask": "I am small with white petals and a yellow middle. I grow in grass. What am I?",
           "answer": "Daisy",
-          "distractors": ["Dandelion", "Tulip", "Bluebell"]
+          "distractors": ["Dandelion", "Tulip", "Bluebell"],
+          "whyRight": "A daisy has little white petals around a yellow middle. You can find daisies in the grass.",
+          "whyNot": "A dandelion is all yellow. A tulip is shaped like a cup. A bluebell is blue."
         },
         {
           "ask": "I am a tall tree. I lose my leaves in autumn. My seeds are acorns. What am I?",
           "answer": "Oak tree",
-          "distractors": ["Pine tree", "Holly tree", "Apple tree"]
+          "distractors": ["Pine tree", "Holly tree", "Apple tree"],
+          "whyRight": "Acorns grow only on oak trees. An oak drops its leaves in autumn.",
+          "whyNot": "A pine tree has cones and a holly tree has berries. An apple tree has apples. None of them grow acorns."
         },
         {
           "ask": "I am an evergreen tree. My leaves are prickly and I have red berries. What am I?",
           "answer": "Holly tree",
-          "distractors": ["Oak tree", "Beech tree", "Apple tree"]
+          "distractors": ["Oak tree", "Beech tree", "Apple tree"],
+          "whyRight": "Holly has shiny, prickly leaves and red berries. It stays green all winter.",
+          "whyNot": "Oak, beech and apple trees lose their leaves in autumn. Their leaves are not prickly."
         },
         {
           "ask": "I am an evergreen tree. I have thin green needles and cones. What am I?",
           "answer": "Pine tree",
-          "distractors": ["Oak tree", "Beech tree", "Apple tree"]
+          "distractors": ["Oak tree", "Beech tree", "Apple tree"],
+          "whyRight": "A pine tree has leaves like thin needles. Its seeds grow inside cones.",
+          "whyNot": "Oak, beech and apple trees have flat leaves. They lose them for winter. They do not have needles."
         },
         {
           "ask": "I am a tree. I have blossom in spring and crunchy fruit in autumn. What am I?",
           "answer": "Apple tree",
-          "distractors": ["Pine tree", "Holly tree", "Oak tree"]
+          "distractors": ["Pine tree", "Holly tree", "Oak tree"],
+          "whyRight": "An apple tree has pretty blossom in spring. The blossom turns into apples, and apples are crunchy.",
+          "whyNot": "A pine tree makes cones. A holly tree makes berries. An oak tree makes acorns. Only the apple tree grows crunchy fruit."
         },
         {
           "ask": "I am a tall garden flower with a big yellow head full of seeds. What am I?",
           "answer": "Sunflower",
-          "distractors": ["Daisy", "Bluebell", "Dandelion"]
+          "distractors": ["Daisy", "Bluebell", "Dandelion"],
+          "whyRight": "A sunflower can grow taller than you. Its big yellow flower head is packed with seeds.",
+          "whyNot": "A daisy and a dandelion are small and grow in grass. A bluebell is blue, not yellow."
         },
         {
           "ask": "I am a blue wild flower shaped like a bell. I grow in woods in spring. What am I?",
           "answer": "Bluebell",
-          "distractors": ["Daffodil", "Rose", "Daisy"]
+          "distractors": ["Daffodil", "Rose", "Daisy"],
+          "whyRight": "A bluebell has blue flowers shaped like little bells. Lots of them grow in woods in spring.",
+          "whyNot": "A daffodil is usually yellow. A rose grows on a prickly bush. A daisy is white and yellow."
         }
       ]
     },
@@ -350,49 +450,65 @@
           "ask": "What will happen if you drop a glass jar on a stone floor?",
           "answer": "It will smash",
           "distractors": ["It will bounce", "It will bend", "It will melt"],
-          "model": "glass-jar"
+          "model": "glass-jar",
+          "whyRight": "Glass is hard, but it breaks easily. A hard floor can smash it.",
+          "whyNot": "Rubber balls bounce, but glass does not. Glass is too stiff to bend. It only melts when it is very, very hot."
         },
         {
           "ask": "What will happen if you pour water on a paper towel?",
           "answer": "It soaks it up",
           "distractors": ["Water rolls off", "It stays dry", "It turns hard"],
-          "model": "paper-towel"
+          "model": "paper-towel",
+          "whyRight": "A paper towel soaks up water. That is why we use it to wipe up spills.",
+          "whyNot": "Water rolls off plastic, not paper towels. The towel gets wet, not dry. Wet paper goes soft, not hard."
         },
         {
           "ask": "What will happen if you pour water on a plastic sheet?",
           "answer": "Water runs off",
           "distractors": ["It soaks it up", "It melts", "It tears"],
-          "model": "plastic-sheet"
+          "model": "plastic-sheet",
+          "whyRight": "Plastic is waterproof. Water cannot get in, so it runs off.",
+          "whyNot": "Paper and cloth soak up water, but plastic does not. Water does not melt plastic. It does not tear it either."
         },
         {
           "ask": "What will happen if you squeeze a sponge?",
           "answer": "It squashes",
           "distractors": ["It snaps", "It smashes", "It stays the same"],
-          "model": "sponge"
+          "model": "sponge",
+          "whyRight": "A sponge is soft and full of tiny holes. It squashes when you squeeze it.",
+          "whyNot": "Hard, stiff things snap or smash. A sponge is soft, so its shape changes when you squeeze."
         },
         {
           "ask": "What will happen if you pull a rubber band?",
           "answer": "It stretches",
           "distractors": ["It smashes", "It melts", "It goes see-through"],
-          "model": "rubber-band"
+          "model": "rubber-band",
+          "whyRight": "Rubber is stretchy. A rubber band gets longer when you pull it.",
+          "whyNot": "Glass smashes, but rubber is bendy. Things melt when they get hot, not when you pull them. Pulling does not make rubber turn clear."
         },
         {
           "ask": "What will happen if you put a wooden block in water?",
           "answer": "It floats",
           "distractors": ["It sinks", "It melts", "It turns to metal"],
-          "model": "wooden-block"
+          "model": "wooden-block",
+          "whyRight": "Wood is light for its size. The water holds it up, so it floats.",
+          "whyNot": "Stones and keys sink, but most wood does not. Water does not melt wood. Wood can never turn into metal."
         },
         {
           "ask": "What will happen if you put a metal key in water?",
           "answer": "It sinks",
           "distractors": ["It floats", "It melts", "It goes soft"],
-          "model": "key"
+          "model": "key",
+          "whyRight": "A metal key is heavy for its size. The water cannot hold it up, so it sinks.",
+          "whyNot": "Wood and corks float, but a metal key does not. Water does not melt metal or make it soft."
         },
         {
           "ask": "What will happen if you try to bend a stone with your hands?",
           "answer": "It will not bend",
           "distractors": ["It bends", "It stretches", "It squashes"],
-          "model": "rock"
+          "model": "rock",
+          "whyRight": "Stone is hard and stiff. Your hands cannot change its shape.",
+          "whyNot": "Paper bends, rubber stretches and a sponge squashes. Stone is much harder than all of them."
         }
       ]
     },
@@ -410,42 +526,58 @@
         {
           "ask": "The part under the soil that holds the plant in place",
           "answer": "Root",
-          "distractors": ["Stem", "Leaf", "Petal"]
+          "distractors": ["Stem", "Leaf", "Petal"],
+          "whyRight": "Roots grow down into the soil. They hold the plant still and take in water.",
+          "whyNot": "The stem, the leaves and the petals all grow above the soil. They cannot hold the plant in the ground."
         },
         {
           "ask": "The thin stalk that holds up the flower and leaves",
           "answer": "Stem",
-          "distractors": ["Root", "Trunk", "Petal"]
+          "distractors": ["Root", "Trunk", "Petal"],
+          "whyRight": "The stem holds the plant up. It also carries water to the leaves and flower.",
+          "whyNot": "The root is under the soil. A trunk is thick and woody, not thin. A petal is part of the flower."
         },
         {
           "ask": "The flat green part of a plant",
           "answer": "Leaf",
-          "distractors": ["Root", "Petal", "Stem"]
+          "distractors": ["Root", "Petal", "Stem"],
+          "whyRight": "Leaves are flat and mostly green. They use sunlight to make food for the plant.",
+          "whyNot": "Roots are under the soil. Petals are part of the flower. The stem is long and thin, not flat."
         },
         {
           "ask": "One of the coloured parts of a flower",
           "answer": "Petal",
-          "distractors": ["Leaf", "Root", "Trunk"]
+          "distractors": ["Leaf", "Root", "Trunk"],
+          "whyRight": "Petals make a flower bright. Their colours help bring bees to visit.",
+          "whyNot": "Leaves are mostly green. Roots are hidden under the soil. A trunk is part of a tree."
         },
         {
           "ask": "The thick, woody stem of a tree",
           "answer": "Trunk",
-          "distractors": ["Branch", "Root", "Petal"]
+          "distractors": ["Branch", "Root", "Petal"],
+          "whyRight": "A trunk is a tree's big, strong stem. It holds the tree up.",
+          "whyNot": "Branches grow out from the trunk and are thinner. Roots are under the soil. A petal is small and soft."
         },
         {
           "ask": "The part of a tree that grows out from the trunk",
           "answer": "Branch",
-          "distractors": ["Root", "Petal", "Flower"]
+          "distractors": ["Root", "Petal", "Flower"],
+          "whyRight": "Branches grow out from the trunk like arms. Leaves grow on them.",
+          "whyNot": "Roots grow under the soil. Petals are parts of a flower. A flower can grow on a branch, but it is not woody."
         },
         {
           "ask": "A tree that loses its leaves in autumn",
           "answer": "Deciduous",
-          "distractors": ["Evergreen", "Branch", "Blossom"]
+          "distractors": ["Evergreen", "Branch", "Blossom"],
+          "whyRight": "Deciduous trees drop their leaves in autumn. An oak tree is deciduous.",
+          "whyNot": "An evergreen tree stays green all year. A branch is only a part of a tree. Blossom is the flowers on a tree."
         },
         {
           "ask": "A tree that keeps its leaves all year round",
           "answer": "Evergreen",
-          "distractors": ["Deciduous", "Branch", "Root"]
+          "distractors": ["Deciduous", "Branch", "Root"],
+          "whyRight": "Evergreen means it is always green. Holly and pine trees keep their leaves in winter.",
+          "whyNot": "A deciduous tree loses its leaves in autumn. A branch and a root are just parts of a tree."
         }
       ]
     },
@@ -463,42 +595,58 @@
         {
           "ask": "Which season is usually the coldest?",
           "answer": "Winter",
-          "distractors": ["Spring", "Summer", "Autumn"]
+          "distractors": ["Spring", "Summer", "Autumn"],
+          "whyRight": "In winter the sun is low and the days are short. So it gets very cold.",
+          "whyNot": "Spring is getting warmer. Summer is the hottest. Autumn is getting cooler, but winter is colder still."
         },
         {
           "ask": "Which season is usually the hottest?",
           "answer": "Summer",
-          "distractors": ["Spring", "Autumn", "Winter"]
+          "distractors": ["Spring", "Autumn", "Winter"],
+          "whyRight": "In summer the sun is high and the days are long. So it gets hot.",
+          "whyNot": "Spring is warm, but not the hottest. Autumn is getting cooler. Winter is the coldest."
         },
         {
           "ask": "Which season has the longest days?",
           "answer": "Summer",
-          "distractors": ["Spring", "Autumn", "Winter"]
+          "distractors": ["Spring", "Autumn", "Winter"],
+          "whyRight": "In summer the sun rises early and sets late. It can still be light at bedtime.",
+          "whyNot": "In spring the days are still getting longer. In autumn they get shorter. In winter they are the shortest."
         },
         {
           "ask": "Which season has the shortest days?",
           "answer": "Winter",
-          "distractors": ["Spring", "Summer", "Autumn"]
+          "distractors": ["Spring", "Summer", "Autumn"],
+          "whyRight": "In winter the sun rises late and sets early. It can be dark by teatime.",
+          "whyNot": "Summer has the longest days. Spring days are getting longer. Autumn days get shorter, but winter days are shorter still."
         },
         {
           "ask": "In which season are you most likely to see snow?",
           "answer": "Winter",
-          "distractors": ["Spring", "Summer", "Autumn"]
+          "distractors": ["Spring", "Summer", "Autumn"],
+          "whyRight": "Snow needs very cold air. Winter is the coldest season.",
+          "whyNot": "Summer is much too warm for snow. Spring and autumn can be chilly, but winter is colder."
         },
         {
           "ask": "In which season do the most leaves fall from trees?",
           "answer": "Autumn",
-          "distractors": ["Spring", "Summer", "Winter"]
+          "distractors": ["Spring", "Summer", "Winter"],
+          "whyRight": "Many trees drop their leaves in autumn. They turn red, orange or brown first.",
+          "whyNot": "In spring new leaves grow. In summer the trees are full and green. By winter most of the leaves have already gone."
         },
         {
           "ask": "In which season do the most new buds and leaves appear?",
           "answer": "Spring",
-          "distractors": ["Summer", "Autumn", "Winter"]
+          "distractors": ["Summer", "Autumn", "Winter"],
+          "whyRight": "Spring gets warmer and lighter. This helps trees and plants to grow new buds and leaves.",
+          "whyNot": "In summer the leaves are already open. In autumn many leaves fall. In winter many trees are bare."
         },
         {
           "ask": "Which month is usually the coldest in the UK?",
           "answer": "January",
-          "distractors": ["June", "July", "August"]
+          "distractors": ["June", "July", "August"],
+          "whyRight": "January is in the middle of winter. Winter is the coldest season.",
+          "whyNot": "June, July and August are the summer months. They are the warmest time of the year."
         }
       ]
     },
@@ -517,28 +665,38 @@
           "ask": "What would you use to look closely at a tiny bug?",
           "answer": "Magnifying glass",
           "distractors": ["Ruler", "Rain gauge", "Thermometer"],
-          "model": "beetle"
+          "model": "beetle",
+          "whyRight": "A magnifying glass makes tiny things look bigger. Then you can see the bug's legs.",
+          "whyNot": "A ruler tells you how long something is. A rain gauge catches rain. A thermometer tells you how hot it is."
         },
         {
           "ask": "What would you use to find out how much rain fell?",
           "answer": "Rain gauge",
-          "distractors": ["Magnifying glass", "Thermometer", "Clock"]
+          "distractors": ["Magnifying glass", "Thermometer", "Clock"],
+          "whyRight": "A rain gauge catches the rain. Then you can read how much fell.",
+          "whyNot": "A magnifying glass makes things look bigger. A thermometer tells you how hot it is. A clock tells the time."
         },
         {
           "ask": "What would you use to find out how hot it is outside?",
           "answer": "Thermometer",
-          "distractors": ["Rain gauge", "Magnifying glass", "Ruler"]
+          "distractors": ["Rain gauge", "Magnifying glass", "Ruler"],
+          "whyRight": "A thermometer tells you how hot or cold it is. You read the number.",
+          "whyNot": "A rain gauge catches rain. A magnifying glass makes things look bigger. A ruler tells you how long something is."
         },
         {
           "ask": "What would you use to measure how tall a sunflower is?",
           "answer": "Tape measure",
           "distractors": ["Thermometer", "Rain gauge", "Magnifying glass"],
-          "model": "sunflower"
+          "model": "sunflower",
+          "whyRight": "A tape measure tells you how tall something is. It is long enough for a tall sunflower.",
+          "whyNot": "A thermometer tells you how hot it is. A rain gauge catches rain. A magnifying glass makes things look bigger."
         },
         {
           "ask": "How can you find out if a material is waterproof?",
           "answer": "Pour water on it",
-          "distractors": ["Look at its colour", "Smell it", "Shake it"]
+          "distractors": ["Look at its colour", "Smell it", "Shake it"],
+          "whyRight": "A waterproof material keeps water out. Pour some on and see if it soaks in.",
+          "whyNot": "The colour or the smell cannot tell you if water gets in. Shaking it does not test water either."
         },
         {
           "ask": "How can you find out which material is the bendiest?",
@@ -547,12 +705,16 @@
             "Look at each colour",
             "Smell each one",
             "Count each one"
-          ]
+          ],
+          "whyRight": "To find out what bends, you need to bend it. Then you can see which bends the most.",
+          "whyNot": "The colour, the smell and the number of things do not tell you about bending."
         },
         {
           "ask": "You want to sort animals into groups. Which question helps?",
           "answer": "Does it have fur?",
-          "distractors": ["What is its name?", "Do I like it?", "Is it cute?"]
+          "distractors": ["What is its name?", "Do I like it?", "Is it cute?"],
+          "whyRight": "You can look for fur and say yes or no. Then you can make two groups.",
+          "whyNot": "Every animal could have its own name, so names do not make groups. Liking it or finding it cute is just what you think."
         },
         {
           "ask": "How can you keep a record of the weather each day?",
@@ -561,7 +723,9 @@
             "Guess it next week",
             "Try to remember it",
             "Look once a month"
-          ]
+          ],
+          "whyRight": "A chart keeps what you saw each day. You can look back at it later.",
+          "whyNot": "A guess may be wrong. It is easy to forget the weather. Looking once a month misses most of the days."
         }
       ]
     }

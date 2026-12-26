@@ -21,6 +21,8 @@ export interface ParadeWagon {
 
 export interface ParadeRound {
   prompt: string;
+  /** Why the order works, whichever valid order was built. */
+  why: string;
   /** Every valid order of the wagons; the first is the one the content gives. */
   orders: readonly (readonly ParadeToken[])[];
   /** The wagons waiting in the station, shuffled. */
@@ -157,6 +159,7 @@ export const buildParade = (
       const orders = listSentenceOrders(data);
       return {
         prompt: data.prompt,
+        why: data.why,
         orders,
         wagons: shuffleWagons(orders, random),
       };

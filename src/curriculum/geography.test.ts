@@ -10,6 +10,8 @@ const buildQuestion = (overrides: Record<string, unknown> = {}) => ({
   ask: "Which continent is glowing?",
   show: { highlight: "africa" },
   answer: "Africa",
+  whyRight: "It is the only one that fits.",
+  whyNot: "The others do not fit here.",
   wrongAnswers: ["Asia", "Europe", "Oceania"],
   ...overrides,
 });
@@ -54,6 +56,8 @@ describe("parseGeographyGames", () => {
       show: { scene: "globe-spinner", highlight: "africa" },
       answer: "Africa",
       wrongAnswers: ["Asia", "Europe", "Oceania"],
+      whyRight: "It is the only one that fits.",
+      whyNot: "The others do not fit here.",
     });
   });
 

@@ -73,6 +73,17 @@ const listRecords = (kind: PracticeRecord["kind"]) =>
     .map(([record]) => record)
     .filter((record) => record.kind === kind);
 
+const finishPuzzle = () => {
+  const finish = [...document.querySelectorAll("button")].find(
+    ({ textContent }) => textContent === "Finish",
+  );
+  if (finish === undefined) {
+    throw new Error("no Finish button");
+  }
+  expect(onSolved).not.toHaveBeenCalled();
+  click(finish);
+};
+
 beforeEach(() => {
   Reflect.set(globalThis, "IS_REACT_ACT_ENVIRONMENT", true);
   const container = document.createElement("div");
@@ -125,7 +136,10 @@ describe("RingSortBoard", () => {
         } else {
           click(findRing(card.ringId));
         }
-        expect(readStatus()).toContain(card.explanation);
+        expect(readStatus()).toContain(`“${card.word}” goes in the`);
+        expect(
+          document.querySelector(".answer-explanation")?.textContent,
+        ).toContain(card.explanation);
         expect(findRing(card.ringId).textContent).toContain(card.sortedText);
       }
 
@@ -145,6 +159,7 @@ describe("RingSortBoard", () => {
           record.kind === "question-answered" ? record.wrongAnswerCount : -1,
         ),
       ).toEqual([1, 1, ...cards.slice(2).map(() => 0)]);
+      finishPuzzle();
       expect(onSolved).toHaveBeenCalledTimes(1);
       expect(listRecords("activity-finished")).toEqual([
         {

@@ -16,52 +16,72 @@
         {
           "ask": "What is 'forty-seven' in numerals?",
           "answer": "47",
-          "distractors": ["74", "407", "40"]
+          "distractors": ["74", "407", "40"],
+          "whyRight": "Forty means 4 tens. Seven means 7 ones. Put the tens first and then the ones, and you write 47.",
+          "whyNot": "74 has the digits swapped, so it is seventy-four. 407 has an extra zero, so it is four hundred and seven. 40 leaves out the 7 ones."
         },
         {
           "ask": "Which words show 63?",
           "answer": "sixty-three",
-          "distractors": ["thirty-six", "sixty", "six-three"]
+          "distractors": ["thirty-six", "sixty", "six-three"],
+          "whyRight": "In 63, the 6 stands for 6 tens, which is sixty. The 3 stands for 3 ones. So we say sixty-three.",
+          "whyNot": "Thirty-six is 36, with the digits swapped. Sixty is 60, so the 3 is missing. Six-three just reads the digits and does not say the tens."
         },
         {
           "ask": "Which word is 90?",
           "answer": "ninety",
-          "distractors": ["nineteen", "nine", "ninty"]
+          "distractors": ["nineteen", "nine", "ninty"],
+          "whyRight": "90 is 9 tens. The ending \"ty\" tells us it is tens. We write nine and then add ty.",
+          "whyNot": "Nine is 9, with no tens. Nineteen is 19, which is one ten and nine ones. Ninty has lost its e, because we keep the whole word nine."
         },
         {
           "ask": "What is 'eighty-five' in numerals?",
           "answer": "85",
-          "distractors": ["58", "805", "80"]
+          "distractors": ["58", "805", "80"],
+          "whyRight": "Eighty means 8 tens. Five means 5 ones. Put the tens first and then the ones, and you write 85.",
+          "whyNot": "58 has the digits swapped, so it is fifty-eight. 805 has an extra zero, so it is eight hundred and five. 80 leaves out the 5 ones."
         },
         {
           "ask": "Which sign makes 56 ? 65 true?",
           "answer": "<",
-          "distractors": [">", "=", "+"]
+          "distractors": [">", "=", "+"],
+          "whyRight": "Look at the tens first. 56 has 5 tens and 65 has 6 tens, so 56 is less. The sign < means \"is less than\", and its small end points to the smaller number.",
+          "whyNot": "The sign > means \"is greater than\", but 56 is smaller. The sign = means the same, and these numbers are different. The sign + tells us to add, so it does not compare."
         },
         {
           "ask": "Which sign makes 72 ? 27 true?",
           "answer": ">",
-          "distractors": ["<", "=", "−"]
+          "distractors": ["<", "=", "−"],
+          "whyRight": "Look at the tens first. 72 has 7 tens and 27 has only 2 tens, so 72 is greater. The sign > means \"is greater than\", and its wide end faces the bigger number.",
+          "whyNot": "The sign < means \"is less than\", but 72 is bigger. The sign = means the same, but the digits are swapped so the numbers are different. The sign − tells us to take away."
         },
         {
           "ask": "Which sign makes 40 ? 40 true?",
           "answer": "=",
-          "distractors": ["<", ">", "+"]
+          "distractors": ["<", ">", "+"],
+          "whyRight": "Both numbers have 4 tens and 0 ones. They are the same amount, and = means \"is the same as\".",
+          "whyNot": "The sign < means one number is less, and > means one number is greater. Here neither number is bigger. The sign + tells us to add, so it does not compare."
         },
         {
           "ask": "Which is the greatest: 39, 93, 59 or 83?",
           "answer": "93",
-          "distractors": ["39", "59", "83"]
+          "distractors": ["39", "59", "83"],
+          "whyRight": "Compare the tens first. 93 has 9 tens, and that is more tens than any of the others.",
+          "whyNot": "39 has 3 tens, 59 has 5 tens and 83 has 8 tens. The 9 in 39 and 59 is only 9 ones, so it does not make them the greatest."
         },
         {
           "ask": "Which is the smallest: 41, 14, 40 or 44?",
           "answer": "14",
-          "distractors": ["41", "40", "44"]
+          "distractors": ["41", "40", "44"],
+          "whyRight": "Compare the tens first. 14 has just 1 ten. All the other numbers have 4 tens.",
+          "whyNot": "40, 41 and 44 all have 4 tens. 40 is the smallest of those three, but 14 has fewer tens, so it is smaller still."
         },
         {
           "ask": "Which of these is true?",
           "answer": "34 < 43",
-          "distractors": ["43 < 34", "34 > 43", "34 = 43"]
+          "distractors": ["43 < 34", "34 > 43", "34 = 43"],
+          "whyRight": "34 has 3 tens and 43 has 4 tens, so 34 is less than 43. The sign < means \"is less than\", so it fits.",
+          "whyNot": "43 < 34 says 43 is less, but it is more. 34 > 43 says 34 is greater, but it is less. 34 = 43 says they are the same, but the digits are in a different order."
         }
       ]
     },
@@ -79,47 +99,65 @@
         {
           "ask": "What is 3 + 4 + 5?",
           "answer": "12",
-          "distractors": ["11", "13", "7"]
+          "distractors": ["11", "13", "7"],
+          "whyRight": "Add two numbers first: 3 + 4 = 7. Then add the last one: 7 + 5 = 12.",
+          "whyNot": "7 is only 3 + 4, so the 5 was left out. 11 is one too few and 13 is one too many. Those are easy slips when counting on."
         },
         {
           "ask": "What is 6 + 2 + 8?",
           "answer": "16",
-          "distractors": ["14", "15", "8"]
+          "distractors": ["14", "15", "8"],
+          "whyRight": "Start with a pair that makes ten: 2 + 8 = 10. Then add the 6: 10 + 6 = 16.",
+          "whyNot": "8 is only 6 + 2, so the last number was left out. 14 is only 6 + 8, so the 2 was left out. 15 is one too few, from a counting slip."
         },
         {
           "ask": "What is 9 + 1 + 7?",
           "answer": "17",
-          "distractors": ["16", "10", "18"]
+          "distractors": ["16", "10", "18"],
+          "whyRight": "Make ten first: 9 + 1 = 10. Then add the 7: 10 + 7 = 17.",
+          "whyNot": "10 is only 9 + 1, so the 7 was left out. 16 is only 9 + 7, so the 1 was left out. 18 is one too many."
         },
         {
           "ask": "What is 5 + 5 + 5?",
           "answer": "15",
-          "distractors": ["10", "25", "20"]
+          "distractors": ["10", "25", "20"],
+          "whyRight": "Count in fives, once for each number: 5, 10, 15. So three fives make 15.",
+          "whyNot": "10 is only two fives. 20 is four fives, and 25 is five fives. We need exactly three fives."
         },
         {
           "ask": "What is 8 + 7 + 2?",
           "answer": "17",
-          "distractors": ["15", "16", "18"]
+          "distractors": ["15", "16", "18"],
+          "whyRight": "Add the first two: 8 + 7 = 15. Then add the 2: 15 + 2 = 17.",
+          "whyNot": "15 is only 8 + 7, so the 2 was left out. 16 is one too few and 18 is one too many. Those are easy slips when counting on."
         },
         {
           "ask": "What is 4 + 6 + 9?",
           "answer": "19",
-          "distractors": ["10", "18", "20"]
+          "distractors": ["10", "18", "20"],
+          "whyRight": "Make ten first: 4 + 6 = 10. Then add the 9: 10 + 9 = 19.",
+          "whyNot": "10 is only 4 + 6, so the 9 was left out. 18 is one too few. 20 comes from adding 10 instead of 9."
         },
         {
           "ask": "What is 7 + 3 + 3?",
           "answer": "13",
-          "distractors": ["10", "12", "14"]
+          "distractors": ["10", "12", "14"],
+          "whyRight": "Make ten first: 7 + 3 = 10. Then add the other 3: 10 + 3 = 13.",
+          "whyNot": "10 is only 7 + 3, so the second 3 was left out. 12 is one too few and 14 is one too many."
         },
         {
           "ask": "What is 9 + 9 + 2?",
           "answer": "20",
-          "distractors": ["18", "19", "21"]
+          "distractors": ["18", "19", "21"],
+          "whyRight": "You can swap the numbers round. 9 + 2 = 11, and 11 + 9 = 20. Or start with 9 + 9 = 18, and 18 + 2 = 20.",
+          "whyNot": "18 is only 9 + 9, so the 2 was left out. 19 adds only 1 more instead of 2. 21 adds 3 more, which is one too many."
         },
         {
           "ask": "What is 2 + 8 + 6?",
           "answer": "16",
-          "distractors": ["10", "15", "14"]
+          "distractors": ["10", "15", "14"],
+          "whyRight": "Make ten first: 2 + 8 = 10. Then add the 6: 10 + 6 = 16.",
+          "whyNot": "10 is only 2 + 8, so the 6 was left out. 14 is only 8 + 6, so the 2 was left out. 15 is one too few."
         },
         {
           "ask": "Which is the quickest way to add 7 + 5 + 3?",
@@ -128,7 +166,9 @@
             "7 + 5, then + 4",
             "5 + 5, then + 7",
             "7 + 7, then + 3"
-          ]
+          ],
+          "whyRight": "7 and 3 make ten, and adding to ten is easy. 7 + 3 = 10, then 10 + 5 = 15. You can add numbers in any order.",
+          "whyNot": "The other ways change the numbers. One has a 4 instead of a 3. One has two fives and no 3. One has two sevens and no 5. They do not use 7, 5 and 3 once each."
         }
       ]
     },
@@ -146,55 +186,75 @@
         {
           "ask": "What is 1/2 of 6?",
           "answer": "3",
-          "distractors": ["2", "4", "12"]
+          "distractors": ["2", "4", "12"],
+          "whyRight": "One half means 2 equal parts. Share 6 into 2 equal groups and each group has 3, because 3 + 3 = 6.",
+          "whyNot": "2 is the number of parts, not how many are in one part. 4 is too many, because 4 + 4 = 8. 12 is double 6, but half makes a number smaller."
         },
         {
           "ask": "What is 1/3 of 9?",
           "answer": "3",
-          "distractors": ["6", "9", "4"]
+          "distractors": ["6", "9", "4"],
+          "whyRight": "One third means 3 equal parts. Share 9 into 3 equal groups and each group has 3, because 3 + 3 + 3 = 9.",
+          "whyNot": "6 is two thirds, or two of the parts. 9 is the whole amount. 4 is too many, because three groups of 4 make 12."
         },
         {
           "ask": "What is 3/4 of 8?",
           "answer": "6",
-          "distractors": ["2", "4", "3"]
+          "distractors": ["2", "4", "3"],
+          "whyRight": "First find one quarter. Share 8 into 4 equal parts and each part is 2. Three quarters is 3 of those parts: 2 + 2 + 2 = 6.",
+          "whyNot": "2 is just one quarter. 4 is two quarters, or half. 3 is the number of parts we want, but each part is worth 2."
         },
         {
           "ask": "There are 12 sweets. 1/4 of them are red. How many are red?",
           "answer": "3",
           "distractors": ["4", "6", "8"],
-          "model": "sweet"
+          "model": "sweet",
+          "whyRight": "One quarter means 4 equal parts. Share 12 sweets into 4 groups and each group has 3, because 4 × 3 = 12.",
+          "whyNot": "4 is the number of groups, not how many are in one. 6 is half of 12. 8 is two thirds of 12, which is much more than a quarter."
         },
         {
           "ask": "What is 1/2 of 14?",
           "answer": "7",
-          "distractors": ["6", "8", "12"]
+          "distractors": ["6", "8", "12"],
+          "whyRight": "One half means 2 equal parts. 7 + 7 = 14, so half of 14 is 7.",
+          "whyNot": "6 is too small, because 6 + 6 = 12. 8 is too big, because 8 + 8 = 16. 12 is 14 take away 2, but half means share into 2 equal parts."
         },
         {
           "ask": "What is 2/4 of 8?",
           "answer": "4",
-          "distractors": ["2", "6", "3"]
+          "distractors": ["2", "6", "3"],
+          "whyRight": "One quarter of 8 is 2. Two quarters is 2 + 2 = 4. Two quarters is the same as one half, and half of 8 is 4.",
+          "whyNot": "2 is just one quarter. 6 is three quarters. 3 is one too few, because each quarter of 8 is worth 2, and 2 + 2 = 4."
         },
         {
           "ask": "There are 12 eggs. 1/3 are brown. How many are brown?",
           "answer": "4",
           "distractors": ["3", "6", "9"],
-          "model": "egg"
+          "model": "egg",
+          "whyRight": "One third means 3 equal parts. Share 12 eggs into 3 groups and each group has 4, because 3 × 4 = 12.",
+          "whyNot": "3 is the number of groups, not how many are in one. It is also one quarter of 12. 6 is half of 12. 9 is what is left if you take 3 away from 12."
         },
         {
           "ask": "What is 3/4 of 12?",
           "answer": "9",
-          "distractors": ["3", "4", "8"]
+          "distractors": ["3", "4", "8"],
+          "whyRight": "First find one quarter. Share 12 into 4 equal parts and each part is 3. Three quarters is 3 of those parts: 3 + 3 + 3 = 9.",
+          "whyNot": "3 is just one quarter. 4 is one third of 12, or the number of parts. 8 is two thirds of 12, not three quarters."
         },
         {
           "ask": "What is 1/4 of 20?",
           "answer": "5",
-          "distractors": ["4", "10", "15"]
+          "distractors": ["4", "10", "15"],
+          "whyRight": "One quarter means 4 equal parts. Share 20 into 4 groups and each group has 5, because 4 × 5 = 20.",
+          "whyNot": "4 is the number of parts, not the size of one part. 10 is half of 20. 15 is three quarters, or three of the parts."
         },
         {
           "ask": "Share 15 apples into 3 equal groups. What is 1/3 of 15?",
           "answer": "5",
           "distractors": ["3", "10", "12"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "One third is one of 3 equal groups. Share 15 apples into 3 groups and each group has 5, because 3 × 5 = 15.",
+          "whyNot": "3 is the number of groups, not the apples in one group. 10 is two of the groups. 12 is 15 take away 3, but we are sharing, not taking away."
         }
       ]
     },
@@ -213,56 +273,76 @@
           "ask": "Which unit would you use to weigh a bag of potatoes?",
           "answer": "kg",
           "distractors": ["ml", "°C", "cm"],
-          "model": "bag-of-potatoes"
+          "model": "bag-of-potatoes",
+          "whyRight": "We measure how heavy something is in grams or kilograms. A bag of potatoes is quite heavy, so we use kilograms, or kg.",
+          "whyNot": "ml means millilitres, for how much liquid there is. °C means degrees Celsius, for how hot or cold it is. cm means centimetres, for how long something is."
         },
         {
           "ask": "Which unit tells you how hot or cold it is?",
           "answer": "°C",
-          "distractors": ["kg", "litres", "g"]
+          "distractors": ["kg", "litres", "g"],
+          "whyRight": "°C means degrees Celsius. We use it to measure temperature, which is how hot or cold something is.",
+          "whyNot": "kg and g mean kilograms and grams, and they tell us how heavy something is. Litres tell us how much liquid there is."
         },
         {
           "ask": "Which unit would you use for a spoonful of medicine?",
           "answer": "ml",
           "distractors": ["litres", "kg", "°C"],
-          "model": "medicine-spoon"
+          "model": "medicine-spoon",
+          "whyRight": "ml means millilitres. They are for tiny amounts of liquid. A medicine spoon holds about 5 ml.",
+          "whyNot": "A litre is a whole big carton of juice, which is far too much for a spoon. kg is for how heavy things are. °C is for how hot or cold things are."
         },
         {
           "ask": "A thermometer goes up in 2s. It reads 1 mark after 20°C. What is the temperature?",
           "answer": "22°C",
           "distractors": ["21°C", "30°C", "20°C"],
-          "model": "thermometer"
+          "model": "thermometer",
+          "whyRight": "Each mark is worth 2 degrees. One mark after 20 is 20 + 2 = 22, so it is 22°C.",
+          "whyNot": "21°C counts the mark as 1 degree, but each mark is worth 2. 30°C counts it as 10 degrees. 20°C is where we started, before moving to the next mark."
         },
         {
           "ask": "A scale counts in 100 g. The arrow is 3 marks after 0. What is the mass?",
           "answer": "300 g",
           "distractors": ["3 g", "30 g", "103 g"],
-          "model": "kitchen-scale"
+          "model": "kitchen-scale",
+          "whyRight": "Each mark is worth 100 g. Count 3 marks in hundreds: 100, 200, 300. So the mass is 300 g.",
+          "whyNot": "3 g just counts the marks. 30 g counts each mark as 10 g. 103 g adds 3 to one mark, but there are 3 marks of 100 g each."
         },
         {
           "ask": "A jug counts in 50 ml. The water is 2 marks above 100 ml. How much water?",
           "answer": "200 ml",
           "distractors": ["102 ml", "150 ml", "250 ml"],
-          "model": "measuring-jug"
+          "model": "measuring-jug",
+          "whyRight": "Each mark is worth 50 ml. Start at 100 and count on 2 marks: 150, 200. So there is 200 ml of water.",
+          "whyNot": "102 ml counts each mark as just 1 ml. 150 ml goes up only 1 mark. 250 ml goes up 3 marks, which is one too many."
         },
         {
           "ask": "Which sign makes 3 kg ? 5 kg true?",
           "answer": "<",
-          "distractors": [">", "=", "+"]
+          "distractors": [">", "=", "+"],
+          "whyRight": "3 is smaller than 5, so 3 kg is lighter than 5 kg. The sign < means \"is less than\".",
+          "whyNot": "The sign > means \"is greater than\", but 3 kg is less. The sign = means the same, but 3 and 5 are different. The sign + tells us to add, so it does not compare."
         },
         {
           "ask": "Which sign makes 40°C ? 14°C true?",
           "answer": ">",
-          "distractors": ["<", "=", "−"]
+          "distractors": ["<", "=", "−"],
+          "whyRight": "40 has 4 tens and 14 has only 1 ten. So 40°C is hotter, and > means \"is greater than\".",
+          "whyNot": "The sign < means \"is less than\", but 40 is more than 14. The sign = means the same, and they are different. The sign − tells us to take away, so it does not compare."
         },
         {
           "ask": "Which sign makes 60 ml ? 60 ml true?",
           "answer": "=",
-          "distractors": ["<", ">", "−"]
+          "distractors": ["<", ">", "−"],
+          "whyRight": "Both amounts are 60 ml, so they hold just as much liquid. The sign = means \"is the same as\".",
+          "whyNot": "The sign < means the first is less, and > means the first is greater. Here neither is bigger. The sign − tells us to take away, so it does not compare."
         },
         {
           "ask": "Which temperature is the warmest?",
           "answer": "25°C",
-          "distractors": ["5°C", "15°C", "0°C"]
+          "distractors": ["5°C", "15°C", "0°C"],
+          "whyRight": "A bigger number of degrees means it is warmer. 25 is the biggest number here, so 25°C is the warmest.",
+          "whyNot": "0°C is freezing cold, when water turns to ice. 5°C is a chilly day. 15°C is milder, but it is still 10 degrees cooler than 25°C."
         }
       ]
     },
@@ -280,12 +360,16 @@
         {
           "ask": "How much is 20p + 20p + 5p?",
           "answer": "45p",
-          "distractors": ["40p", "25p", "50p"]
+          "distractors": ["40p", "25p", "50p"],
+          "whyRight": "Add the two big coins first: 20p + 20p = 40p. Then add the 5p: 40p + 5p = 45p.",
+          "whyNot": "40p leaves out the 5p coin. 25p counts only one of the 20p coins. 50p would need 10p at the end, not 5p."
         },
         {
           "ask": "Which two coins make 30p?",
           "answer": "20p and 10p",
-          "distractors": ["20p and 5p", "10p and 5p", "50p and 20p"]
+          "distractors": ["20p and 5p", "10p and 5p", "50p and 20p"],
+          "whyRight": "Add the two coins: 20p + 10p = 30p. That is 2 tens and 1 ten, which makes 3 tens.",
+          "whyNot": "20p and 5p make only 25p. 10p and 5p make only 15p. 50p and 20p make 70p, which is far too much."
         },
         {
           "ask": "Which coins make exactly 50p?",
@@ -294,47 +378,63 @@
             "20p, 20p and 5p",
             "10p, 10p and 20p",
             "20p, 10p and 5p"
-          ]
+          ],
+          "whyRight": "Add the coins: 20p + 20p = 40p, and 40p + 10p = 50p. That is exactly right.",
+          "whyNot": "20p, 20p and 5p make 45p. 10p, 10p and 20p make 40p. 20p, 10p and 5p make 35p. All three are less than 50p."
         },
         {
           "ask": "You buy a 7p sweet with a 10p coin. How much change do you get?",
           "answer": "3p",
           "distractors": ["17p", "7p", "2p"],
-          "model": "sweet"
+          "model": "sweet",
+          "whyRight": "Change is the money you get back. Count up from 7p to 10p: 8, 9, 10. That is 3 steps, so you get 3p.",
+          "whyNot": "17p comes from adding 10 and 7, but change is what is left. 7p is the cost of the sweet. 2p is one too few, because 7p + 2p is only 9p."
         },
         {
           "ask": "You pay 50p for a 35p apple. How much change do you get?",
           "answer": "15p",
           "distractors": ["25p", "85p", "5p"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Count up from 35p to 50p. Add 5p to get to 40p, then 10p to get to 50p. 5p + 10p = 15p.",
+          "whyNot": "25p is 10p too much, because 35p + 25p = 60p. 85p comes from adding the two amounts. 5p only gets you up to 40p, so you still need 10p more."
         },
         {
           "ask": "You pay £1 for a 60p comic. How much change do you get?",
           "answer": "40p",
           "distractors": ["30p", "50p", "60p"],
-          "model": "comic"
+          "model": "comic",
+          "whyRight": "£1 is 100p. 6 tens and 4 tens make 10 tens, so 60p + 40p = 100p. You get 40p back.",
+          "whyNot": "30p is too small, because 60p + 30p is only 90p. 50p is too big, because 60p + 50p is 110p. 60p is the cost of the comic, not the change."
         },
         {
           "ask": "How much is £5 + £2?",
           "answer": "£7",
-          "distractors": ["£3", "7p", "£52"]
+          "distractors": ["£3", "7p", "£52"],
+          "whyRight": "Both amounts are in pounds, so just add the numbers: 5 + 2 = 7. That makes £7.",
+          "whyNot": "£3 comes from taking away instead of adding. 7p has the right number, but it is in pence, not pounds. £52 puts the digits side by side without adding them."
         },
         {
           "ask": "How many 10p coins make £1?",
           "answer": "10",
           "distractors": ["100", "5", "20"],
-          "model": "ten-pence-coin"
+          "model": "ten-pence-coin",
+          "whyRight": "£1 is the same as 100p. Count in tens to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. That is 10 coins.",
+          "whyNot": "100 is how many 1p coins you need. 5 is how many 20p coins you need. 20 is how many 5p coins you need."
         },
         {
           "ask": "How much is 50p + 20p + 2p + 1p?",
           "answer": "73p",
-          "distractors": ["72p", "83p", "53p"]
+          "distractors": ["72p", "83p", "53p"],
+          "whyRight": "Add the biggest coins first: 50p + 20p = 70p. Then add 2p to make 72p, and 1p to make 73p.",
+          "whyNot": "72p leaves out the 1p coin. 53p leaves out the 20p coin. 83p has an extra ten that is not there."
         },
         {
           "ask": "A pen costs 25p. How much do 2 pens cost?",
           "answer": "50p",
           "distractors": ["27p", "45p", "52p"],
-          "model": "pen"
+          "model": "pen",
+          "whyRight": "2 pens cost 25p + 25p. The tens make 20 + 20 = 40 and the ones make 5 + 5 = 10. 40 + 10 = 50, so it is 50p.",
+          "whyNot": "27p adds 2 to the price instead of adding another 25p. 45p adds only 20p for the second pen. 52p is 2p too much."
         }
       ]
     },
@@ -353,55 +453,75 @@
           "ask": "How many minutes are in an hour?",
           "answer": "60",
           "distractors": ["100", "24", "30"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "The minute hand takes 60 minutes to go all the way round the clock. That is one hour.",
+          "whyNot": "100 is how many pence are in a pound. 24 is how many hours are in a day. 30 is only half an hour."
         },
         {
           "ask": "How many hours are in a day?",
           "answer": "24",
-          "distractors": ["12", "60", "7"]
+          "distractors": ["12", "60", "7"],
+          "whyRight": "A day has 24 hours. The hour hand goes round the clock twice, and 12 + 12 = 24.",
+          "whyNot": "12 is only one trip round the clock, which is half a day. 60 is how many minutes are in an hour. 7 is how many days are in a week."
         },
         {
           "ask": "How many minutes are in half an hour?",
           "answer": "30",
           "distractors": ["50", "15", "60"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "A whole hour is 60 minutes. Half of 60 is 30, because 30 + 30 = 60.",
+          "whyNot": "50 is half of 100, but an hour is 60 minutes. 15 is only a quarter of an hour. 60 is the whole hour."
         },
         {
           "ask": "How many minutes are in a quarter of an hour?",
           "answer": "15",
           "distractors": ["25", "4", "30"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "A whole hour is 60 minutes. Share 60 into 4 equal parts and each part is 15, because 15 + 15 + 15 + 15 = 60.",
+          "whyNot": "25 is a quarter of 100, but an hour is 60 minutes. 4 is how many quarters there are in an hour. 30 is half an hour."
         },
         {
           "ask": "How many minutes are in 2 hours?",
           "answer": "120",
           "distractors": ["200", "60", "100"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "One hour is 60 minutes. Two hours is 60 + 60 = 120 minutes.",
+          "whyNot": "60 is only one hour. 200 comes from counting an hour as 100 minutes, but it is 60. 100 is 20 minutes too short."
         },
         {
           "ask": "How many hours are in 2 days?",
           "answer": "48",
-          "distractors": ["24", "12", "36"]
+          "distractors": ["24", "12", "36"],
+          "whyRight": "One day is 24 hours. Two days is 24 + 24 = 48 hours.",
+          "whyNot": "24 is only one day. 12 is half a day. 36 is one day and a half."
         },
         {
           "ask": "Which is the longest time?",
           "answer": "1 hour",
-          "distractors": ["50 minutes", "45 minutes", "30 minutes"]
+          "distractors": ["50 minutes", "45 minutes", "30 minutes"],
+          "whyRight": "One hour is 60 minutes. 60 is more than 50, 45 or 30, so 1 hour is the longest.",
+          "whyNot": "50 minutes, 45 minutes and 30 minutes are all less than 60 minutes. The number 1 looks small, but it is counting hours, not minutes."
         },
         {
           "ask": "Which is the shortest time?",
           "answer": "20 minutes",
-          "distractors": ["half an hour", "1 hour", "40 minutes"]
+          "distractors": ["half an hour", "1 hour", "40 minutes"],
+          "whyRight": "Change them all to minutes. Half an hour is 30 minutes and 1 hour is 60 minutes. 20 minutes is less than 30, 40 or 60.",
+          "whyNot": "Half an hour is 30 minutes, which is 10 more than 20. 40 minutes is double 20 minutes. 1 hour is 60 minutes, even though the number 1 looks small."
         },
         {
           "ask": "Film A lasts 90 minutes. Film B lasts 1 hour. Which is longer?",
           "answer": "Film A",
-          "distractors": ["Film B", "Same length", "Can't tell"]
+          "distractors": ["Film B", "Same length", "Can't tell"],
+          "whyRight": "Change the hour to minutes first. 1 hour is 60 minutes. 90 minutes is more than 60 minutes, so Film A is longer.",
+          "whyNot": "Film B lasts only 60 minutes, which is 30 minutes less. The times are not the same length. We can tell, because we know how many minutes are in an hour."
         },
         {
           "ask": "Which of these would take the longest?",
           "answer": "A night's sleep",
-          "distractors": ["Brushing teeth", "Eating an apple", "Tying a shoe"]
+          "distractors": ["Brushing teeth", "Eating an apple", "Tying a shoe"],
+          "whyRight": "We sleep for many hours, all through the night. That is much longer than a job that takes minutes.",
+          "whyNot": "Brushing teeth takes about 2 minutes. Eating an apple takes a few minutes. Tying a shoe takes less than a minute. None of them takes hours."
         }
       ]
     },
@@ -419,52 +539,72 @@
         {
           "ask": "How many sides does a pentagon have?",
           "answer": "5",
-          "distractors": ["6", "4", "8"]
+          "distractors": ["6", "4", "8"],
+          "whyRight": "A pentagon is any flat shape with 5 straight sides. \"Pent\" means five.",
+          "whyNot": "A shape with 4 sides could be a square or a rectangle. A shape with 6 sides is a hexagon. A shape with 8 sides is an octagon."
         },
         {
           "ask": "How many vertices does a hexagon have?",
           "answer": "6",
-          "distractors": ["5", "8", "4"]
+          "distractors": ["5", "8", "4"],
+          "whyRight": "Vertices are corners, where two sides meet. A hexagon has 6 sides, so it has 6 vertices too.",
+          "whyNot": "A pentagon has 5 vertices. An octagon has 8 vertices. A square has 4 vertices."
         },
         {
           "ask": "How many vertices does a triangle have?",
           "answer": "3",
-          "distractors": ["4", "2", "6"]
+          "distractors": ["4", "2", "6"],
+          "whyRight": "Vertices are corners, where two sides meet. A triangle has 3 sides, so it has 3 vertices.",
+          "whyNot": "A shape with 4 vertices could be a square. A shape with 6 vertices is a hexagon. No shape with straight sides has just 2 vertices, because it could not close up."
         },
         {
           "ask": "How many sides does an octagon have?",
           "answer": "8",
-          "distractors": ["6", "10", "7"]
+          "distractors": ["6", "10", "7"],
+          "whyRight": "An octagon has 8 straight sides. Think of an octopus, which has 8 arms. \"Oct\" means eight.",
+          "whyNot": "A shape with 6 sides is a hexagon. A shape with 7 sides is a heptagon. A shape with 10 sides is a decagon."
         },
         {
           "ask": "Which shape has 4 sides and 4 vertices?",
           "answer": "Rectangle",
-          "distractors": ["Triangle", "Pentagon", "Circle"]
+          "distractors": ["Triangle", "Pentagon", "Circle"],
+          "whyRight": "Vertices are corners. A rectangle has 4 straight sides, and they meet at 4 corners.",
+          "whyNot": "A triangle has 3 sides and 3 vertices. A pentagon has 5 sides and 5 vertices. A circle is one curved line, so it has no vertices."
         },
         {
           "ask": "What 2-D shape is on each end of a cylinder?",
           "answer": "Circle",
-          "distractors": ["Square", "Triangle", "Rectangle"]
+          "distractors": ["Square", "Triangle", "Rectangle"],
+          "whyRight": "A cylinder is shaped like a tin of beans. Look at the top or the bottom and you see a round, flat circle.",
+          "whyNot": "A square, a triangle and a rectangle all have straight sides and corners. The ends of a cylinder are round, so none of those would fit."
         },
         {
           "ask": "What 2-D shape is every face of a cube?",
           "answer": "Square",
-          "distractors": ["Triangle", "Circle", "Hexagon"]
+          "distractors": ["Triangle", "Circle", "Hexagon"],
+          "whyRight": "A cube is shaped like a dice. It has 6 flat faces, and each one is a square of the same size.",
+          "whyNot": "A triangle has only 3 sides and a hexagon has 6, but each face of a cube has 4 equal sides. A circle is round, and a cube has no curved parts."
         },
         {
           "ask": "What 2-D shape are the sloping faces of a square-based pyramid?",
           "answer": "Triangle",
-          "distractors": ["Square", "Circle", "Rectangle"]
+          "distractors": ["Square", "Circle", "Rectangle"],
+          "whyRight": "The base sits flat on the ground. The other faces slope up and meet at a point, so each one is a triangle.",
+          "whyNot": "The square is the base at the bottom, not a sloping face. A rectangle would not come to a point at the top. A circle is curved, but this shape has only flat faces and straight edges."
         },
         {
           "ask": "Which capital letter has a vertical line of symmetry?",
           "answer": "A",
-          "distractors": ["F", "G", "J"]
+          "distractors": ["F", "G", "J"],
+          "whyRight": "A vertical line goes straight up and down. Fold A down the middle and the two halves match, like a mirror.",
+          "whyNot": "F has its arms on one side only. G has its opening on one side only. J has its hook on one side only. Fold them down the middle and the halves do not match."
         },
         {
           "ask": "Which capital letter does NOT have a vertical line of symmetry?",
           "answer": "R",
-          "distractors": ["A", "M", "T"]
+          "distractors": ["A", "M", "T"],
+          "whyRight": "Fold R down the middle. One side is a straight line, and the other side has a loop and a leg. The halves do not match.",
+          "whyNot": "A, M and T all have two matching halves. If you fold each one down the middle, the left side sits right on top of the right side."
         }
       ]
     },
@@ -482,52 +622,72 @@
         {
           "ask": "circle, square, circle, square, ... What comes next?",
           "answer": "circle",
-          "distractors": ["square", "triangle", "star"]
+          "distractors": ["square", "triangle", "star"],
+          "whyRight": "The pattern swaps between two shapes: circle, square, circle, square. After a square, it is time for a circle.",
+          "whyNot": "A square has just been, and the pattern never has two squares together. A triangle and a star are not in this pattern at all."
         },
         {
           "ask": "red, red, blue, red, red, blue, red, ... What comes next?",
           "answer": "red",
-          "distractors": ["blue", "green", "yellow"]
+          "distractors": ["blue", "green", "yellow"],
+          "whyRight": "The part that repeats is red, red, blue. The last red starts a new part, so the second red comes next.",
+          "whyNot": "Blue comes only after two reds, and we have had just one so far. Green and yellow are not in this pattern."
         },
         {
           "ask": "triangle, square, pentagon, ... What comes next?",
           "answer": "hexagon",
-          "distractors": ["octagon", "triangle", "circle"]
+          "distractors": ["octagon", "triangle", "circle"],
+          "whyRight": "Count the sides: a triangle has 3, a square has 4 and a pentagon has 5. The sides go up by 1, so we need 6 sides, and that is a hexagon.",
+          "whyNot": "An octagon has 8 sides, so it jumps too far. A triangle has 3 sides, but this pattern is growing, not starting again. A circle has no straight sides."
         },
         {
           "ask": "star, moon, sun, star, moon, ... What comes next?",
           "answer": "sun",
-          "distractors": ["star", "moon", "cloud"]
+          "distractors": ["star", "moon", "cloud"],
+          "whyRight": "The part that repeats is star, moon, sun. We have just had star, moon, so sun finishes it.",
+          "whyNot": "A star comes after the sun, not before it. A moon has just been. A cloud is not in this pattern."
         },
         {
           "ask": "big, small, small, big, small, small, big, ... What comes next?",
           "answer": "small",
-          "distractors": ["big", "medium", "tiny"]
+          "distractors": ["big", "medium", "tiny"],
+          "whyRight": "The part that repeats is big, small, small. The last big starts a new part, so small comes next.",
+          "whyNot": "Big comes only after two smalls. Medium and tiny are not in this pattern."
         },
         {
           "ask": "A, B, B, A, B, B, A, ... What comes next?",
           "answer": "B",
-          "distractors": ["A", "C", "AB"]
+          "distractors": ["A", "C", "AB"],
+          "whyRight": "The part that repeats is A, B, B. The last A starts a new part, so B comes next.",
+          "whyNot": "A comes only after two Bs. C is not in this pattern. AB is two letters together, but we need just one letter next."
         },
         {
           "ask": "1 dot, 2 dots, 3 dots, ... What comes next?",
           "answer": "4 dots",
-          "distractors": ["5 dots", "3 dots", "1 dot"]
+          "distractors": ["5 dots", "3 dots", "1 dot"],
+          "whyRight": "One more dot is added each time: 1, 2, 3. One more than 3 is 4, so there are 4 dots.",
+          "whyNot": "5 dots adds two more, so it misses out 4. 3 dots is what we have just had. 1 dot is where the pattern started, but this one keeps growing."
         },
         {
           "ask": "up, down, down, up, down, down, ... What comes next?",
           "answer": "up",
-          "distractors": ["down", "left", "right"]
+          "distractors": ["down", "left", "right"],
+          "whyRight": "The part that repeats is up, down, down. We have just had both downs, so a new part starts with up.",
+          "whyNot": "Down has already come twice, and the pattern never has three downs together. Left and right are not in this pattern."
         },
         {
           "ask": "cat, dog, fish, cat, dog, fish, cat, ... What comes next?",
           "answer": "dog",
-          "distractors": ["cat", "fish", "bird"]
+          "distractors": ["cat", "fish", "bird"],
+          "whyRight": "The part that repeats is cat, dog, fish. The last cat starts a new part, so dog comes next.",
+          "whyNot": "A cat has just been. A fish comes after the dog, so it is one step too far. A bird is not in this pattern."
         },
         {
           "ask": "square, square, circle, circle, square, square, circle, ... What comes next?",
           "answer": "circle",
-          "distractors": ["square", "triangle", "star"]
+          "distractors": ["square", "triangle", "star"],
+          "whyRight": "The shapes come in pairs: two squares, then two circles. We have had just one circle so far, so another circle comes next.",
+          "whyNot": "A square comes only after two circles. A triangle and a star are not in this pattern."
         }
       ]
     }

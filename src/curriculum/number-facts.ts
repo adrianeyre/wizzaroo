@@ -113,3 +113,74 @@ export const buildNumberFact = (
   const facts = listNumberFacts(skillId, answer);
   return facts[Math.floor(random() * facts.length)];
 };
+
+const countFrom = (start: number, count: number, step: 1 | -1): string =>
+  Array.from({ length: count }, (_, index) =>
+    String(start + step * (index + 1)),
+  ).join(", ");
+
+const placesMoved: Readonly<Record<number, string>> = {
+  10: "one place",
+  100: "two places",
+  1000: "three places",
+};
+
+const explainMixedFact = (fact: string): string | undefined => {
+  const brackets = /^\((\d+) \+ (\d+)\) ÷ (\d+)$/.exec(fact);
+  if (brackets !== null) {
+    const [left, right, divisor] = brackets.slice(1).map(Number);
+    const inside = left + right;
+    return `Work out the brackets first: ${String(left)} + ${String(right)} = ${String(inside)}. Then divide: ${String(inside)} ÷ ${String(divisor)} = ${String(inside / divisor)}.`;
+  }
+  const adding = /^(\d+) \+ (\d+) × (\d+)$/.exec(fact);
+  if (adding !== null) {
+    const [start, left, right] = adding.slice(1).map(Number);
+    const product = left * right;
+    return `Multiply before you add: ${String(left)} × ${String(right)} = ${String(product)}. Then ${String(start)} + ${String(product)} = ${String(start + product)}.`;
+  }
+  const subtracting = /^(\d+) × (\d+) − (\d+)$/.exec(fact);
+  if (subtracting !== null) {
+    const [left, right, taken] = subtracting.slice(1).map(Number);
+    const product = left * right;
+    return `Multiply before you subtract: ${String(left)} × ${String(right)} = ${String(product)}. Then ${String(product)} − ${String(taken)} = ${String(product - taken)}.`;
+  }
+  return undefined;
+};
+
+/** How to work out one of the sums above, in words for the Year that practises it. */
+export const explainNumberFact = (
+  skillId: NumberFactSkillId,
+  fact: string,
+  answer: number,
+): string => {
+  const mixed = explainMixedFact(fact);
+  if (mixed !== undefined) {
+    return mixed;
+  }
+  const [leftText, operator, rightText] = fact.split(" ");
+  const left = Number(leftText);
+  const right = Number(rightText);
+  if (skillId === "maths.multiply-divide-by-10-100-1000") {
+    return operator === "×"
+      ? `Multiplying by ${rightText} moves every digit ${placesMoved[right]} to the left, so ${fact} = ${String(answer)}.`
+      : `Dividing by ${rightText} moves every digit ${placesMoved[right]} to the right, so ${fact} = ${String(answer)}.`;
+  }
+  switch (operator) {
+    case "+": {
+      const larger = Math.max(left, right);
+      const smaller = Math.min(left, right);
+      return `Start at ${String(larger)} and count on ${String(smaller)}: ${countFrom(larger, smaller, 1)}.`;
+    }
+    case "−": {
+      if (left <= 10) {
+        return `Start at ${leftText} and count back ${rightText}: ${countFrom(left, right, -1)}.`;
+      }
+      const toTen = left - 10;
+      return `Go back to 10 first: ${leftText} − ${String(toTen)} = 10. Take away ${String(right - toTen)} more to get ${String(answer)}.`;
+    }
+    case "×":
+      return `${fact} means ${leftText} lots of ${rightText}, which make ${String(answer)}.`;
+    default:
+      return `${fact} asks how many ${rightText}s make ${leftText}. ${String(answer)} × ${rightText} = ${leftText}, so the answer is ${String(answer)}.`;
+  }
+};

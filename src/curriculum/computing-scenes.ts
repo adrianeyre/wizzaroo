@@ -1,3 +1,5 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
+
 export type ComputingDifficulty = 1 | 2 | 3;
 
 export const directions = ["up", "down", "left", "right"] as const;
@@ -323,7 +325,7 @@ export type ComputingScene =
 
 export type ComputingSceneKind = ComputingScene["kind"];
 
-export interface ComputingQuestion {
+export interface ComputingQuestion extends AnswerExplanation {
   ask: string;
   scene: ComputingScene;
   answer: string;

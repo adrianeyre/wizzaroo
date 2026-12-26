@@ -46,7 +46,8 @@ interface VoiceChoice {
  * The voices, in the order Settings shows them: UK voices first, then
  * Ireland's, then the two from the US. A many-speaker model's reader is
  * named here, as its model knows them only by a code: SEMAINE's actors by
- * the characters they played, and each VCTK reader by a name of our own.
+ * the characters they played, and each VCTK reader by a name of our own. Helen
+ * is also our name, for the model its maker calls Cori.
  */
 const voiceChoices: readonly VoiceChoice[] = [
   {
@@ -58,7 +59,7 @@ const voiceChoices: readonly VoiceChoice[] = [
   },
   {
     id: "cori-med",
-    name: "Cori",
+    name: "Helen",
     modelId: "cori-med",
     voice: "female",
     accent: "UK English (Southern England)",

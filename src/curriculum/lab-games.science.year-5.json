@@ -17,7 +17,9 @@
           "ask": "Why are saucepans made of metal?",
           "answer": "Conducts heat well",
           "distractors": ["It floats", "It is see-through", "It is very light"],
-          "model": "saucepan"
+          "model": "saucepan",
+          "whyRight": "Metal is a good thermal conductor, which means heat passes through it easily. The heat from the hob travels through the pan and cooks the food.",
+          "whyNot": "A saucepan does not need to float, and you can't see through metal. Many metal pans are quite heavy. None of these would help to heat the food."
         },
         {
           "ask": "Why are saucepan handles often made of plastic or wood?",
@@ -27,7 +29,9 @@
             "Shiny surface",
             "It is see-through"
           ],
-          "model": "saucepan"
+          "model": "saucepan",
+          "whyRight": "Plastic and wood are thermal insulators, so heat travels through them slowly. The handle stays cool enough to hold while the pan is hot.",
+          "whyNot": "Plastic and wood are not magnetic, and most handles are not see-through. A shiny surface might look nice, but it would not protect your hand from heat."
         },
         {
           "ask": "Why are the wires inside a cable made of copper?",
@@ -37,7 +41,9 @@
             "It is transparent",
             "It dissolves"
           ],
-          "model": "electric-cable"
+          "model": "electric-cable",
+          "whyRight": "Copper is a very good electrical conductor, so electricity flows through it easily. It also bends without snapping, which is useful in a cable.",
+          "whyNot": "Copper is not magnetic, you can't see through it and it doesn't dissolve in water. Even if it did any of those things, they wouldn't help to carry electricity."
         },
         {
           "ask": "Why is a plastic coating put around electrical wires?",
@@ -47,7 +53,9 @@
             "It is magnetic",
             "It is transparent"
           ],
-          "model": "electric-cable"
+          "model": "electric-cable",
+          "whyRight": "Electricity can't easily pass through plastic, so it is an electrical insulator. The coating keeps the electricity in the wire and protects people from shocks.",
+          "whyNot": "Plastic is a poor conductor of heat and is not magnetic. Some plastics are transparent, but seeing the wire is not what keeps people safe."
         },
         {
           "ask": "Why are windows made of glass?",
@@ -56,13 +64,17 @@
             "It is flexible",
             "It is magnetic",
             "It soaks up water"
-          ]
+          ],
+          "whyRight": "Transparent means that light passes straight through, so you can see clearly. Glass lets daylight in while keeping wind and rain out.",
+          "whyNot": "A window pane is stiff, not flexible. Glass is not magnetic, and it doesn't soak up water, which is why rain runs down it."
         },
         {
           "ask": "Why is wood a good material for a garden bench?",
           "answer": "Strong and rigid",
           "distractors": ["Transparent", "Very stretchy", "Absorbent"],
-          "model": "garden-bench"
+          "model": "garden-bench",
+          "whyRight": "A bench has to hold people's weight without bending or breaking. Wood is strong and rigid, so it keeps its shape.",
+          "whyNot": "Wood is not transparent and hardly stretches at all. It can absorb some water, but that is a problem for a garden bench, not a reason to choose it."
         },
         {
           "ask": "Why are raincoats made of plastic-coated fabric?",
@@ -72,7 +84,9 @@
             "It is magnetic",
             "It conducts heat"
           ],
-          "model": "raincoat"
+          "model": "raincoat",
+          "whyRight": "Waterproof means water can't pass through. The plastic coating makes rain run off, and the fabric underneath stays flexible and comfortable.",
+          "whyNot": "An absorbent material would soak up the rain and make you wet. The coat isn't magnetic, and conducting heat well would make you colder, not drier."
         },
         {
           "ask": "In a fair test, a plastic spoon stayed coolest in hot water. What does that show?",
@@ -82,7 +96,9 @@
             "Plastic is magnetic",
             "Plastic melts fast"
           ],
-          "model": "plastic-spoon"
+          "model": "plastic-spoon",
+          "whyRight": "The spoon stayed cool because heat travelled through it slowly. In a fair test everything else was the same, so this is evidence that plastic is a thermal insulator.",
+          "whyNot": "A conductor would have become hot quickly. This test measured temperature, so it tells us nothing about magnets. The spoon stayed cool and didn't melt."
         },
         {
           "ask": "A fair test showed kitchen roll soaked up the most water. What is it best used for?",
@@ -92,7 +108,9 @@
             "Building a roof",
             "An umbrella"
           ],
-          "model": "paper-towel"
+          "model": "paper-towel",
+          "whyRight": "The test showed that kitchen roll is very absorbent, meaning it soaks up liquid well. That is exactly the property you need for wiping up a spill.",
+          "whyNot": "A raincoat, a roof and an umbrella all have to keep water out. They need a waterproof material, which is the opposite of an absorbent one."
         },
         {
           "ask": "Why does a fridge magnet stick to a steel door but not a wooden one?",
@@ -102,7 +120,9 @@
             "Steel is softer",
             "Wood is heavier"
           ],
-          "model": "magnet"
+          "model": "magnet",
+          "whyRight": "Steel contains iron, and iron is attracted to magnets. That pull holds the magnet on the steel door, but wood isn't attracted at all.",
+          "whyNot": "Wood is not magnetic, which is why the magnet falls off it. Steel is harder than wood, not softer. How heavy a door is makes no difference to a magnet."
         }
       ]
     }

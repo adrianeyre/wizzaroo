@@ -15,42 +15,58 @@
         {
           "ask": "Takes in water from the soil",
           "answer": "Roots",
-          "distractors": ["Stem", "Leaves", "Flowers"]
+          "distractors": ["Stem", "Leaves", "Flowers"],
+          "whyRight": "Roots spread out under the soil, where the water is. Tiny root hairs soak the water up so the plant can use it.",
+          "whyNot": "The stem carries water, but it does not collect it from the soil. Leaves make food and flowers make seeds. All of these are usually above the ground."
         },
         {
           "ask": "Holds the plant firmly in the ground",
           "answer": "Roots",
-          "distractors": ["Stem", "Leaves", "Flowers"]
+          "distractors": ["Stem", "Leaves", "Flowers"],
+          "whyRight": "Roots grow down and spread out in the soil. They grip it like an anchor, so the wind cannot easily blow the plant over.",
+          "whyNot": "The stem holds the plant upright, but it needs the roots to hold on to the ground. Leaves make food and flowers make seeds, so neither of them grips the soil."
         },
         {
           "ask": "Carries water up from the roots to the rest of the plant",
           "answer": "Stem",
-          "distractors": ["Roots", "Leaves", "Flowers"]
+          "distractors": ["Roots", "Leaves", "Flowers"],
+          "whyRight": "The stem has tiny tubes inside it, a bit like straws. Water moves up these tubes to the leaves and flowers.",
+          "whyNot": "Roots take the water in, but the stem carries it up the plant. Leaves use the water to make food. Flowers use some water too, but their job is making seeds."
         },
         {
           "ask": "Holds the leaves and flowers up towards the light",
           "answer": "Stem",
-          "distractors": ["Roots", "Leaves", "Flowers"]
+          "distractors": ["Roots", "Leaves", "Flowers"],
+          "whyRight": "The stem is the plant's support. It lifts the leaves up to the sunlight and holds the flowers where insects can find them.",
+          "whyNot": "Roots hold the plant in the ground, not up in the air. Leaves and flowers are the parts being held up, so they cannot be doing the holding."
         },
         {
           "ask": "Uses sunlight to make food for the plant",
           "answer": "Leaves",
-          "distractors": ["Roots", "Stem", "Flowers"]
+          "distractors": ["Roots", "Stem", "Flowers"],
+          "whyRight": "Leaves use sunlight, water and air to make food for the plant. That is why they are often called the plant's food factory.",
+          "whyNot": "Roots are in the dark soil, so they get no sunlight. The stem mainly gives support and carries water. Flowers are there to make seeds."
         },
         {
           "ask": "Wide and flat to catch as much light as possible",
           "answer": "Leaves",
-          "distractors": ["Roots", "Stem", "Flowers"]
+          "distractors": ["Roots", "Stem", "Flowers"],
+          "whyRight": "A leaf is wide and flat, so a lot of it faces the Sun. The more light it catches, the more food it can make.",
+          "whyNot": "Roots are thin and grow in the dark. A stem is usually long and narrow. Petals can be flat, but their job is to attract insects, not to catch light."
         },
         {
           "ask": "Bright and scented to attract insects",
           "answer": "Flowers",
-          "distractors": ["Roots", "Stem", "Leaves"]
+          "distractors": ["Roots", "Stem", "Leaves"],
+          "whyRight": "Insects notice the bright colours and sweet smell of flowers. When they visit, they carry pollen from flower to flower, which helps the plant to make seeds.",
+          "whyNot": "Roots are hidden under the soil, so insects cannot see their colour. Stems give support, and leaves make food. Most stems and leaves are plain green."
         },
         {
           "ask": "The part where seeds are made",
           "answer": "Flowers",
-          "distractors": ["Roots", "Stem", "Leaves"]
+          "distractors": ["Roots", "Stem", "Leaves"],
+          "whyRight": "Flowers make pollen and hold the parts that turn into seeds. After pollination, when pollen reaches the right part of a flower, seeds can form.",
+          "whyNot": "Roots take in water, stems give support and leaves make food. They keep the plant alive, but seeds form inside the flower."
         }
       ]
     },
@@ -68,27 +84,37 @@
         {
           "ask": "Which one is NOT attracted to a magnet?",
           "answer": "Plastic ruler",
-          "distractors": ["Iron nail", "Steel paperclip", "Steel pin"]
+          "distractors": ["Iron nail", "Steel paperclip", "Steel pin"],
+          "whyRight": "A magnet attracts things made of iron or steel. Plastic is not a metal at all, so the magnet does not pull on it.",
+          "whyNot": "The nail is iron, and iron is magnetic. The paperclip and the pin are steel. Steel is made mostly of iron, so a magnet pulls on them too."
         },
         {
           "ask": "Which one IS attracted to a magnet?",
           "answer": "Iron nail",
-          "distractors": ["Wooden spoon", "Glass marble", "Rubber band"]
+          "distractors": ["Wooden spoon", "Glass marble", "Rubber band"],
+          "whyRight": "Iron is a magnetic material, which means a magnet pulls on it. So an iron nail jumps to the magnet.",
+          "whyNot": "Wood, glass and rubber are not magnetic materials. A magnet will not pull on the spoon, the marble or the rubber band."
         },
         {
           "ask": "Which of these metals is NOT magnetic?",
           "answer": "Copper",
-          "distractors": ["Iron", "Steel", "Nickel"]
+          "distractors": ["Iron", "Steel", "Nickel"],
+          "whyRight": "Copper is a metal, but a magnet does not attract it. Only a few metals are magnetic, and copper is not one of them.",
+          "whyNot": "Iron and nickel are two of the few metals that are magnetic. Steel is made mostly of iron, so it is magnetic as well."
         },
         {
           "ask": "Which metal object will a magnet NOT pick up?",
           "answer": "Aluminium can",
-          "distractors": ["Iron nail", "Steel paperclip", "Iron bolt"]
+          "distractors": ["Iron nail", "Steel paperclip", "Iron bolt"],
+          "whyRight": "Aluminium is a light metal that is not magnetic. That is why a magnet can help to sort steel cans from aluminium ones for recycling.",
+          "whyNot": "The nail and the bolt are iron, which is magnetic. The paperclip is steel, and steel is made mostly of iron. A magnet picks up all three."
         },
         {
           "ask": "Which force can act without touching the object?",
           "answer": "Magnetic force",
-          "distractors": ["Push on a door", "Kicking a ball", "Friction"]
+          "distractors": ["Push on a door", "Kicking a ball", "Friction"],
+          "whyRight": "A magnet can pull or push from a short distance away. You can see a paperclip jump to a magnet before the two touch.",
+          "whyNot": "You have to touch a door to push it, and your foot must touch the ball to kick it. Friction happens when two surfaces rub, so they have to be touching too."
         },
         {
           "ask": "Which one is NOT true about magnets?",
@@ -97,17 +123,23 @@
             "Like poles repel",
             "Unlike poles attract",
             "Magnets have 2 poles"
-          ]
+          ],
+          "whyRight": "Like poles means two poles that are the same, such as north and north. They repel, or push apart, so saying that they attract is not true.",
+          "whyNot": "The other three are all true facts. Like poles repel. Unlike poles, such as north and south, attract. Every magnet has 2 poles, called north and south."
         },
         {
           "ask": "Which surface would a fridge magnet NOT stick to?",
           "answer": "Wooden door",
-          "distractors": ["Steel fridge", "Iron gate", "Steel cabinet"]
+          "distractors": ["Steel fridge", "Iron gate", "Steel cabinet"],
+          "whyRight": "Wood is not a magnetic material. The magnet cannot pull on the door, so it falls off.",
+          "whyNot": "The fridge and the cabinet are steel, and the gate is iron. Iron and steel are both magnetic, so a fridge magnet would stick to all three."
         },
         {
           "ask": "Which is the only one a magnet will NOT attract?",
           "answer": "Gold ring",
-          "distractors": ["Iron filings", "Steel pin", "Steel needle"]
+          "distractors": ["Iron filings", "Steel pin", "Steel needle"],
+          "whyRight": "Gold is a metal, but it is not magnetic. A magnet does not pull on a gold ring.",
+          "whyNot": "Iron filings are tiny bits of iron, which is magnetic. The pin and the needle are steel, which is made mostly of iron. A magnet attracts all of these."
         }
       ]
     },
@@ -125,45 +157,61 @@
         {
           "ask": "We need light to be able to see things.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "We see an object when light bounces off it and into our eyes. With no light, nothing reaches our eyes to show us the object.",
+          "whyNot": "It can seem as if we see in the dark, but there is usually a little light from the Moon, a street lamp or a gap under the door. With no light at all, we would see nothing."
         },
         {
           "ask": "Dark is when there is no light.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Dark is not a thing by itself. It is just what we call it when light is missing. When you switch a lamp on, the dark goes.",
+          "whyNot": "Dark can feel like something that fills a room, but nothing is being added. The light has been blocked or switched off, and dark is what is left."
         },
         {
           "ask": "The Moon is a source of light.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "moon"
+          "model": "moon",
+          "whyRight": "The Moon does not make its own light. Sunlight hits the Moon and is reflected, which means it bounces off, towards us.",
+          "whyNot": "The Moon looks bright at night, so it is easy to think it shines by itself. A light source makes its own light, like the Sun or a torch. The Moon only reflects sunlight."
         },
         {
           "ask": "A shadow forms when an opaque object blocks light.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Opaque means that light cannot get through. The object stops the light, so there is a dark patch behind it. That patch is the shadow.",
+          "whyNot": "Light travels in straight lines and does not bend round to fill the space behind an object. So a dark shape has to form where the light is blocked."
         },
         {
           "ask": "It is safe to look straight at the Sun if you squint.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "sun"
+          "model": "sun",
+          "whyRight": "The Sun is so bright that it can damage your eyes for ever. Squinting still lets some of its strong light in, so it is not safe.",
+          "whyNot": "Squinting makes the Sun feel less bright, so it can seem safe. But its light can still hurt the inside of your eyes. Even sunglasses do not make it safe to look straight at the Sun."
         },
         {
           "ask": "Light can pass straight through an opaque object.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Opaque objects block light. Wood, metal and brick are opaque, so you cannot see through them and they make dark shadows.",
+          "whyNot": "Light passes straight through transparent things, such as clear glass. Opaque is the opposite word. It means that no light gets through."
         },
         {
           "ask": "Your eyes can see things in a room with no light at all.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Your eyes need light to go into them. If there is no light at all, nothing can bounce off the things in the room and reach your eyes.",
+          "whyNot": "After a while in a dim room you start to see more. That is because your eyes get better at using a little light. If there were none at all, waiting would not help."
         },
         {
           "ask": "A mirror reflects light.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "mirror"
+          "model": "mirror",
+          "whyRight": "A mirror is very smooth and shiny. Light reflects, or bounces off it, so neatly that you can see a picture of yourself.",
+          "whyNot": "A mirror does not soak the light up or let it straight through. If it did, you would see a dark shape or the wall behind it, not your own face."
         }
       ]
     },
@@ -181,46 +229,62 @@
         {
           "ask": "Animals cannot make their own ___, so they must eat.",
           "answer": "Food",
-          "distractors": ["Bones", "Muscles", "Blood"]
+          "distractors": ["Bones", "Muscles", "Blood"],
+          "whyRight": "Plants can make food using sunlight, but animals cannot. Animals get their food by eating plants or other animals.",
+          "whyNot": "An animal's body does make its own bones, muscles and blood. It needs food to do it, though, and that food has to be eaten."
         },
         {
           "ask": "Your skull protects your ___.",
           "answer": "Brain",
           "distractors": ["Heart", "Lungs", "Stomach"],
-          "model": "skull"
+          "model": "skull",
+          "whyRight": "Your skull is the hard bone around your head. Your brain is soft, so it needs a strong case to keep it safe.",
+          "whyNot": "Your heart and lungs are in your chest, where your ribs protect them. Your stomach is lower down, below your lungs. None of these is inside your head."
         },
         {
           "ask": "Your ribs protect your heart and ___.",
           "answer": "Lungs",
           "distractors": ["Brain", "Eyes", "Teeth"],
-          "model": "ribcage"
+          "model": "ribcage",
+          "whyRight": "Your ribs make a cage of bone around your chest. Your heart and your lungs, which you breathe with, are both inside it.",
+          "whyNot": "Your brain is protected by your skull, and your eyes sit in holes in your skull. Your teeth are in your mouth. None of these is inside your chest."
         },
         {
           "ask": "Muscles ___ on bones to make them move.",
           "answer": "Pull",
-          "distractors": ["Push", "Melt", "Grow"]
+          "distractors": ["Push", "Melt", "Grow"],
+          "whyRight": "Muscles are joined to bones. When a muscle contracts, it gets shorter and pulls on the bone, so that part of your body moves.",
+          "whyNot": "Muscles can only pull. They cannot push, so many work in pairs that pull in opposite ways. Muscles do not melt on bones, and growing is much too slow to move them."
         },
         {
           "ask": "Your skeleton holds your body up and gives it ___.",
           "answer": "Support",
           "distractors": ["Food", "Light", "Water"],
-          "model": "skeleton"
+          "model": "skeleton",
+          "whyRight": "Support means holding something up. Without a skeleton your body would be soft and floppy, and you could not stand.",
+          "whyNot": "Food and water come from what you eat and drink. Light comes from things like the Sun. Your bones cannot give you any of these."
         },
         {
           "ask": "Meat, fish and beans help our bodies grow and repair because they contain ___.",
           "answer": "Protein",
-          "distractors": ["Sugar", "Salt", "Air"]
+          "distractors": ["Sugar", "Salt", "Air"],
+          "whyRight": "Protein is a nutrient, which means something in food that your body needs. Your body uses it to build and repair parts such as muscles.",
+          "whyNot": "Sugar gives you energy, but it does not build muscles. Your body needs only a little salt. Air is something you breathe in, not something you eat."
         },
         {
           "ask": "A worm has no skeleton, so it uses ___ to move.",
           "answer": "Muscles",
           "distractors": ["Bones", "Shells", "Wings"],
-          "model": "earthworm"
+          "model": "earthworm",
+          "whyRight": "A worm squeezes and stretches its muscles in turn. This makes its body long, then short, and pushes it through the soil.",
+          "whyNot": "A worm has no bones, because bones are parts of a skeleton. It has no shell and no wings either, so it could not use those to move."
         },
         {
           "ask": "Eating the right ___ of each type of food helps keep us healthy.",
           "answer": "Amount",
-          "distractors": ["Colour", "Shape", "Smell"]
+          "distractors": ["Colour", "Shape", "Smell"],
+          "whyRight": "A balanced diet means eating enough of each type of food, but not too much of any. Your body needs lots of some foods and only a little of others.",
+          "whyNot": "Eating fruit and vegetables of many colours is good, but that is not what the word right means here. The shape and smell of food do not decide how healthy it is."
         }
       ]
     },
@@ -238,42 +302,58 @@
         {
           "ask": "Seed → Germination → Seedling → ?",
           "answer": "Adult plant",
-          "distractors": ["Seed dispersal", "Fruit grows", "Pollination"]
+          "distractors": ["Seed dispersal", "Fruit grows", "Pollination"],
+          "whyRight": "A seedling is a very young plant. With light, water and air it keeps growing until it is an adult plant.",
+          "whyNot": "Seed dispersal, fruit and pollination all come later. They need flowers, and a plant only makes flowers when it is grown up."
         },
         {
           "ask": "Seedling → Adult plant → Flowers open → ?",
           "answer": "Pollination",
-          "distractors": ["Germination", "Seed dispersal", "Seedling"]
+          "distractors": ["Germination", "Seed dispersal", "Seedling"],
+          "whyRight": "When the flowers are open, insects or the wind can move pollen between them. This is called pollination, and it comes next.",
+          "whyNot": "Germination is when a seed starts to grow, so it has already happened. The seedling stage is over too. Seeds must form before they can be spread, so seed dispersal is later."
         },
         {
           "ask": "Flowers open → Pollination → ?",
           "answer": "Seeds form",
-          "distractors": ["Germination", "Seed dispersal", "Seedling"]
+          "distractors": ["Germination", "Seed dispersal", "Seedling"],
+          "whyRight": "Pollination is when pollen reaches the right part of a flower. After that, the flower can start to make seeds.",
+          "whyNot": "Seed dispersal means spreading seeds, so the seeds must form first. Germination is when a seed starts to grow, and then comes the seedling. Both of those are later."
         },
         {
           "ask": "Bee visits flower → Pollen sticks to bee → Bee flies to another flower → ?",
           "answer": "Pollination",
-          "distractors": ["Germination", "Seed dispersal", "Leaves grow"]
+          "distractors": ["Germination", "Seed dispersal", "Leaves grow"],
+          "whyRight": "The bee carries pollen on its hairy body. When some rubs off on the next flower, that flower is pollinated.",
+          "whyNot": "Germination is when a seed starts to grow. Seed dispersal is when seeds are spread to new places. Leaves grow with the help of light and water, not because a bee visits."
         },
         {
           "ask": "Pollination → Seeds form → Fruit grows → ?",
           "answer": "Seed dispersal",
-          "distractors": ["Pollination", "Flowers open", "Seedling"]
+          "distractors": ["Pollination", "Flowers open", "Seedling"],
+          "whyRight": "The fruit protects the seeds until they are ready. Then animals, wind or water carry them away. This is called seed dispersal.",
+          "whyNot": "The flowers have already opened and been pollinated, because the seeds have formed. A seedling can only grow after a seed has been spread and has started to grow."
         },
         {
           "ask": "Seeds form → Seed dispersal → Seed lands in soil → ?",
           "answer": "Germination",
-          "distractors": ["Pollination", "Flowers open", "Fruit grows"]
+          "distractors": ["Pollination", "Flowers open", "Fruit grows"],
+          "whyRight": "Germination is when a seed starts to grow. In damp, warm soil the seed splits open and a tiny root pushes out.",
+          "whyNot": "This seed has only just landed in the soil. It must grow into an adult plant before its flowers can open. Pollination and fruit come after the flowers."
         },
         {
           "ask": "Dandelion flower → Fluffy seed head → ?",
           "answer": "Wind blows seeds",
-          "distractors": ["Flower reopens", "Pollen forms", "Roots grow up"]
+          "distractors": ["Flower reopens", "Pollen forms", "Roots grow up"],
+          "whyRight": "Each dandelion seed has a fluffy top like a tiny parachute. The wind catches it and carries the seed to a new place.",
+          "whyNot": "A dandelion flower makes pollen before the fluffy seed head appears. By now the flower has finished, so it does not open again. Roots grow down, not up."
         },
         {
           "ask": "Bird eats berry → Bird flies far away → ?",
           "answer": "Seed is dropped",
-          "distractors": ["Berry grows back", "Pollination", "Flower opens"]
+          "distractors": ["Berry grows back", "Pollination", "Flower opens"],
+          "whyRight": "The bird eats the berry, but the hard seeds inside are not digested. They come out in its droppings far away, where they may grow.",
+          "whyNot": "The berry has been eaten, so it cannot grow back. Pollination and flowers opening both happen before a berry forms, not after a bird has eaten it."
         }
       ]
     },
@@ -291,42 +371,58 @@
         {
           "ask": "I am made of grains stuck together. I crumble when rubbed. Water soaks into me. What am I?",
           "answer": "Sandstone",
-          "distractors": ["Granite", "Slate", "Marble"]
+          "distractors": ["Granite", "Slate", "Marble"],
+          "whyRight": "Sandstone is made of grains of sand pressed together. Water can soak into the tiny gaps between the grains, and rubbing makes the grains come loose.",
+          "whyNot": "Granite is very hard and made of crystals. Slate is smooth and splits into flat sheets. Marble is hard and does not crumble when you rub it."
         },
         {
           "ask": "I am hard with sparkly crystals. Water does not soak in. Kerbs are made of me. What am I?",
           "answer": "Granite",
-          "distractors": ["Chalk", "Sandstone", "Soil"]
+          "distractors": ["Chalk", "Sandstone", "Soil"],
+          "whyRight": "Granite is made of crystals that lock tightly together. This makes it very hard and stops water soaking in, so it is good for kerbs.",
+          "whyNot": "Chalk is soft and white. Sandstone is grainy and lets water soak in. Soil is loose bits, so you could not make a kerb from it."
         },
         {
           "ask": "I am soft and white. You can draw on a pavement with me. What am I?",
           "answer": "Chalk",
-          "distractors": ["Granite", "Slate", "Marble"]
+          "distractors": ["Granite", "Slate", "Marble"],
+          "whyRight": "Chalk is a soft white rock. Little bits rub off when you press it on the pavement, and that leaves a mark.",
+          "whyNot": "Granite is hard and speckled. Slate is usually dark grey. Marble can be white, but it is too hard to draw with."
         },
         {
           "ask": "I split into thin, flat sheets. I am used to make roof tiles. What am I?",
           "answer": "Slate",
-          "distractors": ["Chalk", "Sandstone", "Granite"]
+          "distractors": ["Chalk", "Sandstone", "Granite"],
+          "whyRight": "Slate is made of thin layers, so it splits into flat sheets. It does not let water in, which makes it good for roofs.",
+          "whyNot": "Chalk is too soft and would wear away. Sandstone and granite are often used for building, but they do not split into such thin, flat sheets."
         },
         {
           "ask": "I am tiny bits of rock mixed with rotted plants and animals. Plants grow in me. What am I?",
           "answer": "Soil",
-          "distractors": ["Sand", "Chalk", "Granite"]
+          "distractors": ["Sand", "Chalk", "Granite"],
+          "whyRight": "Soil is a mixture of tiny bits of rock and rotted plants and animals. The rotted bits give plants some of the things they need to grow.",
+          "whyNot": "Sand is only tiny bits of rock, with very little rotted material in it. Chalk and granite are solid rocks, not a mixture of loose bits."
         },
         {
           "ask": "I was once a living thing. Over millions of years I turned to rock. What am I?",
           "answer": "Fossil",
-          "distractors": ["Crystal", "Pebble", "Soil"]
+          "distractors": ["Crystal", "Pebble", "Soil"],
+          "whyRight": "A fossil forms when a dead plant or animal is buried under mud and sand. Over millions of years it turns to rock and keeps its shape.",
+          "whyNot": "A crystal grows from minerals and was never alive. A pebble is a small, smooth stone. Soil is loose and has not turned to rock."
         },
         {
           "ask": "I am the rotting remains of plants and animals found in soil. What am I?",
           "answer": "Organic matter",
-          "distractors": ["Sand", "Gravel", "Clay"]
+          "distractors": ["Sand", "Gravel", "Clay"],
+          "whyRight": "Organic matter comes from things that were once alive. As leaves and dead animals rot, they make the soil rich for plants.",
+          "whyNot": "Sand, gravel and clay are all bits of rock of different sizes. They are found in soil, but they do not come from dead plants and animals."
         },
         {
           "ask": "I am a soil with very tiny bits. I am sticky when wet and hold lots of water. What am I?",
           "answer": "Clay soil",
-          "distractors": ["Sandy soil", "Gravel", "Pebbles"]
+          "distractors": ["Sandy soil", "Gravel", "Pebbles"],
+          "whyRight": "The bits in clay are so tiny that they pack closely together. This makes clay soil sticky, and water drains away slowly.",
+          "whyNot": "Sandy soil has bigger grains, so water runs through it quickly. Gravel and pebbles are small stones with large gaps between them, and they are not sticky."
         }
       ]
     },
@@ -344,12 +440,16 @@
         {
           "ask": "What will happen if you hold the north pole of a magnet near the south pole of another?",
           "answer": "They attract",
-          "distractors": ["They repel", "Nothing happens", "They get hot"]
+          "distractors": ["They repel", "Nothing happens", "They get hot"],
+          "whyRight": "A north pole and a south pole are unlike, or different, poles. Unlike poles attract, so the magnets pull together.",
+          "whyNot": "Magnets repel when two poles are the same, such as north and north. Something always happens when strong poles are close together, but it does not make them hot."
         },
         {
           "ask": "What will happen if you push two north poles towards each other?",
           "answer": "They repel",
-          "distractors": ["They attract", "Nothing happens", "They lose power"]
+          "distractors": ["They attract", "Nothing happens", "They lose power"],
+          "whyRight": "Two north poles are like poles, which means they are the same. Like poles repel, so you can feel them pushing apart.",
+          "whyNot": "Magnets attract when the poles are different, such as north and south. You can feel the push, so something is happening. Pushing them together once does not use up their power."
         },
         {
           "ask": "What happens when you bring a magnet close to, but not touching, a steel paperclip?",
@@ -359,13 +459,17 @@
             "Nothing happens",
             "It gets heavier"
           ],
-          "model": "paper-clip"
+          "model": "paper-clip",
+          "whyRight": "Steel is magnetic, and a magnet can pull without touching. The paperclip slides or jumps across the gap to the magnet.",
+          "whyNot": "Only another magnet can be pushed away. Something does happen, because magnetic force works across a small gap. The paperclip does not get heavier, as nothing is added to it."
         },
         {
           "ask": "What will happen if you hold a magnet next to a plastic cup?",
           "answer": "Nothing happens",
           "distractors": ["It is pulled in", "It is pushed away", "It breaks"],
-          "model": "plastic-cup"
+          "model": "plastic-cup",
+          "whyRight": "Plastic is not a magnetic material. The magnet does not pull or push on it, so the cup stays where it is.",
+          "whyNot": "A magnet pulls in iron and steel, but not plastic. It can only push away another magnet. Holding a magnet near a cup is not enough to break it."
         },
         {
           "ask": "What will happen if you roll a toy car on carpet instead of a smooth floor?",
@@ -375,7 +479,9 @@
             "It goes the same",
             "It speeds up"
           ],
-          "model": "toy-car"
+          "model": "toy-car",
+          "whyRight": "Carpet is rough, so it makes more friction. Friction is a force between two surfaces that slows things down, so the car stops sooner.",
+          "whyNot": "The car goes further on the smooth floor, where there is less friction. The two surfaces are different, so the distance changes. Friction slows a car down and does not speed it up."
         },
         {
           "ask": "What will happen if you slide a shoe across ice instead of grass?",
@@ -385,7 +491,9 @@
             "It stops at once",
             "It goes backwards"
           ],
-          "model": "shoe"
+          "model": "shoe",
+          "whyRight": "Ice is very smooth, so there is little friction. Friction is the force that slows sliding things down. With less of it, the shoe slides further.",
+          "whyNot": "Grass is rough, so that is where the shoe would stop sooner. On ice there is not enough friction to stop it at once. A shoe keeps going the way you pushed it, not backwards."
         },
         {
           "ask": "What will happen if you put a sheet of paper between a magnet and a steel paperclip?",
@@ -394,13 +502,17 @@
             "Not attracted",
             "It is pushed away",
             "The paper sticks"
-          ]
+          ],
+          "whyRight": "Magnetic force can pass through thin materials such as paper. The magnet still pulls the paperclip, even with the paper in the way.",
+          "whyNot": "Paper is too thin to block the magnet's pull. The magnet does not push steel away. Paper is not magnetic, so the magnet is not pulling on the paper itself."
         },
         {
           "ask": "What will happen if you stop pushing a heavy box across a rough floor?",
           "answer": "It stops",
           "distractors": ["It speeds up", "It keeps going", "It floats up"],
-          "model": "cardboard-box"
+          "model": "cardboard-box",
+          "whyRight": "A rough floor makes lots of friction. When you stop pushing, friction slows the box down and it stops almost at once.",
+          "whyNot": "The box needs a push to speed up, and you have stopped pushing. Friction stops it from keeping going. Gravity pulls it down, so it does not float up."
         }
       ]
     },
@@ -418,42 +530,58 @@
         {
           "ask": "The remains or print of a living thing from long ago, kept in rock",
           "answer": "Fossil",
-          "distractors": ["Crystal", "Soil", "Sediment"]
+          "distractors": ["Crystal", "Soil", "Sediment"],
+          "whyRight": "A fossil can be a bone or shell that has turned to rock, or a print such as a footprint. It tells us about living things from long ago.",
+          "whyNot": "A crystal is a shiny mineral that was never alive. Soil is loose material on the ground. Sediment is the mud and sand that can bury a living thing before it becomes a fossil."
         },
         {
           "ask": "Layers of sand, mud and tiny bits of rock that settle and build up",
           "answer": "Sediment",
-          "distractors": ["Fossil", "Crystal", "Pollen"]
+          "distractors": ["Fossil", "Crystal", "Pollen"],
+          "whyRight": "Sediment is mud, sand and tiny bits of rock that sink and settle in layers. Over a very long time it can be pressed into rock.",
+          "whyNot": "A fossil may be found inside the layers, but it is the remains of a living thing. A crystal is a mineral with flat sides. Pollen is a powder made by flowers."
         },
         {
           "ask": "Describes a rock that lets water soak into it",
           "answer": "Permeable",
-          "distractors": ["Impermeable", "Magnetic", "Opaque"]
+          "distractors": ["Impermeable", "Magnetic", "Opaque"],
+          "whyRight": "Permeable rocks have tiny gaps that let water in. Sandstone and chalk are permeable.",
+          "whyNot": "Impermeable is the opposite and means that water cannot soak in. Magnetic means that a magnet attracts it. Opaque means that light cannot get through."
         },
         {
           "ask": "Describes a rock that does not let water soak into it",
           "answer": "Impermeable",
-          "distractors": ["Permeable", "Transparent", "Magnetic"]
+          "distractors": ["Permeable", "Transparent", "Magnetic"],
+          "whyRight": "The start of the word, im, means not. So impermeable means not permeable, and water cannot soak in. Slate and granite are impermeable.",
+          "whyNot": "Permeable is the opposite and means that water can soak in. Transparent means that you can see through something. Magnetic means that a magnet attracts it."
         },
         {
           "ask": "Bits of dead plants and animals that rot into the soil",
           "answer": "Organic matter",
-          "distractors": ["Sediment", "Fossil", "Pollen"]
+          "distractors": ["Sediment", "Fossil", "Pollen"],
+          "whyRight": "Organic matter comes from living things. When leaves and dead creatures rot, they mix into the soil and help plants to grow.",
+          "whyNot": "Sediment is bits of rock, sand and mud. A fossil has been kept in rock instead of rotting away. Pollen is a powder made by flowers."
         },
         {
           "ask": "A scientist who studies fossils",
           "answer": "Palaeontologist",
-          "distractors": ["Botanist", "Astronaut", "Dentist"]
+          "distractors": ["Botanist", "Astronaut", "Dentist"],
+          "whyRight": "A palaeontologist digs up fossils and studies them. They help us to find out about dinosaurs and other life from long ago.",
+          "whyNot": "A botanist studies plants. An astronaut travels into space. A dentist looks after people's teeth."
         },
         {
           "ask": "The top layer of the ground, made of rock bits and organic matter",
           "answer": "Soil",
-          "distractors": ["Fossil", "Crystal", "Pebble"]
+          "distractors": ["Fossil", "Crystal", "Pebble"],
+          "whyRight": "Soil covers much of the land. It is made of tiny bits of rock mixed with rotted plants and animals, and plants grow in it.",
+          "whyNot": "A fossil is the remains of something that lived long ago. A crystal is a mineral with flat sides. A pebble is just one small stone, not a whole layer."
         },
         {
           "ask": "A natural solid material made of minerals, such as granite or chalk",
           "answer": "Rock",
-          "distractors": ["Soil", "Fossil", "Plastic"]
+          "distractors": ["Soil", "Fossil", "Plastic"],
+          "whyRight": "Rocks form naturally and are made of minerals. Granite and chalk look very different, but both are kinds of rock.",
+          "whyNot": "Soil is a loose mixture, not one solid material. A fossil is the remains of a living thing. Plastic is solid, but people make it, so it is not natural."
         }
       ]
     },
@@ -471,27 +599,37 @@
         {
           "ask": "Which surface reflects light best?",
           "answer": "Mirror",
-          "distractors": ["Black felt", "Wood", "Cardboard"]
+          "distractors": ["Black felt", "Wood", "Cardboard"],
+          "whyRight": "A mirror is very smooth and shiny. Almost all of the light bounces straight back off it, so you see a clear picture.",
+          "whyNot": "Black felt is dark and fuzzy, so it soaks up most of the light. Wood and cardboard are dull. They reflect some light, but not nearly as well as a mirror."
         },
         {
           "ask": "Which surface reflects the least light?",
           "answer": "Black velvet",
-          "distractors": ["Mirror", "Kitchen foil", "White paper"]
+          "distractors": ["Mirror", "Kitchen foil", "White paper"],
+          "whyRight": "Black velvet is dark and fuzzy. It soaks up nearly all of the light, so very little bounces back.",
+          "whyNot": "A mirror and kitchen foil are shiny, so they reflect lots of light. White paper is not shiny, but its pale colour still reflects much more light than black velvet."
         },
         {
           "ask": "Which is best for a cyclist to wear so they are easy to see at night?",
           "answer": "Reflective strip",
-          "distractors": ["Dark wool", "Black cotton", "Brown leather"]
+          "distractors": ["Dark wool", "Black cotton", "Brown leather"],
+          "whyRight": "A reflective strip bounces light from car headlights back towards the driver. It seems to glow, so the cyclist is easy to see.",
+          "whyNot": "Dark wool, black cotton and brown leather are all dark and dull. They soak up most of the light, so a driver would find them hard to see at night."
         },
         {
           "ask": "Which object will make the darkest shadow?",
           "answer": "Wooden block",
-          "distractors": ["Clear glass", "Tissue paper", "Cling film"]
+          "distractors": ["Clear glass", "Tissue paper", "Cling film"],
+          "whyRight": "Wood is opaque, which means no light gets through it. All of the light is blocked, so the shadow is very dark.",
+          "whyNot": "Clear glass and cling film let most of the light through, so their shadows are very faint. Tissue paper lets some light through, so its shadow is pale."
         },
         {
           "ask": "Which material lets the most light through?",
           "answer": "Clear glass",
-          "distractors": ["Tissue paper", "Cardboard", "Wood"]
+          "distractors": ["Tissue paper", "Cardboard", "Wood"],
+          "whyRight": "Clear glass is transparent, which means that light passes through it easily. That is why we use it for windows.",
+          "whyNot": "Tissue paper is translucent, so it lets through only some of the light. Cardboard and wood are opaque, so they block the light."
         },
         {
           "ask": "A torch shines on a toy. Where should the toy be to make the biggest shadow?",
@@ -500,17 +638,23 @@
             "Far from the torch",
             "Next to the wall",
             "Behind the torch"
-          ]
+          ],
+          "whyRight": "Light spreads out from the torch. When the toy is close, it blocks more of the light, so the shadow is bigger.",
+          "whyNot": "Far from the torch, or next to the wall, the toy blocks less of the light, so the shadow is smaller. Behind the torch no light hits the toy, so the torch makes no shadow of it at all."
         },
         {
           "ask": "On a sunny day, when is your shadow the longest?",
           "answer": "Early morning",
-          "distractors": ["Late morning", "Midday", "Early afternoon"]
+          "distractors": ["Late morning", "Midday", "Early afternoon"],
+          "whyRight": "Early in the morning the Sun is low in the sky. Its light hits you from the side, so your shadow stretches a long way.",
+          "whyNot": "At midday the Sun is at its highest, so your shadow is shortest. In the late morning and early afternoon the Sun is still quite high, so your shadow is short then too."
         },
         {
           "ask": "Which is the most dangerous to look straight at?",
           "answer": "The Sun",
-          "distractors": ["A night light", "A glow stick", "A candle"]
+          "distractors": ["A night light", "A glow stick", "A candle"],
+          "whyRight": "The Sun is far brighter than any light in your home. Looking straight at it can damage your eyes for ever, even if it does not hurt.",
+          "whyNot": "A night light and a glow stick give only a soft glow. A candle can burn you if you touch it, but its small flame is not nearly bright enough to harm your eyes like the Sun."
         }
       ]
     },
@@ -529,17 +673,27 @@
           "ask": "Which would you use to measure how tall a bean plant grows?",
           "answer": "Ruler",
           "distractors": ["Thermometer", "Stopwatch", "Weighing scales"],
-          "model": "bean-plant"
+          "model": "bean-plant",
+          "whyRight": "A ruler measures length in centimetres. Stand it by the plant and read the number level with the top.",
+          "whyNot": "A thermometer measures temperature. A stopwatch measures time. Weighing scales measure how heavy something is. None of these tells you a height."
         },
         {
           "ask": "To test if plants need light, what should be different for the two plants?",
           "answer": "Amount of light",
-          "distractors": ["Amount of water", "Size of pot", "Type of soil"]
+          "distractors": ["Amount of water", "Size of pot", "Type of soil"],
+          "whyRight": "In a fair test you change only the thing you are testing. This test is about light, so one plant gets light and the other does not.",
+          "whyNot": "If the water, the pot or the soil were different too, you could not tell which change made the difference. Those three need to be the same for both plants."
         },
         {
           "ask": "In a fair test of how water affects plant growth, what must stay the same?",
           "answer": "Amount of light",
-          "distractors": ["Amount of water", "Final height", "Number of leaves"]
+          "distractors": [
+            "Amount of water",
+            "Final height",
+            "Number of leaves"
+          ],
+          "whyRight": "This test is about water, so only the water should change. If one plant had more light as well, you would not know which one had made it grow.",
+          "whyNot": "The amount of water is what you are testing, so it has to be different. The final height and the number of leaves are results. You measure those at the end and do not control them."
         },
         {
           "ask": "A plant kept in a dark cupboard turns yellow and weak. What can you conclude?",
@@ -548,29 +702,39 @@
             "Plants need dark",
             "Plants need no water",
             "Soil is not needed"
-          ]
+          ],
+          "whyRight": "The cupboard had no light, so the plant could not make enough food. That is why it turned yellow and weak.",
+          "whyNot": "If plants needed the dark, this one would have been healthy. The only thing the cupboard took away was light. It tells us nothing about water or soil."
         },
         {
           "ask": "Which is the best way to record a plant's height each week?",
           "answer": "A table",
-          "distractors": ["A guess", "A poem", "A story"]
+          "distractors": ["A guess", "A poem", "A story"],
+          "whyRight": "A table has a neat place for each week and each height. It is easy to read, and you can use it to draw a graph.",
+          "whyNot": "A guess is not a measurement, so it may be wrong. A poem or a story might be fun to read, but it would be hard to find and compare the numbers."
         },
         {
           "ask": "How could you see water moving up a celery stalk?",
           "answer": "Coloured water",
           "distractors": ["Hot water", "Ice", "Fizzy water"],
-          "model": "celery"
+          "model": "celery",
+          "whyRight": "Food colouring turns the water bright. As the water moves up the tiny tubes in the stalk, the colour goes with it and you can see it.",
+          "whyNot": "Hot water and fizzy water are clear, so you could not see where they had gone. Ice is solid, so it cannot move up the stalk until it melts, and then it is clear too."
         },
         {
           "ask": "Which would help you see the tiny root hairs on a seedling?",
           "answer": "Magnifying glass",
           "distractors": ["Ruler", "Thermometer", "Stopwatch"],
-          "model": "seedling"
+          "model": "seedling",
+          "whyRight": "A magnifying glass makes tiny things look bigger. Root hairs are very thin, so it helps you to see them clearly.",
+          "whyNot": "A ruler measures length, a thermometer measures temperature and a stopwatch measures time. None of them makes small things look bigger."
         },
         {
           "ask": "Testing which surface lets a toy car go furthest, what must stay the same?",
           "answer": "The ramp height",
-          "distractors": ["Surface material", "Distance it goes", "The result"]
+          "distractors": ["Surface material", "Distance it goes", "The result"],
+          "whyRight": "If one ramp was higher, the car would start off faster and go further. Keeping the height the same makes it a fair test of the surfaces.",
+          "whyNot": "The surface is what you are testing, so it has to change. The distance is what you measure, and it gives you the result. Those can be different for each surface."
         }
       ]
     }

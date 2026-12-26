@@ -16,49 +16,65 @@
           "ask": "A snowy owl",
           "answer": "Polar",
           "distractors": ["Desert", "Ocean", "Woodland"],
-          "model": "snowy-owl"
+          "model": "snowy-owl",
+          "whyRight": "Snowy owls live in the cold, snowy Arctic. Their white feathers help them hide in the snow, and thick feathers keep them warm.",
+          "whyNot": "A desert is too hot and dry for a snowy owl. It is a bird, so it cannot live in the ocean. White feathers would be easy to spot in a woodland."
         },
         {
           "ask": "A camel",
           "answer": "Desert",
           "distractors": ["Polar", "Ocean", "Woodland"],
-          "model": "camel"
+          "model": "camel",
+          "whyRight": "Camels are suited to dry deserts. They can go a long time without water, and their wide feet do not sink into the sand.",
+          "whyNot": "Polar places are icy and the ocean is salt water, so a camel would not find what it needs. A woodland has trees and soft ground, not open sand."
         },
         {
           "ask": "A shark",
           "answer": "Ocean",
           "distractors": ["Desert", "Polar", "Woodland"],
-          "model": "shark"
+          "model": "shark",
+          "whyRight": "A shark is a fish. It has gills to breathe in water and fins to swim, so the ocean suits it.",
+          "whyNot": "Deserts and woodlands are on land, where a shark could not breathe. Polar is the name for the icy places, but most sharks live in warmer seas."
         },
         {
           "ask": "A squirrel",
           "answer": "Woodland",
           "distractors": ["Desert", "Ocean", "Polar"],
-          "model": "squirrel"
+          "model": "squirrel",
+          "whyRight": "Squirrels climb trees and eat nuts and seeds. A woodland gives them food and a safe place to nest.",
+          "whyNot": "A desert has very few trees. A squirrel cannot live in the ocean. Polar places are icy, with no trees to climb."
         },
         {
           "ask": "An arctic fox",
           "answer": "Polar",
           "distractors": ["Desert", "Woodland", "Ocean"],
-          "model": "arctic-fox"
+          "model": "arctic-fox",
+          "whyRight": "An arctic fox has thick fur to keep it warm. In winter its coat turns white, so it is hard to see in the snow.",
+          "whyNot": "Its thick fur would be far too hot in a desert. Other foxes live in woodlands, but this one is suited to snow. No fox lives in the ocean."
         },
         {
           "ask": "A fennec fox",
           "answer": "Desert",
           "distractors": ["Ocean", "Polar", "Woodland"],
-          "model": "fennec-fox"
+          "model": "fennec-fox",
+          "whyRight": "A fennec fox lives in the hot, sandy desert. Its huge ears let heat out, which helps it to stay cool.",
+          "whyNot": "Foxes live on land, not in the ocean. Those big ears would lose too much heat in icy polar places. A woodland is the home of the red fox."
         },
         {
           "ask": "A jellyfish",
           "answer": "Ocean",
           "distractors": ["Woodland", "Desert", "Polar"],
-          "model": "jellyfish"
+          "model": "jellyfish",
+          "whyRight": "A jellyfish has a soft body that floats in salt water. It would dry out on land, so it needs the ocean.",
+          "whyNot": "Woodlands and deserts are on land, where a jellyfish would dry out. Polar places are the icy lands where animals like snowy owls live."
         },
         {
           "ask": "A badger",
           "answer": "Woodland",
           "distractors": ["Ocean", "Polar", "Desert"],
-          "model": "badger"
+          "model": "badger",
+          "whyRight": "Badgers dig homes called setts under the trees. They find worms, roots and berries in the woodland.",
+          "whyNot": "A badger cannot live in the ocean. Polar ground is frozen, so it is too hard to dig. A desert is too dry for the worms that badgers eat."
         }
       ]
     },
@@ -76,42 +92,58 @@
         {
           "ask": "Which one has never been alive?",
           "answer": "Stone",
-          "distractors": ["Fallen leaf", "Feather", "Wooden log"]
+          "distractors": ["Fallen leaf", "Feather", "Wooden log"],
+          "whyRight": "A stone does not grow, feed or have young, and it never did. It was never part of a living thing.",
+          "whyNot": "A fallen leaf and a wooden log both came from living trees. A feather grew on a living bird. They are all from things that were once alive."
         },
         {
           "ask": "Which one is alive now?",
           "answer": "Growing daisy",
-          "distractors": ["Plastic flower", "Glass marble", "Metal key"]
+          "distractors": ["Plastic flower", "Glass marble", "Metal key"],
+          "whyRight": "A daisy that is growing is alive. It takes in water, makes its own food and can make seeds.",
+          "whyNot": "A plastic flower only looks like a plant. A glass marble and a metal key do not grow or feed. None of these has ever been alive."
         },
         {
           "ask": "Which one was once alive but is dead now?",
           "answer": "Dried leaf",
-          "distractors": ["Pebble", "Plastic cup", "Metal coin"]
+          "distractors": ["Pebble", "Plastic cup", "Metal coin"],
+          "whyRight": "The leaf was once part of a living plant. It is dry now and cannot grow any more, so it is dead.",
+          "whyNot": "A pebble, a plastic cup and a metal coin were never alive. Something must have been alive first to be dead."
         },
         {
           "ask": "Which one is NOT a living thing?",
           "answer": "Robot dog",
-          "distractors": ["Puppy", "Goldfish", "Oak tree"]
+          "distractors": ["Puppy", "Goldfish", "Oak tree"],
+          "whyRight": "A robot dog can move, but a battery makes it go. It does not eat, grow or have puppies, so it is not alive.",
+          "whyNot": "A puppy and a goldfish both eat and grow. An oak tree stays in one place, but it grows and makes acorns, so it is alive too."
         },
         {
           "ask": "Which of these was never part of a plant or an animal?",
           "answer": "Glass bottle",
-          "distractors": ["Cotton sock", "Wool jumper", "Wooden spoon"]
+          "distractors": ["Cotton sock", "Wool jumper", "Wooden spoon"],
+          "whyRight": "Glass is made by heating sand until it melts. Sand does not come from a plant or an animal.",
+          "whyNot": "Cotton grows on a plant. Wool is the hair of a sheep. Wood comes from a tree. These things all came from something living."
         },
         {
           "ask": "Which one is alive and can grow?",
           "answer": "Tadpole",
-          "distractors": ["Toy frog", "Rock", "Teddy bear"]
+          "distractors": ["Toy frog", "Rock", "Teddy bear"],
+          "whyRight": "A tadpole is a baby frog. It eats, moves and grows up, so it is alive.",
+          "whyNot": "A toy frog and a teddy bear look like animals, but they cannot eat or grow. A rock has never been alive."
         },
         {
           "ask": "Three of these were once alive. Which one never was?",
           "answer": "Plastic bag",
-          "distractors": ["Seashell", "Bone", "Pine cone"]
+          "distractors": ["Seashell", "Bone", "Pine cone"],
+          "whyRight": "Plastic is made by people in factories. A plastic bag was never a living thing or a part of one.",
+          "whyNot": "A seashell was made by a sea animal. A bone came from inside an animal's body. A pine cone grew on a pine tree."
         },
         {
           "ask": "Which one is living? The others are dead or were never alive.",
           "answer": "Bumblebee",
-          "distractors": ["Dead beetle", "Feather", "Metal can"]
+          "distractors": ["Dead beetle", "Feather", "Metal can"],
+          "whyRight": "A bumblebee flies, feeds on flowers and has young. These things show that it is living.",
+          "whyNot": "The dead beetle was alive once, but not now. The feather came from a bird but cannot grow by itself. The metal can was never alive."
         }
       ]
     },
@@ -129,45 +161,61 @@
         {
           "ask": "Plants need water to grow and stay healthy.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Plants take in water through their roots. Without it they droop, and in the end they die.",
+          "whyNot": "Think of a plant that nobody waters. It wilts, which means it goes floppy. This shows that plants do need water."
         },
         {
           "ask": "A plant will stay healthy if you keep it in a dark cupboard.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Plants need light to make their food. In a dark cupboard a plant goes pale and weak.",
+          "whyNot": "A plant may look fine for a day or two in the dark. After that it cannot make enough food, so it does not stay healthy."
         },
         {
           "ask": "A small seed can grow into a big plant.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "seed"
+          "model": "seed",
+          "whyRight": "A seed holds a tiny new plant and some food to start it off. With water, light and warmth it can grow very big.",
+          "whyNot": "Small seeds can surprise us. A huge oak tree starts from one little acorn, so a small seed does not mean a small plant."
         },
         {
           "ask": "A daffodil can grow from a bulb.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "daffodil"
+          "model": "daffodil",
+          "whyRight": "A bulb is like a fat, round bud under the ground with food stored inside. Daffodils and tulips grow from bulbs.",
+          "whyNot": "Many plants grow from seeds, but some can grow from bulbs too. If you plant a daffodil bulb in autumn, a daffodil comes up in spring."
         },
         {
           "ask": "Most plants grow best when it is freezing cold.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Most plants need to be warm enough to grow well. When it is freezing, the water in them can turn to ice and hurt them.",
+          "whyNot": "Some plants can live through the cold, but they hardly grow then. Most plants grow best in the warmer months of spring and summer."
         },
         {
           "ask": "Plants need light to grow well.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Plants use light to make their own food. That food helps them to grow strong.",
+          "whyNot": "A seed can sprout in the dark because it has food inside it. After that, the plant needs light or it goes pale and weak."
         },
         {
           "ask": "A bulb is a kind of animal egg.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "flower-bulb"
+          "model": "flower-bulb",
+          "whyRight": "A bulb is part of a plant. It stores food under the ground, and a new plant grows up from it.",
+          "whyNot": "A bulb is round and something new grows from it, so it can seem like an egg. But animals lay eggs, and bulbs come from plants."
         },
         {
           "ask": "Big plants never need water.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "All plants need water, however big they are. A big tree drinks lots of water through its long roots.",
+          "whyNot": "We do not often water big trees, but they still drink. Their roots reach deep down to find rain water in the soil."
         }
       ]
     },
@@ -185,43 +233,59 @@
         {
           "ask": "We wash our hands to get rid of ___.",
           "answer": "Germs",
-          "distractors": ["Muscles", "Bones", "Vitamins"]
+          "distractors": ["Muscles", "Bones", "Vitamins"],
+          "whyRight": "Germs are tiny living things, too small to see. Some can make us ill, and soap and water wash them away.",
+          "whyNot": "Muscles and bones are parts of your body, and you need them. Vitamins are good things in food. We would not want to wash those away!"
         },
         {
           "ask": "Running and jumping are kinds of ___.",
           "answer": "Exercise",
-          "distractors": ["Hygiene", "Food", "Water"]
+          "distractors": ["Hygiene", "Food", "Water"],
+          "whyRight": "Exercise means moving your body to keep it fit. Running and jumping make your heart beat faster.",
+          "whyNot": "Hygiene means keeping clean. Food and water are things that you eat and drink. Running and jumping are ways of moving."
         },
         {
           "ask": "All animals need food, water and ___ to stay alive.",
           "answer": "Air",
-          "distractors": ["Toys", "Sweets", "Shoes"]
+          "distractors": ["Toys", "Sweets", "Shoes"],
+          "whyRight": "Animals need air to breathe. They cannot live without food, water and air, so we call these basic needs.",
+          "whyNot": "Toys, sweets and shoes are nice to have. But wild animals live without them, so they are not needed to stay alive."
         },
         {
           "ask": "We should eat lots of fruit and ___ every day.",
           "answer": "Vegetables",
-          "distractors": ["Sweets", "Crisps", "Cake"]
+          "distractors": ["Sweets", "Crisps", "Cake"],
+          "whyRight": "Fruit and vegetables are full of vitamins. Vitamins help your body to grow and stay well.",
+          "whyNot": "Sweets and cake have lots of sugar, and crisps have lots of salt and fat. They are treats to eat now and then, not lots every day."
         },
         {
           "ask": "Brushing your teeth is part of good ___.",
           "answer": "Hygiene",
-          "distractors": ["Exercise", "Habitat", "Offspring"]
+          "distractors": ["Exercise", "Habitat", "Offspring"],
+          "whyRight": "Hygiene means keeping yourself clean. Brushing cleans food and germs off your teeth.",
+          "whyNot": "Exercise means moving to keep fit. A habitat is the place where something lives. Offspring are the young of an animal."
         },
         {
           "ask": "Exercise makes your heart and ___ stronger.",
           "answer": "Muscles",
-          "distractors": ["Hair", "Nails", "Germs"]
+          "distractors": ["Hair", "Nails", "Germs"],
+          "whyRight": "Muscles are the parts of your body that make you move. The more you use them, the stronger they get.",
+          "whyNot": "Hair and nails grow by themselves, and running does not make them stronger. Germs can make us ill, so they are not part of keeping fit."
         },
         {
           "ask": "We should only eat a small amount of ___ food.",
           "answer": "Sugary",
-          "distractors": ["Fresh", "Healthy", "Vegetable"]
+          "distractors": ["Fresh", "Healthy", "Vegetable"],
+          "whyRight": "Too much sugar is bad for your teeth and your body. That is why sugary food should be a small treat.",
+          "whyNot": "Fresh food, healthy food and vegetables are good for us. We should eat plenty of those, not just a small amount."
         },
         {
           "ask": "Fish need to live in ___.",
           "answer": "Water",
           "distractors": ["Sand", "Soil", "Grass"],
-          "model": "goldfish"
+          "model": "goldfish",
+          "whyRight": "Fish have gills, which take in air from the water. They cannot breathe on land.",
+          "whyNot": "Sand, soil and grass are all found on land. A fish would not be able to breathe there. Some fish rest on sand, but it is under the water."
         }
       ]
     },
@@ -240,44 +304,60 @@
           "ask": "Egg → Chick → ?",
           "answer": "Chicken",
           "distractors": ["Duckling", "Tadpole", "Egg"],
-          "model": "chick"
+          "model": "chick",
+          "whyRight": "A chick is a baby chicken. It grows bigger, gets new feathers and becomes an adult chicken.",
+          "whyNot": "A duckling is a baby duck. A tadpole is a baby frog. The egg comes first, before the chick hatches."
         },
         {
           "ask": "Frogspawn → Tadpole → Froglet → ?",
           "answer": "Frog",
           "distractors": ["Fish", "Lizard", "Caterpillar"],
-          "model": "tadpole"
+          "model": "tadpole",
+          "whyRight": "A froglet is a young frog that still has a bit of tail. The tail goes, and it becomes an adult frog.",
+          "whyNot": "A tadpole swims like a fish, but it does not become one. A lizard hatches from an egg looking like a tiny lizard. A caterpillar becomes a butterfly or moth."
         },
         {
           "ask": "Baby → Toddler → Child → Teenager → ?",
           "answer": "Adult",
-          "distractors": ["Baby", "Toddler", "Puppy"]
+          "distractors": ["Baby", "Toddler", "Puppy"],
+          "whyRight": "People keep growing until they are adults. An adult is a grown-up.",
+          "whyNot": "Baby and toddler come at the start, and people do not get younger. A puppy is a young dog, not a stage of a person's life."
         },
         {
           "ask": "Egg → Caterpillar → Chrysalis → ?",
           "answer": "Butterfly",
           "distractors": ["Bee", "Spider", "Worm"],
-          "model": "caterpillar"
+          "model": "caterpillar",
+          "whyRight": "Inside the chrysalis, the caterpillar's body changes. Then a butterfly comes out with wings.",
+          "whyNot": "A bee does not start as a caterpillar. A baby spider looks like a tiny spider. A worm stays a worm and never grows wings."
         },
         {
           "ask": "A kitten grows up. Kitten → ?",
           "answer": "Cat",
-          "distractors": ["Dog", "Rabbit", "Calf"]
+          "distractors": ["Dog", "Rabbit", "Calf"],
+          "whyRight": "A kitten is a baby cat. Baby animals grow up to be the same kind of animal as their parents.",
+          "whyNot": "A puppy grows into a dog. A baby rabbit is called a kit, and it grows into a rabbit. A calf is a baby cow."
         },
         {
           "ask": "A lamb grows up. Lamb → ?",
           "answer": "Sheep",
-          "distractors": ["Goat", "Cow", "Horse"]
+          "distractors": ["Goat", "Cow", "Horse"],
+          "whyRight": "A lamb is a baby sheep. It grows bigger and woollier until it is an adult sheep.",
+          "whyNot": "A baby goat is called a kid. A baby cow is called a calf. A baby horse is called a foal."
         },
         {
           "ask": "A foal grows up. Foal → ?",
           "answer": "Horse",
-          "distractors": ["Cow", "Sheep", "Dog"]
+          "distractors": ["Cow", "Sheep", "Dog"],
+          "whyRight": "A foal is a baby horse. It can stand up soon after it is born, and it grows into an adult horse.",
+          "whyNot": "A baby cow is called a calf. A baby sheep is called a lamb. A baby dog is called a puppy."
         },
         {
           "ask": "Egg → Duckling → ?",
           "answer": "Duck",
-          "distractors": ["Swan", "Hen", "Goose"]
+          "distractors": ["Swan", "Hen", "Goose"],
+          "whyRight": "A duckling is a baby duck. Its fluffy down changes to feathers as it grows up.",
+          "whyNot": "A baby swan is called a cygnet. A baby hen is called a chick. A baby goose is called a gosling."
         }
       ]
     },
@@ -295,42 +375,58 @@
         {
           "ask": "I hide under damp logs. I have a hard grey shell and 14 legs. What am I?",
           "answer": "Woodlouse",
-          "distractors": ["Butterfly", "Ladybird", "Bee"]
+          "distractors": ["Butterfly", "Ladybird", "Bee"],
+          "whyRight": "A woodlouse has a hard grey shell and 14 legs. It likes damp, dark places because its body dries out easily.",
+          "whyNot": "A butterfly, a ladybird and a bee are all insects. Insects have only 6 legs, and these ones have wings."
         },
         {
           "ask": "I wriggle through the soil. I have no legs and I eat dead leaves. What am I?",
           "answer": "Earthworm",
-          "distractors": ["Spider", "Beetle", "Ant"]
+          "distractors": ["Spider", "Beetle", "Ant"],
+          "whyRight": "An earthworm has a long, soft body and no legs. It eats dead leaves and helps to make the soil good for plants.",
+          "whyNot": "A spider has eight legs. Beetles and ants are insects, so they have six legs. Only the earthworm has no legs at all."
         },
         {
           "ask": "I spin a web in the corner of a shed. I have eight legs. What am I?",
           "answer": "Spider",
-          "distractors": ["Fly", "Ant", "Woodlouse"]
+          "distractors": ["Fly", "Ant", "Woodlouse"],
+          "whyRight": "A spider has eight legs and makes silk to spin a web. The web catches flies for it to eat.",
+          "whyNot": "A fly and an ant are insects, so they have six legs. A woodlouse has 14 legs. None of these three spins a web."
         },
         {
           "ask": "I carry a shell on my back and leave a slimy trail. What am I?",
           "answer": "Snail",
-          "distractors": ["Slug", "Beetle", "Worm"]
+          "distractors": ["Slug", "Beetle", "Worm"],
+          "whyRight": "A snail carries its shell wherever it goes and can hide inside. Its slime helps it to slide along.",
+          "whyNot": "A slug leaves slime too, but it has no shell to hide in. A beetle walks on six legs. A worm lives in the soil and has no shell."
         },
         {
           "ask": "I am red with black spots. I eat greenfly on leaves. What am I?",
           "answer": "Ladybird",
-          "distractors": ["Ant", "Wasp", "Moth"]
+          "distractors": ["Ant", "Wasp", "Moth"],
+          "whyRight": "Many ladybirds are red with black spots. They eat greenfly, so gardeners like them.",
+          "whyNot": "An ant is black, brown or red, but has no spots. A wasp has yellow and black stripes. Most moths are brown or grey, and many of them drink nectar."
         },
         {
           "ask": "I am a tiny, dark, damp home under a log for minibeasts. What am I?",
           "answer": "Microhabitat",
-          "distractors": ["Ocean", "Desert", "Mountain"]
+          "distractors": ["Ocean", "Desert", "Mountain"],
+          "whyRight": "Micro means very small, and a habitat is a place where things live. So a microhabitat is a very small home, like under a log.",
+          "whyNot": "An ocean, a desert and a mountain are all huge places. None of them could fit under a log."
         },
         {
           "ask": "I live in a hive and make honey from flower nectar. What am I?",
           "answer": "Honeybee",
-          "distractors": ["Wasp", "Fly", "Beetle"]
+          "distractors": ["Wasp", "Fly", "Beetle"],
+          "whyRight": "Honeybees collect nectar, a sweet juice from flowers. They take it back to the hive and turn it into honey.",
+          "whyNot": "A wasp has stripes like a bee, but wasps in this country do not make honey. Flies and beetles do not live in hives."
         },
         {
           "ask": "I have six legs. I live with thousands of others in a nest underground. What am I?",
           "answer": "Ant",
-          "distractors": ["Spider", "Snail", "Worm"]
+          "distractors": ["Spider", "Snail", "Worm"],
+          "whyRight": "Ants are insects with six legs. They live in big groups and work together to build a nest and find food.",
+          "whyNot": "A spider has eight legs and mostly lives alone. A snail and a worm have no legs at all."
         }
       ]
     },
@@ -353,13 +449,17 @@
             "It turns to water",
             "It turns to glass"
           ],
-          "model": "play-dough"
+          "model": "play-dough",
+          "whyRight": "Play dough is soft. When you press down on it, it spreads out and gets flatter.",
+          "whyNot": "Pushing down makes it lower, not taller. Squashing only changes its shape. It is still play dough, so it cannot turn into water or glass."
         },
         {
           "ask": "What will happen if you stretch an elastic band?",
           "answer": "It gets longer",
           "distractors": ["It gets shorter", "It turns to metal", "It melts"],
-          "model": "rubber-band"
+          "model": "rubber-band",
+          "whyRight": "Elastic is a stretchy material. When you pull both ends, the band gets longer and thinner.",
+          "whyNot": "Pulling makes things longer, not shorter. The band is still the same material, so it is not metal. It would need heat to melt."
         },
         {
           "ask": "What will happen if you let go of a stretched elastic band?",
@@ -369,13 +469,17 @@
             "It turns to glass",
             "It gets longer"
           ],
-          "model": "rubber-band"
+          "model": "rubber-band",
+          "whyRight": "Elastic goes back to its own shape when you stop pulling. That is why it holds things tightly.",
+          "whyNot": "It only stays stretched or gets longer while you are pulling it. Stretching changes its shape, not its material, so it cannot become glass."
         },
         {
           "ask": "What happens when you bend a metal paperclip?",
           "answer": "It stays bent",
           "distractors": ["It turns to plastic", "It melts", "It gets longer"],
-          "model": "paper-clip"
+          "model": "paper-clip",
+          "whyRight": "The thin metal is bendy, but it is not springy. When you bend it a lot, it keeps its new shape.",
+          "whyNot": "Bending changes the shape, not the material, so it stays metal. Metal needs great heat to melt. The wire is just as long as before."
         },
         {
           "ask": "What happens when you twist a wet cloth?",
@@ -385,7 +489,9 @@
             "It turns to rock",
             "It gets heavier"
           ],
-          "model": "wet-cloth"
+          "model": "wet-cloth",
+          "whyRight": "Twisting squeezes the cloth. There is less room inside for water, so the water drips out.",
+          "whyNot": "Water is leaving, so the cloth gets drier and lighter, not wetter or heavier. Twisting changes its shape, but it cannot turn cloth into rock."
         },
         {
           "ask": "What will happen if you try to bend a brick with your hands?",
@@ -395,7 +501,9 @@
             "It stretches",
             "It squashes flat"
           ],
-          "model": "brick"
+          "model": "brick",
+          "whyRight": "A brick is hard and stiff. Your hands are not strong enough to change its shape.",
+          "whyNot": "Bendy things like paper bend, and rubber stretches. Soft things like dough squash flat. A brick is not bendy, stretchy or soft."
         },
         {
           "ask": "What will happen if you squash a sponge and then let go?",
@@ -405,13 +513,17 @@
             "It turns hard",
             "It breaks into bits"
           ],
-          "model": "sponge"
+          "model": "sponge",
+          "whyRight": "A sponge is springy and full of little air holes. When you let go, the air goes back in and so does its shape.",
+          "whyNot": "Play dough stays flat, but a sponge does not. Squashing does not make it hard. It is too soft and bendy to break into bits."
         },
         {
           "ask": "What will happen if you twist a pipe cleaner?",
           "answer": "It stays twisted",
           "distractors": ["It turns to water", "It snaps in half", "It melts"],
-          "model": "pipe-cleaner"
+          "model": "pipe-cleaner",
+          "whyRight": "A pipe cleaner has thin metal wire inside. Wire keeps the shape that you twist it into.",
+          "whyNot": "Twisting cannot turn it into water, and only great heat could melt the wire. The wire is bendy, so one twist does not snap it."
         }
       ]
     },
@@ -429,42 +541,58 @@
         {
           "ask": "A diagram that shows what eats what.",
           "answer": "Food chain",
-          "distractors": ["Habitat", "Life cycle", "Microhabitat"]
+          "distractors": ["Habitat", "Life cycle", "Microhabitat"],
+          "whyRight": "A food chain shows who eats what, with arrows in between. One example is grass, then rabbit, then fox.",
+          "whyNot": "A habitat is a place where things live. A microhabitat is a very small one. A life cycle shows how a living thing grows and changes."
         },
         {
           "ask": "A place where an animal can hide and stay safe and dry.",
           "answer": "Shelter",
-          "distractors": ["Food chain", "Offspring", "Life cycle"]
+          "distractors": ["Food chain", "Offspring", "Life cycle"],
+          "whyRight": "A shelter keeps an animal safe from danger and bad weather. A fox's den is a shelter.",
+          "whyNot": "A food chain shows what eats what. Offspring are an animal's young. A life cycle shows how a living thing grows and changes."
         },
         {
           "ask": "Something that was once alive but is not alive now.",
           "answer": "Dead",
-          "distractors": ["Living", "Habitat", "Shelter"]
+          "distractors": ["Living", "Habitat", "Shelter"],
+          "whyRight": "Dead means it used to be alive, but it has stopped living. A dried leaf is dead.",
+          "whyNot": "Living things are alive now. A habitat is a place where things live. A shelter is a place to keep safe."
         },
         {
           "ask": "The place where a plant or animal lives.",
           "answer": "Habitat",
-          "distractors": ["Food chain", "Offspring", "Bulb"]
+          "distractors": ["Food chain", "Offspring", "Bulb"],
+          "whyRight": "A habitat is a natural home. It gives plants and animals the food, water and shelter they need.",
+          "whyNot": "A food chain shows what eats what. Offspring are the young of an animal or plant. A bulb is a part of a plant that stores food."
         },
         {
           "ask": "A very small habitat, like under a stone.",
           "answer": "Microhabitat",
-          "distractors": ["Food chain", "Life cycle", "Offspring"]
+          "distractors": ["Food chain", "Life cycle", "Offspring"],
+          "whyRight": "Micro means very small. A microhabitat is a little home inside a bigger habitat, like a stone in a wood.",
+          "whyNot": "A food chain shows what eats what. A life cycle shows how a living thing grows and changes. Offspring are the young of an animal or plant."
         },
         {
           "ask": "Living things at the start of a food chain. They make their own food.",
           "answer": "Plants",
-          "distractors": ["Animals", "Offspring", "Habitats"]
+          "distractors": ["Animals", "Offspring", "Habitats"],
+          "whyRight": "Plants use sunlight to make their own food. Animals cannot do that, so food chains start with plants.",
+          "whyNot": "Animals have to eat plants or other animals. Offspring are young animals or plants. Habitats are places, so they do not eat or make food."
         },
         {
           "ask": "Where an animal gets its food from.",
           "answer": "Source of food",
-          "distractors": ["Habitat", "Life cycle", "Offspring"]
+          "distractors": ["Habitat", "Life cycle", "Offspring"],
+          "whyRight": "A source is where something comes from. Grass is a source of food for a rabbit.",
+          "whyNot": "A habitat is the whole place where an animal lives. A life cycle shows how it grows and changes. Offspring are its young."
         },
         {
           "ask": "The young of an animal or plant.",
           "answer": "Offspring",
-          "distractors": ["Food chain", "Habitat", "Adult"]
+          "distractors": ["Food chain", "Habitat", "Adult"],
+          "whyRight": "Offspring means the young that living things have. A lamb is the offspring of a sheep.",
+          "whyNot": "A food chain shows what eats what. A habitat is a place to live. An adult is grown up, so it is the parent and not the young one."
         }
       ]
     },
@@ -482,42 +610,58 @@
         {
           "ask": "Which material is best for a window you can see through?",
           "answer": "Glass",
-          "distractors": ["Wood", "Brick", "Cardboard"]
+          "distractors": ["Wood", "Brick", "Cardboard"],
+          "whyRight": "Glass is transparent. That means light goes through it and you can see out. It keeps out wind and rain too.",
+          "whyNot": "You cannot see through wood, brick or cardboard. They are opaque, which means they do not let light through."
         },
         {
           "ask": "Which material is best for building a strong house wall?",
           "answer": "Brick",
-          "distractors": ["Paper", "Cardboard", "Fabric"]
+          "distractors": ["Paper", "Cardboard", "Fabric"],
+          "whyRight": "Brick is hard, strong and waterproof enough to keep out rain. It can hold up a heavy roof.",
+          "whyNot": "Paper and cardboard go soggy in the rain and tear. Fabric is floppy, so it cannot stand up as a wall."
         },
         {
           "ask": "Which material is best for a saucepan that goes on a hot cooker?",
           "answer": "Metal",
-          "distractors": ["Paper", "Plastic", "Cardboard"]
+          "distractors": ["Paper", "Plastic", "Cardboard"],
+          "whyRight": "Metal lets heat pass through to cook the food. It is strong and does not burn or melt on the cooker.",
+          "whyNot": "Paper and cardboard could catch fire on a hot cooker. Plastic would melt."
         },
         {
           "ask": "Which material is best for writing a letter on?",
           "answer": "Paper",
-          "distractors": ["Brick", "Metal", "Glass"]
+          "distractors": ["Brick", "Metal", "Glass"],
+          "whyRight": "Paper is smooth, light and thin. You can write on it easily and fold it into an envelope.",
+          "whyNot": "Brick is rough and much too heavy to post. A pen slides on metal and glass, and you cannot fold them into an envelope."
         },
         {
           "ask": "Which material is best for a raincoat to keep you dry?",
           "answer": "Plastic",
-          "distractors": ["Paper", "Cardboard", "Wool"]
+          "distractors": ["Paper", "Cardboard", "Wool"],
+          "whyRight": "Plastic is waterproof, so rain runs off it. It can also be thin and bendy enough to wear.",
+          "whyNot": "Paper and cardboard go soggy and tear when they are wet. Wool is warm, but it soaks up the rain."
         },
         {
           "ask": "Which material is best for a light box to post a parcel in?",
           "answer": "Cardboard",
-          "distractors": ["Glass", "Rock", "Brick"]
+          "distractors": ["Glass", "Rock", "Brick"],
+          "whyRight": "Cardboard is light, and it folds into a box. It is strong enough to keep the parcel safe.",
+          "whyNot": "Glass could smash in the post. Rock and brick are far too heavy, and you cannot fold them into a box."
         },
         {
           "ask": "Which material is best for a strong garden path?",
           "answer": "Rock",
-          "distractors": ["Paper", "Cardboard", "Sponge"]
+          "distractors": ["Paper", "Cardboard", "Sponge"],
+          "whyRight": "Rock is hard and strong. It lasts for years, even when people walk on it in the rain.",
+          "whyNot": "Paper and cardboard go soggy and tear. A sponge is soft and would squash under your feet."
         },
         {
           "ask": "Which material comes from trees and is best for a cricket bat?",
           "answer": "Wood",
-          "distractors": ["Glass", "Rock", "Plastic"]
+          "distractors": ["Glass", "Rock", "Plastic"],
+          "whyRight": "Wood comes from the trunks and branches of trees. It is strong but light enough to swing.",
+          "whyNot": "Glass would smash when the ball hit it. Rock is too heavy to swing. Plastic is made in factories and does not come from trees."
         }
       ]
     },
@@ -536,28 +680,38 @@
           "ask": "Which would you use to measure how tall your bean plant grows?",
           "answer": "Ruler",
           "distractors": ["Weighing scales", "Thermometer", "Clock"],
-          "model": "bean-plant"
+          "model": "bean-plant",
+          "whyRight": "A ruler measures length in centimetres. You can stand it next to the plant and read how tall it is.",
+          "whyNot": "Weighing scales tell you how heavy something is. A thermometer tells you how warm it is. A clock tells you the time."
         },
         {
           "ask": "Which would you use to look closely at a tiny seed?",
           "answer": "Magnifying glass",
           "distractors": ["Ruler", "Measuring jug", "Clock"],
-          "model": "seed"
+          "model": "seed",
+          "whyRight": "A magnifying glass makes small things look bigger. It helps you to see the shape and marks on a seed.",
+          "whyNot": "A ruler measures how long things are. A measuring jug measures water. A clock tells the time. None of them make a seed look bigger."
         },
         {
           "ask": "Which would you use to find out how warm it is next to your plant?",
           "answer": "Thermometer",
-          "distractors": ["Ruler", "Magnifying glass", "Measuring jug"]
+          "distractors": ["Ruler", "Magnifying glass", "Measuring jug"],
+          "whyRight": "A thermometer measures temperature. That means how hot or cold something is.",
+          "whyNot": "A ruler measures how long things are. A magnifying glass makes things look bigger. A measuring jug tells you how much water you have."
         },
         {
           "ask": "Which would you use to give each plant the same amount of water?",
           "answer": "Measuring jug",
-          "distractors": ["Ruler", "Thermometer", "Magnifying glass"]
+          "distractors": ["Ruler", "Thermometer", "Magnifying glass"],
+          "whyRight": "A measuring jug has lines on the side. You can fill it to the same line for every plant.",
+          "whyNot": "A ruler measures how long things are. A thermometer measures how warm it is. A magnifying glass makes things look bigger. None of them measure water."
         },
         {
           "ask": "One plant is in the light, one is in a dark cupboard. What should stay the same?",
           "answer": "Amount of water",
-          "distractors": ["Amount of light", "Nothing", "Who looks at them"]
+          "distractors": ["Amount of light", "Nothing", "Who looks at them"],
+          "whyRight": "We are testing light, so only the light should change. If both plants get the same water, the test is fair.",
+          "whyNot": "The light is the thing we are testing, so it has to be different. If nothing stayed the same, the test would not be fair. It does not matter who looks at the plants."
         },
         {
           "ask": "Your plant in the dark cupboard went pale and weak. What does this tell you?",
@@ -566,17 +720,23 @@
             "Plants need dark",
             "Plants need cold",
             "Plants hate water"
-          ]
+          ],
+          "whyRight": "The plant had no light, so it could not make enough food. That made it pale and weak.",
+          "whyNot": "A plant that needed the dark would have grown well in there. The test was about light, so it does not tell us about cold or water."
         },
         {
           "ask": "How could you record how tall your plant is each day?",
           "answer": "Make a table",
-          "distractors": ["Guess each day", "Just remember", "Draw a sun"]
+          "distractors": ["Guess each day", "Just remember", "Draw a sun"],
+          "whyRight": "A table keeps each day's number next to the day. Then you can see how much the plant has grown.",
+          "whyNot": "A guess is not a real measurement. It is easy to forget numbers if you just remember them. A picture of a sun does not show how tall the plant is."
         },
         {
           "ask": "Which would you use to count how many days a seed takes to sprout?",
           "answer": "Calendar",
-          "distractors": ["Ruler", "Thermometer", "Measuring jug"]
+          "distractors": ["Ruler", "Thermometer", "Measuring jug"],
+          "whyRight": "A calendar shows every day. You can mark the day you plant the seed and count to the day it sprouts.",
+          "whyNot": "A ruler measures how long things are. A thermometer measures how warm it is. A measuring jug measures water. None of them count days."
         }
       ]
     }

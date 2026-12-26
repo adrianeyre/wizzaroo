@@ -5,14 +5,21 @@ import voiceOverLines from "./voice-over-lines.json" with { type: "json" };
 const piper = vi.hoisted(() => ({
   isOffered: true,
   speakWithPiper: vi.fn(
-    (_voice: { id: string }, _words: string, onFinished: () => void) => {
+    (
+      _voice: { id: string },
+      _words: string,
+      onFinished: () => void,
+      onFailed: () => void,
+    ) => {
       piper.finish = onFinished;
+      piper.fail = onFailed;
       return true;
     },
   ),
   downloadVoice: vi.fn(),
   stopPiper: vi.fn(),
   finish: (): void => undefined,
+  fail: (): void => undefined,
 }));
 
 const shown: { download: VoiceDownload } = {
@@ -116,7 +123,11 @@ describe("a Game's lines", () => {
   });
 
   it("don't try again and again to download a voice that failed, as when offline", async () => {
-    shown.download = { state: "failed" };
+    shown.download = {
+      state: "failed",
+      problem: "download",
+      reason: "the download was cut short",
+    };
 
     await playVoiceOver("mission.choose");
 
@@ -130,6 +141,15 @@ describe("a Game's lines", () => {
     await playVoiceOver("mission.choose");
 
     expect(piper.speakWithPiper).not.toHaveBeenCalled();
+    expect(FakeAudio.played).toHaveLength(1);
+  });
+
+  it("play their recording when the device has the voice but can't speak with it", async () => {
+    await playVoiceOver("mission.choose");
+    expect(FakeAudio.played).toEqual([]);
+
+    piper.fail();
+
     expect(FakeAudio.played).toHaveLength(1);
   });
 });

@@ -1,5 +1,10 @@
 import { yearGroups, type YearGroup } from "./year-groups.js";
 import {
+  explanationFields,
+  readExplanation,
+  type AnswerExplanation,
+} from "./answer-explanations.js";
+import {
   findRepeat,
   InvalidCurriculumFileError,
   isNonEmptyList,
@@ -429,7 +434,7 @@ export type GeographyShowOf<Type extends GeographyScene> = Extract<
   { scene: Type }
 >;
 
-export interface GeographyQuestion {
+export interface GeographyQuestion extends AnswerExplanation {
   ask: string;
   show: GeographyShow;
   answer: string;
@@ -466,7 +471,13 @@ const gameFields = [
   "instruction",
   "questions",
 ];
-const questionFields = ["ask", "show", "answer", "wrongAnswers"];
+const questionFields = [
+  "ask",
+  "show",
+  "answer",
+  "wrongAnswers",
+  ...explanationFields,
+];
 const geographySkillIdShape = /^geography\.[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 const isOneOf = <Value extends string | number>(
@@ -966,6 +977,7 @@ const parseQuestion = (
     show,
     answer,
     wrongAnswers: shownWrongAnswers,
+    ...readExplanation(fields, describedAs),
   };
 };
 

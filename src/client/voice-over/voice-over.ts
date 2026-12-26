@@ -139,7 +139,7 @@ whenReadingAloudStarts(() => {
   voiceOverSpeaker?.pause();
 });
 
-/** Whose voice the recorded lines are: Cori's, made before release (ADR 0007). */
+/** Whose voice the recorded lines are: Helen's, made before release (ADR 0007). */
 const recordedLinesVoice: VoiceCharacterId = "cori-med";
 
 const recordingLoudness = new Map<string, Promise<Loudness | undefined>>();
@@ -221,13 +221,20 @@ const voiceOverReader = "voice-over";
  * recording (ADR 0075).
  */
 export const playVoiceOver = (key: VoiceOverKey): Promise<void> => {
-  if (readLineInChosenVoice(voiceOverLines[key], voiceOverReader)) {
-    return Promise.resolve();
-  }
-  return playAudio(
-    heldVoiceOverUrls.get(key) ?? getVoiceOverUrl(key),
-    recordedLinesVoice,
+  const playRecording = () =>
+    playAudio(
+      heldVoiceOverUrls.get(key) ?? getVoiceOverUrl(key),
+      recordedLinesVoice,
+    );
+  const isSaidInChosenVoice = readLineInChosenVoice(
+    voiceOverLines[key],
+    voiceOverReader,
+    () => {
+      // Too long after the tap for some devices to let a sound start; the Game carries on without it.
+      playRecording().catch(() => undefined);
+    },
   );
+  return isSaidInChosenVoice ? Promise.resolve() : playRecording();
 };
 
 export const playPhoneme = (sound: PhonicsSound): Promise<void> => {

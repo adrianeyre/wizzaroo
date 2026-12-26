@@ -22,73 +22,97 @@
           "ask": "Which caliph founded the city of Baghdad in AD 762?",
           "answer": "Caliph al-Mansur",
           "wrong": ["Harun al-Rashid", "Saladin", "Genghis Khan"],
-          "fact": "He chose a spot on the River Tigris where important trade routes met."
+          "fact": "He chose a spot on the River Tigris where important trade routes met.",
+          "whyRight": "Al-Mansur was an early ruler of the Abbasid family and wanted a new capital for his empire. A river for transport and water, with farmland all around, made this an excellent place to build.",
+          "whyNot": "Harun al-Rashid was a later caliph, his grandson, who ruled when Baghdad was already famous. Saladin fought in the Crusades in the 1100s, and Genghis Khan was a Mongol leader of the 1200s."
         },
         {
           "ask": "What shape was al-Mansur's first city of Baghdad?",
           "answer": "A circle",
           "wrong": ["A square", "A triangle", "A star"],
-          "fact": "The Round City had four gates, with the caliph's palace and a mosque at its centre."
+          "fact": "The Round City had four gates, with the caliph's palace and a mosque at its centre.",
+          "whyRight": "A circular wall encloses the most space for its length, and it has no weak corners to attack. It also placed the ruler at the exact centre, showing that power flowed out from him.",
+          "whyNot": "A square plan was common in Roman towns, while a triangle or star would have sharp corners that are awkward to build in and defend. Baghdad's round plan was unusual, which is why it is remembered."
         },
         {
           "ask": "Which river does Baghdad stand beside?",
           "answer": "The Tigris",
           "wrong": ["The Nile", "The Thames", "The Ganges"],
-          "fact": "Boats on the Tigris brought goods from as far away as India and China."
+          "fact": "Boats on the Tigris brought goods from as far away as India and China.",
+          "whyRight": "The Tigris runs through Mesopotamia, in what is now Iraq. It provided drinking water, watered the crops and linked the city to the Persian Gulf and the sea trade beyond.",
+          "whyNot": "The Nile flows through Egypt, the Thames through London and the Ganges through northern India. Each is linked with a great civilisation or city, but not with Baghdad."
         },
         {
           "ask": "What was the House of Wisdom in Baghdad?",
           "answer": "A centre of learning",
           "wrong": ["A royal palace", "A fortress", "A busy market"],
-          "fact": "Scholars of different faiths worked there together, studying and sharing ideas."
+          "fact": "Scholars of different faiths worked there together, studying and sharing ideas.",
+          "whyRight": "Caliphs collected books from many lands and paid scholars to study, translate and discuss them. Astronomy, medicine and mathematics all moved forward because ideas from different cultures met there.",
+          "whyNot": "A palace is a ruler's home, a fortress is for defence, and a market is for buying goods. Baghdad had all of these too, but the word wisdom points to knowledge."
         },
         {
           "ask": "Into which language did scholars translate Greek and Persian books?",
           "answer": "Arabic",
           "wrong": ["Latin", "English", "Chinese"],
-          "fact": "Many ancient Greek books survived because they were copied into Arabic."
+          "fact": "Many ancient Greek books survived because they were copied into Arabic.",
+          "whyRight": "Arabic was the language of the Qur'an and of government across the empire. Using one shared language meant that scholars from Spain to Central Asia could read the same works.",
+          "whyNot": "Latin was used by scholars in western Europe, who later translated many of these books from Arabic. English was not yet a language of science, and Chinese was used much further east."
         },
         {
           "ask": "Which mathematician's name gave us the word 'algorithm'?",
           "answer": "al-Khwarizmi",
           "wrong": ["Pythagoras", "Archimedes", "Isaac Newton"],
-          "fact": "His book also gave us the word 'algebra', from the Arabic 'al-jabr'."
+          "fact": "His book also gave us the word 'algebra', from the Arabic 'al-jabr'.",
+          "whyRight": "When his work was translated into Latin, his name was written as Algoritmi. It came to mean a set of steps for solving a problem, which is exactly what a computer program follows.",
+          "whyNot": "Pythagoras and Archimedes were Greek thinkers, known for triangles and for levers and volume. Isaac Newton was an English scientist of the 1600s, who studied gravity."
         },
         {
           "ask": "Which useful material did Baghdad learn to make from China?",
           "answer": "Paper",
           "wrong": ["Plastic", "Steel", "Rubber"],
-          "fact": "Paper mills opened in Baghdad in the late 700s, so books became cheaper to make."
+          "fact": "Paper mills opened in Baghdad in the late 700s, so books became cheaper to make.",
+          "whyRight": "Paper could be made cheaply from rags and plant fibres. Parchment needed animal skins, and papyrus came mostly from Egypt, so paper allowed far more books and ideas to spread.",
+          "whyNot": "Plastic is a modern material made mainly from oil. Steel was already known in the region, and natural rubber came from the Americas, which had no contact with Baghdad then."
         },
         {
           "ask": "Which instrument helped scholars measure the positions of the stars?",
           "answer": "An astrolabe",
           "wrong": ["A telescope", "A microscope", "A thermometer"],
-          "fact": "Astrolabes also helped people tell the time and find the direction of Mecca for prayer."
+          "fact": "Astrolabes also helped people tell the time and find the direction of Mecca for prayer.",
+          "whyRight": "An astrolabe is a flat metal disc with moving parts that act as a map of the sky. By lining it up with a star and reading its scale, a scholar could work out height, time and position.",
+          "whyNot": "The telescope was not invented until about 1608. A microscope enlarges tiny things and a thermometer measures temperature, so neither would help with the stars."
         },
         {
           "ask": "Who could be cared for in Baghdad's large hospitals?",
           "answer": "Rich and poor",
           "wrong": ["Only the caliph", "Only soldiers", "Only scholars"],
-          "fact": "Hospitals had separate wards and trained doctors, and treatment was often free."
+          "fact": "Hospitals had separate wards and trained doctors, and treatment was often free.",
+          "whyRight": "Caring for the sick was seen as a religious duty in Islam. Money given by rulers and wealthy people paid for the hospitals, so they could be open to everyone who needed them.",
+          "whyNot": "Caliphs, soldiers and scholars could be treated too, but none of these groups had the hospitals to themselves. Ordinary people were welcome, which is what made them remarkable."
         },
         {
           "ask": "Which great trade route linked Baghdad with China?",
           "answer": "The Silk Road",
           "wrong": ["Watling Street", "The Amber Road", "Route 66"],
-          "fact": "Merchants carried silk, spices, paper and new ideas along the Silk Road."
+          "fact": "Merchants carried silk, spices, paper and new ideas along the Silk Road.",
+          "whyRight": "It was not a single road but a network of routes across Asia. It took its modern name from China's most famous export, and Baghdad grew rich as a meeting point along the way.",
+          "whyNot": "Watling Street was a Roman road in Britain. The Amber Road carried amber from the Baltic Sea to southern Europe, and Route 66 is a 20th-century road in the USA."
         },
         {
           "ask": "Which family of caliphs ruled from Baghdad?",
           "answer": "The Abbasids",
           "wrong": ["The Tudors", "The Normans", "The Pharaohs"],
-          "fact": "Abbasid caliphs ruled from Baghdad for about 500 years."
+          "fact": "Abbasid caliphs ruled from Baghdad for about 500 years.",
+          "whyRight": "They were descended from Abbas, an uncle of the Prophet Muhammad, which gave the family its name. They took power in 750 and moved the capital east from Damascus.",
+          "whyNot": "The Tudors ruled England from 1485 to 1603, and the Normans took England in 1066. Pharaohs were the kings of Ancient Egypt, and that is a title and not a family."
         },
         {
           "ask": "Which invaders destroyed much of Baghdad in 1258?",
           "answer": "The Mongols",
           "wrong": ["The Vikings", "The Romans", "The Normans"],
-          "fact": "Sadly, many precious books were lost, and the House of Wisdom was destroyed."
+          "fact": "Sadly, many precious books were lost, and the House of Wisdom was destroyed.",
+          "whyRight": "The Mongols built a vast empire from the grasslands of Central Asia. Their army under Hulagu, a grandson of Genghis Khan, broke through the walls and ended Abbasid power there.",
+          "whyNot": "The Viking Age was over by about 1100, and the western Roman Empire had fallen in 476. The Normans conquered England and parts of southern Italy, but never reached Baghdad."
         }
       ]
     },
@@ -114,73 +138,97 @@
           "ask": "The Kingdom of Benin was in which modern country?",
           "answer": "Nigeria",
           "wrong": ["Egypt", "Kenya", "South Africa"],
-          "fact": "The modern country called Benin is a different place, a little to the west."
+          "fact": "The modern country called Benin is a different place, a little to the west.",
+          "whyRight": "The kingdom grew up in the rainforest of southern Nigeria, in West Africa. Its capital, Benin City, is still a large city there today.",
+          "whyNot": "Egypt is in the north-east of Africa, Kenya is in the east and South Africa is at the southern tip. Africa is enormous, so these places are thousands of kilometres from Benin."
         },
         {
           "ask": "What was the king of Benin called?",
           "answer": "The Oba",
           "wrong": ["The Pharaoh", "The Caliph", "The Emperor"],
-          "fact": "There is still an Oba of Benin today, who is an important leader for the Edo people."
+          "fact": "There is still an Oba of Benin today, who is an important leader for the Edo people.",
+          "whyRight": "Oba is the word for a king in the Edo and Yoruba languages. He was thought to have sacred powers, so he led religious ceremonies as well as the government and the army.",
+          "whyNot": "Pharaoh was the title in Ancient Egypt, and caliph was used by rulers of the Islamic empire. Emperor is used for the rulers of places such as Rome and China."
         },
         {
           "ask": "Which people built the Kingdom of Benin?",
           "answer": "The Edo",
           "wrong": ["The Maya", "The Zulu", "The Maasai"],
-          "fact": "Benin City is the capital of Edo State in Nigeria today."
+          "fact": "Benin City is the capital of Edo State in Nigeria today.",
+          "whyRight": "Edo is the name of both the people and their language, and they called their capital Edo too. Their descendants still live there and keep many of the kingdom's traditions.",
+          "whyNot": "The Maya lived in Central America, not Africa. The Zulu are from southern Africa, and the Maasai live in Kenya and Tanzania in the east."
         },
         {
           "ask": "What huge structures surrounded Benin City and its lands?",
           "answer": "Earth walls",
           "wrong": ["Stone castles", "Wooden fences", "Glass towers"],
-          "fact": "Together the walls and ditches stretched for thousands of kilometres."
+          "fact": "Together the walls and ditches stretched for thousands of kilometres.",
+          "whyRight": "People dug deep ditches and piled the soil into banks, so each metre dug made the barrier taller. They protected the city and also marked the boundaries of villages and land.",
+          "whyNot": "Stone was scarce in this rainforest region, so castles were not built. Wooden fences would rot in the wet climate, and glass towers belong to modern cities."
         },
         {
           "ask": "What were the famous 'Benin Bronzes' mostly made of?",
           "answer": "Brass and bronze",
           "wrong": ["Gold and silver", "Iron and steel", "Tin and lead"],
-          "fact": "Many are actually brass, a mix of copper and zinc, though we call them bronzes."
+          "fact": "Many are actually brass, a mix of copper and zinc, though we call them bronzes.",
+          "whyRight": "Both materials are mixtures of metals, called alloys, that contain copper. They melt easily, flow into fine details and last for centuries, so they were ideal for portraits and scenes.",
+          "whyNot": "Gold and silver were not the usual casting metals there. Iron was used for tools and weapons, and tin and lead were only small ingredients added to the mixture."
         },
         {
           "ask": "Which method did Benin's metal casters use?",
           "answer": "Lost-wax casting",
           "wrong": ["Glass blowing", "Stone carving", "Weaving"],
-          "fact": "A wax model was covered in clay, then the wax was melted out and metal poured in."
+          "fact": "A wax model was covered in clay, then the wax was melted out and metal poured in.",
+          "whyRight": "The wax is what gives the method its name, because it is lost when it melts away. Each mould had to be broken open to free the metal, so every piece was unique.",
+          "whyNot": "Glass blowing shapes hot glass with air, and stone carving cuts material away. Weaving joins threads to make cloth, so none of these can shape molten metal."
         },
         {
           "ask": "Who made the brass plaques and heads for the Oba?",
           "answer": "Guilds of casters",
           "wrong": ["Foreign traders", "Roman soldiers", "Travelling monks"],
-          "fact": "The casters' guild lived and worked together in its own street in Benin City."
+          "fact": "The casters' guild lived and worked together in its own street in Benin City.",
+          "whyRight": "A guild is an organised group of skilled workers who train new members and protect their craft. In Benin, fathers passed the secrets to sons, and the casters worked only for the king.",
+          "whyNot": "Foreign traders supplied some of the metal but did not make the art. The Romans never came to Benin, and monks were not part of this kingdom's religion."
         },
         {
           "ask": "What did many of the brass plaques show?",
           "answer": "The Oba and his court",
           "wrong": ["Snowy mountains", "Viking longships", "Pyramids"],
-          "fact": "The plaques decorated the pillars of the Oba's palace, recording ceremonies and events."
+          "fact": "The plaques decorated the pillars of the Oba's palace, recording ceremonies and events.",
+          "whyRight": "Benin had no written records of its own at that time, so the plaques worked like a picture history. Important people were shown larger, which tells us about rank at court.",
+          "whyNot": "Benin lies in warm rainforest, so there were no snowy mountains to show. Longships belong to the Vikings, and pyramids to peoples such as the Egyptians and Maya."
         },
         {
           "ask": "Which precious material from elephant tusks did Benin artists carve?",
           "answer": "Ivory",
           "wrong": ["Jade", "Amber", "Marble"],
-          "fact": "Ivory carvers made masks, bracelets and tall carved tusks for the Oba's altars."
+          "fact": "Ivory carvers made masks, bracelets and tall carved tusks for the Oba's altars.",
+          "whyRight": "Tusks are a kind of tooth, hard but smooth enough for very fine carving. Its white colour was linked with purity and with Olokun, the god of the sea.",
+          "whyNot": "Jade is a green stone prized in China and by the Maya. Amber is hardened tree resin, and marble is a rock, so none of them comes from an elephant."
         },
         {
           "ask": "Which European traders reached Benin in 1485?",
           "answer": "The Portuguese",
           "wrong": ["The Vikings", "The Romans", "The Russians"],
-          "fact": "They traded brass bracelets called manillas, which casters melted down to make art."
+          "fact": "They traded brass bracelets called manillas, which casters melted down to make art.",
+          "whyRight": "Portugal was exploring the coast of Africa in search of trade and a sea route to India. At first the two kingdoms dealt with each other as equals, exchanging goods and messengers.",
+          "whyNot": "The Vikings and Romans belonged to much earlier times. Russia was not sending ships to West Africa in the 1400s, as it had no easy route to the Atlantic."
         },
         {
           "ask": "In 1897, soldiers from which country took thousands of artworks from Benin City?",
           "answer": "Britain",
           "wrong": ["Portugal", "France", "Spain"],
-          "fact": "Many of the objects ended up in museums in Britain and other countries."
+          "fact": "Many of the objects ended up in museums in Britain and other countries.",
+          "whyRight": "Britain wanted control of trade in the region and was building an empire in Africa. After a British party was attacked, a large force was sent, which burned the city and removed the Oba.",
+          "whyNot": "Portugal had traded with Benin centuries earlier, but it did not lead this attack. France and Spain held lands elsewhere in Africa at the time."
         },
         {
           "ask": "What is happening to some Benin Bronzes today?",
           "answer": "Being returned",
           "wrong": ["Being melted", "Being buried", "Being painted"],
-          "fact": "Since 2021, some museums and universities have returned bronzes to Nigeria."
+          "fact": "Since 2021, some museums and universities have returned bronzes to Nigeria.",
+          "whyRight": "Many people argue that objects taken by force should go back to the place they came from. Others discuss how they can best be shared, so this is still being debated around the world.",
+          "whyNot": "Melting or burying them would destroy or hide important history. Painting them would damage the surface, so museums work hard to keep them as they are."
         }
       ]
     },
@@ -206,62 +254,86 @@
         {
           "ask": "Farms between the Tigris and Euphrates",
           "answer": "Sumer",
-          "fact": "This land between two rivers is called Mesopotamia."
+          "fact": "This land between two rivers is called Mesopotamia.",
+          "whyRight": "Sumer lay in the south of Mesopotamia, in modern Iraq. Farmers dug canals from both rivers, and the extra food they grew allowed the world's first cities to develop.",
+          "whyNot": "Each of the others had its own river. The Indus Valley people used the Indus, Ancient Egypt relied on the Nile, and Shang China grew up beside the Yellow River."
         },
         {
           "ask": "Wedge-shaped cuneiform on clay tablets",
           "answer": "Sumer",
-          "fact": "Cuneiform is one of the oldest kinds of writing in the world."
+          "fact": "Cuneiform is one of the oldest kinds of writing in the world.",
+          "whyRight": "Clay was everywhere in this river land, so it made a cheap writing surface. The method began as a way for temples to record goods and later spread to neighbouring peoples.",
+          "whyNot": "Egyptians used hieroglyphs, often on papyrus, and Shang writers carved characters into bone. The Indus Valley people had a script of their own, found mostly on stone seals."
         },
         {
           "ask": "Ziggurats, stepped temple towers",
           "answer": "Sumer",
-          "fact": "Each ziggurat had a shrine on top for the city's main god."
+          "fact": "Each ziggurat had a shrine on top for the city's main god.",
+          "whyRight": "Sumerians believed each city belonged to a god, so the temple stood high at its heart. They were built of mud brick, because the flat river plain had little stone or timber.",
+          "whyNot": "Egyptian pyramids look a little similar, but they were tombs and not temples. No towers like this have been found in the Indus Valley, and Shang China built with wood and packed earth."
         },
         {
           "ask": "Grid streets with covered drains",
           "answer": "Indus Valley",
-          "fact": "Indus cities were carefully planned, with streets crossing at right angles."
+          "fact": "Indus cities were carefully planned, with streets crossing at right angles.",
+          "whyRight": "Such regular planning suggests strong leaders or shared rules. The drains took dirty water away from homes, which would have helped to keep people healthy.",
+          "whyNot": "Sumerian cities mostly had narrow, winding lanes that grew bit by bit. Egypt and Shang China had impressive buildings, but neither is known for drains across whole cities like these."
         },
         {
           "ask": "The Great Bath at Mohenjo-daro",
           "answer": "Indus Valley",
-          "fact": "The Great Bath was waterproofed with a layer of tar called bitumen."
+          "fact": "The Great Bath was waterproofed with a layer of tar called bitumen.",
+          "whyRight": "Mohenjo-daro is in modern Pakistan, near the River Indus. Its builders used tightly fitted baked bricks, showing how skilled they were at controlling water.",
+          "whyNot": "Sumer is known for ziggurats, Ancient Egypt for pyramids and Shang China for royal tombs. The name Mohenjo-daro belongs to a city of the Indus Valley."
         },
         {
           "ask": "Square stone seals carved with animals",
           "answer": "Indus Valley",
-          "fact": "The seals carry a script that no one has been able to read yet."
+          "fact": "The seals carry a script that no one has been able to read yet.",
+          "whyRight": "The seals were probably pressed into soft clay to mark goods, rather like a label. Many show animals of the region, such as humped bulls, elephants and rhinoceroses.",
+          "whyNot": "Sumerians mostly used cylinder-shaped seals, which were rolled across clay. Egyptians often used seals shaped like scarab beetles, and Shang China is known for its writing on oracle bones."
         },
         {
           "ask": "Farms flooded each year by the Nile",
           "answer": "Ancient Egypt",
-          "fact": "The flood left rich black mud, so the Egyptians called their land Kemet, the black land."
+          "fact": "The flood left rich black mud, so the Egyptians called their land Kemet, the black land.",
+          "whyRight": "The Nile flows north through desert, so almost everyone lived close to its banks. Its flood came at a regular time each year, letting farmers plan their work around it.",
+          "whyNot": "Sumer had the Tigris and Euphrates, whose floods were harder to predict. The Indus Valley is named after its own river, and Shang farmers lived near the Yellow River."
         },
         {
           "ask": "Hieroglyphs written on papyrus",
           "answer": "Ancient Egypt",
-          "fact": "Papyrus was made from reeds that grew along the banks of the Nile."
+          "fact": "Papyrus was made from reeds that grew along the banks of the Nile.",
+          "whyRight": "Hieroglyphs were seen as sacred signs, used for temples, tombs and religious texts. For everyday notes, scribes used a quicker, joined-up form called hieratic.",
+          "whyNot": "Sumerians pressed cuneiform into clay, and Shang diviners carved on bone and shell. Indus signs have mostly been found on small seals, and nobody can read them yet."
         },
         {
           "ask": "Pyramid tombs for pharaohs",
           "answer": "Ancient Egypt",
-          "fact": "The Great Pyramid at Giza was the tallest building in the world for over 3,800 years."
+          "fact": "The Great Pyramid at Giza was the tallest building in the world for over 3,800 years.",
+          "whyRight": "Pharaoh was the title of the Egyptian king, who was believed to be linked to the gods. A massive tomb was meant to protect his body and help him reach the afterlife.",
+          "whyNot": "Sumer's ziggurats were temples, so they had a different purpose. Shang rulers were buried in deep pits, and no grand royal tombs have been found in the Indus Valley."
         },
         {
           "ask": "Cities beside the Yellow River",
           "answer": "Shang China",
-          "fact": "The Yellow River gets its name from the yellow mud it carries."
+          "fact": "The Yellow River gets its name from the yellow mud it carries.",
+          "whyRight": "The river's fine soil was easy to farm and good for growing millet. Its floods could be disastrous too, so controlling the water needed people to work together under strong rulers.",
+          "whyNot": "Sumer stood between the Tigris and Euphrates, and Egypt lay along the Nile. The Indus Valley was in South Asia, far to the west of the Yellow River."
         },
         {
           "ask": "Oracle bones with the first Chinese writing",
           "answer": "Shang China",
-          "fact": "Kings asked questions about the future, and the answers were carved on the bones."
+          "fact": "Kings asked questions about the future, and the answers were carved on the bones.",
+          "whyRight": "Shang kings believed their ancestors could advise them on harvests, wars and illness. The carved questions are therefore a direct record of what worried people over 3,000 years ago.",
+          "whyNot": "Sumerians wrote on clay, and Egyptians on papyrus and stone. Indus writing has not been decoded, and the word Chinese tells you which of the four this must be."
         },
         {
           "ask": "Bronze vessels and woven silk",
           "answer": "Shang China",
-          "fact": "Shang bronze workers cast huge vessels using moulds made of clay."
+          "fact": "Shang bronze workers cast huge vessels using moulds made of clay.",
+          "whyRight": "The vessels held food and wine offered to ancestors, so they were made with enormous care. Silk was a Chinese discovery, and its secret was kept for a very long time.",
+          "whyNot": "The other three civilisations also worked with bronze, so the best clue is silk. Egyptians mostly wore linen, Sumerians wore wool, and the Indus people grew cotton."
         }
       ]
     },
@@ -287,73 +359,97 @@
           "ask": "Sumer was in Mesopotamia. Which country is most of Mesopotamia in today?",
           "answer": "Iraq",
           "wrong": ["Egypt", "India", "Greece"],
-          "fact": "Mesopotamia means 'the land between the rivers' in ancient Greek."
+          "fact": "Mesopotamia means 'the land between the rivers' in ancient Greek.",
+          "whyRight": "The land lies along the Tigris and Euphrates, which both flow through Iraq to the Persian Gulf. Parts of ancient Mesopotamia also reached into today's Syria and Turkey.",
+          "whyNot": "Egypt is in north-east Africa and grew up around the Nile. India is linked with the Indus and Ganges, and Greece gave us the name Mesopotamia but is in Europe."
         },
         {
           "ask": "Which two rivers flowed through the land of Sumer?",
           "answer": "Tigris and Euphrates",
           "wrong": ["Nile and Congo", "Thames and Severn", "Indus and Ganges"],
-          "fact": "The rivers left rich mud on the land, which was good for growing crops."
+          "fact": "The rivers left rich mud on the land, which was good for growing crops.",
+          "whyRight": "Both rise in the mountains of Turkey and run south-east towards the Persian Gulf. In such a dry region, crops could only grow where river water could be brought to the fields.",
+          "whyNot": "The Nile and Congo are in Africa, and the Thames and Severn are in Britain. The Indus and Ganges flow through South Asia, where the Indus Valley civilisation began."
         },
         {
           "ask": "What did Sumerian scribes write their cuneiform on?",
           "answer": "Clay tablets",
           "wrong": ["Paper", "Silk", "Papyrus"],
-          "fact": "Clay tablets baked hard in the sun or in fires, so thousands still survive."
+          "fact": "Clay tablets baked hard in the sun or in fires, so thousands still survive.",
+          "whyRight": "Clay was plentiful and free on the river plains. While damp it could be marked or smoothed over to correct a mistake, and once dry it kept its message for thousands of years.",
+          "whyNot": "Paper was invented in China about 3,000 years after cuneiform began, and silk was also used for writing in China. Papyrus was the writing material of Ancient Egypt."
         },
         {
           "ask": "What did scribes use to press marks into the clay?",
           "answer": "A reed stylus",
           "wrong": ["A feather quill", "A ballpoint pen", "A paintbrush"],
-          "fact": "The reed made wedge-shaped marks, and 'cuneiform' means 'wedge-shaped'."
+          "fact": "The reed made wedge-shaped marks, and 'cuneiform' means 'wedge-shaped'.",
+          "whyRight": "A stylus is a pointed writing tool. Reeds grew along the rivers, and one cut at an angle could be pressed quickly into clay, which is easier than drawing curves in it.",
+          "whyNot": "Quills and paintbrushes need ink or paint, so they suit paper or parchment and not damp clay. The ballpoint pen was not invented until the late 1800s."
         },
         {
           "ask": "What was most early Sumerian writing used for?",
           "answer": "Keeping records",
           "wrong": ["Writing poems", "Sending texts", "Drawing maps"],
-          "fact": "Scribes counted sheep, barley and taxes, so early writing was a bit like a list."
+          "fact": "Scribes counted sheep, barley and taxes, so early writing was a bit like a list.",
+          "whyRight": "As cities grew, temples had to track who had paid and what was in store. Memory was no longer enough, so writing began as a practical tool for managing goods.",
+          "whyNot": "Poems and stories were written down too, but only later, once the system could show full sentences. Maps were rare, and sending texts needs phones."
         },
         {
           "ask": "Which invention appeared in Mesopotamia around 3500 BC?",
           "answer": "The wheel",
           "wrong": ["The telescope", "The printing press", "The compass"],
-          "fact": "Some of the earliest wheels were potters' wheels, used for shaping clay pots."
+          "fact": "Some of the earliest wheels were potters' wheels, used for shaping clay pots.",
+          "whyRight": "After its use in pottery, the wheel was fitted to carts, so heavy loads could be moved with less effort. That helped trade, farming and war across the region.",
+          "whyNot": "The telescope dates from about 1608, and printing presses with movable metal type from the 1400s in Europe. The magnetic compass was developed in China, long after Sumer."
         },
         {
           "ask": "What was a ziggurat?",
           "answer": "A stepped temple",
           "wrong": ["A royal ship", "A clay tablet", "A city wall"],
-          "fact": "The Great Ziggurat of Ur was built about 4,000 years ago, and parts still stand."
+          "fact": "The Great Ziggurat of Ur was built about 4,000 years ago, and parts still stand.",
+          "whyRight": "It rose in huge platforms, each smaller than the last, with stairs leading up. Priests climbed it to serve the god, who was believed to visit the shrine on top.",
+          "whyNot": "A clay tablet was for writing, and a city wall was for defence. Sumerians did sail boats on their rivers, but ziggurat comes from a word meaning to build high."
         },
         {
           "ask": "Which hero, a king of Uruk, stars in one of the world's oldest stories?",
           "answer": "Gilgamesh",
           "wrong": ["Hercules", "Beowulf", "Robin Hood"],
-          "fact": "In the story, Gilgamesh goes on a quest to find the secret of living for ever."
+          "fact": "In the story, Gilgamesh goes on a quest to find the secret of living for ever.",
+          "whyRight": "Uruk was one of the first Sumerian cities, and he may have been a real king around 2700 BC. The poem asks big questions about friendship, death and what makes a life worthwhile.",
+          "whyNot": "Hercules is a hero from Greek and Roman myth. Beowulf is from an Old English poem, and Robin Hood is an outlaw in English legends, so none of them ruled Uruk."
         },
         {
           "ask": "The Sumerians counted in 60s. Where do we still use this today?",
           "answer": "Minutes and seconds",
           "wrong": ["Money", "Shoe sizes", "Football scores"],
-          "fact": "That's why there are 60 seconds in a minute and 60 minutes in an hour."
+          "fact": "That's why there are 60 seconds in a minute and 60 minutes in an hour.",
+          "whyRight": "Sixty divides exactly by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30, which makes sharing easy. Later peoples in Mesopotamia passed the idea on, and it is also why a circle has 360 degrees.",
+          "whyNot": "British money is decimal, with 100 pence in a pound. Shoe sizes follow their own scale, and football scores are simply counted in ones."
         },
         {
           "ask": "How did Sumerian farmers get river water to their fields?",
           "answer": "Digging canals",
           "wrong": ["Melting ice", "Steam pumps", "Water towers"],
-          "fact": "Canals carried water to fields of barley, wheat and date palms."
+          "fact": "Canals carried water to fields of barley, wheat and date palms.",
+          "whyRight": "Bringing water to dry land is called irrigation. It let farmers grow more than they needed, so other people were free to become potters, priests, soldiers and scribes.",
+          "whyNot": "There was no ice to melt on the hot plains of Sumer. Steam pumps were developed around 1700, and water towers with pumps and pipes also came thousands of years later."
         },
         {
           "ask": "Which board game was found in the royal tombs of Ur?",
           "answer": "Royal Game of Ur",
           "wrong": ["Chess", "Monopoly", "Snakes and ladders"],
-          "fact": "Experts worked out the rules from a later clay tablet, so people can still play it."
+          "fact": "Experts worked out the rules from a later clay tablet, so people can still play it.",
+          "whyRight": "It is named after the city where the boards were found. Two players raced their pieces along 20 squares, using dice, so it was a mixture of luck and planning.",
+          "whyNot": "Chess and snakes and ladders both grew from much later games in India. Monopoly was sold from the 1930s, so none could have been placed in a tomb 4,500 years ago."
         },
         {
           "ask": "Which archaeologist dug up the royal tombs of Ur in the 1920s?",
           "answer": "Leonard Woolley",
           "wrong": ["Howard Carter", "Mary Anning", "Heinrich Schliemann"],
-          "fact": "Woolley found gold jewellery, a golden helmet and beautiful lyres in the tombs."
+          "fact": "Woolley found gold jewellery, a golden helmet and beautiful lyres in the tombs.",
+          "whyRight": "Woolley was a British archaeologist who recorded everything with unusual care. When wood had rotted, he poured plaster into the holes it left, which showed the shape of lost objects.",
+          "whyNot": "Howard Carter found Tutankhamun's tomb in Egypt, also in the 1920s. Mary Anning collected fossils in Dorset, and Heinrich Schliemann dug at Troy in the 1800s."
         }
       ]
     },
@@ -379,73 +475,97 @@
           "ask": "Roughly when did the Indus Valley civilisation flourish?",
           "answer": "3300 to 1300 BC",
           "wrong": ["100 BC to AD 400", "AD 500 to 1000", "AD 1800 to 1900"],
-          "fact": "Its biggest cities were at their height from about 2600 to 1900 BC."
+          "fact": "Its biggest cities were at their height from about 2600 to 1900 BC.",
+          "whyRight": "This places it in the Bronze Age, at about the same time as Ancient Egypt and Sumer. With BC dates the numbers count down, so 3300 BC comes before 1300 BC.",
+          "whyNot": "100 BC to AD 400 overlaps with the Roman Empire, and AD 500 to 1000 with the Anglo-Saxons and the Classic Maya. The 1800s were the time of the Victorians."
         },
         {
           "ask": "In which modern countries are the Indus Valley cities found?",
           "answer": "Pakistan and India",
           "wrong": ["Egypt and Sudan", "Iraq and Syria", "China and Japan"],
-          "fact": "The cities spread along the River Indus and other nearby rivers."
+          "fact": "The cities spread along the River Indus and other nearby rivers.",
+          "whyRight": "The River Indus flows from the Himalayas through Pakistan to the Arabian Sea. The border between the two countries was only drawn in 1947, thousands of years after these cities were built.",
+          "whyNot": "Egypt and Sudan lie along the Nile, and Iraq and Syria along the Tigris and Euphrates. China had its own early cities beside the Yellow River, and Japan is further east still."
         },
         {
           "ask": "Which Indus city, rediscovered in the 1920s, has the Great Bath?",
           "answer": "Mohenjo-daro",
           "wrong": ["Ur", "Memphis", "Anyang"],
-          "fact": "Mohenjo-daro may have been home to tens of thousands of people."
+          "fact": "Mohenjo-daro may have been home to tens of thousands of people.",
+          "whyRight": "Its name is often translated as mound of the dead, because the ruins lay under great mounds of earth. Digging revealed a carefully planned city that historians had not known about.",
+          "whyNot": "Ur was a city in Sumer, and Memphis was a capital of Ancient Egypt. Anyang is the modern city near the last Shang capital in China."
         },
         {
           "ask": "How were the streets of Indus cities laid out?",
           "answer": "In a grid",
           "wrong": ["In circles", "In a spiral", "In zigzags"],
-          "fact": "Main streets ran north to south and east to west, crossing at right angles."
+          "fact": "Main streets ran north to south and east to west, crossing at right angles.",
+          "whyRight": "A grid divides a city into neat rectangular blocks. It makes it easy to find your way, lay drains and add new houses, and it shows that the cities were planned before building began.",
+          "whyNot": "Baghdad is the city famous for a circular plan. Spirals and zigzags would waste space and make drains far harder to build than straight lines."
         },
         {
           "ask": "What was special about the baked bricks used to build Indus cities?",
           "answer": "Same shape and size",
           "wrong": ["Made of glass", "Painted gold", "Shaped like stars"],
-          "fact": "Many bricks were in the same proportions, 4 to 2 to 1, for length, width and height."
+          "fact": "Many bricks were in the same proportions, 4 to 2 to 1, for length, width and height.",
+          "whyRight": "Bricks that match can be stacked neatly and quickly, making strong walls. Finding the same proportions in cities far apart suggests that people shared agreed standards.",
+          "whyNot": "Glass would shatter under the weight of a wall, and gold paint would be a waste on ordinary buildings. Star shapes would leave gaps, so they could not fit together firmly."
         },
         {
           "ask": "What ran along the streets to carry dirty water away?",
           "answer": "Covered drains",
           "wrong": ["Gas pipes", "Train tunnels", "Electric cables"],
-          "fact": "Drain covers could be lifted, so workers could clean the drains out."
+          "fact": "Drain covers could be lifted, so workers could clean the drains out.",
+          "whyRight": "Dirty water spreads disease, so carrying it away kept streets cleaner. The drains sloped gently, which let gravity move the water along without any pumps.",
+          "whyNot": "Gas pipes, train tunnels and electric cables all belong to the last few hundred years. Modern streets hide these things underground, but none existed in the Bronze Age."
         },
         {
           "ask": "What did many Indus houses have that was rare in the ancient world?",
           "answer": "Toilets and bathrooms",
           "wrong": ["Glass windows", "Electric lights", "Swimming pools"],
-          "fact": "Waste water flowed from the houses into the street drains."
+          "fact": "Waste water flowed from the houses into the street drains.",
+          "whyRight": "Homes had bathing areas with sloping, watertight floors, and many had their own well. This shows that cleanliness mattered to ordinary families as well as to rulers.",
+          "whyNot": "Windows of clear glass came much later, in Roman times. Electric lights are only about 150 years old, and the one great pool was a public building, not part of each house."
         },
         {
           "ask": "What was the Great Bath?",
           "answer": "A large brick pool",
           "wrong": ["A royal bed", "A grain store", "A city gate"],
-          "fact": "Historians think it may have been used for special washing ceremonies."
+          "fact": "Historians think it may have been used for special washing ceremonies.",
+          "whyRight": "It was about 12 metres long and over 2 metres deep, with steps at each end. Its careful construction and central position suggest that it was important to the whole community.",
+          "whyNot": "The name describes bathing, so it was not a bed or a gate. A nearby building was once thought to be a grain store, but that was a separate structure."
         },
         {
           "ask": "What did small square Indus seals often show?",
           "answer": "Animals",
           "wrong": ["Maps", "Pyramids", "Ships"],
-          "fact": "The most common animal is a bull-like creature with one horn, like a unicorn."
+          "fact": "The most common animal is a bull-like creature with one horn, like a unicorn.",
+          "whyRight": "The animal may have stood for a family, a city or a group of traders. Pressed into clay on a bundle of goods, the picture would show at a glance who had sent it.",
+          "whyNot": "No Indus maps have been found, and pyramids belong to other civilisations such as Egypt. Boats do appear on a few seals, but they are rare compared with animals."
         },
         {
           "ask": "What do we know about the writing found on Indus seals?",
           "answer": "No one can read it",
           "wrong": ["It is English", "It is cuneiform", "It is hieroglyphs"],
-          "fact": "The inscriptions are very short, which makes the script hard to decode."
+          "fact": "The inscriptions are very short, which makes the script hard to decode.",
+          "whyRight": "To crack an unknown script, experts need long texts or the same message in a known language. The Rosetta Stone did this for Egyptian, but nothing like it has been found for the Indus.",
+          "whyNot": "English did not exist until about 3,000 years later. Cuneiform is from Mesopotamia and hieroglyphs are from Egypt, and both of those can be read today."
         },
         {
           "ask": "Which faraway civilisation did Indus merchants trade with?",
           "answer": "Sumer",
           "wrong": ["The Vikings", "The Romans", "The Maya"],
-          "fact": "Indus seals have been found in Mesopotamia, thousands of kilometres away."
+          "fact": "Indus seals have been found in Mesopotamia, thousands of kilometres away.",
+          "whyRight": "Ships sailed from the Indus region up the Persian Gulf to Mesopotamia. Sumerian records mention a land called Meluhha, which most historians think was the Indus Valley.",
+          "whyNot": "The Vikings and Romans lived long after the Indus cities had declined. The Maya were on the other side of the world, with no contact with Asia."
         },
         {
           "ask": "What did Indus traders use to measure goods fairly?",
           "answer": "Stone cube weights",
           "wrong": ["Digital scales", "Plastic rulers", "Gold coins"],
-          "fact": "The weights followed the same system across the whole civilisation."
+          "fact": "The weights followed the same system across the whole civilisation.",
+          "whyRight": "If everyone uses the same set of weights, nobody can cheat by claiming a load is heavier. Most were cut from a hard stone called chert, which does not wear down easily.",
+          "whyNot": "Digital scales and plastic are modern inventions. Coins had not been invented yet, and even gold coins would measure value instead of weight or size."
         }
       ]
     },
@@ -471,67 +591,89 @@
           "ask": "Roughly when did the Shang dynasty rule China?",
           "answer": "1600 to 1046 BC",
           "wrong": ["3000 to 2500 BC", "AD 43 to 410", "AD 1600 to 1900"],
-          "fact": "The Shang are the earliest Chinese dynasty to leave written records."
+          "fact": "The Shang are the earliest Chinese dynasty to leave written records.",
+          "whyRight": "The Shang ruled during China's Bronze Age, over 3,000 years ago. Their rule ended when the Zhou defeated the last Shang king in battle.",
+          "whyNot": "3000 to 2500 BC is before any dynasty that left written records in China. AD 43 to 410 is Roman Britain, and AD 1600 to 1900 mostly covers the Qing, China's last dynasty."
         },
         {
           "ask": "Beside which river did the Shang build their cities?",
           "answer": "The Yellow River",
           "wrong": ["The Nile", "The Amazon", "The Thames"],
-          "fact": "The river is named after the yellow mud, called loess, that it carries."
+          "fact": "The river is named after the yellow mud, called loess, that it carries.",
+          "whyRight": "It crosses northern China, where the first Chinese cities grew. Its soil was so soft and rich that it could be farmed with simple wooden and stone tools.",
+          "whyNot": "The Nile is in Africa and the Amazon is in South America. The Thames is in England, so none of these flows through China."
         },
         {
           "ask": "What were oracle bones mostly made from?",
           "answer": "Bones and shells",
           "wrong": ["Wood and paper", "Clay and straw", "Gold and jade"],
-          "fact": "Most were turtle shells or the shoulder blades of oxen."
+          "fact": "Most were turtle shells or the shoulder blades of oxen.",
+          "whyRight": "An oracle is a way of asking gods or spirits for advice. Bone and shell have flat surfaces, crack when heated and can last for thousands of years in the ground.",
+          "whyNot": "Wood and paper would burn, and paper had not yet been invented. Clay and straw were for building, while gold and jade were too precious to crack."
         },
         {
           "ask": "How did diviners make cracks appear in oracle bones?",
           "answer": "With heat",
           "wrong": ["With a hammer", "With water", "With ice"],
-          "fact": "The king studied the cracks, and the question and answer were carved beside them."
+          "fact": "The king studied the cracks, and the question and answer were carved beside them.",
+          "whyRight": "Small hollows were made in the back, and a hot point was pressed into them. The bone expanded unevenly and split, and the pattern was believed to be a message from the ancestors.",
+          "whyNot": "A hammer would simply smash the bone. Water and ice would not create the quick, controlled cracks that the diviners wanted to read."
         },
         {
           "ask": "Why are oracle bones so important to historians?",
           "answer": "Early Chinese writing",
           "wrong": ["Oldest world maps", "First paintings", "Oldest coins"],
-          "fact": "Some Chinese characters used today grew from the signs on oracle bones."
+          "fact": "Some Chinese characters used today grew from the signs on oracle bones.",
+          "whyRight": "They let us read the actual words of people who lived over 3,000 years ago. They also proved that the Shang kings, once thought by some to be legends, really existed.",
+          "whyNot": "The bones carry writing, not maps or pictures. Paintings are far older, as cave art shows, and coins came into use in China after the Shang."
         },
         {
           "ask": "Near which modern city are the ruins of the last Shang capital, Yinxu?",
           "answer": "Anyang",
           "wrong": ["Beijing", "Shanghai", "Hong Kong"],
-          "fact": "Farmers there once dug up oracle bones and sold them as 'dragon bones' for medicine."
+          "fact": "Farmers there once dug up oracle bones and sold them as 'dragon bones' for medicine.",
+          "whyRight": "Anyang is in Henan province in northern China. Finding inscribed bones there led archaeologists to the palaces, workshops and royal tombs of the Shang.",
+          "whyNot": "Beijing is China's capital today, but it lies further north. Shanghai and Hong Kong are ports on the coast that became great cities much more recently."
         },
         {
           "ask": "Which metal did Shang craftworkers cast into beautiful vessels?",
           "answer": "Bronze",
           "wrong": ["Steel", "Aluminium", "Plastic"],
-          "fact": "Bronze is a mix of copper and tin, melted together and poured into clay moulds."
+          "fact": "Bronze is a mix of copper and tin, melted together and poured into clay moulds.",
+          "whyRight": "Bronze is harder than copper alone, and it melts at a temperature that Shang furnaces could reach. Only the king and nobles could afford it, so it was also a sign of power.",
+          "whyNot": "Steel was not made in China until centuries later, and aluminium was not produced until the 1800s. Plastic is not a metal at all."
         },
         {
           "ask": "What was a ding?",
           "answer": "A ritual vessel",
           "wrong": ["A war chariot", "A silk robe", "A jade ring"],
-          "fact": "Ding pots had three or four legs and were used in ceremonies for ancestors."
+          "fact": "Ding pots had three or four legs and were used in ceremonies for ancestors.",
+          "whyRight": "Food was cooked or offered in it to honour the dead. Owning several showed high rank, so over time the ding became a symbol of the right to rule.",
+          "whyNot": "Shang nobles did own chariots, silk robes and jade rings, and all of these have been found or recorded. But each had its own name, and the ding was made for offerings."
         },
         {
           "ask": "Who was Fu Hao?",
           "answer": "A warrior queen",
           "wrong": ["A river god", "A rice farmer", "A bronze pot"],
-          "fact": "Fu Hao was a wife of King Wu Ding and led his armies into battle."
+          "fact": "Fu Hao was a wife of King Wu Ding and led his armies into battle.",
+          "whyRight": "Oracle bones mention her by name, asking about her battles and her health. She commanded thousands of soldiers and also led ceremonies, which was unusual power for a woman of that time.",
+          "whyNot": "She was a real person and not a god. She was far too important to be a farmer, and although many bronze pots carry her name, that is because she owned them."
         },
         {
           "ask": "When Fu Hao's tomb was found in 1976, what was inside?",
           "answer": "Jade and bronzes",
           "wrong": ["A Viking ship", "Clay soldiers", "Printed books"],
-          "fact": "It held over 700 jade objects and over 400 bronzes, and had never been robbed."
+          "fact": "It held over 700 jade objects and over 400 bronzes, and had never been robbed.",
+          "whyRight": "These were the most valuable materials of the time and were meant for her use in the next life. As robbers never found the tomb, it shows how rich a royal burial really was.",
+          "whyNot": "Viking ship burials took place in northern Europe about 2,000 years later. The famous clay soldiers guard China's First Emperor, and printed books had not been invented."
         },
         {
           "ask": "Which fine cloth was woven in Shang China?",
           "answer": "Silk",
           "wrong": ["Denim", "Nylon", "Polyester"],
-          "fact": "Silk thread comes from the cocoons of silkworms, which feed on mulberry leaves."
+          "fact": "Silk thread comes from the cocoons of silkworms, which feed on mulberry leaves.",
+          "whyRight": "Each cocoon is one very long, fine thread that can be unwound. The cloth is light, strong and shiny, so it became a sign of wealth and later one of China's great exports.",
+          "whyNot": "Denim is a cotton cloth that became popular for work clothes in the 1800s. Nylon and polyester are artificial fibres made from chemicals in the 20th century."
         },
         {
           "ask": "Which two important jobs did the Shang king have?",
@@ -541,7 +683,9 @@
             "Sailor and scribe",
             "Merchant and poet"
           ],
-          "fact": "The Shang believed their king could speak to the spirits of his ancestors."
+          "fact": "The Shang believed their king could speak to the spirits of his ancestors.",
+          "whyRight": "Religion and government were not separate. Because only the king could seek the ancestors' advice, people had a strong reason to obey him.",
+          "whyNot": "The king did ask about harvests, but he did not farm or cook. Scribes and merchants had their own roles, and sailing and poetry were not his official duties."
         }
       ]
     },
@@ -567,73 +711,97 @@
           "ask": "When was the Battle of Britain fought?",
           "answer": "July to October 1940",
           "wrong": ["August 1914", "June 1944", "May 1945"],
-          "fact": "It was the first major battle fought almost entirely in the air."
+          "fact": "It was the first major battle fought almost entirely in the air.",
+          "whyRight": "France had surrendered in June 1940, leaving Britain as Germany's next target. The Luftwaffe needed to control the skies before an invasion force could cross by sea.",
+          "whyNot": "August 1914 is when Britain entered the First World War. June 1944 was D-Day, and May 1945 brought victory in Europe, so both came later in the Second World War."
         },
         {
           "ask": "Which air force defended Britain in the Battle of Britain?",
           "answer": "The RAF",
           "wrong": ["The Luftwaffe", "The Navy", "The Home Guard"],
-          "fact": "RAF stands for Royal Air Force, which was formed in 1918."
+          "fact": "RAF stands for Royal Air Force, which was formed in 1918.",
+          "whyRight": "The battle was a fight for control of the air, so the air force led the defence. Pilots depended on ground crews, radar operators and plotters to do their job.",
+          "whyNot": "The Luftwaffe was the attacking side. The Navy guarded the seas, and the Home Guard were volunteers who prepared to fight on the ground, so neither is an air force."
         },
         {
           "ask": "What was the name of the German air force?",
           "answer": "The Luftwaffe",
           "wrong": ["The Panzers", "The U-boats", "The Kaiser"],
-          "fact": "Germany hoped to beat the RAF so its army could cross the English Channel."
+          "fact": "Germany hoped to beat the RAF so its army could cross the English Channel.",
+          "whyRight": "Luft is German for air and Waffe means weapon. It was one of the largest air forces in the world in 1940, commanded by Hermann Göring.",
+          "whyNot": "Panzers were German tanks, and U-boats were German submarines. Kaiser was the title of Germany's emperor, which was no longer used after 1918."
         },
         {
           "ask": "The Hurricane and which other famous fighter plane defended Britain?",
           "answer": "The Spitfire",
           "wrong": ["The Concorde", "The Jumbo Jet", "The Harrier"],
-          "fact": "Hurricanes actually shot down more enemy planes than Spitfires in the battle."
+          "fact": "Hurricanes actually shot down more enemy planes than Spitfires in the battle.",
+          "whyRight": "Its thin, curved wings made it fast and quick to turn, so it often took on the enemy fighters. The sturdier Hurricanes usually attacked the bombers.",
+          "whyNot": "Concorde and the Jumbo Jet were passenger aircraft that first flew in 1969. The Harrier was a jet that could take off straight up, also from the 1960s."
         },
         {
           "ask": "Which invention helped spot enemy planes long before they arrived?",
           "answer": "Radar",
           "wrong": ["Satellites", "Telescopes", "Drones"],
-          "fact": "The Chain Home radar stations along the coast could spot planes about 100 miles away."
+          "fact": "The Chain Home radar stations along the coast could spot planes about 100 miles away.",
+          "whyRight": "Radar sends out radio waves, which bounce back when they hit something. Timing the echo shows how far away it is, so fighters could take off at the right moment and save fuel.",
+          "whyNot": "Satellites and modern drones came after the war. Telescopes existed but cannot see through cloud or at night, or give such an early warning."
         },
         {
           "ask": "Who watched and listened for planes once they had crossed the coast?",
           "answer": "The Observer Corps",
           "wrong": ["The Land Girls", "The Home Guard", "The Boy Scouts"],
-          "fact": "Volunteers watched the skies from posts all over the country, using binoculars."
+          "fact": "Volunteers watched the skies from posts all over the country, using binoculars.",
+          "whyRight": "The coastal radar pointed out to sea, so it could not follow planes inland. Observers filled that gap by reporting the number, height and direction of aircraft by telephone.",
+          "whyNot": "Land Girls worked on farms, and the Home Guard trained to resist an invasion. Boy Scouts helped with tasks such as carrying messages, but this was not their official role."
         },
         {
           "ask": "What did WAAF plotters do in the RAF operations rooms?",
           "answer": "Moved markers on maps",
           "wrong": ["Flew bombers", "Built airfields", "Cooked meals"],
-          "fact": "WAAF stands for Women's Auxiliary Air Force; plotters tracked raids on huge table maps."
+          "fact": "WAAF stands for Women's Auxiliary Air Force; plotters tracked raids on huge table maps.",
+          "whyRight": "Each marker stood for a group of aircraft. As new reports arrived by telephone, the plotters updated the table, giving commanders a clear picture so they could send squadrons to the right place.",
+          "whyNot": "WAAF members did not fly bombers in battle. Others did cook or work on airfields, but the word plotter means someone who marks positions on a map."
         },
         {
           "ask": "Where were RAF fighter planes kept, ready to take off?",
           "answer": "Airfields",
           "wrong": ["Train stations", "Castles", "Football pitches"],
-          "fact": "Pilots waited near their planes, ready to 'scramble' into the air within minutes."
+          "fact": "Pilots waited near their planes, ready to 'scramble' into the air within minutes.",
+          "whyRight": "Fighters needed clear, flat space to take off and land. Bases were spread across the country, so if one was bombed others could carry on.",
+          "whyNot": "A football pitch is far too short for a fighter to take off safely. Train stations and castles have no runways, although some old castles were used for other wartime work."
         },
         {
           "ask": "What name did Prime Minister Winston Churchill give the RAF pilots?",
           "answer": "The Few",
           "wrong": ["The Many", "The Brave", "The Mighty"],
-          "fact": "Churchill said that never had so much been owed by so many to so few."
+          "fact": "Churchill said that never had so much been owed by so many to so few.",
+          "whyRight": "There were only about 3,000 aircrew, yet the whole nation depended on them. The name honours the fact that such a small group made so great a difference.",
+          "whyNot": "The Many is close, because the same speech used the word many, but it meant the people who were protected. The pilots were brave and mighty, but those were not the names he gave them."
         },
         {
           "ask": "Pilots from which country flew in the famous 303 Squadron?",
           "answer": "Poland",
           "wrong": ["Brazil", "Japan", "Egypt"],
-          "fact": "Pilots also came from Czechoslovakia, Canada, New Zealand and many other countries."
+          "fact": "Pilots also came from Czechoslovakia, Canada, New Zealand and many other countries.",
+          "whyRight": "Poland had been invaded in 1939, and many of its trained pilots escaped to carry on the fight. The squadron joined the battle late but had one of the highest scores.",
+          "whyNot": "Japan was not on Britain's side and later joined the war as its enemy. Brazil entered the war in 1942, and Egypt did not provide this squadron."
         },
         {
           "ask": "Which date is remembered as Battle of Britain Day?",
           "answer": "15 September",
           "wrong": ["5 November", "25 December", "1 April"],
-          "fact": "On that day in 1940 the RAF broke up two huge daytime raids over London."
+          "fact": "On that day in 1940 the RAF broke up two huge daytime raids over London.",
+          "whyRight": "The heavy German losses that day showed that the RAF was far from beaten. Two days later, Hitler postponed the invasion, so the date is seen as the turning point.",
+          "whyNot": "5 November is Bonfire Night, and 25 December is Christmas Day. 1 April is April Fools' Day, which was before the battle had even begun."
         },
         {
           "ask": "What happened to Germany's plan to invade Britain after the battle?",
           "answer": "It was put off",
           "wrong": ["It succeeded", "It began at once", "It moved to Wales"],
-          "fact": "Britain was not invaded, and the RAF pilots were remembered for their courage."
+          "fact": "Britain was not invaded, and the RAF pilots were remembered for their courage.",
+          "whyRight": "The plan, called Operation Sealion, needed control of the air to protect ships in the Channel. As the RAF was still fighting strongly, Hitler delayed it, and it never happened.",
+          "whyNot": "A successful invasion would have led to German rule in Britain, which did not happen. It was not started at once, and there was no plan to switch it to Wales."
         }
       ]
     },
@@ -659,62 +827,86 @@
         {
           "ask": "Families sheltered in Anderson shelters in their gardens",
           "answer": "True",
-          "fact": "Anderson shelters were half buried in the ground and covered with earth."
+          "fact": "Anderson shelters were half buried in the ground and covered with earth.",
+          "whyRight": "The curved steel sheets and layer of soil could protect a family from flying pieces and blast, though not a direct hit. About two million had been given out by the time the bombing began.",
+          "whyNot": "Calling this false may come from mixing it up with the Morrison shelter, which was used indoors. The Anderson shelter was made to be dug into a garden."
         },
         {
           "ask": "London Underground stations were used as shelters",
           "answer": "True",
-          "fact": "On some nights, over 150,000 people slept in Underground stations."
+          "fact": "On some nights, over 150,000 people slept in Underground stations.",
+          "whyRight": "The deep tunnels were some of the safest places in the city. At first the government did not want people to use them, but so many came that bunks and toilets were added.",
+          "whyNot": "It may sound unlikely, because stations are for trains. In fact trains kept running while people settled on the platforms for the night, so this is not false."
         },
         {
           "ask": "Evacuees wore name labels and carried gas masks",
           "answer": "True",
-          "fact": "Evacuees were children sent from cities to the countryside to be safer."
+          "fact": "Evacuees were children sent from cities to the countryside to be safer.",
+          "whyRight": "Labels helped adults keep track of thousands of children travelling without their parents. Gas masks were carried because people feared that poison gas might be dropped.",
+          "whyNot": "It would be false if children had travelled with no way to identify them. Photographs and memories from the time show both the labels and the gas mask boxes."
         },
         {
           "ask": "Food rationing began in January 1940",
           "answer": "True",
-          "fact": "Bacon, butter and sugar were among the first foods to be rationed."
+          "fact": "Bacon, butter and sugar were among the first foods to be rationed.",
+          "whyRight": "Britain brought in much of its food by sea, and German submarines were sinking the ships. Rationing gave everyone a fair share, so rich people could not buy up everything.",
+          "whyNot": "The war itself began in September 1939, so it is easy to mix up the two dates. Ration books were prepared first, and rationing started a few months later."
         },
         {
           "ask": "ARP wardens checked that no lights showed at night",
           "answer": "True",
-          "fact": "ARP stands for Air Raid Precautions; wardens also helped people find shelter."
+          "fact": "ARP stands for Air Raid Precautions; wardens also helped people find shelter.",
+          "whyRight": "Even a small light could help a bomber crew find a town. Wardens walked the streets and told people to cover up any gap in their curtains.",
+          "whyNot": "You might connect wardens only with shelters and air raid warnings. Those were part of the job too, but enforcing the blackout was one of their main duties."
         },
         {
           "ask": "Land Girls worked on farms to grow food",
           "answer": "True",
-          "fact": "The Women's Land Army did farm work while many farm workers were away fighting."
+          "fact": "The Women's Land Army did farm work while many farm workers were away fighting.",
+          "whyRight": "With less food arriving by sea, Britain had to grow much more of its own. Over 80,000 women were in the Land Army at its peak, ploughing, milking and harvesting.",
+          "whyNot": "The word girls may suggest children, but they were young women doing hard, skilled work. Growing food was exactly their purpose, so the statement is not false."
         },
         {
           "ask": "Morrison shelters were built in back gardens",
           "answer": "False",
-          "fact": "Morrison shelters were indoors: a strong steel cage that could be used as a table."
+          "fact": "Morrison shelters were indoors: a strong steel cage that could be used as a table.",
+          "whyRight": "The statement mixes up two kinds of shelter. The Morrison was meant for homes without a garden, or for people who did not want to go outside on cold, wet nights.",
+          "whyNot": "It is easy to answer true because the other well-known shelter, the Anderson, did go in the garden. The two names are often confused."
         },
         {
           "ask": "Evacuees were sent from the countryside to big cities",
           "answer": "False",
-          "fact": "It was the other way round: children left the cities, where bombing was worst."
+          "fact": "It was the other way round: children left the cities, where bombing was worst.",
+          "whyRight": "To evacuate means to move people away from danger. Cities had factories, docks and railways, which were the bombers' main targets, so sending children there would have made no sense.",
+          "whyNot": "True would mean moving children towards the bombs. Both places are part of the story, so check the direction: they travelled out of the cities, not into them."
         },
         {
           "ask": "Sweets were never rationed during the war",
           "answer": "False",
-          "fact": "Sweets were rationed from 1942, and rationing did not end until 1953."
+          "fact": "Sweets were rationed from 1942, and rationing did not end until 1953.",
+          "whyRight": "Sugar came by ship and was in short supply, so sweets had to be shared out as well. The word never is a warning sign, as one example of rationing makes the whole statement untrue.",
+          "whyNot": "You may have thought of the start of the war, when sweets could still be bought freely. That changed later on, so it is not true for the whole war."
         },
         {
           "ask": "In the blackout, windows had to be brightly lit",
           "answer": "False",
-          "fact": "Thick blackout curtains kept every light hidden so bombers could not see towns."
+          "fact": "Thick blackout curtains kept every light hidden so bombers could not see towns.",
+          "whyRight": "The word blackout itself gives a clue, because it means putting out or hiding every light. Street lamps were switched off too, and car headlights had to be masked.",
+          "whyNot": "If this were true, towns would have been easy targets from the air. It turns the rule around, as the whole purpose was to keep places dark."
         },
         {
           "ask": "Dig for Victory asked people to dig tunnels",
           "answer": "False",
-          "fact": "Dig for Victory asked people to grow vegetables in gardens, parks and allotments."
+          "fact": "Dig for Victory asked people to grow vegetables in gardens, parks and allotments.",
+          "whyRight": "It was a campaign to make the country less dependent on food brought by ship. The digging was for planting, and even the moat of the Tower of London was used to grow vegetables.",
+          "whyNot": "The word dig can make tunnels seem possible, especially as people did shelter underground. But the posters showed spades, gardens and vegetables, so this is not true."
         },
         {
           "ask": "The Blitz lasted for just one night",
           "answer": "False",
-          "fact": "The Blitz lasted from September 1940 to May 1941, about eight months."
+          "fact": "The Blitz lasted from September 1940 to May 1941, about eight months.",
+          "whyRight": "London was bombed for 57 nights in a row at the start, and cities such as Coventry, Liverpool and Plymouth were hit too. The name comes from Blitzkrieg, the German for lightning war.",
+          "whyNot": "Lightning sounds quick, so one night may seem to fit. Some towns do remember one especially terrible night, but the bombing campaign went on for months."
         }
       ]
     },
@@ -740,62 +932,86 @@
         {
           "ask": "Samuel Pepys's diary from 1666",
           "answer": "Primary source",
-          "fact": "Pepys wrote about the Great Fire of London as it happened, and even buried his cheese!"
+          "fact": "Pepys wrote about the Great Fire of London as it happened, and even buried his cheese!",
+          "whyRight": "A primary source comes from the time being studied, made by someone who was there. Pepys was an eyewitness, so his diary gives us direct evidence, although only from his point of view.",
+          "whyNot": "A secondary source is made later by someone using other evidence. A modern book that quotes Pepys would be secondary, but his own diary is not."
         },
         {
           "ask": "A coin made in Roman times",
           "answer": "Primary source",
-          "fact": "Roman coins show emperors' faces, which helps historians date other finds."
+          "fact": "Roman coins show emperors' faces, which helps historians date other finds.",
+          "whyRight": "Primary sources can be objects as well as writing. The coin was made and used by people of that time, so it is evidence of their rulers, metalworking and trade.",
+          "whyNot": "A coin tells no story in words, so it may not seem like a source at all. But it was not made later to explain the Romans, which is what a secondary source would do."
         },
         {
           "ask": "A ration book from 1940",
           "answer": "Primary source",
-          "fact": "Ration books had coupons that shopkeepers marked or cut out when food was bought."
+          "fact": "Ration books had coupons that shopkeepers marked or cut out when food was bought.",
+          "whyRight": "It was made and used during the war itself. By studying it we can see exactly which foods were limited and how the system worked for a real family.",
+          "whyNot": "The word book may make you think of a history book. This one was not written afterwards to explain the past; it was an everyday object from 1940."
         },
         {
           "ask": "A photograph taken in Victorian times",
           "answer": "Primary source",
-          "fact": "Victorians had to keep very still for photographs, so few people are smiling."
+          "fact": "Victorians had to keep very still for photographs, so few people are smiling.",
+          "whyRight": "The camera recorded a real moment while Victoria was queen. It gives direct evidence of clothes, streets and faces, though we should remember that people often posed carefully.",
+          "whyNot": "We may see the photograph in a modern book, but that does not change when it was taken. A drawing made today of Victorian life would be the secondary source."
         },
         {
           "ask": "A brooch worn by a Viking",
           "answer": "Primary source",
-          "fact": "Viking women often wore a pair of oval brooches to fasten their clothes."
+          "fact": "Viking women often wore a pair of oval brooches to fasten their clothes.",
+          "whyRight": "The brooch belonged to a person living in the Viking Age. Such objects, called artefacts, can reveal fashion, skill, wealth and even trade links from the metals used.",
+          "whyNot": "It would be secondary if it were a modern copy or a description written by an expert. The original, worn at the time, is direct evidence."
         },
         {
           "ask": "A letter home from a soldier at the front",
           "answer": "Primary source",
-          "fact": "Letters show us how people felt, not just what happened."
+          "fact": "Letters show us how people felt, not just what happened.",
+          "whyRight": "The soldier wrote about events he was living through. Letters were often checked by censors, so he may have left things out, but it is still first-hand evidence.",
+          "whyNot": "A secondary source is written by someone looking back at events they did not take part in. A historian's book about soldiers' letters would be an example."
         },
         {
           "ask": "A history textbook",
           "answer": "Secondary source",
-          "fact": "Textbook writers study many primary sources and explain them for us."
+          "fact": "Textbook writers study many primary sources and explain them for us.",
+          "whyRight": "Secondary means coming second: it is made after the events, using evidence from the time. A textbook compares many sources and gives an overall explanation.",
+          "whyNot": "It may include photographs or quotations from the past, which are primary. But the book itself was written later by someone who was not there."
         },
         {
           "ask": "A museum information board",
           "answer": "Secondary source",
-          "fact": "Museum boards are written by experts today to explain the objects on display."
+          "fact": "Museum boards are written by experts today to explain the objects on display.",
+          "whyRight": "The board was written long after the object was made, by someone who had studied it. It explains and interprets the evidence, which is the job of a secondary source.",
+          "whyNot": "It is easy to mix up the board with the object beside it. The ancient object is the primary source, while the text about it is modern."
         },
         {
           "ask": "A documentary made this year",
           "answer": "Secondary source",
-          "fact": "Documentaries often show primary sources, but the programme itself is made later."
+          "fact": "Documentaries often show primary sources, but the programme itself is made later.",
+          "whyRight": "Its makers are looking back and choosing which facts and opinions to include. That makes it an interpretation of the past, not evidence made at the time.",
+          "whyNot": "Old film clips or interviews with eyewitnesses inside it can be primary. The programme as a whole was put together afterwards, so it does not count as one."
         },
         {
           "ask": "A website about the Romans",
           "answer": "Secondary source",
-          "fact": "Good historians check who wrote a website and where its facts came from."
+          "fact": "Good historians check who wrote a website and where its facts came from.",
+          "whyRight": "The Romans lived about 2,000 years before the internet, so a website cannot come from their time. It passes on what historians and archaeologists have worked out.",
+          "whyNot": "A primary source would be something the Romans left behind, such as a letter, a coin or a mosaic. A photo of one on the site shows a primary source, but the page was written later."
         },
         {
           "ask": "A modern painting of the Battle of Hastings",
           "answer": "Secondary source",
-          "fact": "A modern artist imagines the scene; the Bayeux Tapestry was made much closer to the time."
+          "fact": "A modern artist imagines the scene; the Bayeux Tapestry was made much closer to the time.",
+          "whyRight": "The artist was born more than 900 years after 1066 and had to rely on other evidence. The painting shows what someone today thinks the battle looked like.",
+          "whyNot": "It shows a real event, so it can feel like evidence. But for a primary source we need something from around that time, and modern tells you this is not."
         },
         {
           "ask": "An encyclopaedia entry",
           "answer": "Secondary source",
-          "fact": "Encyclopaedias collect what historians have found out into short summaries."
+          "fact": "Encyclopaedias collect what historians have found out into short summaries.",
+          "whyRight": "It gathers together the work of many experts who studied the original evidence. The writer did not see the events, so the information is second-hand, though often reliable.",
+          "whyNot": "A primary source would be the evidence itself, such as a diary or an object from the time. An entry only reports and sums up what that evidence tells us."
         }
       ]
     },

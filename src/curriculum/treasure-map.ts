@@ -1,3 +1,4 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import { listWholeNumbers } from "./counting-to-20.js";
 import { formatNumber } from "./number-format.js";
 import {
@@ -87,6 +88,46 @@ const yearTwoTurns: Record<1 | 2, TurnWords[]> = {
   ],
 };
 
+const describeQuarters = (quarters: number): string =>
+  quarters === 1 ? "1 step" : `${String(quarters)} steps`;
+
+/** Turning to the left lands where the rest of a whole turn to the right does. */
+const explainTurn = (
+  around: readonly Landmark[],
+  facing: number,
+  quarters: number,
+  words: string,
+): AnswerExplanation => {
+  const start = around[facing];
+  const end = around[(facing + quarters) % quartersInATurn];
+  if (quarters === quartersInATurn) {
+    return {
+      whyRight: `A whole turn goes all the way round. The turtle ends up back where it began, so it faces the ${end} again.`,
+      whyNot: `The turtle goes past the other things as it turns. It does not stop until it gets back to the ${end}.`,
+    };
+  }
+  if (quarters === 2) {
+    return {
+      whyRight: `A half turn is the same as two quarter turns. The turtle ends up facing the other way. The ${end} is right across from the ${start}.`,
+      whyNot: `The ${start} is where it began. The other two are only a quarter turn away, one on each side.`,
+    };
+  }
+  const isBackwards = / left$|anticlockwise/u.test(words);
+  const quartersTurned = isBackwards ? quartersInATurn - quarters : quarters;
+  const other = around[(facing + quartersInATurn - quarters) % quartersInATurn];
+  const across = around[(facing + 2) % quartersInATurn];
+  const isClockWords = words.includes("clockwise");
+  const way = isClockWords
+    ? isBackwards
+      ? "Anticlockwise is the other way to a clock's hands"
+      : "Clockwise is the way a clock's hands go"
+    : `The turtle goes to the ${isBackwards ? "left" : "right"}`;
+  return {
+    whyRight: `${way}. Each quarter turn is one step round. Go ${describeQuarters(quartersTurned)} from the ${start} and you get to the ${end}.`,
+    whyNot: `The ${start} is where it began. The ${across} is a half turn away. The ${other} is where it would stop if it turned the other way.`,
+  };
+};
+
 const buildTurnQuestions = (turns: readonly TurnWords[]) =>
   arrangements.flatMap((around) =>
     listWholeNumbers(0, quartersInATurn - 1).flatMap((facing) =>
@@ -96,6 +137,7 @@ const buildTurnQuestions = (turns: readonly TurnWords[]) =>
           { kind: "turn", around, facing },
           around[(facing + quarters) % quartersInATurn],
           around,
+          explainTurn(around, facing, quarters, words),
         ),
       ),
     ),
@@ -115,6 +157,10 @@ const buildRightAngleQuestions = (): TreasureMapQuestion[] =>
           { kind: "turn", around, facing },
           String(answer),
           rightAngleChoices,
+          {
+            whyRight: `A right angle is a quarter turn. Going ${isClockwise ? "clockwise" : "anticlockwise"} from the ${around[facing]}, it takes ${String(answer)} ${answer === 1 ? "quarter turn" : "quarter turns"} to get to the ${target}.`,
+            whyNot: `4 right angles make a whole turn, back to the ${around[facing]}. ${answer === 2 ? "1 or 3 right angles would stop at one of the sides." : `${answer === 3 ? "1 right angle" : "3 right angles"} would be right if it turned ${isClockwise ? "anticlockwise" : "clockwise"}, and 2 is a half turn.`}`,
+          },
         );
       }),
     ),
@@ -139,7 +185,11 @@ const buildShelfQuestions = (): TreasureMapQuestion[] =>
   shelves.flatMap((rows) => {
     const [top, bottom] = rows;
     const everyLandmark = rows.flat();
-    const buildShelfQuestion = (question: string, answer: Landmark) =>
+    const buildShelfQuestion = (
+      question: string,
+      answer: Landmark,
+      explanation: AnswerExplanation,
+    ) =>
       buildWordQuestion<MapPicture>(
         question,
         { kind: "shelf", rows },
@@ -147,23 +197,50 @@ const buildShelfQuestions = (): TreasureMapQuestion[] =>
         everyLandmark.filter(
           (landmark) => !question.includes(`the ${landmark}`),
         ),
+        explanation,
       );
     return [
       ...top.map((above, column) =>
-        buildShelfQuestion(`What is above the ${bottom[column]}?`, above),
+        buildShelfQuestion(`What is above the ${bottom[column]}?`, above, {
+          whyRight: `Above means higher up. Go straight up from the ${bottom[column]} and you find the ${above}.`,
+          whyNot: `The others are not straight up from the ${bottom[column]}. Some are beside it. Some are over to one side.`,
+        }),
       ),
       ...bottom.map((below, column) =>
-        buildShelfQuestion(`What is below the ${top[column]}?`, below),
+        buildShelfQuestion(`What is below the ${top[column]}?`, below, {
+          whyRight: `Below means lower down. Go straight down from the ${top[column]} and you find the ${below}.`,
+          whyNot: `The others are not straight down from the ${top[column]}. Some are beside it. Some are over to one side.`,
+        }),
       ),
-      buildShelfQuestion(`What is to the right of the ${top[0]}?`, top[1]),
-      buildShelfQuestion(`What is to the left of the ${bottom[2]}?`, bottom[1]),
+      buildShelfQuestion(`What is to the right of the ${top[0]}?`, top[1], {
+        whyRight: `Start at the ${top[0]}. Move one place to the right. You get to the ${top[1]}.`,
+        whyNot: `The others are not next to the ${top[0]}. They are further along, or on the bottom shelf.`,
+      }),
+      buildShelfQuestion(
+        `What is to the left of the ${bottom[2]}?`,
+        bottom[1],
+        {
+          whyRight: `Start at the ${bottom[2]}. Move one place to the left. You get to the ${bottom[1]}.`,
+          whyNot: `The others are not next to the ${bottom[2]}. They are further along, or on the top shelf.`,
+        },
+      ),
       buildShelfQuestion(
         `What is between the ${top[0]} and the ${top[2]}?`,
         top[1],
+        {
+          whyRight: `Between means in the middle. The ${top[1]} has the ${top[0]} on one side and the ${top[2]} on the other.`,
+          whyNot:
+            "The others are on the bottom shelf. They are not in the middle of these two.",
+        },
       ),
       buildShelfQuestion(
         `What is between the ${bottom[0]} and the ${bottom[2]}?`,
         bottom[1],
+        {
+          whyRight: `Between means in the middle. The ${bottom[1]} has the ${bottom[0]} on one side and the ${bottom[2]} on the other.`,
+          whyNot:
+            "The others are on the top shelf. They are not in the middle of these two.",
+        },
       ),
     ];
   });
@@ -202,13 +279,19 @@ const buildPointQuestion = (
   grid: TreasureGrid,
   answer: GridPoint,
   candidates: readonly GridPoint[],
+  explanation: AnswerExplanation,
 ): TreasureMapQuestion =>
   buildWordQuestion<MapPicture>(
     ask,
     grid,
     formatPoint(answer),
     listPointSlips(candidates, grid.low, grid.high),
+    explanation,
   );
+
+/** How to get to a point from (0, 0), as in "3 right and 2 up". */
+const describeWayToPoint = ({ x, y }: GridPoint): string =>
+  `${formatNumber(Math.abs(x))} ${x < 0 ? "left" : "right"} and ${formatNumber(Math.abs(y))} ${y < 0 ? "down" : "up"}`;
 
 const buildReadQuestion = (
   point: GridPoint,
@@ -228,6 +311,10 @@ const buildReadQuestion = (
       { x, y: y + 1 },
       { x: x - 1, y },
     ],
+    {
+      whyRight: `Start at (0, 0). The treasure is ${describeWayToPoint(point)}. We write the across number (x) first and the up or down number (y) second, so it is ${formatPoint(point)}.`,
+      whyNot: `${formatPoint({ x: y, y: x })} has the two numbers the wrong way round: along the corridor comes before up the stairs.${low < 0 ? " Changing a plus to a minus moves the point to the other side of an axis, because left and down are negative." : " Being one square out gives a point next to the treasure, so count from 0 along each axis."}`,
+    },
   );
 };
 
@@ -261,6 +348,13 @@ const buildFlagQuestion = (
     buildGrid(low, high, { flags }),
     flagLetters[flagPoints.indexOf(point)],
     flags.map(({ label }) => label),
+    {
+      whyRight: `The first number tells us how far across to go and the second how far up. From (0, 0), go ${describeWayToPoint(point)}, and you reach flag ${flagLetters[answerIndex]}.`,
+      whyNot: `The other flags are at different points: ${flags
+        .filter((_, index) => index !== answerIndex)
+        .map((flag) => `${flag.label} is at ${formatPoint(flag)}`)
+        .join(", ")}.`,
+    },
   );
 };
 
@@ -279,6 +373,13 @@ const moveBy = ({ x, y }: GridPoint, { across, up }: Move): GridPoint => ({
   x: x + across,
   y: y + up,
 });
+
+/** The sums that move a point, as in "x: 2 + 3 = 5 and y: 6 − 2 = 4". */
+const describeMoveSums = (start: GridPoint, move: Move): string => {
+  const describeSum = (from: number, change: number) =>
+    `${formatNumber(from)} ${change < 0 ? "−" : "+"} ${formatNumber(Math.abs(change))} = ${formatNumber(from + change)}`;
+  return `x is ${describeSum(start.x, move.across)} and y is ${describeSum(start.y, move.up)}`;
+};
 
 const buildTranslateQuestion = (
   start: GridPoint,
@@ -302,6 +403,10 @@ const buildTranslateQuestion = (
       { x: end.x, y: end.y - 1 },
       start,
     ],
+    {
+      whyRight: `Moving left or right changes the first number, x. Moving up or down changes the second number, y. So ${describeMoveSums(start, move)}, which makes ${formatPoint(end)}.`,
+      whyNot: `The other points come from easy mix-ups: going the wrong way, swapping the across and up moves, writing x and y the wrong way round, or counting one square too many or too few. Right and up add; left and down take away.`,
+    },
   );
 };
 
@@ -321,6 +426,11 @@ const buildDescribeMoveQuestion = (
       describeMove({ across: move.across, up: -move.up }),
       describeMove({ across: -move.across, up: -move.up }),
     ],
+    {
+      whyRight: `Compare the two points. For x, ${formatNumber(start.x)} to ${formatNumber(start.x + move.across)} is ${String(Math.abs(move.across))} ${move.across > 0 ? "right" : "left"}. For y, ${formatNumber(start.y)} to ${formatNumber(start.y + move.up)} is ${String(Math.abs(move.up))} ${move.up > 0 ? "up" : "down"}.`,
+      whyNot:
+        "The other moves go the opposite way, or swap the two distances. If x gets bigger the move is to the right, and if y gets bigger the move is up. The first number always tells you about across.",
+    },
   );
 
 const buildRectangleQuestion = (
@@ -342,6 +452,10 @@ const buildRectangleQuestion = (
       { x: missing.x, y: missing.y + 1 },
       { x: missing.x - 1, y: missing.y },
     ],
+    {
+      whyRight: `Opposite sides of a rectangle are parallel, so its corners line up. The missing corner is in line with ${formatPoint(corner)}, so x is ${formatNumber(missing.x)}, and in line with ${formatPoint(opposite)}, so y is ${formatNumber(missing.y)}.`,
+      whyNot: `The other points would give a shape with sloping sides, not four right angles. ${formatPoint({ x: missing.y, y: missing.x })} has x and y the wrong way round.`,
+    },
   );
 };
 
@@ -355,6 +469,22 @@ const describeMirror = ({ axis, at }: MirrorLine, isAxisNamed: boolean) => {
     return axis === "x" ? "the y-axis" : "the x-axis";
   }
   return `the mirror line ${axis} = ${formatNumber(at)}`;
+};
+
+const explainReflection = (
+  subject: string,
+  point: GridPoint,
+  mirror: MirrorLine,
+  isAxisNamed: boolean,
+): AnswerExplanation => {
+  const image = reflectPoint(point, mirror);
+  const other = mirror.axis === "x" ? "y" : "x";
+  const distance = Math.abs(point[mirror.axis] - mirror.at);
+  const squares = `${formatNumber(distance)} ${distance === 1 ? "square" : "squares"}`;
+  return {
+    whyRight: `A reflection is the same distance from the mirror, on the other side. ${subject} is ${squares} from ${describeMirror(mirror, isAxisNamed)}, so it lands ${squares} past it at ${formatPoint(image)}. Only ${mirror.axis} changes; ${other} stays ${formatNumber(point[other])}.`,
+    whyNot: `The other points are not straight across the mirror at the same distance. Some are reflected in the wrong direction, some have x and y swapped, and some are a square out. ${formatPoint(point)} is where it started.`,
+  };
 };
 
 const buildReflectQuestion = (
@@ -383,6 +513,7 @@ const buildReflectQuestion = (
         ? { x: image.x - 1, y: image.y }
         : { x: image.x, y: image.y - 1 },
     ],
+    explainReflection("The treasure", point, mirror, low < 0),
   );
 };
 
@@ -417,6 +548,10 @@ const buildShapeMoveQuestion = (
       moveBy(asked, { across: -move.across, up: move.up }),
       { x: image.y, y: image.x },
     ],
+    {
+      whyRight: `In a translation every corner makes the same move. Corner ${triangleLetters[askedIndex]} starts at ${formatPoint(asked)}, so ${describeMoveSums(asked, move)}. It lands at ${formatPoint(image)}.`,
+      whyNot: `Some of the other points are where the other two corners land. The rest go the wrong way, swap the across and up moves, or have x and y the wrong way round.`,
+    },
   );
 };
 
@@ -452,6 +587,12 @@ const buildShapeReflectQuestion = (
       { x: image.x - 1, y: image.y },
       { x: image.x, y: image.y - 1 },
     ],
+    explainReflection(
+      `Corner ${triangleLetters[askedIndex]}`,
+      asked,
+      mirror,
+      low < 0,
+    ),
   );
 };
 

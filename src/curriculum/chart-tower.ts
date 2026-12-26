@@ -1,3 +1,4 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import { formatNumber } from "./number-format.js";
 import {
   buildNumberQuestion,
@@ -40,6 +41,53 @@ const buildBars = (
 ): ChartBar[] =>
   values.map((value, index) => ({ label: labels[index], value }));
 
+const describeStep = (step: number, unit: string) =>
+  `${formatNumber(step)}${unit}`;
+
+/** How each picture shows a number, and the mix-up it makes easy. */
+const explainReading = (
+  picture: ChartPicture,
+  { label, value }: ChartBar,
+  unit: string,
+): AnswerExplanation => {
+  const amount = `${formatNumber(value)}${unit}`;
+  switch (picture.kind) {
+    case "tally":
+      return {
+        whyRight: `Each tally mark stands for 1. A bundle with a line across is 5. Count the marks for ${label}: ${describeTally(value)}.`,
+        whyNot: `The other numbers belong to a different row, or come from missing a mark. The line across a bundle counts as 1 too.`,
+      };
+    case "bar-chart":
+      return {
+        whyRight: `Find the bar for ${label}. Go across from its top to the scale at the side, which goes up in steps of ${describeStep(picture.scaleStep, unit)}. It reaches ${amount}.`,
+        whyNot: `The other numbers are for different bars, or come from reading the scale wrongly. Each step on this scale is worth ${describeStep(picture.scaleStep, unit)}, not 1.`,
+      };
+    case "line-graph":
+      return {
+        whyRight: `Find ${label} along the bottom, go straight up to the line, then across to the scale at the side. Each step is ${describeStep(picture.scaleStep, unit)}, and the point is level with ${amount}.`,
+        whyNot: `The other numbers are for different times, or come from reading the scale wrongly. Each step up the side is worth ${describeStep(picture.scaleStep, unit)}, so check which two marks the point is near.`,
+      };
+    default:
+      return {
+        whyRight: `Each picture stands for 1. Count the pictures for ${label} and you get ${amount}.`,
+        whyNot:
+          "The other numbers belong to a different row, or come from missing a picture or counting one twice.",
+      };
+  }
+};
+
+const describeTally = (value: number): string => {
+  const bundles = Math.floor(value / 5);
+  const ones = value % 5;
+  const parts = [
+    ...Array.from({ length: bundles }, () => "5"),
+    ...(ones === 0 ? [] : [String(ones)]),
+  ];
+  return parts.length === 1
+    ? `there are ${parts[0]}`
+    : `${parts.join(" + ")} = ${String(value)}`;
+};
+
 const buildReadQuestions = (
   picture: ChartPicture,
   bars: readonly ChartBar[],
@@ -47,8 +95,9 @@ const buildReadQuestions = (
   step: number,
   unit = "",
 ): ChartQuestion[] =>
-  bars.map(({ label, value }) =>
-    buildNumberQuestion(
+  bars.map((asked) => {
+    const { label, value } = asked;
+    return buildNumberQuestion(
       ask(label),
       picture,
       value,
@@ -60,8 +109,9 @@ const buildReadQuestions = (
         value - 1,
       ],
       unit,
-    ),
-  );
+      explainReading(picture, asked, unit),
+    );
+  });
 
 const buildExtremeQuestions = (
   picture: ChartPicture,
@@ -70,18 +120,29 @@ const buildExtremeQuestions = (
 ): ChartQuestion[] => {
   const ordered = bars.toSorted((first, second) => second.value - first.value);
   const labels = bars.map(({ label }) => label);
+  const amounts = ordered
+    .map(({ label, value }) => `${label} ${formatNumber(value)}`)
+    .join(", ");
   return [
     buildWordQuestion(
       `Which ${noun} has the most?`,
       picture,
       ordered[0].label,
       labels,
+      {
+        whyRight: `The most means the biggest number. There are ${formatNumber(ordered[0].value)} ${ordered[0].label}, and that is more than any other row.`,
+        whyNot: `The other rows have fewer marks. From most to fewest they go: ${amounts}.`,
+      },
     ),
     buildWordQuestion(
       `Which ${noun} has the fewest?`,
       picture,
       ordered[ordered.length - 1].label,
       labels,
+      {
+        whyRight: `The fewest means the smallest number. There are only ${formatNumber(ordered[ordered.length - 1].value)} ${ordered[ordered.length - 1].label}, and that is less than any other row.`,
+        whyNot: `The other rows have more marks. From most to fewest they go: ${amounts}.`,
+      },
     ),
   ];
 };
@@ -116,6 +177,11 @@ const buildCompareQuestions = (
           more.value,
           fewer.value,
         ],
+        "",
+        {
+          whyRight: `How many more means find the difference. There are ${formatNumber(more.value)} ${more.label} and ${formatNumber(fewer.value)} ${fewer.label}. ${formatNumber(more.value)} − ${formatNumber(fewer.value)} = ${formatNumber(more.value - fewer.value)}.`,
+          whyNot: `${formatNumber(more.value)} and ${formatNumber(fewer.value)} are the numbers on the chart, not the gap between them. ${formatNumber(more.value + fewer.value)} adds them together, but here we take away.`,
+        },
       ),
       buildNumberQuestion(
         `How many ${more.label} and ${fewer.label} altogether?`,
@@ -127,6 +193,11 @@ const buildCompareQuestions = (
           more.value + fewer.value - step,
           more.value,
         ],
+        "",
+        {
+          whyRight: `Altogether means add. There are ${formatNumber(more.value)} ${more.label} and ${formatNumber(fewer.value)} ${fewer.label}. ${formatNumber(more.value)} + ${formatNumber(fewer.value)} = ${formatNumber(more.value + fewer.value)}.`,
+          whyNot: `${formatNumber(more.value)} is only the ${more.label}. ${formatNumber(more.value - fewer.value)} is the difference, which comes from taking away. Altogether needs both numbers added.`,
+        },
       ),
     ]);
 
@@ -200,6 +271,14 @@ const buildBarChart = (
   hiddenLabel?: string,
 ): ChartPicture => ({ kind: "bar-chart", bars, scaleStep, hiddenLabel });
 
+const describeShells = (value: number): string => {
+  const wholeShells = Math.floor(value / 2);
+  const shells = `${String(wholeShells)} whole ${wholeShells === 1 ? "shell" : "shells"}`;
+  return value % 2 === 0
+    ? `There are ${shells}, and ${String(wholeShells)} × 2 = ${String(value)}.`
+    : `There are ${shells}, and ${String(wholeShells)} × 2 = ${String(value - 1)}. Half a shell is 1 more child, which makes ${String(value)}.`;
+};
+
 const buildYearThreeQuestions = (
   difficulty: PictureQuestionDifficulty,
 ): ChartQuestion[] => {
@@ -213,6 +292,11 @@ const buildYearThreeQuestions = (
             { kind: "pictogram", bars, symbolValue: 2 },
             value,
             [Math.ceil(value / 2), value + 1, value - 1, value + 2, value - 2],
+            "",
+            {
+              whyRight: `Count in twos, because each whole shell is 2 children. ${describeShells(value)}`,
+              whyNot: `Counting each shell as 1 gives a number that is too small. ${value % 2 === 0 ? "Missing a shell, or counting one twice, puts you out by 2." : "The half shell is 1 child, not 2, so it adds just 1 more."}`,
+            },
           ),
         );
       });
@@ -266,6 +350,8 @@ const buildChangeQuestion = (
   unit: string,
 ): ChartQuestion => {
   const change = Math.abs(later.value - earlier.value);
+  const higher = Math.max(earlier.value, later.value);
+  const lower = Math.min(earlier.value, later.value);
   return buildNumberQuestion(
     `${describeChange(later.value > earlier.value)} between ${earlier.label} and ${later.label}?`,
     picture,
@@ -278,6 +364,10 @@ const buildChangeQuestion = (
       later.value + earlier.value,
     ],
     unit,
+    {
+      whyRight: `Read both points on the graph. At ${earlier.label} it was ${formatNumber(earlier.value)}${unit} and at ${later.label} it was ${formatNumber(later.value)}${unit}. The change is the difference: ${formatNumber(higher)} − ${formatNumber(lower)} = ${formatNumber(change)}${unit}.`,
+      whyNot: `${formatNumber(earlier.value)}${unit} and ${formatNumber(later.value)}${unit} are the readings themselves, not how far apart they are. Adding them does not show the change, and reading a point one step out makes the difference too big or too small.`,
+    },
   );
 };
 
@@ -345,6 +435,10 @@ const buildYearFourQuestions = (
             picture,
             warmest.label,
             points.map(({ label }) => label),
+            {
+              whyRight: `The warmest time is the highest point on the line. The line reaches its top, ${formatNumber(warmest.value)}°C, at ${warmest.label}.`,
+              whyNot: `At every other time the line is lower, so the rock pool was cooler. It was warming up before ${warmest.label} and cooling down after it.`,
+            },
           ),
         ];
       });
@@ -419,6 +513,10 @@ const buildArrivalQuestions = (timetable: Timetable): ChartQuestion[] => {
           ),
           formatClockMinutes(start + offsets[stopIndex] + 10),
         ],
+        {
+          whyRight: `Find ${formatClockMinutes(start)} in the ${ferryStops[0]} row, then go down that same column to the ${ferryStops[stopIndex]} row. It says ${formatClockMinutes(start + offsets[stopIndex])}. Each column is one ferry's journey.`,
+          whyNot: `The other times are for the same ferry at a different stop, or for a different ferry at ${ferryStops[stopIndex]}. You have to stay in the right column and stop at the right row.`,
+        },
       ),
     ),
   );
@@ -447,6 +545,11 @@ const buildJourneyQuestions = (timetable: Timetable): ChartQuestion[] => {
         100 - minutes,
       ],
       describeMinutesUnit(minutes),
+      {
+        whyRight: `Pick one ferry and find the time between the two stops. It leaves ${ferryStops[from]} at ${formatClockMinutes(starts[0] + offsets[from])} and reaches ${ferryStops[to]} at ${formatClockMinutes(starts[0] + offsets[to])}. Counting on from one to the other gives ${String(minutes)} minutes.`,
+        whyNot:
+          "The other times come from starting or stopping at a different place, or from miscounting. An hour has 60 minutes, not 100, so count on to the next o'clock first and then add the rest.",
+      },
     );
   });
   const arrivalAtPearlPoint = starts[0] + offsets[1] + 20;
@@ -461,6 +564,10 @@ const buildJourneyQuestions = (timetable: Timetable): ChartQuestion[] => {
       formatClockMinutes(starts[1]),
       formatClockMinutes(starts[1] + offsets[2]),
     ],
+    {
+      whyRight: `Look along the ${ferryStops[1]} row for the first time after ${formatClockMinutes(arrivalAtPearlPoint)}. That is ${formatClockMinutes(nextAtPearlPoint)}.`,
+      whyNot: `The ${formatClockMinutes(starts[0] + offsets[1])} ferry has already gone, and ${formatClockMinutes(starts[2] + offsets[1])} is a later one. ${formatClockMinutes(starts[1])} is when the ferry leaves ${ferryStops[0]}, and ${formatClockMinutes(starts[1] + offsets[2])} is when it reaches ${ferryStops[2]}.`,
+    },
   );
   return [...durationQuestions, catchQuestion];
 };
@@ -590,6 +697,27 @@ const describeFractionOfPie = (parts: number, wholeParts: number) => {
   return `${formatNumber(parts)} out of every ${formatNumber(wholeParts)}`;
 };
 
+const explainPie = (
+  label: string,
+  parts: number,
+  wholeParts: number,
+  total: number,
+  isAngled: boolean,
+): AnswerExplanation => {
+  const count = formatNumber((total * parts) / wholeParts);
+  if (isAngled) {
+    const degreesPerChild = wholeParts / total;
+    return {
+      whyRight: `A whole pie is 360°. ${formatNumber(total)} children share it, so each child is 360° ÷ ${formatNumber(total)} = ${formatNumber(degreesPerChild)}°. The ${label} slice is ${formatNumber(parts)}°, and ${formatNumber(parts)} ÷ ${formatNumber(degreesPerChild)} = ${count} children.`,
+      whyNot: `The slices are different sizes, so the children are not shared equally between them. Some of the other numbers belong to other slices, and an angle in degrees is not a number of children until you divide it by ${formatNumber(degreesPerChild)}.`,
+    };
+  }
+  return {
+    whyRight: `The pie has ${formatNumber(wholeParts)} equal parts, and ${formatNumber(total)} ÷ ${formatNumber(wholeParts)} = ${formatNumber(total / wholeParts)} children in each part. The ${label} slice is ${formatNumber(parts)} ${parts === 1 ? "part" : "parts"}, so ${formatNumber(parts)} × ${formatNumber(total / wholeParts)} = ${count}.`,
+    whyNot: `The slices are different sizes, so the children are not shared equally between the animals. Some of the other numbers belong to other slices, or count the parts instead of the children.`,
+  };
+};
+
 const buildPieQuestions = (
   { slices, wholeParts, total }: Pie,
   isAngled: boolean,
@@ -610,6 +738,8 @@ const buildPieQuestions = (
         countChildren(parts) + 2,
         countChildren(parts) - 2,
       ],
+      "",
+      explainPie(label, parts, wholeParts, total, isAngled),
     ),
   );
 };
@@ -639,6 +769,11 @@ const buildMeanQuestions = (values: readonly number[]): ChartQuestion[] => {
       buildBarChart(bars, 2),
       mean,
       [total, mean + 1, mean - 1, Math.max(...values), Math.min(...values)],
+      "",
+      {
+        whyRight: `To find the mean, add up all the shells and share them equally. ${values.join(" + ")} = ${formatNumber(total)}, and ${formatNumber(total)} ÷ ${formatNumber(values.length)} crabs = ${formatNumber(mean)}.`,
+        whyNot: `${formatNumber(total)} is the total before it is shared out. ${formatNumber(Math.max(...values))} is the most any crab found and ${formatNumber(Math.min(...values))} is the fewest. The mean is what each crab would have if they all had the same.`,
+      },
     ),
     buildNumberQuestion(
       `The mean is ${formatNumber(mean)} shells. How many shells did ${hidden.label} find?`,
@@ -651,6 +786,11 @@ const buildMeanQuestions = (values: readonly number[]): ChartQuestion[] => {
         hidden.value + 2,
         total - hidden.value,
       ],
+      "",
+      {
+        whyRight: `If the mean of ${formatNumber(values.length)} crabs is ${formatNumber(mean)}, the total is ${formatNumber(values.length)} × ${formatNumber(mean)} = ${formatNumber(total)}. The other crabs found ${formatNumber(total - hidden.value)} altogether, so ${hidden.label} found ${formatNumber(total)} − ${formatNumber(total - hidden.value)} = ${formatNumber(hidden.value)}.`,
+        whyNot: `${formatNumber(total - hidden.value)} is what the other crabs found altogether. ${mean === hidden.value ? "" : `${formatNumber(mean)} is the mean, not what ${hidden.label} found. `}Any other number would make the total, and so the mean, come out differently.`,
+      },
     ),
   ];
 };

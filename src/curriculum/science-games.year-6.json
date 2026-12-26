@@ -16,7 +16,9 @@
           "ask": "A bacterium",
           "answer": "Micro-organism",
           "distractors": ["Fungus", "Invertebrate", "Non-flowering plant"],
-          "model": "bacterium"
+          "model": "bacterium",
+          "whyRight": "A bacterium is a single living cell, far too small to see without a microscope. Living things this tiny are called micro-organisms.",
+          "whyNot": "Mushrooms and toadstools are fungi, and their bodies are made of many tiny threads. Invertebrates are animals, such as snails and insects. Non-flowering plants, such as ferns, are made of many cells and make their own food in green leaves."
         },
         {
           "ask": "A toadstool",
@@ -26,43 +28,57 @@
             "Micro-organism",
             "Non-flowering plant"
           ],
-          "model": "toadstool"
+          "model": "toadstool",
+          "whyRight": "A toadstool is a fungus. It cannot make its own food as plants do. It feeds by breaking down dead leaves and wood, and it reproduces by releasing tiny spores.",
+          "whyNot": "A toadstool grows from the ground, so it can look like a plant, but it has no leaves or green chlorophyll to make food. Some fungi, such as yeast, are micro-organisms, but you can easily see a toadstool without a microscope."
         },
         {
           "ask": "A fern",
           "answer": "Non-flowering plant",
           "distractors": ["Flowering plant", "Fungus", "Invertebrate"],
-          "model": "fern"
+          "model": "fern",
+          "whyRight": "Ferns are plants that make their own food, but they never have flowers or seeds. They reproduce with tiny spores, often found in brown spots under their leaves.",
+          "whyNot": "A flowering plant makes flowers and seeds, and a fern has neither. Fungi also use spores, but they are not green and cannot make their own food. An invertebrate is an animal without a backbone."
         },
         {
           "ask": "A daisy",
           "answer": "Flowering plant",
           "distractors": ["Non-flowering plant", "Fungus", "Micro-organism"],
-          "model": "daisy"
+          "model": "daisy",
+          "whyRight": "A daisy uses its flowers to reproduce. Insects pollinate them, and then seeds form. That puts it in the group of flowering plants.",
+          "whyNot": "Non-flowering plants, such as mosses and ferns, reproduce with spores or cones instead of flowers. Fungi cannot make their own food as a daisy's green leaves can. Micro-organisms are too small to see without a microscope."
         },
         {
           "ask": "A snail",
           "answer": "Invertebrate",
           "distractors": ["Vertebrate", "Fungus", "Micro-organism"],
-          "model": "snail"
+          "model": "snail",
+          "whyRight": "A snail has no backbone, so it is an invertebrate. It belongs to a smaller group called the molluscs, which have soft bodies and often have a shell.",
+          "whyNot": "A snail's shell is hard, but it is not a backbone, so it is not a vertebrate. Fungi do not move around and eat plants as snails do. Micro-organisms are too small to see without a microscope."
         },
         {
           "ask": "A salmon",
           "answer": "Vertebrate",
           "distractors": ["Invertebrate", "Micro-organism", "Fungus"],
-          "model": "salmon"
+          "model": "salmon",
+          "whyRight": "A salmon is a fish, and all bony fish have a backbone inside their body. Animals with a backbone are vertebrates: fish, amphibians, reptiles, birds and mammals.",
+          "whyNot": "Invertebrates, such as jellyfish and crabs, have no backbone. Micro-organisms are too small to see without a microscope. Fungi are not animals, and they feed by breaking down dead material."
         },
         {
           "ask": "A clump of moss",
           "answer": "Non-flowering plant",
           "distractors": ["Flowering plant", "Fungus", "Vertebrate"],
-          "model": "moss"
+          "model": "moss",
+          "whyRight": "Moss makes its own food using light, so it is a plant, but it never grows flowers. It reproduces by releasing spores into the air.",
+          "whyNot": "A flowering plant makes flowers and seeds, and moss does not. Fungi may grow in the same damp places, but they cannot make their own food. A vertebrate is an animal with a backbone."
         },
         {
           "ask": "An earthworm",
           "answer": "Invertebrate",
           "distractors": ["Vertebrate", "Fungus", "Non-flowering plant"],
-          "model": "earthworm"
+          "model": "earthworm",
+          "whyRight": "An earthworm has a soft body made of rings called segments and has no backbone. All animals without a backbone are invertebrates.",
+          "whyNot": "A worm is long and bendy like a snake, but a snake has a backbone and is a vertebrate. Fungi and non-flowering plants are not animals. A worm moves about and eats dead leaves and soil."
         }
       ]
     },
@@ -85,7 +101,9 @@
             "Long eyelashes",
             "Fat stored in humps"
           ],
-          "model": "camel"
+          "model": "camel",
+          "whyRight": "Blubber is a thick layer of fat under the skin that keeps heat in. It suits animals in cold seas, such as whales, but it would make a camel overheat in the desert.",
+          "whyNot": "Wide, flat feet stop a camel sinking into the sand. Long eyelashes keep blowing sand out of its eyes. Storing fat in the humps gives it energy when food is scarce, and keeps the rest of its body free of fat that would trap heat."
         },
         {
           "ask": "Which is NOT an adaptation that helps a polar bear survive in the Arctic?",
@@ -95,7 +113,9 @@
             "Small ears",
             "Wide furry paws"
           ],
-          "model": "polar-bear"
+          "model": "polar-bear",
+          "whyRight": "Thin fur would let body heat escape, so a polar bear would freeze. In fact its fur is very thick and traps a layer of air, which insulates it.",
+          "whyNot": "A thick layer of fat keeps heat in. Small ears have less surface to lose heat from. Wide, furry paws spread the bear's weight on snow and ice and give it grip. All three help it to survive the cold."
         },
         {
           "ask": "Which is NOT an adaptation that helps a cactus survive in a dry desert?",
@@ -105,13 +125,17 @@
             "Thick waxy stem",
             "Wide shallow roots"
           ],
-          "model": "cactus"
+          "model": "cactus",
+          "whyRight": "Water evaporates from leaves, so large thin leaves would dry a cactus out. Its leaves have adapted into thin spines, which lose very little water.",
+          "whyNot": "Sharp spines protect the plant from thirsty animals and save water. A thick, waxy stem stores water and stops it escaping. Wide, shallow roots quickly soak up any rain. All three help a cactus in dry places."
         },
         {
           "ask": "Which is NOT an adaptation that helps a fish live in water?",
           "answer": "Lungs for breathing",
           "distractors": ["Gills", "Fins", "Streamlined body"],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "Most fish have gills instead of lungs. Water flows over the gills, and they take in the oxygen that is dissolved in it. Lungs work by breathing air.",
+          "whyNot": "Gills let a fish breathe under water. Fins push it along, steer it and keep it steady. A streamlined body lets water flow past easily, which reduces water resistance. All three suit life in water."
         },
         {
           "ask": "Which is NOT an adaptation that helps an owl hunt at night?",
@@ -121,7 +145,9 @@
             "Sharp talons",
             "Excellent hearing"
           ],
-          "model": "owl"
+          "model": "owl",
+          "whyRight": "Loud wings would warn a mouse that an owl was coming. Most owls have soft edges on their feathers that break up the air, so they fly almost silently.",
+          "whyNot": "Large, forward-facing eyes take in more light and help the owl to judge distance. Sharp talons grip its prey. Excellent hearing lets it find a mouse in the dark. All three make it a better night hunter."
         },
         {
           "ask": "Which is NOT an adaptation that helps a woodpecker feed on insects inside trees?",
@@ -131,7 +157,9 @@
             "Long sticky tongue",
             "Stiff tail feathers"
           ],
-          "model": "woodpecker"
+          "model": "woodpecker",
+          "whyRight": "Webbed feet are for paddling, so they suit water birds such as ducks. A woodpecker needs separate, strong toes with sharp claws to grip the bark of a tree.",
+          "whyNot": "A strong, pointed beak drills into the wood. A long, sticky tongue reaches insects deep inside. Stiff tail feathers prop the bird against the trunk while it hammers. All three help it to feed."
         },
         {
           "ask": "Which of these is NOT a characteristic inherited from your parents?",
@@ -140,7 +168,9 @@
             "Natural eye colour",
             "Natural hair colour",
             "Shape of earlobes"
-          ]
+          ],
+          "whyRight": "Inherited characteristics are passed from parents to children. A scar is caused by something that happens during your life, so it is not passed on.",
+          "whyNot": "Natural eye colour, natural hair colour and the shape of your earlobes are all affected by information in the genes that you get from your parents. That is why families often look alike."
         },
         {
           "ask": "Which is NOT an adaptation that helps a duck live on a pond?",
@@ -150,7 +180,9 @@
             "Waterproof feathers",
             "Flat wide bill"
           ],
-          "model": "duck"
+          "model": "duck",
+          "whyRight": "Long, sharp talons are for catching and gripping prey, so they suit hunters such as eagles and owls. A duck mostly eats plants and small water creatures and does not need them.",
+          "whyNot": "Webbed feet push against the water like paddles. Waterproof feathers keep the duck dry and warm. A flat, wide bill scoops up food and strains it out of the water. All three suit life on a pond."
         }
       ]
     },
@@ -168,48 +200,64 @@
         {
           "ask": "Light travels in straight lines.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Light travels in straight lines unless something changes its path, such as a mirror. That is why shadows have clear edges and you cannot see round corners.",
+          "whyNot": "Light can seem to bend when a mirror sends it a different way, but it travels in a straight line up to the mirror and in another straight line away from it. If light curved round objects, there would be no dark shadows."
         },
         {
           "ask": "We see objects because light travels out of our eyes and onto them.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "eye"
+          "model": "eye",
+          "whyRight": "Our eyes take light in; they do not send it out. We see an object when light from a source reflects off it, or comes straight from it, and enters our eyes.",
+          "whyNot": "People in ancient times did think that eyes sent out rays, so this is an old idea. If it were true, we could see in total darkness. We cannot, which shows that the light has to come from somewhere else."
         },
         {
           "ask": "We can see a book because light from a source reflects off it into our eyes.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "book"
+          "model": "book",
+          "whyRight": "A book does not make light. Light from a source, such as a lamp, travels to the book, reflects off the page and then travels into our eyes.",
+          "whyNot": "It can feel as though we just look at the book and see it, but take the light source away and the book vanishes. That shows that reflected light is needed for us to see it."
         },
         {
           "ask": "A shadow has the same shape as the object that casts it.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Light travels in straight lines, so an object blocks the light that hits it while the light around its edges carries on. This leaves a dark area that matches the object's outline.",
+          "whyNot": "A shadow may be bigger, smaller or stretched if the light moves, so it can seem like a different shape. It still comes from the object's outline, because light passes straight by the edges and does not bend round to fill the gap."
         },
         {
           "ask": "A mirror is a light source because it makes its own light.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "mirror"
+          "model": "mirror",
+          "whyRight": "A light source gives out its own light, like the Sun or a lit candle. A mirror only reflects light that reaches it, so in a completely dark room it shows nothing.",
+          "whyNot": "A mirror can look very bright when light shines on it, so it is easy to think that the light is its own. Switch off every light source and the mirror goes dark too, because it has nothing to reflect."
         },
         {
           "ask": "In a room with no light at all, you could still see a red ball.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "ball"
+          "model": "ball",
+          "whyRight": "We see a ball only when light reflects off it into our eyes. If there is no light at all, nothing can reflect, so the ball cannot be seen, however bright its colour is.",
+          "whyNot": "Our eyes do get used to dim places, but that works only if there is at least a little light. Red is not a light in itself. The ball looks red because it reflects the red part of the light that falls on it."
         },
         {
           "ask": "The Moon is a light source.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "moon"
+          "model": "moon",
+          "whyRight": "The Moon makes no light of its own. We see it because sunlight reflects off its surface and travels to our eyes on the Earth.",
+          "whyNot": "The full Moon can be bright enough to cast shadows, so it does look like a source. But its phases give it away. We see only the parts lit by the Sun, and those parts change as the Moon orbits the Earth."
         },
         {
           "ask": "A periscope uses mirrors to reflect light into your eye.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "periscope"
+          "model": "periscope",
+          "whyRight": "A simple periscope has two mirrors, each tilted at 45 degrees. The top one reflects light down the tube, and the bottom one reflects it into your eye, so you can see over a wall.",
+          "whyNot": "Light travels in straight lines, so it could not turn the two corners inside a periscope by itself. Something has to change its direction, and that is the job of the mirrors."
         }
       ]
     },
@@ -227,43 +275,59 @@
         {
           "ask": "The ___ pumps blood all around the body.",
           "answer": "Heart",
-          "distractors": ["Lungs", "Stomach", "Brain"]
+          "distractors": ["Lungs", "Stomach", "Brain"],
+          "whyRight": "The heart is a muscle that squeezes, or contracts, about 60 to 100 times a minute in a resting adult. Each beat pushes blood through the blood vessels.",
+          "whyNot": "The lungs put oxygen into the blood and take carbon dioxide out. The stomach churns and digests food. The brain helps to control how fast the heart beats, but it does not pump any blood itself."
         },
         {
           "ask": "Blood vessels that carry blood away from the heart are called ___.",
           "answer": "Arteries",
-          "distractors": ["Veins", "Nerves", "Tendons"]
+          "distractors": ["Veins", "Nerves", "Tendons"],
+          "whyRight": "Arteries carry blood away from the heart. They have thick, stretchy walls because the heart pumps the blood into them at high pressure. The letter A can remind you: arteries, away.",
+          "whyNot": "Veins carry blood the other way, back to the heart. Nerves carry messages between the brain and the body. Tendons join muscles to bones. Neither nerves nor tendons are blood vessels."
         },
         {
           "ask": "Blood vessels that carry blood back to the heart are called ___.",
           "answer": "Veins",
-          "distractors": ["Arteries", "Nerves", "Tendons"]
+          "distractors": ["Arteries", "Nerves", "Tendons"],
+          "whyRight": "Veins return blood to the heart. The blood is at a lower pressure by then, so veins have thinner walls, and many contain valves that stop the blood flowing backwards.",
+          "whyNot": "Arteries carry blood away from the heart, so they do the opposite job. Nerves carry messages between the brain and the body. Tendons join muscles to bones. Neither nerves nor tendons carry blood along to the heart."
         },
         {
           "ask": "Tiny blood vessels with very thin walls are called ___.",
           "answer": "Capillaries",
-          "distractors": ["Arteries", "Veins", "Nerves"]
+          "distractors": ["Arteries", "Veins", "Nerves"],
+          "whyRight": "Capillaries link arteries to veins and reach nearly every part of the body. Their walls are just one cell thick, so oxygen and nutrients can pass through to the cells, and waste can pass back.",
+          "whyNot": "Arteries have thick walls and carry blood away from the heart. Veins are wider and carry blood back to it. Nerves are not blood vessels at all, because they carry messages."
         },
         {
           "ask": "Blood picks up oxygen as it passes through the ___.",
           "answer": "Lungs",
-          "distractors": ["Stomach", "Kidneys", "Bladder"]
+          "distractors": ["Stomach", "Kidneys", "Bladder"],
+          "whyRight": "When you breathe in, air fills tiny sacs in your lungs. Oxygen passes through their thin walls into the blood, and carbon dioxide passes out to be breathed away.",
+          "whyNot": "The stomach digests food. The kidneys clean the blood and make urine, and the bladder stores that urine. Blood flows through all of these organs, but none of them takes in air."
         },
         {
           "ask": "Nutrients from digested food pass into the blood through the walls of the small ___.",
           "answer": "Intestine",
-          "distractors": ["Heart", "Lungs", "Bladder"]
+          "distractors": ["Heart", "Lungs", "Bladder"],
+          "whyRight": "The small intestine is a long tube with a folded lining, so it has a very large surface. Digested nutrients pass through its thin walls into the blood, which carries them around the body.",
+          "whyNot": "The heart pumps the blood but does not digest food. The lungs take in oxygen, not nutrients. The bladder stores urine until you go to the toilet. None of them is part of the digestive system."
         },
         {
           "ask": "Blood carries water, nutrients and ___ to every cell in the body.",
           "answer": "Oxygen",
-          "distractors": ["Bones", "Saliva", "Urine"]
+          "distractors": ["Bones", "Saliva", "Urine"],
+          "whyRight": "Every cell needs oxygen to release energy from food. Red blood cells pick it up in the lungs and carry it round the body.",
+          "whyNot": "Bones are solid organs that support the body, so they cannot travel in the blood. Saliva is made in the mouth to help digest food. Urine is waste made by the kidneys, and it leaves the body through the bladder."
         },
         {
           "ask": "The heart is a strong organ made mostly of ___.",
           "answer": "Muscle",
           "distractors": ["Bone", "Fat", "Cartilage"],
-          "model": "heart"
+          "model": "heart",
+          "whyRight": "The heart is made mostly of cardiac muscle, a special type that contracts again and again without getting tired. Each contraction pumps blood around the body.",
+          "whyNot": "Bone is hard and cannot squeeze. Fat stores energy but cannot contract. Cartilage is firm and bendy, and it is found in places such as your ears, nose and joints. None of these could pump blood."
         }
       ]
     },
@@ -285,17 +349,23 @@
             "Fossil is dug up",
             "Animal is born",
             "Rock wears away"
-          ]
+          ],
+          "whyRight": "For a fossil to form, the hard parts have to be buried before they are broken up or washed away. Layers of mud and sand, called sediment, settle on top and protect them.",
+          "whyNot": "The rock can wear away and the fossil can be dug up only after it has formed, which takes a very long time. The animal had to be born before it could die, so that happened before the start of this sequence."
         },
         {
           "ask": "Bones covered by sediment → More layers build up on top → ?",
           "answer": "Layers become rock",
-          "distractors": ["Animal dies", "Fossil is found", "Body sinks"]
+          "distractors": ["Animal dies", "Fossil is found", "Body sinks"],
+          "whyRight": "The weight of the upper layers presses down on the ones below. Over a very long time the sediment is squashed and stuck together, and it becomes sedimentary rock with the bones inside.",
+          "whyNot": "The animal died and its body sank before the bones could be covered, so those steps are over. The fossil can be found only much later, after the rock has formed and then worn away."
         },
         {
           "ask": "Bones buried in rock → Minerals replace the bones → Rock above is worn away → ?",
           "answer": "Fossil is exposed",
-          "distractors": ["Animal dies", "Soft parts rot", "Bones sink"]
+          "distractors": ["Animal dies", "Soft parts rot", "Bones sink"],
+          "whyRight": "Wind, rain and rivers wear rock away, which is called erosion. When enough of the rock above has gone, the fossil appears at the surface, where somebody may find it.",
+          "whyNot": "The animal's death, the rotting of its soft parts and the sinking of its bones all come at the start. They happened long before minerals replaced the bones, so they cannot come after the rock has worn away."
         },
         {
           "ask": "Leaf falls into mud → Mud covers the leaf → Mud slowly hardens → ?",
@@ -305,7 +375,9 @@
             "Mud turns to water",
             "Leaf turns green"
           ],
-          "model": "leaf"
+          "model": "leaf",
+          "whyRight": "The mud holds the exact shape of the leaf while it hardens into rock. The leaf itself rots away, but its print is left. This is called a trace or impression fossil.",
+          "whyNot": "A leaf that has fallen is dead, so it cannot grow or turn green again. The mud is losing water and hardening, so it does not turn into water. Only the shape of the leaf is kept."
         },
         {
           "ask": "Dinosaur walks in soft mud → Footprint dries hard → Sand fills the print → ?",
@@ -314,7 +386,9 @@
             "Dinosaur hatches",
             "Mud turns to sand",
             "Sand turns to mud"
-          ]
+          ],
+          "whyRight": "The sand fills the footprint like a mould. More layers press down, and over a very long time the mud and sand become rock. The shape of the foot is kept as a trace fossil.",
+          "whyNot": "The dinosaur had to hatch long before it could walk there. Mud and sand are made of grains of different sizes, and being buried does not turn one into the other. Both are pressed into rock instead."
         },
         {
           "ask": "Giraffes with longer necks reach more food → They survive and breed → Young inherit long necks → ?",
@@ -324,7 +398,9 @@
             "Necks get shorter",
             "Giraffes stop eating"
           ],
-          "model": "giraffe"
+          "model": "giraffe",
+          "whyRight": "This is natural selection. Giraffes with longer necks were more likely to survive and pass that feature on. Over many generations, a greater share of the population had long necks.",
+          "whyNot": "The long-necked giraffes are surviving and breeding, so they do not all die. Their young inherit long necks, not short ones. Giraffes never stop needing food, and reaching more of it is what helped them."
         },
         {
           "ask": "Soot darkens tree bark → Birds spot pale moths easily → More dark moths survive → ?",
@@ -333,7 +409,9 @@
             "Most moths are pale",
             "Birds stop eating",
             "Bark turns pale"
-          ]
+          ],
+          "whyRight": "Dark moths were camouflaged on the sooty bark, so fewer were eaten. They survived to breed and passed on their dark colour, so after many generations most of the moths were dark.",
+          "whyNot": "Pale moths stood out and were eaten, so they became less common, not more. Birds did not stop feeding, because they simply caught the moths they could see. Soot makes the bark darker, not paler."
         },
         {
           "ask": "Island seeds get harder → Finches with strong beaks eat more → They have more chicks → ?",
@@ -343,7 +421,9 @@
             "Finches stop eating",
             "Seeds get softer"
           ],
-          "model": "finch"
+          "model": "finch",
+          "whyRight": "Finches with strong beaks can crack the hard seeds, so they survive and breed. Their chicks inherit strong beaks, and over many generations this feature becomes more common.",
+          "whyNot": "Weak beaks are a disadvantage with hard seeds, so they become less common. The finches have to keep eating to stay alive. The seeds became harder at the start, and strong beaks do not make them softer."
         }
       ]
     },
@@ -361,42 +441,58 @@
         {
           "ask": "My symbol is a circle with a cross inside. I light up when current flows. What am I?",
           "answer": "Bulb",
-          "distractors": ["Buzzer", "Motor", "Cell"]
+          "distractors": ["Buzzer", "Motor", "Cell"],
+          "whyRight": "A circle with a cross inside is the standard symbol for a bulb, also called a lamp. When current flows through a bulb, it gives out light.",
+          "whyNot": "A motor is also drawn as a circle, but it has the letter M inside. A buzzer looks like a dome with two legs, and it makes a sound. A cell is drawn as one long line and one short line."
         },
         {
           "ask": "My symbol is a long thin line beside a short thick line. I push the current. What am I?",
           "answer": "Cell",
-          "distractors": ["Bulb", "Switch", "Wire"]
+          "distractors": ["Bulb", "Switch", "Wire"],
+          "whyRight": "A cell is drawn as two parallel lines. The long thin line is the positive terminal, and the short thick line is the negative one. The cell's voltage pushes current round the circuit.",
+          "whyNot": "A bulb is a circle with a cross inside. A switch is drawn as a line that can open or close a gap. A wire is a plain straight line, and it carries the current but does not push it."
         },
         {
           "ask": "My symbol shows a hinged line lifted away from a gap. The circuit is broken. What am I?",
           "answer": "Open switch",
-          "distractors": ["Closed switch", "Cell", "Bulb"]
+          "distractors": ["Closed switch", "Cell", "Bulb"],
+          "whyRight": "An open switch leaves a gap, just as the raised line in its symbol shows. Current needs a complete loop, so none can flow while the switch is open.",
+          "whyNot": "A closed switch is drawn with the line touching across the gap, so the circuit is complete. A cell is drawn as a long line and a short line. A bulb is a circle with a cross inside."
         },
         {
           "ask": "My symbol shows a hinged line touching across the gap. The circuit is complete. What am I?",
           "answer": "Closed switch",
-          "distractors": ["Open switch", "Cell", "Wire"]
+          "distractors": ["Open switch", "Cell", "Wire"],
+          "whyRight": "When a switch is closed, its line bridges the gap in the symbol. That makes a complete loop, so current can flow and the components work.",
+          "whyNot": "An open switch has its line lifted away, so the circuit is broken. A cell is drawn as one long line and one short line. A wire is a plain straight line with no hinge."
         },
         {
           "ask": "My symbol is a circle with the letter M inside. I make things spin. What am I?",
           "answer": "Motor",
-          "distractors": ["Bulb", "Buzzer", "Cell"]
+          "distractors": ["Bulb", "Buzzer", "Cell"],
+          "whyRight": "The M stands for motor. When current flows through a motor, its shaft spins, so motors are used in fans, washing machines and toy cars.",
+          "whyNot": "A bulb is a circle too, but it has a cross inside and gives out light. A buzzer is drawn as a dome with two legs and makes a sound. A cell is drawn as a long line and a short line, with no circle."
         },
         {
           "ask": "My symbol is a plain straight line. I join components so current can flow. What am I?",
           "answer": "Wire",
-          "distractors": ["Cell", "Buzzer", "Bulb"]
+          "distractors": ["Cell", "Buzzer", "Bulb"],
+          "whyRight": "A wire is drawn as a straight line, usually with a ruler, even if the real wire is curly. It gives the current a path from one component to the next.",
+          "whyNot": "A cell has two lines of different lengths with a gap between them. A buzzer is a dome with two legs. A bulb is a circle with a cross inside. Each of those is a component that wires join together."
         },
         {
           "ask": "My symbol is two or more cells joined together. I give a bigger voltage. What am I?",
           "answer": "Battery",
-          "distractors": ["Bulb", "Motor", "Buzzer"]
+          "distractors": ["Bulb", "Motor", "Buzzer"],
+          "whyRight": "Scientists call one of these a cell, and two or more joined together a battery. The voltages add up, so two 1.5 V cells in a row give 3 V.",
+          "whyNot": "A bulb, a motor and a buzzer all use electricity instead of supplying it. A bulb gives out light, a motor spins and a buzzer makes a sound. None of them gives a circuit its voltage."
         },
         {
           "ask": "My symbol looks like a dome with two legs. I make a noise when current flows. What am I?",
           "answer": "Buzzer",
-          "distractors": ["Bulb", "Motor", "Cell"]
+          "distractors": ["Bulb", "Motor", "Cell"],
+          "whyRight": "The dome with two legs is the standard symbol for a buzzer. When current flows, a part inside vibrates quickly, and those vibrations make the sound.",
+          "whyNot": "A bulb is a circle with a cross inside, and it gives out light. A motor is a circle with an M inside, and it spins. A cell is drawn as a long line and a short line, and it pushes the current."
         }
       ]
     },
@@ -419,7 +515,9 @@
             "Bulb goes out",
             "Nothing changes"
           ],
-          "model": "bulb"
+          "model": "bulb",
+          "whyRight": "Two cells facing the same way have a higher total voltage. This pushes more current through the bulb, so it shines more brightly.",
+          "whyNot": "The bulb would get dimmer if the voltage went down, but here it goes up. It would go out if there were a gap in the circuit. The voltage has changed, so the brightness has to change too."
         },
         {
           "ask": "What will happen if you add a second bulb in the same loop as the first, with one cell?",
@@ -429,7 +527,9 @@
             "Only one bulb lights",
             "Nothing changes"
           ],
-          "model": "bulb"
+          "model": "bulb",
+          "whyRight": "The bulbs are in series, which means in one loop, so they share the voltage of the single cell. The current is smaller, and each bulb is dimmer than one bulb alone.",
+          "whyNot": "More bulbs do not add any energy, so they cannot glow more brightly. The same current flows through both, so they both light. Adding a component changes the circuit, so the brightness does not stay the same."
         },
         {
           "ask": "What will happen if you open the switch in a working circuit with a buzzer?",
@@ -439,7 +539,9 @@
             "Buzzer gets quieter",
             "Nothing changes"
           ],
-          "model": "buzzer"
+          "model": "buzzer",
+          "whyRight": "Opening the switch makes a gap in the circuit. Current cannot flow without a complete loop, so the buzzer stops at once.",
+          "whyNot": "The buzzer would get louder with a higher voltage, or quieter with a lower one. A switch does not change the voltage of the cell. It turns the current fully on or off, so opening it certainly makes a difference."
         },
         {
           "ask": "What happens when you swap a 1.5 V cell for a 3 V battery in a buzzer circuit?",
@@ -449,7 +551,9 @@
             "Buzzer stops",
             "Nothing changes"
           ],
-          "model": "buzzer"
+          "model": "buzzer",
+          "whyRight": "The 3 V battery has twice the voltage of the 1.5 V cell. It pushes more current through the buzzer, so the sound is louder.",
+          "whyNot": "A lower voltage would make the buzzer quieter, but 3 V is higher than 1.5 V. The circuit is still complete, so the buzzer does not stop. Changing the voltage changes the volume, so there is a difference to hear."
         },
         {
           "ask": "What happens when you use two cells instead of three in a bulb circuit?",
@@ -459,7 +563,9 @@
             "Bulb goes out",
             "Nothing changes"
           ],
-          "model": "bulb"
+          "model": "bulb",
+          "whyRight": "Taking one cell away lowers the total voltage. With 1.5 V cells, it drops from 4.5 V to 3 V. Less current flows, so the bulb is dimmer.",
+          "whyNot": "The bulb would be brighter with more cells, not fewer. Two cells can still push current round the complete circuit, so it does not go out. The voltage has fallen, so the brightness cannot stay the same."
         },
         {
           "ask": "What will happen if you turn the cell round in a circuit with one bulb?",
@@ -469,7 +575,9 @@
             "Bulb gets brighter",
             "Bulb gets dimmer"
           ],
-          "model": "battery"
+          "model": "battery",
+          "whyRight": "Turning the cell round makes the current flow in the opposite direction, but the loop is still complete and the voltage is the same. A bulb lights whichever way the current flows.",
+          "whyNot": "The bulb would go out only if there were a gap in the circuit. Its brightness depends on the size of the voltage, and that has not changed, so it gets neither brighter nor dimmer."
         },
         {
           "ask": "What will happen if one wire comes loose from the cell in a bulb circuit?",
@@ -479,7 +587,9 @@
             "Bulb gets dimmer",
             "Bulb stays the same"
           ],
-          "model": "bulb"
+          "model": "bulb",
+          "whyRight": "A loose wire leaves a gap in the circuit. Current needs a complete loop from one end of the cell to the other, so it stops flowing and the bulb goes out.",
+          "whyNot": "Current does not leak out of the gap or keep flowing weakly, so the bulb is not just dimmer. The voltage has not gone up, so it cannot be brighter. With no current at all, it cannot stay the same."
         },
         {
           "ask": "What happens when you close the switch in a circuit with a cell and a motor?",
@@ -489,7 +599,9 @@
             "Motor spins slower",
             "Nothing happens"
           ],
-          "model": "motor"
+          "model": "motor",
+          "whyRight": "Closing the switch removes the gap and completes the circuit. Current flows from the cell through the motor and makes it spin.",
+          "whyNot": "The motor would stop if you opened the switch, not closed it. It was still before, so it cannot be made to spin more slowly. The circuit is now complete, so something does happen."
         }
       ]
     },
@@ -507,42 +619,58 @@
         {
           "ask": "The young produced by a living thing",
           "answer": "Offspring",
-          "distractors": ["Fossil", "Variation", "Adaptation"]
+          "distractors": ["Fossil", "Variation", "Adaptation"],
+          "whyRight": "Offspring are the young of any living thing. Puppies are the offspring of dogs, and seedlings are the offspring of plants. They inherit characteristics from their parents.",
+          "whyNot": "A fossil is the preserved remains of something that lived long ago. Variation means the differences between living things of the same kind. An adaptation is a feature that helps a living thing to survive."
         },
         {
           "ask": "Differences between living things of the same kind",
           "answer": "Variation",
-          "distractors": ["Evolution", "Inheritance", "Extinction"]
+          "distractors": ["Evolution", "Inheritance", "Extinction"],
+          "whyRight": "Variation is why no two people look exactly alike, even in one family. Some differences are inherited, such as natural eye colour, and others come from the way we live.",
+          "whyNot": "Evolution is a slow change over many generations, and it needs variation to happen. Inheritance is characteristics being passed from parents to offspring. Extinction is when every member of a species has died out."
         },
         {
           "ask": "Characteristics being passed on from parents to their offspring",
           "answer": "Inheritance",
-          "distractors": ["Variation", "Extinction", "Fossil"]
+          "distractors": ["Variation", "Extinction", "Fossil"],
+          "whyRight": "Living things inherit characteristics from their parents, so offspring often look similar to them. A kitten may inherit its mother's fur colour, for example.",
+          "whyNot": "Variation means the differences between living things, and it is not the passing on itself. Extinction is when a whole species has died out. A fossil is the preserved remains of something that lived long ago."
         },
         {
           "ask": "A feature that helps a living thing survive in its environment",
           "answer": "Adaptation",
-          "distractors": ["Inheritance", "Extinction", "Fossil"]
+          "distractors": ["Inheritance", "Extinction", "Fossil"],
+          "whyRight": "An adaptation makes a living thing better suited to where it lives. A polar bear's thick fur is one example. Adaptations develop in a species over many generations.",
+          "whyNot": "Inheritance is how features are passed from parents to offspring. Extinction is when a species has completely died out. A fossil is the preserved remains of something from long ago. None of these is a helpful body feature."
         },
         {
           "ask": "The slow change in living things over many, many generations",
           "answer": "Evolution",
-          "distractors": ["Extinction", "Inheritance", "Offspring"]
+          "distractors": ["Extinction", "Inheritance", "Offspring"],
+          "whyRight": "In evolution, small inherited differences that help survival become more common in each generation. Over a very long time, this can lead to new species.",
+          "whyNot": "Extinction is the end of a species, not a slow change in it. Inheritance is the passing on of features from parents to offspring, which is just one part of evolution. Offspring are the young of a living thing."
         },
         {
           "ask": "The preserved remains or traces of a living thing from long ago, found in rock",
           "answer": "Fossil",
-          "distractors": ["Offspring", "Habitat", "Variation"]
+          "distractors": ["Offspring", "Habitat", "Variation"],
+          "whyRight": "Fossils form when remains or traces, such as bones, shells or footprints, are buried and turn to rock over a very long time. They are evidence of how life has changed.",
+          "whyNot": "Offspring are the living young of plants or animals. A habitat is the place where something lives. Variation means the differences between living things of the same kind. None of these is found preserved in rock."
         },
         {
           "ask": "When every member of a species has died out",
           "answer": "Extinction",
-          "distractors": ["Evolution", "Variation", "Adaptation"]
+          "distractors": ["Evolution", "Variation", "Adaptation"],
+          "whyRight": "Extinction means that no living member of a species is left anywhere. The dodo became extinct in the 1600s, after people and the animals they brought arrived on its island.",
+          "whyNot": "Evolution is a species changing slowly over many generations. Variation means the differences between its members. An adaptation is a feature that helps it to survive, so it makes dying out less likely."
         },
         {
           "ask": "The process where the best-suited living things survive and breed",
           "answer": "Natural selection",
-          "distractors": ["Inheritance", "Extinction", "Variation"]
+          "distractors": ["Inheritance", "Extinction", "Variation"],
+          "whyRight": "Living things vary, and those best suited to their environment are more likely to survive and breed. Nature does the selecting, and the helpful features become more common over time.",
+          "whyNot": "Inheritance is the passing on of features, and it happens to helpful and unhelpful ones alike. Extinction is a whole species dying out. Variation is the differences that natural selection acts on, and it is not the process itself."
         }
       ]
     },
@@ -560,27 +688,37 @@
         {
           "ask": "Which activity makes your heart beat the fastest?",
           "answer": "Sprinting",
-          "distractors": ["Walking", "Sitting", "Sleeping"]
+          "distractors": ["Walking", "Sitting", "Sleeping"],
+          "whyRight": "Sprinting makes your muscles work very hard, so they need much more oxygen. Your heart beats faster to deliver blood carrying that oxygen to them.",
+          "whyNot": "Walking raises your heart rate a little, but the muscles are not working as hard. When you sit, they need much less oxygen. When you sleep, your heart usually beats more slowly than at any other time."
         },
         {
           "ask": "Which drink is the healthiest choice for quenching thirst every day?",
           "answer": "Water",
-          "distractors": ["Cola", "Energy drink", "Milkshake"]
+          "distractors": ["Cola", "Energy drink", "Milkshake"],
+          "whyRight": "Water replaces what your body loses through sweat, breathing and urine. It contains no sugar, so it does not harm your teeth or add extra energy.",
+          "whyNot": "Cola and most energy drinks contain lots of sugar, and both often contain caffeine too. A milkshake has some calcium but usually plenty of added sugar. These are better as occasional treats than as everyday drinks."
         },
         {
           "ask": "Which of these contains the most sugar?",
           "answer": "Can of cola",
-          "distractors": ["An apple", "Carrot sticks", "Boiled egg"]
+          "distractors": ["An apple", "Carrot sticks", "Boiled egg"],
+          "whyRight": "A normal 330 ml can of cola contains about 35 g of sugar. That is around nine teaspoons, and more than a child should have in a whole day.",
+          "whyNot": "An apple contains natural sugar, but less than half as much as the can, and its fibre is good for you. Carrot sticks contain only a few grams. A boiled egg has almost no sugar and is mostly protein, fat and water."
         },
         {
           "ask": "Which is the most harmful to the heart and lungs?",
           "answer": "Smoking",
-          "distractors": ["Swimming", "Cycling", "Drinking water"]
+          "distractors": ["Swimming", "Cycling", "Drinking water"],
+          "whyRight": "Tobacco smoke contains harmful chemicals. They damage the lungs, narrow the blood vessels and make the heart work harder, which raises the risk of cancer and heart disease.",
+          "whyNot": "Swimming and cycling are exercise, so they make the heart and lungs stronger. Drinking water keeps the body hydrated and helps the blood to flow. All three are healthy habits."
         },
         {
           "ask": "Which food is the best source of protein for growth and repair?",
           "answer": "Chicken",
-          "distractors": ["Crisps", "Apple", "Butter"]
+          "distractors": ["Crisps", "Apple", "Butter"],
+          "whyRight": "Chicken is rich in protein, which the body uses to build and repair muscles and other tissues. Fish, eggs, beans and lentils are good sources too.",
+          "whyNot": "Crisps are mostly starch and fat, with a lot of salt. An apple gives you vitamins and fibre but hardly any protein. Butter is nearly all fat, so it supplies energy and not much for repair."
         },
         {
           "ask": "Which habit would best help a child's body rest, recover and grow?",
@@ -589,7 +727,9 @@
             "Late night gaming",
             "Skipping breakfast",
             "Lots of sweets"
-          ]
+          ],
+          "whyRight": "While you sleep, your body repairs itself and releases growth hormone, and your brain sorts out what you have learned. Children aged 6 to 12 need about 9 to 12 hours each night.",
+          "whyNot": "Late night gaming cuts into sleep and keeps the brain alert. Skipping breakfast can leave you short of energy and nutrients. Lots of sweets give you sugar but few of the nutrients that a growing body needs."
         },
         {
           "ask": "Whose heart is likely to beat the slowest when resting?",
@@ -598,12 +738,16 @@
             "An unfit smoker",
             "A newborn baby",
             "An inactive adult"
-          ]
+          ],
+          "whyRight": "Regular training makes the heart muscle stronger, so each beat pumps more blood. A fit athlete's heart may need only 40 to 60 beats a minute at rest.",
+          "whyNot": "Smoking makes the heart work harder, so an unfit smoker's heart usually beats faster. A newborn baby has a tiny heart that beats well over 100 times a minute. An inactive adult's heart pumps less with each beat, so it needs more beats."
         },
         {
           "ask": "Which drink is most likely to damage the liver if drunk often?",
           "answer": "Alcohol",
-          "distractors": ["Water", "Milk", "Orange juice"]
+          "distractors": ["Water", "Milk", "Orange juice"],
+          "whyRight": "The liver breaks down alcohol, which is a poison to its cells. Drinking a lot of it often can scar the liver so badly that it stops working properly.",
+          "whyNot": "Water helps the whole body to work well. Milk provides calcium and protein. Orange juice contains vitamin C, although its sugar can harm teeth if you have too much. None of these is known for damaging the liver as alcohol does."
         }
       ]
     },
@@ -621,27 +765,41 @@
         {
           "ask": "Which would you use to measure the length of a shadow?",
           "answer": "Ruler",
-          "distractors": ["Thermometer", "Stopwatch", "Measuring jug"]
+          "distractors": ["Thermometer", "Stopwatch", "Measuring jug"],
+          "whyRight": "A shadow's length is a distance, so you measure it with a ruler in centimetres or millimetres. Line up the zero mark with one end of the shadow.",
+          "whyNot": "A thermometer measures temperature. A stopwatch measures time. A measuring jug measures the volume of a liquid. None of them can measure a length."
         },
         {
           "ask": "You test how the torch's distance affects shadow size. What do you change?",
           "answer": "Torch distance",
-          "distractors": ["The object", "Screen position", "Torch brightness"]
+          "distractors": ["The object", "Screen position", "Torch brightness"],
+          "whyRight": "You change the variable that you are investigating, which is called the independent variable. Here it is the distance between the torch and the object. Then you measure the shadow.",
+          "whyNot": "The object, the screen position and the torch brightness are control variables. If you changed any of these as well, you could not be sure that the distance was what had altered the shadow."
         },
         {
           "ask": "In that test, what should you keep the same to make it fair?",
           "answer": "The object used",
-          "distractors": ["Torch distance", "The shadow size", "Nothing at all"]
+          "distractors": [
+            "Torch distance",
+            "The shadow size",
+            "Nothing at all"
+          ],
+          "whyRight": "A larger object would make a larger shadow, whatever the torch distance was. Keeping the object the same means that any change in the shadow must come from the distance.",
+          "whyNot": "The torch distance is the independent variable, so it has to change. The shadow size is the dependent variable, which you measure and do not control. If nothing at all were kept the same, the test could not be fair."
         },
         {
           "ask": "Which is the best way to record shadow lengths at different torch distances?",
           "answer": "A results table",
-          "distractors": ["A tally chart", "A Venn diagram", "A food chain"]
+          "distractors": ["A tally chart", "A Venn diagram", "A food chain"],
+          "whyRight": "A table sets out each torch distance beside its shadow length, with units in the headings. This makes patterns easy to spot and the data ready to plot on a graph.",
+          "whyNot": "A tally chart is for counting how often something happens. A Venn diagram sorts things into groups that may overlap. A food chain shows what eats what. None of them suits pairs of measurements."
         },
         {
           "ask": "Which graph best shows how shadow length changes as the torch moves away?",
           "answer": "Line graph",
-          "distractors": ["Pie chart", "Venn diagram", "Pictogram"]
+          "distractors": ["Pie chart", "Venn diagram", "Pictogram"],
+          "whyRight": "Distance and length are both measurements that change continuously. A line graph plots one against the other, so the slope of the line shows how the shadow changes.",
+          "whyNot": "A pie chart shows how a whole is divided into parts. A Venn diagram sorts things into groups. A pictogram uses pictures to show how many there are of different things. None of them shows a steady change clearly."
         },
         {
           "ask": "Why should you measure each shadow three times?",
@@ -650,12 +808,16 @@
             "To use more paper",
             "To change the torch",
             "To darken shadows"
-          ]
+          ],
+          "whyRight": "Any single measurement could contain a small mistake. If three repeats are close together, the results are reliable, and you can calculate a mean and spot any odd reading.",
+          "whyNot": "Repeating uses the same equipment, so it does not change the torch. Measuring a shadow has no effect on how dark it is. Using more paper is not a scientific reason for doing anything."
         },
         {
           "ask": "After testing you write: the closer the torch, the bigger the shadow. What is this?",
           "answer": "A conclusion",
-          "distractors": ["A prediction", "A method", "An equipment list"]
+          "distractors": ["A prediction", "A method", "An equipment list"],
+          "whyRight": "A conclusion says what the results show and answers the question you were investigating. This sentence describes the pattern found after the test, so it is a conclusion.",
+          "whyNot": "A prediction says what you think will happen before you test. A method explains the steps you will follow. An equipment list names the things you need. All three are written before there are any results."
         },
         {
           "ask": "Shadow readings were 10 cm, 11 cm, 12 cm and 30 cm. Which looks like an error?",
@@ -664,7 +826,9 @@
             "Ten centimetres",
             "Eleven centimetres",
             "Twelve centimetres"
-          ]
+          ],
+          "whyRight": "Three of the readings are within 2 cm of each other, but 30 cm is far away from them. A result that does not fit the pattern is called an anomaly, and you should measure it again.",
+          "whyNot": "Readings of 10 cm, 11 cm and 12 cm are all close together, and small differences like these are normal when you measure. They support each other, so none of them stands out as a mistake."
         }
       ]
     }

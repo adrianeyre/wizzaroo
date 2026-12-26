@@ -1,3 +1,7 @@
+import {
+  readExplanation,
+  type AnswerExplanation,
+} from "./answer-explanations.js";
 import { buildCheckQuestion, readCheckText } from "./check-questions.js";
 import { checkFormats, type CheckPaper, type CheckQuestion } from "./checks.js";
 import {
@@ -32,14 +36,21 @@ const spellingQuestionTypeBySkillId: Record<string, SpellingQuestionType> = {
   "english.homophones-heard-to-wary": "homophones",
 };
 
-export interface SpellingCheckWord {
+export interface SpellingCheckWord extends AnswerExplanation {
   word: string;
   sentence: string;
   skillId: string;
   questionType: SpellingQuestionType;
 }
 
-const spellingCheckWordFields = ["word", "sentence", "skillId"];
+const spellingCheckWordFields = [
+  "word",
+  "sentence",
+  "skillId",
+  "tip",
+  "misspelling",
+  "misspellingNote",
+];
 const spellingWordShape = /^[a-z]+$/;
 
 const findSpellingQuestionType = (
@@ -51,6 +62,36 @@ const findSpellingQuestionType = (
 
 const countWholeWord = (sentence: string, word: string): number =>
   sentence.match(new RegExp(String.raw`\b${word}\b`, "g"))?.length ?? 0;
+
+const readSpellingExplanation = (
+  fields: ReadonlyMap<string, unknown>,
+  word: string,
+): AnswerExplanation => {
+  const misspelling = fields.get("misspelling");
+  if (
+    typeof misspelling !== "string" ||
+    !spellingWordShape.test(misspelling) ||
+    misspelling === word
+  ) {
+    throw new InvalidCurriculumFileError(
+      `"${word}" needs its usual misspelling, in small letters only`,
+    );
+  }
+  const misspellingNote = readCheckText(
+    fields.get("misspellingNote"),
+    `The note on the usual misspelling of "${word}"`,
+  );
+  return readExplanation(
+    new Map([
+      ["whyRight", readCheckText(fields.get("tip"), `The tip for "${word}"`)],
+      [
+        "whyNot",
+        `The most common mix-up is to write "${misspelling}". ${misspellingNote}`,
+      ],
+    ]),
+    `the Spelling paper word "${word}"`,
+  );
+};
 
 const parseSpellingCheckWord = (entry: unknown): SpellingCheckWord => {
   const fields = readFields(
@@ -88,7 +129,13 @@ const parseSpellingCheckWord = (entry: unknown): SpellingCheckWord => {
       `The sentence for "${word}" needs to end with . ? or !`,
     );
   }
-  return { word, sentence, skillId, questionType };
+  return {
+    word,
+    sentence,
+    skillId,
+    questionType,
+    ...readSpellingExplanation(fields, word),
+  };
 };
 
 export const parseSpellingCheckWords = (
@@ -128,6 +175,8 @@ export const buildSpellingCheckQuestion = ({
   sentence,
   skillId,
   questionType,
+  whyRight,
+  whyNot,
 }: SpellingCheckWord): CheckQuestion =>
   buildCheckQuestion({
     key: word,
@@ -137,6 +186,8 @@ export const buildSpellingCheckQuestion = ({
     spokenWord: buildSpellingCheckSpokenWord(word),
     answerShape: "words",
     acceptedAnswers: [word],
+    whyRight,
+    whyNot,
   });
 
 export const buildSpellingCheckPaper = (random: () => number): CheckPaper => ({

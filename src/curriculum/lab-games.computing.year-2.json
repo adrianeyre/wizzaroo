@@ -16,17 +16,23 @@
         {
           "ask": "Where can you keep lots of files together on a computer?",
           "answer": "In a folder",
-          "distractors": ["In the mouse", "In the keyboard", "In the speaker"]
+          "distractors": ["In the mouse", "In the keyboard", "In the speaker"],
+          "whyRight": "A folder on a computer is like a paper folder. It holds lots of files in one place, so they stay together.",
+          "whyNot": "The mouse moves the pointer. The keyboard is for typing. The speaker plays sounds. None of them can hold your files."
         },
         {
           "ask": "Which is the best file name for your story about a dragon?",
           "answer": "Dragon story",
-          "distractors": ["Untitled", "abc123", "Thing"]
+          "distractors": ["Untitled", "abc123", "Thing"],
+          "whyRight": "The name tells you what is inside. When you see 'Dragon story' next week, you will know what it is.",
+          "whyNot": "'Untitled' and 'Thing' could be about anything. 'abc123' is just letters and numbers. None of them tells you about the dragon."
         },
         {
           "ask": "What should you do so you don't lose your work?",
           "answer": "Save it",
-          "distractors": ["Close it quickly", "Delete it", "Switch off"]
+          "distractors": ["Close it quickly", "Delete it", "Switch off"],
+          "whyRight": "Saving keeps a copy of your work on the computer. Then it is still there when you come back.",
+          "whyNot": "Closing quickly or switching off can lose work that is not saved. Deleting gets rid of your work on purpose."
         },
         {
           "ask": "How do you get back to work you saved yesterday?",
@@ -35,17 +41,23 @@
             "Delete the file",
             "Make a new file",
             "Turn off screen"
-          ]
+          ],
+          "whyRight": "Saved work is kept in a file. When you open the file, your work comes back on the screen.",
+          "whyNot": "Deleting the file throws your work away. A new file is empty. Turning off the screen just makes it go dark."
         },
         {
           "ask": "You want to keep all your animal pictures together. What could you make?",
           "answer": "An Animals folder",
-          "distractors": ["A new keyboard", "A blank page", "A bigger screen"]
+          "distractors": ["A new keyboard", "A blank page", "A bigger screen"],
+          "whyRight": "A folder keeps files together. If you name it 'Animals', you will know just what is in it.",
+          "whyNot": "A keyboard is for typing. A blank page has nothing on it. A bigger screen shows things larger, but it does not sort your pictures."
         },
         {
           "ask": "When you click \"Save as\", what do you get to choose?",
           "answer": "A name for the file",
-          "distractors": ["Screen colour", "Mouse speed", "Keyboard size"]
+          "distractors": ["Screen colour", "Mouse speed", "Keyboard size"],
+          "whyRight": "'Save as' lets you type a name for your work. The computer then keeps it under that name.",
+          "whyNot": "Screen colour and mouse speed are changed in the computer's settings. Keyboard size cannot be picked when you save."
         },
         {
           "ask": "Why should you give your files sensible names?",
@@ -54,13 +66,17 @@
             "To make them bigger",
             "To colour them in",
             "To delete them"
-          ]
+          ],
+          "whyRight": "A sensible name tells you what is in the file. You can find it without opening lots of others.",
+          "whyNot": "A name does not change a file's size or colour. It does not delete the file either. It is just a label."
         },
         {
           "ask": "Where does a photo usually go after you take it on a tablet?",
           "answer": "The photo gallery",
           "distractors": ["The charger", "The case", "The camera lens"],
-          "model": "tablet"
+          "model": "tablet",
+          "whyRight": "The gallery is the place where a tablet keeps its photos. Open it and you can see all your pictures.",
+          "whyNot": "The charger gives the tablet power. The case keeps it safe. The camera lens takes the photo, but it does not store it."
         },
         {
           "ask": "What might happen if you close your work without saving it?",
@@ -69,13 +85,17 @@
             "It gets better",
             "It prints itself",
             "It gets bigger"
-          ]
+          ],
+          "whyRight": "Saving is what keeps your work. If you close it first, your changes might be gone.",
+          "whyNot": "Closing does not make your work better or bigger. It does not print it either. You have to choose to print."
         },
         {
           "ask": "What do we keep inside a folder on a computer?",
           "answer": "Files",
           "distractors": ["Wires", "Batteries", "Buttons"],
-          "model": "folder"
+          "model": "folder",
+          "whyRight": "Files are things like stories, pictures and songs. A folder keeps them tidy in one place.",
+          "whyNot": "Wires, batteries and buttons are real parts you can touch. A computer folder is on the screen, so it can only hold files."
         }
       ]
     }

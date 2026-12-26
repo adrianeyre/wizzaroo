@@ -1,10 +1,11 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import type { ChoiceArt, MusicPrompt } from "./music-prompts.js";
 import type { MusicClip } from "./music-theory.js";
 
 export const musicDifficulties = [1, 2, 3] as const;
 export type MusicDifficulty = (typeof musicDifficulties)[number];
 
-export interface MusicQuestion {
+export interface MusicQuestion extends AnswerExplanation {
   prompt: MusicPrompt;
   choices: string[];
   answer: string;

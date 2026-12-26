@@ -15,7 +15,9 @@
             "highlight": "africa"
           },
           "answer": "Africa",
-          "wrongAnswers": ["Asia", "Europe", "South America"]
+          "wrongAnswers": ["Asia", "Europe", "South America"],
+          "whyRight": "A continent is one of the seven very big pieces of land on Earth. Africa is wide at the top and narrow at the bottom, and the Equator crosses its middle.",
+          "whyNot": "Asia is much bigger and lies to the east of Africa. Europe is just north of Africa. South America is across the Atlantic Ocean."
         },
         {
           "ask": "Which continent is glowing?",
@@ -23,7 +25,9 @@
             "highlight": "asia"
           },
           "answer": "Asia",
-          "wrongAnswers": ["Africa", "Europe", "North America"]
+          "wrongAnswers": ["Africa", "Europe", "North America"],
+          "whyRight": "Asia is the biggest continent of all. China and India are both in Asia.",
+          "whyNot": "Africa is south-west of Asia. Europe is much smaller and joins on to the west side of Asia. North America is across the Pacific Ocean."
         },
         {
           "ask": "Which continent is shining gold?",
@@ -31,7 +35,9 @@
             "highlight": "europe"
           },
           "answer": "Europe",
-          "wrongAnswers": ["Asia", "Africa", "Oceania"]
+          "wrongAnswers": ["Asia", "Africa", "Oceania"],
+          "whyRight": "Europe is a small continent joined to the west side of Asia. The UK, France and Spain are all in Europe.",
+          "whyNot": "Asia is far bigger and lies to the east. Africa is south of Europe, across the sea. Oceania is on the other side of the world."
         },
         {
           "ask": "Which continent is shining gold?",
@@ -39,7 +45,9 @@
             "highlight": "north-america"
           },
           "answer": "North America",
-          "wrongAnswers": ["South America", "Europe", "Asia"]
+          "wrongAnswers": ["South America", "Europe", "Asia"],
+          "whyRight": "North America is the big land at the top of the Americas. Canada, the USA and Mexico are there.",
+          "whyNot": "South America is the land below it. Europe is across the Atlantic Ocean, and Asia is across the Pacific Ocean."
         },
         {
           "ask": "Name the gold continent.",
@@ -47,7 +55,9 @@
             "highlight": "south-america"
           },
           "answer": "South America",
-          "wrongAnswers": ["North America", "Africa", "Oceania"]
+          "wrongAnswers": ["North America", "Africa", "Oceania"],
+          "whyRight": "South America is the lower part of the Americas. It gets narrow at the bottom. Brazil is its biggest country.",
+          "whyNot": "North America is the land above it. Africa is across the Atlantic Ocean. Oceania is across the Pacific Ocean."
         },
         {
           "ask": "Name the gold continent.",
@@ -55,7 +65,9 @@
             "highlight": "oceania"
           },
           "answer": "Oceania",
-          "wrongAnswers": ["Asia", "Africa", "South America"]
+          "wrongAnswers": ["Asia", "Africa", "South America"],
+          "whyRight": "Oceania is made of Australia, New Zealand and many small islands in the Pacific Ocean.",
+          "whyNot": "Asia is the huge continent to the north-west of it. Africa is across the Indian Ocean. South America is far across the Pacific Ocean."
         },
         {
           "ask": "Which icy continent is glowing?",
@@ -63,7 +75,9 @@
             "highlight": "antarctica"
           },
           "answer": "Antarctica",
-          "wrongAnswers": ["Europe", "Asia", "North America"]
+          "wrongAnswers": ["Europe", "Asia", "North America"],
+          "whyRight": "Antarctica is at the very bottom of the globe, around the South Pole. Thick ice covers nearly all of it.",
+          "whyNot": "Europe, Asia and North America are all in the top half of the globe. They have some icy places, but plenty of land with no ice."
         },
         {
           "ask": "The UK is at the pin. Which continent is it in?",
@@ -74,7 +88,9 @@
             }
           },
           "answer": "Europe",
-          "wrongAnswers": ["Asia", "Africa", "North America"]
+          "wrongAnswers": ["Asia", "Africa", "North America"],
+          "whyRight": "The UK is a group of islands just off the west side of Europe. That makes it part of Europe.",
+          "whyNot": "Asia is further east. Africa is to the south. North America is on the other side of the Atlantic Ocean."
         },
         {
           "ask": "Kenya is at the pin. Which continent is it in?",
@@ -85,7 +101,9 @@
             }
           },
           "answer": "Africa",
-          "wrongAnswers": ["Asia", "Europe", "South America"]
+          "wrongAnswers": ["Asia", "Europe", "South America"],
+          "whyRight": "Kenya is on the east side of Africa. The Equator goes through it.",
+          "whyNot": "Asia is across the Indian Ocean from Kenya. Europe is north of Africa. South America is across the Atlantic Ocean."
         },
         {
           "ask": "Australia is at the pin. Which continent is it part of?",
@@ -96,7 +114,9 @@
             }
           },
           "answer": "Oceania",
-          "wrongAnswers": ["Asia", "Africa", "Europe"]
+          "wrongAnswers": ["Asia", "Africa", "Europe"],
+          "whyRight": "Oceania is made of Australia, New Zealand and lots of Pacific islands. Australia is its biggest country.",
+          "whyNot": "Asia is to the north of Australia, across the sea. Africa is to the west, across the Indian Ocean. Europe is very far away."
         },
         {
           "ask": "The South Pole is at the pin. Which continent is it on?",
@@ -107,7 +127,9 @@
             }
           },
           "answer": "Antarctica",
-          "wrongAnswers": ["Europe", "Africa", "Asia"]
+          "wrongAnswers": ["Europe", "Africa", "Asia"],
+          "whyRight": "The South Pole is the point at the very bottom of the globe. The icy land around it is Antarctica.",
+          "whyNot": "Europe and Asia are in the top half of the globe. Africa is in the middle, so it does not reach the South Pole."
         },
         {
           "ask": "Brazil is at the pin. Which continent is it in?",
@@ -118,7 +140,9 @@
             }
           },
           "answer": "South America",
-          "wrongAnswers": ["North America", "Africa", "Europe"]
+          "wrongAnswers": ["North America", "Africa", "Europe"],
+          "whyRight": "Brazil is the biggest country in South America. It has much of the Amazon Rainforest.",
+          "whyNot": "North America is the land above South America. Africa and Europe are both across the Atlantic Ocean from Brazil."
         }
       ]
     },
@@ -136,7 +160,9 @@
             "highlight": "pacific-ocean"
           },
           "answer": "Pacific Ocean",
-          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+          "whyRight": "The Pacific is the biggest ocean. It is the huge blue space between Asia and the Americas.",
+          "whyNot": "The Atlantic is on the other side of the Americas. The Indian Ocean is south of Asia. The Arctic Ocean is at the top of the globe."
         },
         {
           "ask": "Which ocean is glowing?",
@@ -144,7 +170,9 @@
             "highlight": "atlantic-ocean"
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Southern Ocean"]
+          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Southern Ocean"],
+          "whyRight": "The Atlantic Ocean has the Americas on one side, and Europe and Africa on the other.",
+          "whyNot": "The Pacific is between Asia and the Americas. The Indian Ocean is on the east side of Africa. The Southern Ocean goes around Antarctica."
         },
         {
           "ask": "Which ocean is shining gold?",
@@ -152,7 +180,9 @@
             "highlight": "indian-ocean"
           },
           "answer": "Indian Ocean",
-          "wrongAnswers": ["Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"],
+          "whyRight": "The Indian Ocean is south of Asia. It has Africa on its west side and Australia on its east side.",
+          "whyNot": "The Pacific is past Australia and is much bigger. The Atlantic is on the other side of Africa. The Arctic Ocean is at the top of the globe."
         },
         {
           "ask": "Which ocean is shining gold?",
@@ -160,7 +190,9 @@
             "highlight": "arctic-ocean"
           },
           "answer": "Arctic Ocean",
-          "wrongAnswers": ["Southern Ocean", "Indian Ocean", "Pacific Ocean"]
+          "wrongAnswers": ["Southern Ocean", "Indian Ocean", "Pacific Ocean"],
+          "whyRight": "The Arctic Ocean is at the very top of the globe, around the North Pole. Lots of it is frozen.",
+          "whyNot": "The Southern Ocean is icy too, but it is at the bottom of the globe. The Indian and Pacific Oceans go through the warm middle."
         },
         {
           "ask": "Name the gold ocean.",
@@ -168,7 +200,9 @@
             "highlight": "southern-ocean"
           },
           "answer": "Southern Ocean",
-          "wrongAnswers": ["Arctic Ocean", "Atlantic Ocean", "Indian Ocean"]
+          "wrongAnswers": ["Arctic Ocean", "Atlantic Ocean", "Indian Ocean"],
+          "whyRight": "The Southern Ocean goes in a ring around Antarctica, at the bottom of the globe.",
+          "whyNot": "The Arctic Ocean is at the top of the globe. The Atlantic and Indian Oceans lie further north, between the big lands."
         },
         {
           "ask": "Which ocean is the red pin in?",
@@ -179,7 +213,9 @@
             }
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Southern Ocean"]
+          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Southern Ocean"],
+          "whyRight": "The pin is between North America and Africa. The water between them is the Atlantic Ocean.",
+          "whyNot": "The Pacific is on the other side of America. The Indian Ocean is on the other side of Africa. The Southern Ocean is far south, by Antarctica."
         },
         {
           "ask": "Which ocean is the red pin in?",
@@ -190,7 +226,9 @@
             }
           },
           "answer": "Pacific Ocean",
-          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+          "whyRight": "The pin is in the big blue space to the west of America. That is the Pacific Ocean.",
+          "whyNot": "The Atlantic is to the east of America. The Indian Ocean is between Africa and Australia. The Arctic Ocean is at the North Pole."
         },
         {
           "ask": "Which ocean is the red pin in?",
@@ -201,7 +239,9 @@
             }
           },
           "answer": "Indian Ocean",
-          "wrongAnswers": ["Atlantic Ocean", "Pacific Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Atlantic Ocean", "Pacific Ocean", "Arctic Ocean"],
+          "whyRight": "The pin is south of India. Africa is on one side and Australia is on the other, so this is the Indian Ocean.",
+          "whyNot": "The Atlantic is on the other side of Africa. The Pacific is on the other side of Australia. The Arctic Ocean is at the North Pole."
         },
         {
           "ask": "Which ocean is this pin near the North Pole in?",
@@ -212,7 +252,9 @@
             }
           },
           "answer": "Arctic Ocean",
-          "wrongAnswers": ["Southern Ocean", "Indian Ocean", "Pacific Ocean"]
+          "wrongAnswers": ["Southern Ocean", "Indian Ocean", "Pacific Ocean"],
+          "whyRight": "The North Pole is at the top of the globe. There is no land there, only the frozen Arctic Ocean.",
+          "whyNot": "The Southern Ocean is at the other end of the globe, by the South Pole. The Indian and Pacific Oceans are not at the North Pole."
         },
         {
           "ask": "Which ocean is this pin near Antarctica in?",
@@ -223,7 +265,9 @@
             }
           },
           "answer": "Southern Ocean",
-          "wrongAnswers": ["Arctic Ocean", "Indian Ocean", "Atlantic Ocean"]
+          "wrongAnswers": ["Arctic Ocean", "Indian Ocean", "Atlantic Ocean"],
+          "whyRight": "Antarctica is at the bottom of the globe. The cold sea all around it is the Southern Ocean.",
+          "whyNot": "The Arctic Ocean is at the other end of the globe, by the North Pole. The Indian and Atlantic Oceans are further north than this pin."
         },
         {
           "ask": "Which ocean would you sail across from the UK to America?",
@@ -234,7 +278,9 @@
             }
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Southern Ocean"]
+          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Southern Ocean"],
+          "whyRight": "America is to the west of the UK. The Atlantic Ocean lies between them.",
+          "whyNot": "The Pacific is on the far side of America. The Indian Ocean is past Africa. The Southern Ocean is by Antarctica."
         },
         {
           "ask": "Which is the biggest ocean of all?",
@@ -245,7 +291,9 @@
             }
           },
           "answer": "Pacific Ocean",
-          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+          "whyRight": "The Pacific covers about a third of the whole Earth. All the land in the world could fit inside it.",
+          "whyNot": "The Atlantic is the second biggest and the Indian Ocean is third. The Arctic is the smallest ocean."
         }
       ]
     },
@@ -266,7 +314,9 @@
             }
           },
           "answer": "London",
-          "wrongAnswers": ["Edinburgh", "Cardiff", "Belfast"]
+          "wrongAnswers": ["Edinburgh", "Cardiff", "Belfast"],
+          "whyRight": "London is in the south-east of England, on the River Thames. It is the capital of England.",
+          "whyNot": "Edinburgh is much further north, in Scotland. Cardiff is to the west, in Wales. Belfast is across the Irish Sea."
         },
         {
           "ask": "Which capital city is at the pin?",
@@ -277,7 +327,9 @@
             }
           },
           "answer": "Edinburgh",
-          "wrongAnswers": ["London", "Cardiff", "Belfast"]
+          "wrongAnswers": ["London", "Cardiff", "Belfast"],
+          "whyRight": "Edinburgh is in the east of Scotland. It is the city where the Scottish Parliament meets.",
+          "whyNot": "London and Cardiff are both much further south. Belfast is across the sea in Northern Ireland."
         },
         {
           "ask": "Name the capital city at the pin.",
@@ -288,7 +340,9 @@
             }
           },
           "answer": "Cardiff",
-          "wrongAnswers": ["London", "Edinburgh", "Belfast"]
+          "wrongAnswers": ["London", "Edinburgh", "Belfast"],
+          "whyRight": "Cardiff is on the south coast of Wales. A capital is a country's most important city, and Cardiff is the capital of Wales.",
+          "whyNot": "London is further east, in England. Edinburgh is far to the north, in Scotland. Belfast is across the Irish Sea."
         },
         {
           "ask": "Name the capital city at the pin.",
@@ -299,7 +353,9 @@
             }
           },
           "answer": "Belfast",
-          "wrongAnswers": ["London", "Edinburgh", "Cardiff"]
+          "wrongAnswers": ["London", "Edinburgh", "Cardiff"],
+          "whyRight": "Belfast is on the east coast of Northern Ireland. It is the capital there.",
+          "whyNot": "London, Edinburgh and Cardiff are all on the island of Great Britain. Belfast is on the island of Ireland."
         },
         {
           "ask": "What is the capital of the glowing country?",
@@ -307,7 +363,9 @@
             "highlight": "england"
           },
           "answer": "London",
-          "wrongAnswers": ["Edinburgh", "Cardiff", "Belfast"]
+          "wrongAnswers": ["Edinburgh", "Cardiff", "Belfast"],
+          "whyRight": "The glowing country is England. Its capital is London, the biggest city in the UK.",
+          "whyNot": "Edinburgh is the capital of Scotland. Cardiff is the capital of Wales. Belfast is the capital of Northern Ireland."
         },
         {
           "ask": "What is the capital of the glowing country?",
@@ -315,7 +373,9 @@
             "highlight": "scotland"
           },
           "answer": "Edinburgh",
-          "wrongAnswers": ["London", "Cardiff", "Belfast"]
+          "wrongAnswers": ["London", "Cardiff", "Belfast"],
+          "whyRight": "The glowing country is Scotland, at the top of the map. Its capital is Edinburgh, which has a famous castle.",
+          "whyNot": "London is the capital of England. Cardiff is the capital of Wales. Belfast is the capital of Northern Ireland."
         },
         {
           "ask": "Which city is the capital of this gold country?",
@@ -323,7 +383,9 @@
             "highlight": "wales"
           },
           "answer": "Cardiff",
-          "wrongAnswers": ["London", "Edinburgh", "Belfast"]
+          "wrongAnswers": ["London", "Edinburgh", "Belfast"],
+          "whyRight": "The gold country is Wales, on the west side of England. Its capital is Cardiff.",
+          "whyNot": "London is the capital of England. Edinburgh is the capital of Scotland. Belfast is the capital of Northern Ireland."
         },
         {
           "ask": "Which city is the capital of this gold country?",
@@ -331,7 +393,9 @@
             "highlight": "northern-ireland"
           },
           "answer": "Belfast",
-          "wrongAnswers": ["London", "Edinburgh", "Cardiff"]
+          "wrongAnswers": ["London", "Edinburgh", "Cardiff"],
+          "whyRight": "The gold country is Northern Ireland, across the Irish Sea. Its capital is Belfast.",
+          "whyNot": "London is the capital of England. Edinburgh is the capital of Scotland. Cardiff is the capital of Wales."
         },
         {
           "ask": "This city is the capital of the whole UK. What is it?",
@@ -342,7 +406,9 @@
             }
           },
           "answer": "London",
-          "wrongAnswers": ["Edinburgh", "Cardiff", "Belfast"]
+          "wrongAnswers": ["Edinburgh", "Cardiff", "Belfast"],
+          "whyRight": "London has two jobs. It is the capital of England and the capital of the whole UK. The UK Parliament meets there.",
+          "whyNot": "Edinburgh, Cardiff and Belfast are capitals too. Each one is the capital of just one part of the UK."
         },
         {
           "ask": "Cardiff is at the pin. Which country is it the capital of?",
@@ -353,7 +419,9 @@
             }
           },
           "answer": "Wales",
-          "wrongAnswers": ["England", "Scotland", "Northern Ireland"]
+          "wrongAnswers": ["England", "Scotland", "Northern Ireland"],
+          "whyRight": "Cardiff is the biggest city in Wales, and the Welsh Parliament meets there. It is the capital of Wales.",
+          "whyNot": "The capital of England is London. The capital of Scotland is Edinburgh. The capital of Northern Ireland is Belfast."
         },
         {
           "ask": "Edinburgh is at the pin. Which country is it the capital of?",
@@ -364,7 +432,9 @@
             }
           },
           "answer": "Scotland",
-          "wrongAnswers": ["England", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["England", "Wales", "Northern Ireland"],
+          "whyRight": "Edinburgh is in the north of the UK, in Scotland. The Scottish Parliament meets there, so it is the capital.",
+          "whyNot": "The capital of England is London. The capital of Wales is Cardiff. The capital of Northern Ireland is Belfast."
         },
         {
           "ask": "Belfast is at the pin. Which country is it the capital of?",
@@ -375,7 +445,9 @@
             }
           },
           "answer": "Northern Ireland",
-          "wrongAnswers": ["England", "Scotland", "Wales"]
+          "wrongAnswers": ["England", "Scotland", "Wales"],
+          "whyRight": "The pin is across the Irish Sea, in Northern Ireland. Belfast is its biggest city and its capital.",
+          "whyNot": "The capital of England is London. The capital of Scotland is Edinburgh. The capital of Wales is Cardiff."
         }
       ]
     },
@@ -393,7 +465,9 @@
             "highlight": "north-sea"
           },
           "answer": "North Sea",
-          "wrongAnswers": ["Irish Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["Irish Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "The North Sea is on the east side of the UK. Across it are countries like Norway and Denmark.",
+          "whyNot": "The Irish Sea is on the west side. The English Channel is along the south. The Atlantic Ocean is the big ocean to the west."
         },
         {
           "ask": "Which sea is glowing?",
@@ -401,7 +475,9 @@
             "highlight": "irish-sea"
           },
           "answer": "Irish Sea",
-          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "The Irish Sea is the water between the island of Great Britain and the island of Ireland.",
+          "whyNot": "The North Sea is on the east side of the UK. The English Channel is along the south. The Atlantic Ocean is further out to the west."
         },
         {
           "ask": "Which stretch of sea is shining gold?",
@@ -409,7 +485,9 @@
             "highlight": "english-channel"
           },
           "answer": "English Channel",
-          "wrongAnswers": ["North Sea", "Irish Sea", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "Irish Sea", "Atlantic Ocean"],
+          "whyRight": "The English Channel is the narrow sea along the south of England. France is on the other side.",
+          "whyNot": "The North Sea is on the east side of the UK. The Irish Sea is next to Ireland. The Atlantic is the big ocean to the west."
         },
         {
           "ask": "Which ocean is shining gold?",
@@ -417,7 +495,9 @@
             "highlight": "atlantic-ocean"
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["North Sea", "Irish Sea", "English Channel"]
+          "wrongAnswers": ["North Sea", "Irish Sea", "English Channel"],
+          "whyRight": "The Atlantic Ocean is the huge water to the west of the UK. It goes all the way to America.",
+          "whyNot": "The North Sea, the Irish Sea and the English Channel are smaller seas close to the UK. An ocean is much bigger than a sea."
         },
         {
           "ask": "Which sea is the red pin in?",
@@ -428,7 +508,9 @@
             }
           },
           "answer": "North Sea",
-          "wrongAnswers": ["Irish Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["Irish Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "The pin is to the east of Scotland. The sea on the east side of the UK is the North Sea.",
+          "whyNot": "The Irish Sea and the Atlantic Ocean are both on the west side. The English Channel is along the south of England."
         },
         {
           "ask": "Which sea is the red pin in?",
@@ -439,7 +521,9 @@
             }
           },
           "answer": "Irish Sea",
-          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "The pin is between England and Ireland. The sea between them is the Irish Sea.",
+          "whyNot": "The North Sea is on the other side of England. The English Channel is to the south. The Atlantic is on the far side of Ireland."
         },
         {
           "ask": "Where is the red pin?",
@@ -450,7 +534,9 @@
             }
           },
           "answer": "English Channel",
-          "wrongAnswers": ["North Sea", "Irish Sea", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "Irish Sea", "Atlantic Ocean"],
+          "whyRight": "The pin is just below the south of England. The narrow sea there is the English Channel.",
+          "whyNot": "The North Sea is to the east of England. The Irish Sea is between England and Ireland. The Atlantic is the wide ocean out to the west."
         },
         {
           "ask": "Where is the red pin?",
@@ -461,7 +547,9 @@
             }
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["North Sea", "Irish Sea", "English Channel"]
+          "wrongAnswers": ["North Sea", "Irish Sea", "English Channel"],
+          "whyRight": "The pin is far out to the west, past Ireland and Scotland. That wide water is the Atlantic Ocean.",
+          "whyNot": "The North Sea is on the east side of the UK. The Irish Sea is between Great Britain and Ireland. The English Channel is in the south."
         },
         {
           "ask": "Which sea is between England and France?",
@@ -472,7 +560,9 @@
             }
           },
           "answer": "English Channel",
-          "wrongAnswers": ["North Sea", "Irish Sea", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "Irish Sea", "Atlantic Ocean"],
+          "whyRight": "The English Channel is a narrow sea with England on the north side and France on the south side. A train tunnel goes under it.",
+          "whyNot": "The North Sea is to the east of England. The Irish Sea is by Ireland. The Atlantic Ocean is out to the west."
         },
         {
           "ask": "Which sea is on the east side of England?",
@@ -483,7 +573,9 @@
             }
           },
           "answer": "North Sea",
-          "wrongAnswers": ["Irish Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["Irish Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "East is the right side of the map. The sea there is the North Sea.",
+          "whyNot": "The Irish Sea is on the west side of England. The English Channel is on the south side. The Atlantic Ocean is further out to the west."
         },
         {
           "ask": "Which sea is between Wales and Ireland?",
@@ -494,7 +586,9 @@
             }
           },
           "answer": "Irish Sea",
-          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "Wales is on one side of the Irish Sea and Ireland is on the other. Its name helps you remember.",
+          "whyNot": "The North Sea is on the far side of England. The English Channel is by France. The Atlantic is on the other side of Ireland."
         },
         {
           "ask": "Which ocean is to the west of Scotland?",
@@ -505,7 +599,9 @@
             }
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["North Sea", "Irish Sea", "English Channel"]
+          "wrongAnswers": ["North Sea", "Irish Sea", "English Channel"],
+          "whyRight": "West is the left side of the map. The big water to the west of Scotland is the Atlantic Ocean.",
+          "whyNot": "The North Sea is on the east side of Scotland. The Irish Sea and the English Channel are both further south, and they are seas, not oceans."
         }
       ]
     },
@@ -525,7 +621,9 @@
             "points": 4
           },
           "answer": "Castle",
-          "wrongAnswers": ["Cave", "Windmill", "Bridge"]
+          "wrongAnswers": ["Cave", "Windmill", "Bridge"],
+          "whyRight": "Wizz is facing north, so north is straight ahead. The castle is straight ahead of Wizz.",
+          "whyNot": "The windmill is behind Wizz, to the south. The cave and the bridge are not to the north."
         },
         {
           "ask": "What is south of Wizz?",
@@ -535,7 +633,9 @@
             "points": 4
           },
           "answer": "Cave",
-          "wrongAnswers": ["Castle", "Lighthouse", "Palm tree"]
+          "wrongAnswers": ["Castle", "Lighthouse", "Palm tree"],
+          "whyRight": "Wizz is facing north. South is the opposite of north, so it is right behind Wizz. The cave is there.",
+          "whyNot": "The palm tree, castle and lighthouse are not behind Wizz. The volcano is the thing to the north."
         },
         {
           "ask": "What is east of Wizz?",
@@ -545,7 +645,9 @@
             "points": 4
           },
           "answer": "Windmill",
-          "wrongAnswers": ["Volcano", "Bridge", "Treasure chest"]
+          "wrongAnswers": ["Volcano", "Bridge", "Treasure chest"],
+          "whyRight": "When you face north, east is on your right. The windmill is on Wizz's right.",
+          "whyNot": "The volcano is on Wizz's left, to the west. The bridge and the treasure chest are not on the right side."
         },
         {
           "ask": "What is west of Wizz?",
@@ -555,7 +657,9 @@
             "points": 4
           },
           "answer": "Bridge",
-          "wrongAnswers": ["Castle", "Cave", "Lighthouse"]
+          "wrongAnswers": ["Castle", "Cave", "Lighthouse"],
+          "whyRight": "When you face north, west is on your left. The bridge is on Wizz's left.",
+          "whyNot": "The lighthouse is on the right, to the east. The castle is behind Wizz, to the south. The cave is not on the left."
         },
         {
           "ask": "Which direction is the lighthouse from Wizz?",
@@ -565,7 +669,9 @@
             "points": 4
           },
           "answer": "North",
-          "wrongAnswers": ["South", "East", "West"]
+          "wrongAnswers": ["South", "East", "West"],
+          "whyRight": "Wizz is facing north. The lighthouse is straight in front, so it is to the north.",
+          "whyNot": "South is behind Wizz, where the windmill is. East is on the right, by the castle. West is on the left, by the palm tree."
         },
         {
           "ask": "Which direction is the volcano from Wizz?",
@@ -575,7 +681,9 @@
             "points": 4
           },
           "answer": "East",
-          "wrongAnswers": ["North", "South", "West"]
+          "wrongAnswers": ["North", "South", "West"],
+          "whyRight": "Wizz is facing north, so east is on the right. The volcano is on the right.",
+          "whyNot": "North is straight ahead, by the windmill. South is behind, by the palm tree. West is on the left, by the cave."
         },
         {
           "ask": "Which way is the palm tree from Wizz?",
@@ -585,7 +693,9 @@
             "points": 4
           },
           "answer": "South",
-          "wrongAnswers": ["North", "East", "West"]
+          "wrongAnswers": ["North", "East", "West"],
+          "whyRight": "Wizz is facing north. The palm tree is behind Wizz, and that way is south.",
+          "whyNot": "North is in front, by the volcano. East is on the right, by the bridge. West is on the left, by the treasure chest."
         },
         {
           "ask": "Which way must Wizz walk to reach the treasure?",
@@ -595,7 +705,9 @@
             "points": 4
           },
           "answer": "West",
-          "wrongAnswers": ["North", "South", "East"]
+          "wrongAnswers": ["North", "South", "East"],
+          "whyRight": "The treasure is on Wizz's left. When you face north, left is west.",
+          "whyNot": "North leads to the bridge. East is on the right and leads to the lighthouse. South is behind and leads to the castle."
         },
         {
           "ask": "What is far away to the east of Wizz?",
@@ -606,7 +718,9 @@
             "distance": "far"
           },
           "answer": "Treasure chest",
-          "wrongAnswers": ["Castle", "Windmill", "Cave"]
+          "wrongAnswers": ["Castle", "Windmill", "Cave"],
+          "whyRight": "East is on Wizz's right. The treasure chest is on that side, a long way off by the edge of the island.",
+          "whyNot": "The windmill is in front, to the north. The cave is on the left, to the west. The castle is not to the east."
         },
         {
           "ask": "Wizz turns to face the lighthouse. Which way is Wizz facing now?",
@@ -616,7 +730,9 @@
             "points": 4
           },
           "answer": "West",
-          "wrongAnswers": ["North", "South", "East"]
+          "wrongAnswers": ["North", "South", "East"],
+          "whyRight": "The lighthouse is on the left side of the island, and that way is west. When Wizz looks at it, Wizz is facing west.",
+          "whyNot": "Wizz faced north at the start, but then Wizz turned. The castle is to the east and the windmill is to the south."
         },
         {
           "ask": "Which direction is the castle from Wizz?",
@@ -626,7 +742,9 @@
             "points": 4
           },
           "answer": "South",
-          "wrongAnswers": ["North", "East", "West"]
+          "wrongAnswers": ["North", "East", "West"],
+          "whyRight": "South is the opposite of north. The castle is behind Wizz, so it is to the south.",
+          "whyNot": "North is in front, by the volcano. East is on the right, by the bridge. West is on the left, by the treasure chest."
         },
         {
           "ask": "Which direction is the cave from Wizz?",
@@ -637,7 +755,9 @@
             "distance": "near"
           },
           "answer": "North",
-          "wrongAnswers": ["South", "East", "West"]
+          "wrongAnswers": ["South", "East", "West"],
+          "whyRight": "The cave is just in front of Wizz. Wizz is facing north, so the cave is to the north.",
+          "whyNot": "South is behind, by the castle. East is on the right, by the lighthouse. West is on the left, by the windmill."
         }
       ]
     },
@@ -655,7 +775,9 @@
             "feature": "beach"
           },
           "answer": "Beach",
-          "wrongAnswers": ["Cliff", "Lighthouse", "Harbour"]
+          "wrongAnswers": ["Cliff", "Lighthouse", "Harbour"],
+          "whyRight": "A beach is flat land beside the sea. Waves bring the sand and pebbles there.",
+          "whyNot": "A cliff is a steep wall of rock. A lighthouse is a tall building with a bright light. A harbour is a safe place for boats."
         },
         {
           "ask": "What is this tall wall of rock by the sea?",
@@ -663,7 +785,9 @@
             "feature": "cliff"
           },
           "answer": "Cliff",
-          "wrongAnswers": ["Lighthouse", "Harbour", "Port"]
+          "wrongAnswers": ["Lighthouse", "Harbour", "Port"],
+          "whyRight": "A cliff is a steep wall of rock. The sea hits the bottom and wears it away.",
+          "whyNot": "People built lighthouses, harbours and ports. Nobody built this wall of rock. It is part of nature."
         },
         {
           "ask": "What is this big area of salty water?",
@@ -671,7 +795,9 @@
             "feature": "sea"
           },
           "answer": "Sea",
-          "wrongAnswers": ["Cliff", "Lighthouse", "Pier"]
+          "wrongAnswers": ["Cliff", "Lighthouse", "Pier"],
+          "whyRight": "The sea is a huge area of water. It tastes salty and has waves.",
+          "whyNot": "A cliff is made of rock. People built the lighthouse to help ships. A pier is a long walkway built out over the water."
         },
         {
           "ask": "What is this land with sea all around it?",
@@ -679,7 +805,9 @@
             "feature": "island"
           },
           "answer": "Island",
-          "wrongAnswers": ["Port", "Harbour", "Pier"]
+          "wrongAnswers": ["Port", "Harbour", "Pier"],
+          "whyRight": "An island is land with water on every side, so you need a boat, a plane or a bridge to reach it.",
+          "whyNot": "People built ports and harbours as places for ships and boats. A pier is a long walkway over the water. It is joined to the shore."
         },
         {
           "ask": "What is this seaside building?",
@@ -687,7 +815,9 @@
             "feature": "lighthouse"
           },
           "answer": "Lighthouse",
-          "wrongAnswers": ["Beach", "Harbour", "Port"]
+          "wrongAnswers": ["Beach", "Harbour", "Port"],
+          "whyRight": "A lighthouse is a tall tower with a bright light at the top. The light helps ships stay safe.",
+          "whyNot": "A beach is sand or pebbles, not a building. A harbour is calm water for boats. A port is where big ships load and unload."
         },
         {
           "ask": "What is this sheltered place for boats?",
@@ -695,7 +825,9 @@
             "feature": "harbour"
           },
           "answer": "Harbour",
-          "wrongAnswers": ["Lighthouse", "Cliff", "Beach"]
+          "wrongAnswers": ["Lighthouse", "Cliff", "Beach"],
+          "whyRight": "Sheltered means safe from wind and waves. Harbour walls keep the water calm, so boats can rest there.",
+          "whyNot": "A lighthouse warns ships with a light. Boats could crash into a cliff. A beach is open to the wind and waves."
         },
         {
           "ask": "Big ships load goods here. What is it?",
@@ -703,7 +835,9 @@
             "feature": "port"
           },
           "answer": "Port",
-          "wrongAnswers": ["Lighthouse", "Cliff", "Beach"]
+          "wrongAnswers": ["Lighthouse", "Cliff", "Beach"],
+          "whyRight": "Goods are things to buy and sell. A port has cranes that lift goods on and off big ships.",
+          "whyNot": "A lighthouse only shines a light. A cliff is too steep and rocky for ships. A beach is too shallow for a big ship."
         },
         {
           "ask": "What is this curved stretch of coast called?",
@@ -711,7 +845,9 @@
             "feature": "bay"
           },
           "answer": "Bay",
-          "wrongAnswers": ["Lighthouse", "Island", "Port"]
+          "wrongAnswers": ["Lighthouse", "Island", "Port"],
+          "whyRight": "A bay is where the coast curves in, like a bite out of the land. Many bays have a beach.",
+          "whyNot": "A lighthouse is a tower. An island has water all around it. A port is a place built for big ships."
         },
         {
           "ask": "The sea has worn a hole in the rock. What is it?",
@@ -719,7 +855,9 @@
             "feature": "sea-cave"
           },
           "answer": "Sea cave",
-          "wrongAnswers": ["Lighthouse", "Harbour", "Port"]
+          "wrongAnswers": ["Lighthouse", "Harbour", "Port"],
+          "whyRight": "Waves crash into the rock again and again. They wear away a weak part until there is a hole, called a cave.",
+          "whyNot": "People build lighthouses, harbours and ports. Nobody dug this hole. The sea made it."
         },
         {
           "ask": "Where could you build a sandcastle?",
@@ -727,7 +865,9 @@
             "feature": "beach"
           },
           "answer": "Beach",
-          "wrongAnswers": ["Cliff", "Lighthouse", "Harbour"]
+          "wrongAnswers": ["Cliff", "Lighthouse", "Harbour"],
+          "whyRight": "Damp sand sticks together well. Beaches have lots of sand, so they are great for building castles.",
+          "whyNot": "A cliff is hard rock and a dangerous place to play. A lighthouse is a building. A harbour is busy with boats and deep water."
         },
         {
           "ask": "What warns ships about rocks at night?",
@@ -735,7 +875,9 @@
             "feature": "lighthouse"
           },
           "answer": "Lighthouse",
-          "wrongAnswers": ["Beach", "Island", "Cliff"]
+          "wrongAnswers": ["Beach", "Island", "Cliff"],
+          "whyRight": "A lighthouse shines a very bright light at night. Sailors see it and steer away from the rocks.",
+          "whyNot": "A beach, an island and a cliff are parts of nature. They have no light of their own, so ships cannot see them in the dark."
         },
         {
           "ask": "Where do fishing boats shelter from storms?",
@@ -743,7 +885,9 @@
             "feature": "harbour"
           },
           "answer": "Harbour",
-          "wrongAnswers": ["Lighthouse", "Cliff", "Beach"]
+          "wrongAnswers": ["Lighthouse", "Cliff", "Beach"],
+          "whyRight": "A harbour has strong walls or curved land around it. They stop big waves, so the boats inside stay safe.",
+          "whyNot": "A lighthouse gives light, not shelter. Storm waves can push boats onto a cliff or a beach and break them."
         }
       ]
     },
@@ -761,7 +905,9 @@
             "symbol": "church-with-tower"
           },
           "answer": "Church",
-          "wrongAnswers": ["Post office", "Campsite", "Golf course"]
+          "wrongAnswers": ["Post office", "Campsite", "Golf course"],
+          "whyRight": "A cross is a sign for a church. This symbol has a black square under it, which means the church has a tower.",
+          "whyNot": "A post office is shown by the letters PO. A campsite is shown by a tent. A golf course is shown by a flag."
         },
         {
           "ask": "What does this map symbol show?",
@@ -769,7 +915,9 @@
             "symbol": "post-office"
           },
           "answer": "Post office",
-          "wrongAnswers": ["Campsite", "Windmill", "Lighthouse"]
+          "wrongAnswers": ["Campsite", "Windmill", "Lighthouse"],
+          "whyRight": "The letters PO are short for Post Office. You can send letters and parcels there.",
+          "whyNot": "A campsite is shown by a tent. A windmill has four sails. A lighthouse has lines like rays of light."
         },
         {
           "ask": "Where could a family park the car?",
@@ -777,7 +925,9 @@
             "symbol": "parking"
           },
           "answer": "Car park",
-          "wrongAnswers": ["Church", "Campsite", "Viewpoint"]
+          "wrongAnswers": ["Church", "Campsite", "Viewpoint"],
+          "whyRight": "The letter P stands for parking. It is a place to leave your car safely.",
+          "whyNot": "A church is shown by a cross. A campsite is shown by a tent and is for sleeping. A viewpoint is a place to look at a lovely view."
         },
         {
           "ask": "What does this symbol mean?",
@@ -785,7 +935,9 @@
             "symbol": "railway-station"
           },
           "answer": "Railway station",
-          "wrongAnswers": ["Picnic site", "Windmill", "Golf course"]
+          "wrongAnswers": ["Picnic site", "Windmill", "Golf course"],
+          "whyRight": "The black line is the railway track. The red box on it shows where trains stop for people.",
+          "whyNot": "A picnic site is shown by a table. A windmill has four sails. A golf course is shown by a flag."
         },
         {
           "ask": "What does this symbol mean?",
@@ -793,7 +945,9 @@
             "symbol": "campsite"
           },
           "answer": "Campsite",
-          "wrongAnswers": ["Car park", "Church", "Railway station"]
+          "wrongAnswers": ["Car park", "Church", "Railway station"],
+          "whyRight": "The symbol is a little white tent. A campsite is a place where people sleep in tents.",
+          "whyNot": "A car park is shown by the letter P. A church is shown by a cross. A railway station is a red box on a black line."
         },
         {
           "ask": "Look at the key. What is this place?",
@@ -801,7 +955,9 @@
             "symbol": "picnic-site"
           },
           "answer": "Picnic site",
-          "wrongAnswers": ["Railway station", "Lighthouse", "Post office"]
+          "wrongAnswers": ["Railway station", "Lighthouse", "Post office"],
+          "whyRight": "The symbol is a table with benches. A picnic site is a place to stop and eat outside.",
+          "whyNot": "A railway station is a red box on a black line. A lighthouse has lines like rays of light. A post office is shown by the letters PO."
         },
         {
           "ask": "Look at the key. What is this place?",
@@ -809,7 +965,9 @@
             "symbol": "information-centre"
           },
           "answer": "Information centre",
-          "wrongAnswers": ["Windmill", "Church", "Campsite"]
+          "wrongAnswers": ["Windmill", "Church", "Campsite"],
+          "whyRight": "The letter i stands for information. People there can tell you about places to visit.",
+          "whyNot": "A windmill is shown by four sails. A church is shown by a cross. A campsite is shown by a tent."
         },
         {
           "ask": "Which thing does this symbol stand for?",
@@ -817,7 +975,9 @@
             "symbol": "telephone"
           },
           "answer": "Telephone",
-          "wrongAnswers": ["Campsite", "Windmill", "Golf course"]
+          "wrongAnswers": ["Campsite", "Windmill", "Golf course"],
+          "whyRight": "The symbol is the part of a phone that you hold to your ear. It shows where you can find a telephone.",
+          "whyNot": "A campsite is shown by a tent. A windmill has four sails. A golf course is shown by a flag."
         },
         {
           "ask": "Which building does this symbol show?",
@@ -825,7 +985,9 @@
             "symbol": "lighthouse"
           },
           "answer": "Lighthouse",
-          "wrongAnswers": ["Car park", "Picnic site", "Golf course"]
+          "wrongAnswers": ["Car park", "Picnic site", "Golf course"],
+          "whyRight": "The lines around the circle are like rays of light. A lighthouse shines its light out to sea.",
+          "whyNot": "A car park is shown by the letter P. A picnic site is shown by a table. A golf course is shown by a flag. They are places, not buildings with a light."
         },
         {
           "ask": "Which building does this symbol show?",
@@ -833,7 +995,9 @@
             "symbol": "windmill"
           },
           "answer": "Windmill",
-          "wrongAnswers": ["Car park", "Post office", "Campsite"]
+          "wrongAnswers": ["Car park", "Post office", "Campsite"],
+          "whyRight": "The symbol has four sails in a cross shape. Wind pushes a windmill's sails round.",
+          "whyNot": "A car park is shown by the letter P. A post office is shown by the letters PO. A campsite is shown by a tent."
         },
         {
           "ask": "Where could you play a round of golf?",
@@ -841,7 +1005,9 @@
             "symbol": "golf-course"
           },
           "answer": "Golf course",
-          "wrongAnswers": ["Lighthouse", "Railway station", "Post office"]
+          "wrongAnswers": ["Lighthouse", "Railway station", "Post office"],
+          "whyRight": "The symbol is a flag in a hole. Golfers hit the ball towards a flag like this.",
+          "whyNot": "A lighthouse helps ships. A railway station is where trains stop. A post office is where you send letters. You cannot play golf there."
         },
         {
           "ask": "What does this symbol on the map show?",
@@ -849,7 +1015,9 @@
             "symbol": "viewpoint"
           },
           "answer": "Viewpoint",
-          "wrongAnswers": ["Car park", "Church", "Telephone"]
+          "wrongAnswers": ["Car park", "Church", "Telephone"],
+          "whyRight": "The lines spread out like a fan. They show that you can see a long way from a viewpoint.",
+          "whyNot": "A car park is shown by the letter P. A church is shown by a cross. A telephone is shown by a phone."
         }
       ]
     },
@@ -867,7 +1035,9 @@
             "biome": "savanna"
           },
           "answer": "Zebra",
-          "wrongAnswers": ["Red deer", "Puffin", "Red squirrel"]
+          "wrongAnswers": ["Red deer", "Puffin", "Red squirrel"],
+          "whyRight": "Zebras live in the hot, grassy land in Kenya, called savanna. They eat the grass.",
+          "whyNot": "Red deer, puffins and red squirrels all live wild in the UK. Red squirrels need trees, and puffins need the sea."
         },
         {
           "ask": "Which animal lives wild in a UK wood like this?",
@@ -875,7 +1045,9 @@
             "biome": "temperate-forest"
           },
           "answer": "Badger",
-          "wrongAnswers": ["Lion", "Giraffe", "Zebra"]
+          "wrongAnswers": ["Lion", "Giraffe", "Zebra"],
+          "whyRight": "Badgers live in UK woods. They dig homes under the ground, called setts, and come out at night.",
+          "whyNot": "Lions, giraffes and zebras live wild in Africa. In the UK you can only see them in places like zoos."
         },
         {
           "ask": "What is the weather usually like here in Kenya?",
@@ -883,7 +1055,9 @@
             "biome": "savanna"
           },
           "answer": "Hot and sunny",
-          "wrongAnswers": ["Cold and snowy", "Icy all year", "Cool and foggy"]
+          "wrongAnswers": ["Cold and snowy", "Icy all year", "Cool and foggy"],
+          "whyRight": "Kenya is on the Equator, the line round the middle of the Earth. The Sun is strong there, so it is usually hot.",
+          "whyNot": "Cold, snowy weather and ice all year happen far from the Equator, or on very high mountains. Cool, foggy days happen more in the UK."
         },
         {
           "ask": "Which farm animal eats grass like this in the UK?",
@@ -891,7 +1065,9 @@
             "biome": "grassland"
           },
           "answer": "Sheep",
-          "wrongAnswers": ["Lion", "Zebra", "Giraffe"]
+          "wrongAnswers": ["Lion", "Zebra", "Giraffe"],
+          "whyRight": "Sheep are farm animals. UK farmers keep them in grassy fields for their wool and meat.",
+          "whyNot": "Zebras eat grass too, but they are wild animals in Africa. Giraffes eat leaves, and lions eat meat. They are not UK farm animals."
         },
         {
           "ask": "Which tree grows here in Kenya?",
@@ -899,7 +1075,9 @@
             "biome": "savanna"
           },
           "answer": "Acacia tree",
-          "wrongAnswers": ["Oak tree", "Holly tree", "Silver birch"]
+          "wrongAnswers": ["Oak tree", "Holly tree", "Silver birch"],
+          "whyRight": "Acacia trees have flat tops and long roots. The roots help them find water in hot, dry Kenya.",
+          "whyNot": "Oak, holly and silver birch trees all grow wild in the UK. They like cooler, wetter places."
         },
         {
           "ask": "This reef is off Kenya's coast. Which ocean is it in?",
@@ -907,7 +1085,9 @@
             "biome": "coral-reef"
           },
           "answer": "Indian Ocean",
-          "wrongAnswers": ["Arctic Ocean", "Southern Ocean", "Atlantic Ocean"]
+          "wrongAnswers": ["Arctic Ocean", "Southern Ocean", "Atlantic Ocean"],
+          "whyRight": "Kenya is on the east side of Africa. The ocean on that side is the Indian Ocean, and its warm water is good for coral.",
+          "whyNot": "The Arctic and Southern Oceans are too cold for a reef like this. The Atlantic Ocean is on the other side of Africa."
         },
         {
           "ask": "Mount Kenya is very high. What is on its top?",
@@ -915,7 +1095,9 @@
             "biome": "mountain"
           },
           "answer": "Snow and ice",
-          "wrongAnswers": ["Hot sand", "Palm trees", "Coral"]
+          "wrongAnswers": ["Hot sand", "Palm trees", "Coral"],
+          "whyRight": "The higher you go, the colder it gets. Mount Kenya is so high that it has snow and ice, even near the Equator.",
+          "whyNot": "Hot sand is found in low, hot places. Palm trees need warm air. Coral lives under the sea, not on a mountain."
         },
         {
           "ask": "Which continent is Kenya in?",
@@ -923,7 +1105,9 @@
             "biome": "savanna"
           },
           "answer": "Africa",
-          "wrongAnswers": ["Europe", "Asia", "South America"]
+          "wrongAnswers": ["Europe", "Asia", "South America"],
+          "whyRight": "Kenya is in the east of Africa. Lions, elephants and giraffes live in its grassland.",
+          "whyNot": "Europe is north of Africa, and the UK is there. Asia is to the east, across the sea. South America is across the Atlantic Ocean."
         },
         {
           "ask": "Woods like this grow in the UK. Which continent is the UK in?",
@@ -931,7 +1115,9 @@
             "biome": "temperate-forest"
           },
           "answer": "Europe",
-          "wrongAnswers": ["Africa", "Asia", "Oceania"]
+          "wrongAnswers": ["Africa", "Asia", "Oceania"],
+          "whyRight": "The UK is a group of islands on the west side of Europe. France and Spain are in Europe too.",
+          "whyNot": "Kenya is in Africa. Asia is the huge continent to the east of Europe. Oceania is on the other side of the world."
         },
         {
           "ask": "What is the capital city of Kenya?",
@@ -939,7 +1125,9 @@
             "biome": "savanna"
           },
           "answer": "Nairobi",
-          "wrongAnswers": ["London", "Cardiff", "Edinburgh"]
+          "wrongAnswers": ["London", "Cardiff", "Edinburgh"],
+          "whyRight": "Nairobi is the biggest city in Kenya. A capital is the city where a country's leaders usually work.",
+          "whyNot": "London, Cardiff and Edinburgh are all capital cities in the UK. London is in England, Cardiff is in Wales and Edinburgh is in Scotland."
         },
         {
           "ask": "The UK has four seasons. What is UK weather like?",
@@ -947,7 +1135,9 @@
             "biome": "temperate-forest"
           },
           "answer": "It changes a lot",
-          "wrongAnswers": ["Hot every day", "Snowy all year", "Dry all year"]
+          "wrongAnswers": ["Hot every day", "Snowy all year", "Dry all year"],
+          "whyRight": "UK weather can be sunny, wet, windy or cold. It can even change in one day.",
+          "whyNot": "It is not hot every day, because UK winters are cold. Snow only comes sometimes. It is not dry all year, because rain falls in every season."
         },
         {
           "ask": "Kenya has a dry season and a...",
@@ -955,7 +1145,9 @@
             "biome": "savanna"
           },
           "answer": "Rainy season",
-          "wrongAnswers": ["Snowy season", "Icy season", "Frosty season"]
+          "wrongAnswers": ["Snowy season", "Icy season", "Frosty season"],
+          "whyRight": "Kenya is hot all year, so its seasons are about rain. Some months are dry, and some months have lots of rain.",
+          "whyNot": "Snow, ice and frost need freezing cold weather. Most of Kenya is too warm for that."
         }
       ]
     },
@@ -973,7 +1165,9 @@
             "highlight": "equator"
           },
           "answer": "Equator",
-          "wrongAnswers": ["North Pole", "South Pole", "Arctic Circle"]
+          "wrongAnswers": ["North Pole", "South Pole", "Arctic Circle"],
+          "whyRight": "The Equator is a line on maps that goes round the middle of the Earth. It is the same distance from both poles.",
+          "whyNot": "The North Pole and the South Pole are points at the top and bottom, not lines. The Arctic Circle is a line much nearer the top."
         },
         {
           "ask": "What place is at the red pin?",
@@ -984,7 +1178,9 @@
             }
           },
           "answer": "North Pole",
-          "wrongAnswers": ["South Pole", "Equator", "Kenya"]
+          "wrongAnswers": ["South Pole", "Equator", "Kenya"],
+          "whyRight": "The pin is at the very top of the globe. That point is the North Pole.",
+          "whyNot": "The South Pole is at the bottom of the globe. The Equator is a line round the middle, and Kenya is a country on that line."
         },
         {
           "ask": "What place is at the red pin?",
@@ -995,7 +1191,9 @@
             }
           },
           "answer": "South Pole",
-          "wrongAnswers": ["North Pole", "Equator", "Kenya"]
+          "wrongAnswers": ["North Pole", "Equator", "Kenya"],
+          "whyRight": "The pin is at the very bottom of the globe. That point is the South Pole.",
+          "whyNot": "The North Pole is at the top of the globe. The Equator is a line round the middle, and Kenya is a country on that line."
         },
         {
           "ask": "What is it like near the gold line?",
@@ -1007,7 +1205,9 @@
             "Icy all year",
             "Snowy all year",
             "Freezing all year"
-          ]
+          ],
+          "whyRight": "The gold line is the Equator. The Sun is high in the sky there, so it stays hot all year.",
+          "whyNot": "Icy, snowy and freezing places are near the North Pole and South Pole. The Sun is low in the sky there."
         },
         {
           "ask": "What is it like at the red pin?",
@@ -1018,7 +1218,9 @@
             }
           },
           "answer": "Freezing cold",
-          "wrongAnswers": ["Hot and sunny", "Warm and wet", "Hot and dry"]
+          "wrongAnswers": ["Hot and sunny", "Warm and wet", "Hot and dry"],
+          "whyRight": "The pin is at the North Pole. The Sun is always low there, so it gives little heat and the sea freezes.",
+          "whyNot": "Hot and sunny, warm and wet, and hot and dry places are much nearer the Equator, where the Sun is high in the sky."
         },
         {
           "ask": "This pin is near the Equator. What is it like here?",
@@ -1033,7 +1235,9 @@
             "Icy all year",
             "Snowy all year",
             "Freezing all year"
-          ]
+          ],
+          "whyRight": "The Equator is the hottest part of the Earth. The Sun is high in the sky there all year.",
+          "whyNot": "Icy, snowy and freezing places are near the poles, at the top and bottom of the globe. This pin is near the middle."
         },
         {
           "ask": "Which continent is at the South Pole?",
@@ -1044,7 +1248,9 @@
             }
           },
           "answer": "Antarctica",
-          "wrongAnswers": ["Africa", "Europe", "Asia"]
+          "wrongAnswers": ["Africa", "Europe", "Asia"],
+          "whyRight": "Antarctica is the frozen land all around the South Pole. It is the coldest continent.",
+          "whyNot": "Africa, Europe and Asia are all further north. The South Pole is at the very bottom of the globe."
         },
         {
           "ask": "Which ocean is at the North Pole?",
@@ -1055,7 +1261,9 @@
             }
           },
           "answer": "Arctic Ocean",
-          "wrongAnswers": ["Indian Ocean", "Pacific Ocean", "Southern Ocean"]
+          "wrongAnswers": ["Indian Ocean", "Pacific Ocean", "Southern Ocean"],
+          "whyRight": "The North Pole has no land under it. It is in the Arctic Ocean, which has thick ice on top.",
+          "whyNot": "The Southern Ocean is at the other end of the globe. The Indian and Pacific Oceans do not reach the North Pole."
         },
         {
           "ask": "Where do polar bears live?",
@@ -1066,7 +1274,9 @@
             }
           },
           "answer": "The Arctic",
-          "wrongAnswers": ["Antarctica", "Equator", "Sahara Desert"]
+          "wrongAnswers": ["Antarctica", "Equator", "Sahara Desert"],
+          "whyRight": "The Arctic is the icy area around the North Pole. Polar bears walk on the sea ice there to hunt seals.",
+          "whyNot": "Antarctica is cold too, but it is at the South Pole and has no polar bears. The Equator and the Sahara Desert are far too hot."
         },
         {
           "ask": "Where do emperor penguins live?",
@@ -1077,7 +1287,9 @@
             }
           },
           "answer": "Antarctica",
-          "wrongAnswers": ["The Arctic", "Sahara Desert", "Amazon Rainforest"]
+          "wrongAnswers": ["The Arctic", "Sahara Desert", "Amazon Rainforest"],
+          "whyRight": "Antarctica is the icy land around the South Pole. Emperor penguins huddle together there to keep warm.",
+          "whyNot": "The Arctic is icy too, but no penguins live wild there. The Sahara Desert and the Amazon Rainforest are much too hot for them."
         },
         {
           "ask": "Which part of Earth is the hottest?",
@@ -1085,7 +1297,9 @@
             "highlight": "equator"
           },
           "answer": "Equator",
-          "wrongAnswers": ["North Pole", "South Pole", "The Arctic"]
+          "wrongAnswers": ["North Pole", "South Pole", "The Arctic"],
+          "whyRight": "At the Equator, the Sun is high in the sky all year. Its heat is strong, so places there are very hot.",
+          "whyNot": "The North Pole, the South Pole and the Arctic are the coldest parts. The Sun is low there and gives less heat."
         },
         {
           "ask": "Go from the Equator to a pole. It gets...",
@@ -1096,7 +1310,9 @@
             }
           },
           "answer": "Colder",
-          "wrongAnswers": ["Hotter", "Warmer", "Sunnier"]
+          "wrongAnswers": ["Hotter", "Warmer", "Sunnier"],
+          "whyRight": "The Sun is high at the Equator but low near the poles. Low Sun gives less heat, so it gets colder.",
+          "whyNot": "Hotter and warmer are what happens when you go towards the Equator. It does not get sunnier either. In winter the poles have days with no Sun at all."
         }
       ]
     },
@@ -1137,7 +1353,9 @@
             ]
           },
           "answer": "Cars",
-          "wrongAnswers": ["Vans", "Bikes", "Buses"]
+          "wrongAnswers": ["Vans", "Bikes", "Buses"],
+          "whyRight": "Most means the biggest number. The cars tower is the tallest, with 15.",
+          "whyNot": "We saw 8 bikes, 6 vans and 3 buses. All of those are smaller numbers than 15."
         },
         {
           "ask": "Which did we see least of?",
@@ -1168,7 +1386,9 @@
             ]
           },
           "answer": "Lorries",
-          "wrongAnswers": ["Cars", "Vans", "Bikes"]
+          "wrongAnswers": ["Cars", "Vans", "Bikes"],
+          "whyRight": "Least means the smallest number. The lorries tower is the shortest, with only 2.",
+          "whyNot": "We saw 6 vans, 8 bikes and 15 cars. All of those are bigger numbers than 2."
         },
         {
           "ask": "How many bikes went past?",
@@ -1199,7 +1419,9 @@
             ]
           },
           "answer": "8",
-          "wrongAnswers": ["6", "7", "9"]
+          "wrongAnswers": ["6", "7", "9"],
+          "whyRight": "Find the tower called Bikes. Then read the number at the top. It is 8.",
+          "whyNot": "6 is the number for vans. 7 is one less than 8, and 9 is one more. No tower shows 7 or 9."
         },
         {
           "ask": "How many more cars than vans?",
@@ -1230,7 +1452,9 @@
             ]
           },
           "answer": "9",
-          "wrongAnswers": ["6", "8", "21"]
+          "wrongAnswers": ["6", "8", "21"],
+          "whyRight": "There were 15 cars and 6 vans. To find how many more, take away. 15 take away 6 is 9.",
+          "whyNot": "6 is just the number of vans. 8 is one too few. 21 is what you get if you add 15 and 6."
         },
         {
           "ask": "How many buses and lorries altogether?",
@@ -1261,7 +1485,9 @@
             ]
           },
           "answer": "5",
-          "wrongAnswers": ["3", "4", "6"]
+          "wrongAnswers": ["3", "4", "6"],
+          "whyRight": "Altogether means add. There were 3 buses and 2 lorries. 3 add 2 is 5.",
+          "whyNot": "3 is just the buses. 4 is one too few, and 6 is one too many."
         },
         {
           "ask": "Which did we see 5 of?",
@@ -1288,7 +1514,9 @@
             ]
           },
           "answer": "Tractors",
-          "wrongAnswers": ["Cars", "Bikes", "Vans"]
+          "wrongAnswers": ["Cars", "Bikes", "Vans"],
+          "whyRight": "Look for the tower that shows 5. Its name is Tractors.",
+          "whyNot": "We saw 11 cars, 9 bikes and 3 vans. Only one tower shows 5."
         },
         {
           "ask": "How many cars went past?",
@@ -1315,7 +1543,9 @@
             ]
           },
           "answer": "11",
-          "wrongAnswers": ["9", "10", "12"]
+          "wrongAnswers": ["9", "10", "12"],
+          "whyRight": "Find the tower called Cars. It is the tallest one, and it shows 11.",
+          "whyNot": "9 is the number of bikes. 10 is one too few, and 12 is one too many."
         },
         {
           "ask": "How many fewer vans than bikes?",
@@ -1342,7 +1572,9 @@
             ]
           },
           "answer": "6",
-          "wrongAnswers": ["3", "5", "12"]
+          "wrongAnswers": ["3", "5", "12"],
+          "whyRight": "There were 9 bikes and 3 vans. To find how many fewer, take away. 9 take away 3 is 6.",
+          "whyNot": "3 is just the number of vans. 5 is one too few. 12 is what you get if you add 9 and 3."
         },
         {
           "ask": "Which did we see the second most of?",
@@ -1369,7 +1601,9 @@
             ]
           },
           "answer": "Vans",
-          "wrongAnswers": ["Cars", "Buses", "Bikes"]
+          "wrongAnswers": ["Cars", "Buses", "Bikes"],
+          "whyRight": "Put the numbers in order from biggest to smallest. They go 18, 7, 5, 4. The second number is 7, and that is vans.",
+          "whyNot": "Cars came first, with 18. Buses came third, with 5. Bikes came last, with 4."
         },
         {
           "ask": "How many buses and bikes altogether?",
@@ -1396,7 +1630,9 @@
             ]
           },
           "answer": "9",
-          "wrongAnswers": ["4", "5", "10"]
+          "wrongAnswers": ["4", "5", "10"],
+          "whyRight": "Altogether means add. There were 5 buses and 4 bikes. 5 add 4 is 9.",
+          "whyNot": "4 is just the bikes, and 5 is just the buses. 10 is one too many."
         },
         {
           "ask": "Which did we see most of?",
@@ -1423,7 +1659,9 @@
             ]
           },
           "answer": "Cars",
-          "wrongAnswers": ["Buses", "Bikes", "Vans"]
+          "wrongAnswers": ["Buses", "Bikes", "Vans"],
+          "whyRight": "Most means the biggest number. The cars tower is the tallest, with 18.",
+          "whyNot": "We saw 7 vans, 5 buses and 4 bikes. All of those are smaller numbers than 18."
         },
         {
           "ask": "How many more cars than buses?",
@@ -1450,7 +1688,9 @@
             ]
           },
           "answer": "13",
-          "wrongAnswers": ["5", "12", "23"]
+          "wrongAnswers": ["5", "12", "23"],
+          "whyRight": "There were 18 cars and 5 buses. To find how many more, take away. 18 take away 5 is 13.",
+          "whyNot": "5 is just the number of buses. 12 is one too few. 23 is what you get if you add 18 and 5."
         }
       ]
     }

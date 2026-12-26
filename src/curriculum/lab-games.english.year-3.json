@@ -17,22 +17,30 @@
         {
           "ask": "Which is the present perfect? 'She ___ out to play.'",
           "answer": "has gone",
-          "distractors": ["went", "goes", "was going"]
+          "distractors": ["went", "goes", "was going"],
+          "whyRight": "The present perfect uses 'has' or 'have' with a past form of the verb. 'Has gone' tells us she went out and is still out now.",
+          "whyNot": "'Went' is the simple past, with no 'has'. 'Goes' is the present tense. 'Was going' is the past progressive, which shows an action still going on in the past."
         },
         {
           "ask": "What is the simple past of 'go'?",
           "answer": "went",
-          "distractors": ["has gone", "goed", "going"]
+          "distractors": ["has gone", "goed", "going"],
+          "whyRight": "Some verbs do not add -ed in the past. 'Go' changes completely and becomes 'went'.",
+          "whyNot": "'Has gone' is the present perfect, because it uses 'has'. 'Goed' adds -ed, but 'go' does not follow that rule. 'Going' needs a helper verb, such as 'was going'."
         },
         {
           "ask": "'I ___ my homework, so now I can play.'",
           "answer": "have finished",
-          "distractors": ["finish", "was finishing", "finishing"]
+          "distractors": ["finish", "was finishing", "finishing"],
+          "whyRight": "The homework is done, and that matters now because it means I can play. We use 'have' with 'finished' to link the past to now. This is called the present perfect.",
+          "whyNot": "'Finish' does not show that the homework is done. 'Was finishing' means it was still going on. 'Finishing' needs a helper verb, such as 'am'."
         },
         {
           "ask": "'Yesterday, we ___ a film.'",
           "answer": "watched",
-          "distractors": ["have watched", "watch", "are watching"]
+          "distractors": ["have watched", "watch", "are watching"],
+          "whyRight": "'Yesterday' is a finished time. For a finished time we use the simple past, so 'watch' becomes 'watched'.",
+          "whyNot": "'Have watched' does not go with a finished time like 'yesterday'. 'Watch' and 'are watching' are both about the present."
         },
         {
           "ask": "'He was running.' Which tense is this?",
@@ -41,32 +49,44 @@
             "present perfect",
             "simple past",
             "present progressive"
-          ]
+          ],
+          "whyRight": "'Was' puts it in the past. The -ing ending shows that the running was still going on, which is what 'progressive' means.",
+          "whyNot": "The present perfect would be 'he has run'. The simple past would be 'he ran'. The present progressive would be 'he is running'."
         },
         {
           "ask": "'They have eaten.' Which tense is this?",
           "answer": "present perfect",
-          "distractors": ["simple past", "past progressive", "future"]
+          "distractors": ["simple past", "past progressive", "future"],
+          "whyRight": "'Have' with 'eaten' makes the present perfect. It tells us that the eating is done, but it still matters now.",
+          "whyNot": "The simple past would be 'they ate'. The past progressive would be 'they were eating'. The future would be 'they will eat'."
         },
         {
           "ask": "'Look out of the window! It ___ right now.'",
           "answer": "is snowing",
-          "distractors": ["has snowed", "snowed", "was snowing"]
+          "distractors": ["has snowed", "snowed", "was snowing"],
+          "whyRight": "'Right now' tells us that the snow is falling at this moment. We use 'is' with an -ing verb for something still going on.",
+          "whyNot": "'Has snowed' means the snow has already fallen. 'Snowed' and 'was snowing' are both in the past, so they do not match 'right now'."
         },
         {
           "ask": "Which sentence uses the present perfect?",
           "answer": "I have seen it.",
-          "distractors": ["I saw it.", "I was seeing it.", "I see it."]
+          "distractors": ["I saw it.", "I was seeing it.", "I see it."],
+          "whyRight": "It has 'have' and then 'seen', which is a past form of 'see'. That pattern makes the present perfect.",
+          "whyNot": "'I saw it' is the simple past. 'I was seeing it' is the past progressive. 'I see it' is the simple present. None of them uses 'have'."
         },
         {
           "ask": "'When the bell rang, we ___ lunch.'",
           "answer": "were eating",
-          "distractors": ["have eaten", "are eating", "eat"]
+          "distractors": ["have eaten", "are eating", "eat"],
+          "whyRight": "'Rang' is in the past, so the other verb must be in the past too. 'Were eating' shows that lunch was still going on when the bell rang.",
+          "whyNot": "'Are eating' and 'eat' are in the present, so they do not match 'rang'. 'Have eaten' is linked to now, not to the moment when the bell rang."
         },
         {
           "ask": "Pick the present perfect of 'write': 'She ___ a letter.'",
           "answer": "has written",
-          "distractors": ["has wrote", "wrote", "has writed"]
+          "distractors": ["has wrote", "wrote", "has writed"],
+          "whyRight": "The present perfect needs 'has' and the special past form 'written'. We say 'she has written'.",
+          "whyNot": "'Has wrote' mixes up two forms, because 'wrote' never follows 'has'. 'Wrote' on its own is the simple past. 'Has writed' adds -ed, but 'write' does not follow that rule."
         }
       ]
     },
@@ -84,37 +104,51 @@
         {
           "ask": "A clause must contain a ___.",
           "answer": "verb",
-          "distractors": ["comma", "adjective", "full stop"]
+          "distractors": ["comma", "adjective", "full stop"],
+          "whyRight": "A clause is a group of words with a verb in it. The verb tells us what someone or something does or is, as in 'the dog barked'.",
+          "whyNot": "A comma and a full stop are punctuation marks, and lots of clauses have neither. An adjective adds detail, but 'the dog barked' is a clause without one."
         },
         {
           "ask": "Which of these is a clause?",
           "answer": "the dog barked",
-          "distractors": ["in the garden", "the big dog", "very loudly"]
+          "distractors": ["in the garden", "the big dog", "very loudly"],
+          "whyRight": "A clause needs a verb. 'Barked' is the verb, and 'the dog' tells us who did it.",
+          "whyNot": "'In the garden' only tells us where. 'The big dog' only names an animal. 'Very loudly' only tells us how. None of them has a verb."
         },
         {
           "ask": "Which of these is NOT a clause?",
           "answer": "under the bed",
-          "distractors": ["she smiled", "we ran home", "it rained"]
+          "distractors": ["she smiled", "we ran home", "it rained"],
+          "whyRight": "'Under the bed' has no verb. It only tells us where something is, so it is a phrase, not a clause.",
+          "whyNot": "The others are all clauses, because each one has a verb. The verbs are 'smiled', 'ran' and 'rained'."
         },
         {
           "ask": "'I ate lunch because I was hungry.' Find the subordinate clause.",
           "answer": "because I was hungry",
-          "distractors": ["I ate lunch", "I ate", "lunch because"]
+          "distractors": ["I ate lunch", "I ate", "lunch because"],
+          "whyRight": "A subordinate clause gives extra information and cannot stand alone. This one starts with 'because' and tells us why I ate.",
+          "whyNot": "'I ate lunch' makes sense alone, so it is the main clause. 'I ate' is only part of it. 'Lunch because' takes a word from each clause and has no verb."
         },
         {
           "ask": "'When the bell rang, we went in.' Find the subordinate clause.",
           "answer": "When the bell rang",
-          "distractors": ["we went in", "the bell", "went in"]
+          "distractors": ["we went in", "the bell", "went in"],
+          "whyRight": "This clause starts with 'when' and tells us when we went in. It sounds unfinished on its own, so it is the subordinate clause.",
+          "whyNot": "'We went in' makes sense alone, so it is the main clause. 'Went in' is only part of it. 'The bell' has no verb, so it is not a clause."
         },
         {
           "ask": "A subordinate clause ___ make sense on its own.",
           "answer": "does not",
-          "distractors": ["does", "must always", "can only"]
+          "distractors": ["does", "must always", "can only"],
+          "whyRight": "A subordinate clause needs a main clause to finish its meaning. If I only say 'because it rained', you are left asking what happened.",
+          "whyNot": "A clause that does make sense alone is a main clause. So 'does', 'must always' and 'can only' would be describing a main clause instead."
         },
         {
           "ask": "Which word often starts a subordinate clause?",
           "answer": "because",
-          "distractors": ["and", "the", "very"]
+          "distractors": ["and", "the", "very"],
+          "whyRight": "'Because' is a subordinating conjunction. It joins on a clause that gives a reason, as in 'because I was cold'.",
+          "whyNot": "'And' joins two parts that are equally important. 'The' comes before a noun. 'Very' makes an adjective or adverb stronger."
         },
         {
           "ask": "'We played out after it stopped raining.' Find the main clause.",
@@ -123,17 +157,23 @@
             "after it stopped",
             "it stopped raining",
             "stopped raining"
-          ]
+          ],
+          "whyRight": "'We played out' makes sense all by itself, so it is the main clause. The rest starts with 'after' and tells us when.",
+          "whyNot": "'It stopped raining' is part of the subordinate clause that begins with 'after'. 'After it stopped' and 'stopped raining' are just pieces of it."
         },
         {
           "ask": "How many clauses are in 'I sang and Mia danced.'?",
           "answer": "2",
-          "distractors": ["1", "3", "4"]
+          "distractors": ["1", "3", "4"],
+          "whyRight": "Count the verbs: 'sang' and 'danced'. Each one has its own person doing it, so there are 2 clauses. They are joined by 'and'.",
+          "whyNot": "1 would mean only one person doing one thing, as in 'I sang'. For 3 or 4 clauses, we would need more verbs. The word 'and' joins the clauses, but it is not one itself."
         },
         {
           "ask": "Which conjunction starts a subordinate clause? 'Wash your hands ___ you eat.'",
           "answer": "before",
-          "distractors": ["and", "but", "or"]
+          "distractors": ["and", "but", "or"],
+          "whyRight": "'Before' starts a clause that tells us when to wash. It is a subordinating conjunction, which means it joins on a clause that depends on the main one.",
+          "whyNot": "'And', 'but' and 'or' join two equal parts. They do not start a subordinate clause, and they do not tell us when to wash."
         }
       ]
     },
@@ -151,52 +191,72 @@
         {
           "ask": "Pick the right spelling: an old story about gods and heroes.",
           "answer": "myth",
-          "distractors": ["mith", "mythe", "mifth"]
+          "distractors": ["mith", "mythe", "mifth"],
+          "whyRight": "In some words, a y in the middle makes a short 'i' sound. 'Myth' is one, and 'gym' and 'Egypt' are others.",
+          "whyNot": "'Mith' is how it sounds, but it needs y. 'Mythe' has an extra e. 'Mifth' has an i and an extra f."
         },
         {
           "ask": "Pick the right spelling: not old.",
           "answer": "young",
-          "distractors": ["yung", "yong", "yuong"]
+          "distractors": ["yung", "yong", "yuong"],
+          "whyRight": "The letters ou can make an 'u' sound, as in 'young', 'touch' and 'double'.",
+          "whyNot": "'Yung' is how it sounds, but it is missing the o. 'Yong' is missing the u. 'Yuong' has the o and u the wrong way round."
         },
         {
           "ask": "Pick the right spelling: to find out how long something is.",
           "answer": "measure",
-          "distractors": ["meazure", "mesure", "measher"]
+          "distractors": ["meazure", "mesure", "measher"],
+          "whyRight": "The ending is spelt sure, but it sounds like 'zhuh'. 'Treasure' and 'pleasure' end in the same way. The start is spelt mea.",
+          "whyNot": "'Meazure' has z where s should be. 'Mesure' is missing the a. 'Measher' is how it might sound, but the ending is sure."
         },
         {
           "ask": "Pick the right spelling: a group singing together (sounds like 'kor-us').",
           "answer": "chorus",
-          "distractors": ["korus", "corus", "chorrus"]
+          "distractors": ["korus", "corus", "chorrus"],
+          "whyRight": "In some words, ch makes a 'k' sound. Many of these words come from Greek, such as 'chorus', 'echo' and 'chemist'.",
+          "whyNot": "'Korus' and 'corus' are how it sounds, but the start is spelt ch. 'Chorrus' has one r too many."
         },
         {
           "ask": "Pick the right spelling: a cook in a restaurant (sounds like 'shef').",
           "answer": "chef",
-          "distractors": ["shef", "cheff", "sheff"]
+          "distractors": ["shef", "cheff", "sheff"],
+          "whyRight": "In words that come from French, ch can make a 'sh' sound. 'Chef', 'machine' and 'brochure' are examples.",
+          "whyNot": "'Shef' and 'sheff' start with sh, which is how it sounds, but it needs ch. 'Cheff' has one f too many."
         },
         {
           "ask": "Pick the right spelling: the long muscle in your mouth.",
           "answer": "tongue",
-          "distractors": ["tung", "tounge", "tonge"]
+          "distractors": ["tung", "tounge", "tonge"],
+          "whyRight": "'Tongue' ends in gue, but we only hear 'ng'. The o makes an 'u' sound.",
+          "whyNot": "'Tung' is how it sounds, not how we write it. 'Tounge' has its letters in the wrong order. 'Tonge' is missing the u."
         },
         {
           "ask": "Pick the right spelling: the only one of its kind.",
           "answer": "unique",
-          "distractors": ["unik", "uneek", "unic"]
+          "distractors": ["unik", "uneek", "unic"],
+          "whyRight": "In words from French, que at the end makes a 'k' sound. 'Unique' and 'antique' both end this way.",
+          "whyNot": "'Unik', 'uneek' and 'unic' all try to spell the sound we hear. This word needs an i and then que at the end."
         },
         {
           "ask": "Pick the right spelling: a person who works in science.",
           "answer": "scientist",
-          "distractors": ["sientist", "syentist", "scintist"]
+          "distractors": ["sientist", "syentist", "scintist"],
+          "whyRight": "'Scientist' comes from the word 'science'. The start is spelt sc, but we only hear 's'.",
+          "whyNot": "'Sientist' is missing the silent c. 'Syentist' is missing the c and has y instead of i. 'Scintist' is missing the first e."
         },
         {
           "ask": "Pick the right spelling: 'How much does the parcel ___?'",
           "answer": "weigh",
-          "distractors": ["way", "wey", "weih"]
+          "distractors": ["way", "wey", "weih"],
+          "whyRight": "In 'weigh', the letters eigh make an 'ay' sound. 'Eight' and 'neighbour' use the same letters.",
+          "whyNot": "'Way' is a real word, but it means a path or a direction. 'Wey' and 'weih' have some of the right letters, but they are missing part of eigh."
         },
         {
           "ask": "Pick the right spelling: 'My friends said ___ would come.'",
           "answer": "they",
-          "distractors": ["thay", "thei", "theigh"]
+          "distractors": ["thay", "thei", "theigh"],
+          "whyRight": "In 'they', the letters ey make an 'ay' sound. A few other words do this too, such as 'grey' and 'obey'.",
+          "whyNot": "'Thay' has a where the e should be. 'Thei' ends in i, not y. 'Theigh' uses eigh, which belongs in words like 'weigh'."
         }
       ]
     },
@@ -214,52 +274,72 @@
         {
           "ask": "Pick the right spelling: something that happens by mistake.",
           "answer": "accident",
-          "distractors": ["acident", "accidant", "axident"]
+          "distractors": ["acident", "accidant", "axident"],
+          "whyRight": "'Accident' has a double c. The first c sounds like 'k' and the second sounds like 's'. It ends in ent.",
+          "whyNot": "'Acident' has only one c. 'Accidant' ends in ant, not ent. 'Axident' uses x for the 'ks' sound, but this word needs cc."
         },
         {
           "ask": "Pick the right spelling: another way to say 'in fact' or 'really'.",
           "answer": "actually",
-          "distractors": ["actualy", "acshually", "actully"]
+          "distractors": ["actualy", "acshually", "actully"],
+          "whyRight": "Start with 'actual' and add the suffix -ly. That is why there are two l's in 'actually'.",
+          "whyNot": "'Actualy' has only one l. 'Acshually' uses sh for the sound we hear, but it is written with t. 'Actully' is missing the second a."
         },
         {
           "ask": "Pick the right spelling: a reply to a question.",
           "answer": "answer",
-          "distractors": ["anser", "answere", "arnser"]
+          "distractors": ["anser", "answere", "arnser"],
+          "whyRight": "'Answer' has a silent w. It helps to say it as 'ans-wer' in your head when you write it.",
+          "whyNot": "'Anser' is missing the silent w. 'Answere' has an extra e at the end. 'Arnser' has an r near the start and no w."
         },
         {
           "ask": "Pick the right spelling: to think something is true.",
           "answer": "believe",
-          "distractors": ["beleive", "belive", "beleave"]
+          "distractors": ["beleive", "belive", "beleave"],
+          "whyRight": "The middle is spelt ie, with the i before the e. A handy trick is to spot the word 'lie' hiding inside 'believe'.",
+          "whyNot": "'Beleive' has the e and i the wrong way round. 'Belive' is missing an e. 'Beleave' has ea in the middle, but it needs ie."
         },
         {
           "ask": "Pick the right spelling: a two-wheeled ride with pedals.",
           "answer": "bicycle",
-          "distractors": ["bycycle", "bicicle", "bisycle"]
+          "distractors": ["bycycle", "bicicle", "bisycle"],
+          "whyRight": "'Bi' means two and 'cycle' comes from a word for wheel. So a bicycle has two wheels, and that tells you where the i and y go.",
+          "whyNot": "'Bycycle' starts with by, not bi. 'Bicicle' has an i where the y should be. 'Bisycle' has an s where the first c should be."
         },
         {
           "ask": "Pick the right spelling: to make something, like a wall.",
           "answer": "build",
-          "distractors": ["bild", "biuld", "bulid"]
+          "distractors": ["bild", "biuld", "bulid"],
+          "whyRight": "'Build' has a silent u. The u comes before the i, as it does in 'guitar'.",
+          "whyNot": "'Bild' is how it sounds, but it is missing the u. 'Biuld' has the u and i swapped. 'Bulid' has the i and l swapped."
         },
         {
           "ask": "Pick the right spelling: having lots to do.",
           "answer": "busy",
-          "distractors": ["bizzy", "busey", "bizy"]
+          "distractors": ["bizzy", "busey", "bizy"],
+          "whyRight": "'Busy' is a tricky word. The u sounds like a short 'i', and the s sounds like 'z'.",
+          "whyNot": "'Bizzy' and 'bizy' are how it sounds, not how we write it. 'Busey' has an e it does not need."
         },
         {
           "ask": "Pick the right spelling: it shows the days and months of the year.",
           "answer": "calendar",
-          "distractors": ["calender", "calandar", "callendar"]
+          "distractors": ["calender", "calandar", "callendar"],
+          "whyRight": "'Calendar' has e in the middle and ends in ar. The vowels in order are a, e, a.",
+          "whyNot": "'Calender' ends in er, not ar. 'Calandar' has a in the middle, not e. 'Callendar' has one l too many."
         },
         {
           "ask": "Pick the right spelling: a period of 100 years.",
           "answer": "century",
-          "distractors": ["centery", "sentury", "centurey"]
+          "distractors": ["centery", "sentury", "centurey"],
+          "whyRight": "The c sounds like 's' because it comes before e. 'Cent' often means a hundred, as in 'century' and 'centimetre'.",
+          "whyNot": "'Centery' has e where the u should be. 'Sentury' starts with s, but it needs c. 'Centurey' has an extra e before the y."
         },
         {
           "ask": "Pick the right spelling: the middle of something.",
           "answer": "centre",
-          "distractors": ["center", "sentre", "centr"]
+          "distractors": ["center", "sentre", "centr"],
+          "whyRight": "In UK English, 'centre' ends in re. The c sounds like 's' because it comes before e.",
+          "whyNot": "'Center' is how it is spelt in the USA. 'Sentre' starts with s, but it needs c. 'Centr' is missing the e at the end."
         }
       ]
     },
@@ -277,53 +357,73 @@
         {
           "ask": "In a dictionary, words are listed in ___ order.",
           "answer": "alphabetical",
-          "distractors": ["number", "size", "colour"]
+          "distractors": ["number", "size", "colour"],
+          "whyRight": "Alphabetical order means the order of the alphabet, from A to Z. It lets you find any word quickly.",
+          "whyNot": "Dictionary words have no numbers to sort them by. Sorting by size would mix up all the letters. Words do not have a colour."
         },
         {
           "ask": "Which word comes first in a dictionary?",
           "answer": "castle",
-          "distractors": ["cat", "catch", "cave"]
+          "distractors": ["cat", "catch", "cave"],
+          "whyRight": "All four words start with ca, so look at the third letter. In 'castle' it is s, and s comes before t and v.",
+          "whyNot": "'Cat' and 'catch' have t as the third letter, and 'cave' has v. Both letters come after s in the alphabet."
         },
         {
           "ask": "A dictionary tells you what a word ___.",
           "answer": "means",
-          "distractors": ["rhymes with", "costs", "looks like"]
+          "distractors": ["rhymes with", "costs", "looks like"],
+          "whyRight": "A dictionary gives the meaning of each word, which is called its definition. It also shows you how to spell it.",
+          "whyNot": "For words that rhyme, you need a rhyming dictionary. A price tag tells you what things cost. A picture shows you what something looks like."
         },
         {
           "ask": "Dictionary: 'ancient: very old'. What does 'ancient' mean?",
           "answer": "very old",
-          "distractors": ["very new", "very big", "very fast"]
+          "distractors": ["very new", "very big", "very fast"],
+          "whyRight": "In a dictionary, the meaning comes straight after the word. Here it says 'very old'. An ancient castle has been there for a very long time.",
+          "whyNot": "'Very new' is the opposite of 'ancient'. 'Very big' is about size, and 'very fast' is about speed. 'Ancient' is about age."
         },
         {
           "ask": "Dictionary: 'nocturnal: active at night'. Which animal is nocturnal?",
           "answer": "an owl",
-          "distractors": ["a butterfly", "a bee", "a robin"]
+          "distractors": ["a butterfly", "a bee", "a robin"],
+          "whyRight": "The definition says 'active at night'. Most owls hunt in the dark and rest in the day, so an owl matches.",
+          "whyNot": "Butterflies and bees visit flowers in the daytime. Robins are mostly awake by day too. None of them is known as an animal of the night."
         },
         {
           "ask": "Dictionary: 'fragile: easily broken'. Which is fragile?",
           "answer": "a glass vase",
-          "distractors": ["a brick", "a rock", "a metal pan"]
+          "distractors": ["a brick", "a rock", "a metal pan"],
+          "whyRight": "The definition says 'easily broken'. Glass can smash if you drop it, so a glass vase is fragile.",
+          "whyNot": "Bricks and rocks are hard and strong. A metal pan might get a dent, but it would not break easily."
         },
         {
           "ask": "Dictionary: 'drowsy: sleepy'. If you are drowsy, you feel ___.",
           "answer": "sleepy",
-          "distractors": ["angry", "hungry", "excited"]
+          "distractors": ["angry", "hungry", "excited"],
+          "whyRight": "The definition gives the answer: 'sleepy'. You might feel drowsy at bedtime, when your eyes start to close.",
+          "whyNot": "'Angry' means cross. 'Hungry' means you need food. 'Excited' means full of energy, which is almost the opposite of drowsy."
         },
         {
           "ask": "The guide words on a dictionary page are 'bell' and 'bone'. Which word is on it?",
           "answer": "bird",
-          "distractors": ["bag", "boy", "cat"]
+          "distractors": ["bag", "boy", "cat"],
+          "whyRight": "Guide words show the first and last words on the page. In 'bird', bi comes after be and before bo, so it fits between 'bell' and 'bone'.",
+          "whyNot": "'Bag' starts with ba, so it comes before 'bell'. 'Boy' comes after 'bone', because y is after n. 'Cat' starts with c, so it is after all the b words."
         },
         {
           "ask": "Which word would you find near the end of a dictionary?",
           "answer": "zebra",
-          "distractors": ["apple", "kite", "mouse"]
+          "distractors": ["apple", "kite", "mouse"],
+          "whyRight": "Z is the last letter of the alphabet. A dictionary goes from A to Z, so 'zebra' is near the end.",
+          "whyNot": "'Apple' starts with a, so it is near the front. 'Kite' and 'mouse' start with k and m, which are around the middle of the alphabet."
         },
         {
           "ask": "Dictionary: 'timid: shy and easily scared'. A timid mouse is ___.",
           "answer": "shy",
           "distractors": ["brave", "loud", "bossy"],
-          "model": "mouse"
+          "model": "mouse",
+          "whyRight": "The definition says 'shy and easily scared'. So a timid mouse would hide away from people.",
+          "whyNot": "'Brave' is the opposite of timid. A loud or bossy mouse would want everyone to notice it, but a shy one would not."
         }
       ]
     },
@@ -342,52 +442,72 @@
           "ask": "Fact: 'Hedgehogs eat beetles, worms and slugs.' What do hedgehogs eat?",
           "answer": "worms",
           "distractors": ["carrots", "grass", "bread"],
-          "model": "hedgehog"
+          "model": "hedgehog",
+          "whyRight": "The fact lists three foods: beetles, worms and slugs. 'Worms' is one of them, so we can find the answer in the text.",
+          "whyNot": "Carrots, grass and bread are not in the fact. When we retrieve information, we use only what the text tells us."
         },
         {
           "ask": "Fact: 'The River Thames is about 346 km long.' How long is the Thames?",
           "answer": "about 346 km",
-          "distractors": ["about 34 km", "about 3,460 km", "about 346 m"]
+          "distractors": ["about 34 km", "about 3,460 km", "about 346 m"],
+          "whyRight": "The fact says 'about 346 km long'. We copy both the number and the unit. The letters km mean kilometres.",
+          "whyNot": "34 km has lost a digit, so it is much too short. 3,460 km is ten times too long. 346 m has the wrong unit, and metres are much shorter than kilometres."
         },
         {
           "ask": "Where do you look in a non-fiction book to find the page for a topic?",
           "answer": "the index",
-          "distractors": ["the title", "the blurb", "the cover"]
+          "distractors": ["the title", "the blurb", "the cover"],
+          "whyRight": "The index is a list of topics in alphabetical order, usually at the back. Next to each topic is its page number.",
+          "whyNot": "The title is the name of the book. The blurb is on the back and tells you what the book is about. The cover shows the title and a picture."
         },
         {
           "ask": "Which part of a non-fiction book explains tricky words?",
           "answer": "the glossary",
-          "distractors": ["the index", "the blurb", "the author"]
+          "distractors": ["the index", "the blurb", "the author"],
+          "whyRight": "A glossary is like a small dictionary inside the book. It lists tricky words and explains what they mean.",
+          "whyNot": "The index tells you the page for each topic. The blurb tells you a little about the book. The author is the person who wrote it, not a part of the book."
         },
         {
           "ask": "'The sea roared and hurled its fists at the rocks.' Why is this exciting?",
           "answer": "the sea seems alive",
-          "distractors": ["it is a fact", "it has numbers", "it is a list"]
+          "distractors": ["it is a fact", "it has numbers", "it is a list"],
+          "whyRight": "The sea cannot really roar or throw fists. The writer makes it act like an angry person or creature, so it feels alive and dangerous. This is called personification.",
+          "whyNot": "It is not a fact, because the sea has no fists. There are no numbers in the sentence. It is a description, not a list."
         },
         {
           "ask": "A poem that tells a story is called a ___ poem.",
           "answer": "narrative",
-          "distractors": ["shape", "list", "haiku"]
+          "distractors": ["shape", "list", "haiku"],
+          "whyRight": "'Narrative' means telling a story. A narrative poem has characters and events, just like a story in a book.",
+          "whyNot": "A shape poem is set out to look like its subject. A list poem is made from a list of ideas. A haiku is a short poem with three lines."
         },
         {
           "ask": "Which kind of poem has no regular rhyme or rhythm?",
           "answer": "free verse",
-          "distractors": ["limerick", "haiku", "shape poem"]
+          "distractors": ["limerick", "haiku", "shape poem"],
+          "whyRight": "'Free' means the poet is free from rules here. A free verse poem does not need a regular rhyme or beat.",
+          "whyNot": "A limerick has a bouncy beat and a set pattern of rhymes. A haiku follows a pattern of lines and syllables. A shape poem is named for how it looks on the page."
         },
         {
           "ask": "A poem written in the outline of its subject is a ___.",
           "answer": "shape poem",
-          "distractors": ["limerick", "narrative poem", "free verse"]
+          "distractors": ["limerick", "narrative poem", "free verse"],
+          "whyRight": "The words make a picture of what the poem is about. For example, a poem about a fish could be written in the shape of a fish.",
+          "whyNot": "A limerick is a funny poem with five lines. A narrative poem tells a story. Free verse has no regular rhyme or rhythm. None of these has to make a picture."
         },
         {
           "ask": "An old story about gods that explains how the world began is a ___.",
           "answer": "myth",
-          "distractors": ["fable", "recipe", "report"]
+          "distractors": ["fable", "recipe", "report"],
+          "whyRight": "Myths are very old stories, often with gods and heroes. People told them to explain big questions, such as how the world began.",
+          "whyNot": "A fable is a short story that teaches a lesson, often with animals. A recipe tells you how to cook something. A report gives facts."
         },
         {
           "ask": "Old stories about the hero Robin Hood are called ___.",
           "answer": "legends",
-          "distractors": ["fact files", "diaries", "letters"]
+          "distractors": ["fact files", "diaries", "letters"],
+          "whyRight": "A legend is an old story about a hero who may have been a real person. The story has often been changed as people retold it.",
+          "whyNot": "Fact files only give true information. A diary is written by someone about their own days. Letters are messages sent to somebody."
         }
       ]
     },
@@ -405,42 +525,58 @@
         {
           "ask": "Which word is spelt wrongly? 'We went to the libary on Monday.'",
           "answer": "libary",
-          "distractors": ["went", "Monday", "the"]
+          "distractors": ["went", "Monday", "the"],
+          "whyRight": "It should be 'library', with an r after the b. Many people do not say that r clearly, so it is easy to miss.",
+          "whyNot": "'Went', 'Monday' and 'the' are all spelt correctly. 'Monday' has its capital letter too, as days of the week need one."
         },
         {
           "ask": "Which word is spelt wrongly? 'She was suprised by the noise.'",
           "answer": "suprised",
-          "distractors": ["noise", "was", "She"]
+          "distractors": ["noise", "was", "She"],
+          "whyRight": "It should be 'surprised'. There is an r before the p as well as after it: sur, prised.",
+          "whyNot": "'She', 'was' and 'noise' are all spelt correctly. 'Noise' uses oi for the 'oy' sound and ends in se."
         },
         {
           "ask": "Find the spelling mistake: 'The peple cheered loudly.'",
           "answer": "peple",
-          "distractors": ["cheered", "loudly", "The"]
+          "distractors": ["cheered", "loudly", "The"],
+          "whyRight": "It should be 'people'. The o is silent, so it is easy to leave out.",
+          "whyNot": "'The', 'cheered' and 'loudly' are all spelt correctly. 'Loudly' is 'loud' with -ly added."
         },
         {
           "ask": "Find the spelling mistake: 'Blue is my favorite colour.'",
           "answer": "favorite",
-          "distractors": ["Blue", "colour", "my"]
+          "distractors": ["Blue", "colour", "my"],
+          "whyRight": "In UK English, it should be 'favourite', with a u after the o. 'Colour' has the same ou.",
+          "whyNot": "'Blue', 'my' and 'colour' are all spelt correctly. 'Favorite' without the u is how it is written in the USA."
         },
         {
           "ask": "What is missing? Tom said, Hello.",
           "answer": "inverted commas",
-          "distractors": ["a full stop", "a capital letter", "a question mark"]
+          "distractors": ["a full stop", "a capital letter", "a question mark"],
+          "whyRight": "Inverted commas are also called speech marks. They go around the words someone says, so it should be: Tom said, 'Hello.'",
+          "whyNot": "There is already a full stop at the end. 'Tom' and 'Hello' both have capital letters. Tom is not asking anything, so no question mark is needed."
         },
         {
           "ask": "What is missing? 'where is the station?'",
           "answer": "a capital letter",
-          "distractors": ["a full stop", "a comma", "an apostrophe"]
+          "distractors": ["a full stop", "a comma", "an apostrophe"],
+          "whyRight": "Every sentence starts with a capital letter, so 'where' should be 'Where'.",
+          "whyNot": "It is a question and already ends with a question mark, so it does not need a full stop. There is no list to need a comma. No letters are missing, so there is no need for an apostrophe."
         },
         {
           "ask": "What is missing? 'I like apples pears and plums.'",
           "answer": "a comma",
-          "distractors": ["a full stop", "a question mark", "an apostrophe"]
+          "distractors": ["a full stop", "a question mark", "an apostrophe"],
+          "whyRight": "Commas separate the things in a list. We need one between 'apples' and 'pears', so it says 'apples, pears and plums'.",
+          "whyNot": "The full stop is already there. The sentence tells us something, so it needs no question mark. No letters are missing and nothing is owned, so it needs no apostrophe."
         },
         {
           "ask": "What is missing? 'Its my birthday today.'",
           "answer": "an apostrophe",
-          "distractors": ["a comma", "a question mark", "a capital letter"]
+          "distractors": ["a comma", "a question mark", "a capital letter"],
+          "whyRight": "'Its' here is short for 'it is', so it should be 'It's'. The apostrophe shows where the letter i was left out.",
+          "whyNot": "There is no list or pause to need a comma. It is not asking anything, so it needs no question mark. It already starts with a capital letter."
         },
         {
           "ask": "Which sentence is correct?",
@@ -449,12 +585,16 @@
             "Where are you going.",
             "where are you going?",
             "Were are you going?"
-          ]
+          ],
+          "whyRight": "It starts with a capital letter and ends with a question mark. 'Where' is also spelt correctly, with an h.",
+          "whyNot": "One ends with a full stop, but it is a question. One starts with a small w. One uses 'Were', which is a past form of 'be', as in 'we were late'."
         },
         {
           "ask": "Find the spelling mistake: 'We herd a strange sound.'",
           "answer": "herd",
-          "distractors": ["We", "strange", "sound"]
+          "distractors": ["We", "strange", "sound"],
+          "whyRight": "It should be 'heard', the past tense of 'hear'. You can spot the word 'ear' inside it. A herd is a group of animals, such as cows.",
+          "whyNot": "'We', 'strange' and 'sound' are all spelt correctly. 'Herd' is easy to miss because it is a real word and sounds the same as 'heard'."
         }
       ]
     }

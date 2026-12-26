@@ -5,11 +5,24 @@ import {
 } from "../../curriculum/number-facts.js";
 import { ReadAloudMessage } from "../read-aloud-button.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  describePlace,
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 import { buildSudoku, sudokuPlans, type Sudoku } from "./sudoku.js";
+import {
+  explainSudokuMisses,
+  explainSudokuSquare,
+} from "./sudoku-explanations.js";
 
 type Feedback =
   | { kind: "none" }
   | { kind: "right"; answer: number; leftToFill: number }
+  | { kind: "shown"; answer: number }
   | { kind: "wrong"; answer: number; fact: string | undefined };
 
 const describeFeedback = (feedback: Feedback): string => {
@@ -20,6 +33,8 @@ const describeFeedback = (feedback: Feedback): string => {
       return feedback.leftToFill === 0
         ? "Brilliant, the grid is complete!"
         : `Yes, ${String(feedback.answer)} fits! ${String(feedback.leftToFill)} squares to go.`;
+    case "shown":
+      return `The answer was ${String(feedback.answer)}, so it's in the grid for you. Read why, then try the next square.`;
     case "wrong":
       return feedback.fact === undefined
         ? `${String(feedback.answer)} doesn't fit there. Check its row, column and box.`
@@ -83,35 +98,43 @@ export const SudokuBoard = ({
   const [selected, setSelected] = useState(() =>
     cells.findIndex(({ isGiven }) => !isGiven),
   );
-  const [wrongCounts, setWrongCounts] = useState<number[]>(() =>
-    cells.map(() => 0),
-  );
+  const [triedNumbers, setTriedNumbers] = useState<
+    readonly (readonly number[])[]
+  >(() => cells.map(() => []));
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [feedback, setFeedback] = useState<Feedback>({ kind: "none" });
   const [wrongCell, setWrongCell] = useState<number>();
   const blankCount = cells.filter(({ isGiven }) => !isGiven).length;
   const leftToFill = values.filter((value) => value === undefined).length;
 
-  const placeNumber = (answer: number) => {
-    if (selected < 0 || values[selected] !== undefined) {
-      return;
-    }
-    const cell = cells[selected];
-    if (answer !== cell.solution) {
-      setWrongCounts((counts) =>
-        counts.map((count, index) => (index === selected ? count + 1 : count)),
-      );
-      setWrongCell(selected);
-      setFeedback({ kind: "wrong", answer, fact: cell.fact });
-      return;
-    }
+  const settleSquare = (tried: readonly number[], isShown: boolean) => {
+    const { solution } = cells[selected];
+    const answer = `${String(solution)} in ${describePlace(selected, size)}`;
+    const whyRight = explainSudokuSquare(yearGroup, selected, sudoku, values);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            answer,
+            {
+              whyRight,
+              whyNot: explainSudokuMisses(tried, selected, sudoku, values),
+            },
+            tried.map(String),
+          )
+        : settleRight(answer, whyRight),
+    ]);
     const nowValues = values.map((value, index) =>
-      index === selected ? answer : value,
+      index === selected ? solution : value,
     );
     setValues(nowValues);
     setWrongCell(undefined);
     const stillToFill = nowValues.filter((value) => value === undefined).length;
-    setFeedback({ kind: "right", answer, leftToFill: stillToFill });
-    onStepAnswered(wrongCounts[selected]);
+    setFeedback(
+      isShown && stillToFill > 0
+        ? { kind: "shown", answer: solution }
+        : { kind: "right", answer: solution, leftToFill: stillToFill },
+    );
+    onStepAnswered(tried.length);
     if (stillToFill === 0) {
       onSolved();
       return;
@@ -120,6 +143,29 @@ export const SudokuBoard = ({
       (value, index) => value === undefined && index > selected,
     );
     setSelected(nextBlank === -1 ? nowValues.indexOf(undefined) : nextBlank);
+  };
+
+  const placeNumber = (answer: number) => {
+    if (selected < 0 || values[selected] !== undefined) {
+      return;
+    }
+    const cell = cells[selected];
+    if (answer === cell.solution) {
+      settleSquare(triedNumbers[selected], false);
+      return;
+    }
+    const nowTried = [...triedNumbers[selected], answer];
+    if (isOutOfTries(nowTried.length)) {
+      settleSquare(nowTried, true);
+      return;
+    }
+    setTriedNumbers(
+      triedNumbers.map((tried, index) =>
+        index === selected ? nowTried : tried,
+      ),
+    );
+    setWrongCell(selected);
+    setFeedback({ kind: "wrong", answer, fact: cell.fact });
   };
 
   const moveSelection = (event: ReactKeyboardEvent<HTMLDivElement>) => {
@@ -243,6 +289,7 @@ export const SudokuBoard = ({
             ),
           )}
         </div>
+        <StepExplanationList steps={settledSteps} />
       </aside>
     </div>
   );

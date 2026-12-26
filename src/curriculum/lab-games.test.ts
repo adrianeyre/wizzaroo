@@ -17,6 +17,11 @@ const subjectLabGameIds = new Set(
   parseLabGames([], subjectLabGameFiles).map(({ id }) => id),
 );
 
+const explanation = {
+  whyRight: "It is the only one that fits.",
+  whyNot: "The others do not fit here.",
+};
+
 const buildGame = (station: string, id: string) => ({
   id,
   title: "Animal Groups",
@@ -34,11 +39,13 @@ const buildGame = (station: string, id: string) => ({
           ask: `A frog is an amphibian, number ${String(index)}`,
           answer: "True",
           distractors: ["False"],
+          ...explanation,
         }
       : {
           ask: `A frog, number ${String(index)}`,
           answer: "Amphibian",
           distractors: ["Fish", "Reptile", "Mammal"],
+          ...explanation,
         },
   ),
 });
@@ -180,6 +187,7 @@ describe("parseLabGames", () => {
         ask: "A frog",
         answer: "Amphibian",
         distractors: ["Fish", "Reptile"],
+        ...explanation,
       }),
     ],
     [
@@ -188,6 +196,7 @@ describe("parseLabGames", () => {
         ask: "A frog",
         answer: "An amphibian with smooth skin",
         distractors: ["Fish", "Reptile", "Mammal"],
+        ...explanation,
       }),
     ],
     [
@@ -196,6 +205,7 @@ describe("parseLabGames", () => {
         ask: "A frog",
         answer: "Amphibian",
         distractors: ["Amphibian", "Reptile", "Mammal"],
+        ...explanation,
       }),
     ],
     [
@@ -204,6 +214,7 @@ describe("parseLabGames", () => {
         ask: "A".repeat(longestAskCharacters + 1),
         answer: "Amphibian",
         distractors: ["Fish", "Reptile", "Mammal"],
+        ...explanation,
       }),
     ],
     [
@@ -212,6 +223,7 @@ describe("parseLabGames", () => {
         ask: "A frog",
         answer: "Amphibian",
         distractors: ["Fish", "Reptile", "Mammal"],
+        ...explanation,
         model: "dragon",
       }),
     ],
@@ -221,7 +233,8 @@ describe("parseLabGames", () => {
         ask: "A frog",
         answer: "Amphibian",
         distractors: ["Fish", "Reptile", "Mammal"],
-        explanation: "Frogs live on land and in water",
+        ...explanation,
+        fact: "Frogs live on land and in water",
       }),
     ],
   ])("refuses %s", (_, yearFile) => {
@@ -233,6 +246,7 @@ describe("parseLabGames", () => {
       ask: "A jellyfish",
       answer: "Ocean",
       distractors: ["Desert", "Polar", "Woodland"],
+      ...explanation,
       model: "jellyfish",
     });
     const [firstGame, ...otherGames] = yearFile.games;
@@ -243,6 +257,7 @@ describe("parseLabGames", () => {
           ask: "The Moon",
           answer: "Space",
           distractors: ["Desert", "Polar", "Woodland"],
+          ...explanation,
           model: "moon",
         }),
       },
@@ -276,6 +291,7 @@ describe("parseLabGames", () => {
         ask: "A frog is a fish",
         answer: "False",
         distractors: ["Maybe"],
+        ...explanation,
       }),
     });
 

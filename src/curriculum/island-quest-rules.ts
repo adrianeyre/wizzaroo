@@ -1,3 +1,5 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
+
 /**
  * Each Island's Quest: an adventure of thirty Puzzles, solved by using
  * the Finds a Child picks up, and is given, on the people and things of
@@ -241,7 +243,7 @@ export interface QuestThing {
 }
 
 /** A question from the National Curriculum, answered to finish a Puzzle. */
-export interface QuestQuestion {
+export interface QuestQuestion extends AnswerExplanation {
   prompt: string;
   choices: readonly [string, string, string];
   /** The index of the right choice. */

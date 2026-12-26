@@ -90,6 +90,38 @@ describe("the voice route", () => {
     await server.close();
   });
 
+  it("carries on a broken download from the byte it asks for, and sends the whole file for any other range", async () => {
+    const directory = await mkdtemp(join(tmpdir(), "voices-"));
+    const [file] = listPiperFiles().filter(({ name }) =>
+      name.endsWith(".json"),
+    );
+    const bytes = Uint8Array.from({ length: file.bytes }, (_, at) => at % 251);
+    await writeFile(join(directory, file.name), bytes);
+    const server = await buildServer(directory);
+    const ask = (range: string) =>
+      server.inject({ url: findPiperFilePath(file), headers: { range } });
+
+    const rest = await ask("bytes=1000-");
+    expect(rest.statusCode).toBe(206);
+    expect(rest.headers["content-range"]).toBe(
+      `bytes 1000-${String(file.bytes - 1)}/${String(file.bytes)}`,
+    );
+    expect(new Uint8Array(rest.rawPayload)).toStrictEqual(bytes.slice(1000));
+
+    for (const range of [
+      "bytes=0-",
+      "bytes=5-9",
+      "bytes=-5",
+      `bytes=${String(file.bytes)}-`,
+      "lines=1-",
+    ]) {
+      const whole = await ask(range);
+      expect(whole.statusCode).toBe(200);
+      expect(whole.rawPayload.byteLength).toBe(file.bytes);
+    }
+    await server.close();
+  });
+
   it("answers 404 for a file not yet downloaded, a wrong fingerprint or anything else", async () => {
     const directory = await mkdtemp(join(tmpdir(), "voices-"));
     const [file] = listPiperFiles();

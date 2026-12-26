@@ -8,6 +8,7 @@ import {
   type PiperRequest,
   type PiperResponse,
 } from "./piper-messages.js";
+import { isKeptWhole, type VoiceFile } from "./voice-file-store.js";
 import type { ReadAloudVoice } from "./read-aloud-voices.js";
 import {
   buildLoudness,
@@ -36,8 +37,15 @@ export const isPiperOffered = (): boolean =>
 export const findModelPath = (model: PiperModel): string =>
   findPiperFilePath(model.model);
 
-const findConfigPath = (model: PiperModel): string =>
-  findPiperFilePath(model.config);
+const findModelFile = ({ model }: PiperModel): VoiceFile => ({
+  path: findPiperFilePath(model),
+  bytes: model.bytes,
+});
+
+const findConfigFile = ({ config }: PiperModel): VoiceFile => ({
+  path: findPiperFilePath(config),
+  bytes: config.bytes,
+});
 
 let worker: Worker | undefined;
 const responseListeners = new Set<(response: PiperResponse) => void>();
@@ -53,9 +61,36 @@ const findWorker = (): Worker => {
         listener(data);
       }
     };
+    made.onerror = (event) => {
+      event.preventDefault();
+      loseWorker(
+        made,
+        event.message === "" ? "the voice engine stopped" : event.message,
+      );
+    };
     return made;
   })();
   return worker;
+};
+
+/**
+ * Lets go of a worker that broke, such as one the device had no memory for,
+ * so nothing waits on it for good and the next try starts a new one.
+ */
+const loseWorker = (broken: Worker, reason: string): void => {
+  if (worker !== broken) {
+    return;
+  }
+  broken.terminate();
+  worker = undefined;
+  for (const model of piperModels) {
+    if (findVoiceDownload(model).state === "downloading") {
+      setDownload(model, { state: "failed", problem: "download", reason });
+    }
+  }
+  if (playing !== undefined) {
+    failPlaying(playing.requestId, reason);
+  }
 };
 
 const send = (request: PiperRequest): void => {
@@ -70,7 +105,12 @@ export type VoiceDownload =
   | { state: "not-downloaded" }
   | { state: "downloading"; share: number }
   | { state: "downloaded" }
-  | { state: "failed" };
+  | {
+      state: "failed";
+      /** Whether its files didn't arrive, or arrived but this device couldn't speak with them. */
+      problem: "download" | "speaking";
+      reason: string;
+    };
 
 const downloads = new Map<string, VoiceDownload>();
 const downloadListeners = new Set<() => void>();
@@ -117,7 +157,11 @@ responseListeners.add((response) => {
   } else if (response.kind === "download-failed") {
     const model = findModelByPath(response.modelPath);
     if (model !== undefined) {
-      setDownload(model, { state: "failed" });
+      setDownload(model, {
+        state: "failed",
+        problem: "download",
+        reason: response.reason,
+      });
     }
   }
 });
@@ -133,23 +177,28 @@ export const checkDownloadedVoices = async (): Promise<void> => {
   try {
     const cache = await caches.open(piperVoiceCacheName);
     const kept = new Set(
-      (await cache.keys()).map((request) => new URL(request.url).pathname),
+      (await cache.keys()).map(({ url }) => {
+        const { pathname, search } = new URL(url);
+        return `${pathname}${search}`;
+      }),
     );
     const used = new Set(
       piperModels.flatMap((model) => [
-        findModelPath(model),
-        findConfigPath(model),
+        findModelFile(model).path,
+        findConfigFile(model).path,
       ]),
     );
     await Promise.all(
       [...kept]
-        .filter((path) => path.startsWith("/voices/") && !used.has(path))
-        .map((path) => cache.delete(path)),
+        .filter(
+          (url) => url.startsWith("/voices/") && !used.has(url.split("?")[0]),
+        )
+        .map((url) => cache.delete(url)),
     );
     for (const model of piperModels) {
       if (
-        kept.has(findModelPath(model)) &&
-        kept.has(findConfigPath(model)) &&
+        isKeptWhole(findModelFile(model), kept) &&
+        isKeptWhole(findConfigFile(model), kept) &&
         findVoiceDownload(model).state === "not-downloaded"
       ) {
         setDownload(model, { state: "downloaded" });
@@ -169,8 +218,8 @@ export const downloadVoice = (model: PiperModel): void => {
   setDownload(model, { state: "downloading", share: 0 });
   send({
     kind: "download",
-    modelPath: findModelPath(model),
-    configPath: findConfigPath(model),
+    model: findModelFile(model),
+    config: findConfigFile(model),
   });
 };
 
@@ -188,6 +237,9 @@ let playing:
       sentenceCount: number;
       heard: number;
       onFinished: () => void;
+      /** Called instead of onFinished when the voice failed before it was heard. */
+      onFailed: () => void;
+      model: PiperModel;
       /** The voice's character, whose mouth moves with each sentence. */
       speaking: SpeakingCharacter;
     }
@@ -212,6 +264,21 @@ const finishPlaying = (requestId: number): void => {
   onFinished();
 };
 
+/**
+ * Ends words the voice couldn't say. The voice counts as failed from then
+ * on, so the next line is heard some other way until it is tried again.
+ */
+const failPlaying = (requestId: number, reason: string): void => {
+  if (playing?.requestId !== requestId) {
+    return;
+  }
+  const { model, sources, speaking, onFinished, onFailed } = playing;
+  playing = undefined;
+  speaking.stop();
+  setDownload(model, { state: "failed", problem: "speaking", reason });
+  (sources.length === 0 ? onFailed : onFinished)();
+};
+
 responseListeners.add((response) => {
   if (
     (response.kind !== "sound" &&
@@ -222,7 +289,7 @@ responseListeners.add((response) => {
     return;
   }
   if (response.kind === "failed") {
-    finishPlaying(response.requestId);
+    failPlaying(response.requestId, response.reason);
     return;
   }
   if (response.kind === "spoken") {
@@ -310,12 +377,16 @@ export const stopPiper = (): void => {
 
 /**
  * Says the words in a downloaded Piper voice. Called straight from a tap,
- * as iPhones and iPads only let sound start in answer to one.
+ * as iPhones and iPads only let sound start in answer to one. When the
+ * device has the voice but can't speak with it, and nothing was heard,
+ * `onFailed` is called rather than `onFinished`, so the words can be said
+ * another way.
  */
 export const speakWithPiper = (
   voice: ReadAloudVoice,
   words: string,
   onFinished: () => void,
+  onFailed: () => void = onFinished,
 ): boolean => {
   const context = findAudioContext();
   const sentences = splitIntoSentences(words);
@@ -333,13 +404,15 @@ export const speakWithPiper = (
     sentenceCount: sentences.length,
     heard: 0,
     onFinished,
+    onFailed,
+    model: voice.model,
     speaking: startSpeaking(voice.id, () => context.currentTime),
   };
   send({
     kind: "speak",
     requestId,
-    modelPath: findModelPath(voice.model),
-    configPath: findConfigPath(voice.model),
+    model: findModelFile(voice.model),
+    config: findConfigFile(voice.model),
     speakerId: voice.speakerId,
     sentences,
   });
