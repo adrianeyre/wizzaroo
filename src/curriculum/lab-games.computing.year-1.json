@@ -17,30 +17,40 @@
           "ask": "Which instruction is clearest for a robot?",
           "answer": "Move forward 3 steps",
           "distractors": ["Go over there", "Move a bit", "Walk somewhere"],
-          "model": "robot"
+          "model": "robot",
+          "whyRight": "It says which way to go and how many steps. The robot knows just what to do.",
+          "whyNot": "'There', 'a bit' and 'somewhere' do not say how far or which way. A robot would not know when to stop."
         },
         {
           "ask": "Which instruction tells a robot exactly how far to go?",
           "answer": "Forward 5 squares",
           "distractors": ["Go forward", "Keep going", "Go far"],
-          "model": "robot"
+          "model": "robot",
+          "whyRight": "It gives a number. The robot can count 5 squares and then stop.",
+          "whyNot": "'Go forward', 'Keep going' and 'Go far' have no number. The robot would not know when to stop."
         },
         {
           "ask": "The robot must turn. Which instruction is clear?",
           "answer": "Turn right",
           "distractors": ["Turn a bit", "Spin around", "Go that way"],
-          "model": "robot"
+          "model": "robot",
+          "whyRight": "'Right' tells the robot which way to turn. There is only one way to do it.",
+          "whyNot": "'A bit' does not say which way. 'Spin around' goes round in a circle. 'That way' only works if you can see someone point."
         },
         {
           "ask": "Which instruction tells the robot exactly what to pick up?",
           "answer": "Pick up the red cup",
           "distractors": ["Pick that up", "Get the thing", "Grab it"],
-          "model": "robot"
+          "model": "robot",
+          "whyRight": "It names the thing, a cup. It gives the colour too, so the robot picks the red one.",
+          "whyNot": "'That', 'the thing' and 'it' could mean anything in the room. The robot needs a name."
         },
         {
           "ask": "Which drawing instruction is NOT clear enough for a robot?",
           "answer": "Draw a nice shape",
-          "distractors": ["Draw a square", "Draw 3 circles", "Draw a red line"]
+          "distractors": ["Draw a square", "Draw 3 circles", "Draw a red line"],
+          "whyRight": "'Nice' is not clear. You may like stars and I may like hearts. The robot cannot tell which to draw.",
+          "whyNot": "The others are clear. One says a square. One says 3 circles. One says a red line. A robot could draw them all."
         },
         {
           "ask": "Which toast instruction is too vague for a robot?",
@@ -50,7 +60,9 @@
             "Press the lever down",
             "Wait for the pop"
           ],
-          "model": "toast"
+          "model": "toast",
+          "whyRight": "'The bread thing' could mean cut it, eat it or toast it. The robot cannot tell.",
+          "whyNot": "The others are clear jobs. Put the bread in. Press the lever down. Wait for the pop. A robot could do each one."
         },
         {
           "ask": "Why do robots need precise instructions?",
@@ -60,7 +72,9 @@
             "They like long words",
             "They are sleepy"
           ],
-          "model": "robot"
+          "model": "robot",
+          "whyRight": "A robot only does what it is told. It cannot work out what you meant to say.",
+          "whyNot": "Robots do not get lazy or sleepy, because they are machines. They do not like long words. Short, clear words are best."
         },
         {
           "ask": "What is an algorithm?",
@@ -69,18 +83,24 @@
             "A kind of robot",
             "A computer screen",
             "A game controller"
-          ]
+          ],
+          "whyRight": "An algorithm is a list of steps to do a job. The order matters, like getting dressed.",
+          "whyNot": "A robot can follow an algorithm, but it is not one. A screen shows pictures. A game controller has buttons to press."
         },
         {
           "ask": "How does a computer run a program?",
           "answer": "It follows the steps",
-          "distractors": ["It guesses", "It makes it up", "It asks a friend"]
+          "distractors": ["It guesses", "It makes it up", "It asks a friend"],
+          "whyRight": "A program is a list of steps. The computer does them one by one, in order.",
+          "whyNot": "A computer does not guess or make things up. It has no friends to ask. It only does what the steps say."
         },
         {
           "ask": "Your robot ends up in the wrong place. What should you do?",
           "answer": "Check the steps",
           "distractors": ["Shout at it", "Throw it away", "Give up"],
-          "model": "robot"
+          "model": "robot",
+          "whyRight": "The robot did just what the steps said. So one step may be wrong. Find it and fix it.",
+          "whyNot": "A robot will not learn from shouting. It is not broken, so keep it. Do not give up, because one small fix may do it."
         }
       ]
     }

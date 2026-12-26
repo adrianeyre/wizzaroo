@@ -17,12 +17,16 @@
         {
           "ask": "'The cat chased the mouse.' Active or passive?",
           "answer": "active",
-          "distractors": ["passive", "both", "neither"]
+          "distractors": ["passive", "both", "neither"],
+          "whyRight": "In an active sentence, the subject does the action. The subject is 'the cat', and the cat does the chasing.",
+          "whyNot": "The passive version would be 'The mouse was chased by the cat', where the subject has the action done to it. A clause with a verb like this can't be both at once, and it can't be neither."
         },
         {
           "ask": "'The window was broken by Tom.' Active or passive?",
           "answer": "passive",
-          "distractors": ["active", "both", "neither"]
+          "distractors": ["active", "both", "neither"],
+          "whyRight": "The subject, 'the window', doesn't do anything: the breaking is done to it. The form 'was broken', plus 'by Tom' for the doer, confirms that it is passive.",
+          "whyNot": "The active version would be 'Tom broke the window', with the doer as the subject. This one clause has only one main verb form, so it can't be both, and 'neither' ignores the clear passive pattern 'was broken'."
         },
         {
           "ask": "Which is the passive of 'Sam ate the cake.'?",
@@ -31,12 +35,16 @@
             "Sam was eating cake",
             "The cake ate Sam.",
             "Sam has eaten cake."
-          ]
+          ],
+          "whyRight": "The object, 'the cake', becomes the subject, and the verb becomes 'was eaten'. A passive sentence can leave out the doer, so 'by Sam' isn't essential.",
+          "whyNot": "'Sam was eating cake' and 'Sam has eaten cake' change the tense, but Sam is still doing the action, so both are active. 'The cake ate Sam' swaps the nouns without changing the verb, which gives a very odd meaning!"
         },
         {
           "ask": "In 'The letter was written by Jo', who did the action?",
           "answer": "Jo",
-          "distractors": ["the letter", "nobody", "the reader"]
+          "distractors": ["the letter", "nobody", "the reader"],
+          "whyRight": "In a passive sentence, the doer (or agent) often appears in a phrase beginning with 'by'. 'By Jo' tells us who did the writing.",
+          "whyNot": "'The letter' is the subject of the sentence, but it receives the action. 'Nobody' can't be right, because the doer is named. The reader isn't mentioned at all."
         },
         {
           "ask": "Which sentence is in the passive voice?",
@@ -45,7 +53,9 @@
             "Ali rang the bell.",
             "The bell rang.",
             "Ali is ringing it."
-          ]
+          ],
+          "whyRight": "The passive is formed with a part of the verb 'to be' and a past participle: 'was' and 'rung'. The bell receives the action, and we aren't told who rang it.",
+          "whyNot": "'Ali rang the bell' and 'Ali is ringing it' both have the doer, Ali, as the subject. 'The bell rang' is active too, because 'rang' is the only verb and there is no form of 'to be'."
         },
         {
           "ask": "Which sentence is in the active voice?",
@@ -54,7 +64,9 @@
             "Honey is made.",
             "Honey was made.",
             "It was made by bees."
-          ]
+          ],
+          "whyRight": "The subject, 'bees', carries out the action of making. The verb 'make' stands alone, without a form of 'to be' and a past participle.",
+          "whyNot": "'Is made' and 'was made' are both passive forms, one in the present and one in the past. 'It was made by bees' names the bees, but in a 'by' phrase, so they are the agent and not the subject."
         },
         {
           "ask": "'The road was closed.' Why might a writer use the passive here?",
@@ -63,12 +75,16 @@
             "to add an adjective",
             "it is a question",
             "to show speech"
-          ]
+          ],
+          "whyRight": "The passive lets a writer leave out who did something. That is useful when the doer isn't known or isn't important, and here the closed road is what matters to the reader.",
+          "whyNot": "The passive changes the verb form; it doesn't add an adjective. The sentence makes a statement and ends with a full stop, so it isn't a question. There are no inverted commas, so it isn't speech."
         },
         {
           "ask": "Which verb makes it passive? 'The ball ___ by Mia.'",
           "answer": "was kicked",
-          "distractors": ["kicked", "is kicking", "kicks"]
+          "distractors": ["kicked", "is kicking", "kicks"],
+          "whyRight": "'By Mia' tells us who did the kicking, so the ball must receive the action. The passive needs a form of 'to be' and a past participle: 'was kicked'.",
+          "whyNot": "'Kicked', 'is kicking' and 'kicks' are all active forms. Each would mean that the ball itself was doing the kicking, which doesn't make sense and doesn't fit with 'by Mia'."
         },
         {
           "ask": "Which is the active of 'The play was performed by Year 6.'?",
@@ -77,12 +93,16 @@
             "It was performed.",
             "Year 6 was playing.",
             "The play performed."
-          ]
+          ],
+          "whyRight": "To make the sentence active, the agent after 'by' becomes the subject. 'Year 6' moves to the front, and 'was performed' becomes 'performed'.",
+          "whyNot": "'It was performed' is still passive, with the agent left out. 'Year 6 was playing' is active, but it changes the verb and the meaning. 'The play performed' makes the play the doer."
         },
         {
           "ask": "In a passive sentence, the object of the active sentence becomes the ___.",
           "answer": "subject",
-          "distractors": ["verb", "adverb", "object"]
+          "distractors": ["verb", "adverb", "object"],
+          "whyRight": "Compare 'Sam ate the cake' with 'The cake was eaten by Sam'. 'The cake' is the object of the active sentence and moves to the front to become the subject of the passive one.",
+          "whyNot": "The verb changes its form, but it is still a verb, and a noun phrase can't become one. An adverb describes how, when or where. It doesn't stay the object, because it now controls the verb at the front of the sentence."
         }
       ]
     },
@@ -100,52 +120,72 @@
         {
           "ask": "Which is a synonym for 'big'?",
           "answer": "large",
-          "distractors": ["little", "tiny", "thin"]
+          "distractors": ["little", "tiny", "thin"],
+          "whyRight": "Synonyms are words with the same or nearly the same meaning. You could swap 'a big house' for 'a large house' and mean the same thing.",
+          "whyNot": "'Little' and 'tiny' are antonyms of 'big', because they describe the opposite size. 'Thin' describes how narrow something is, so it isn't a synonym of 'big' either."
         },
         {
           "ask": "Which is an antonym of 'big'?",
           "answer": "little",
-          "distractors": ["large", "huge", "giant"]
+          "distractors": ["large", "huge", "giant"],
+          "whyRight": "An antonym has the opposite meaning. 'Big' and 'little' sit at opposite ends of the scale of size.",
+          "whyNot": "'Large', 'huge' and 'giant' are all synonyms or near-synonyms of 'big'. 'Huge' and 'giant' are stronger, but they still point in the same direction."
         },
         {
           "ask": "Which is a synonym for 'brave'?",
           "answer": "courageous",
-          "distractors": ["cowardly", "timid", "nervous"]
+          "distractors": ["cowardly", "timid", "nervous"],
+          "whyRight": "'Courageous' means having courage, which is the strength to face danger or fear. That is just what 'brave' means, although 'courageous' sounds a little more formal.",
+          "whyNot": "'Cowardly' is an antonym, describing someone who lacks courage. 'Timid' means shy and easily frightened. 'Nervous' means worried, and even a brave person can feel that way."
         },
         {
           "ask": "Which is an antonym of 'generous'?",
           "answer": "mean",
-          "distractors": ["kind", "giving", "polite"]
+          "distractors": ["kind", "giving", "polite"],
+          "whyRight": "A generous person gives and shares freely. 'Mean' can describe someone unwilling to share, so it is the opposite.",
+          "whyNot": "'Giving' is a synonym of 'generous'. 'Kind' is close in meaning, as generous people are often kind. 'Polite' means having good manners, which is a different quality and not an opposite."
         },
         {
           "ask": "Which is a synonym for 'begin'?",
           "answer": "commence",
-          "distractors": ["finish", "conclude", "end"]
+          "distractors": ["finish", "conclude", "end"],
+          "whyRight": "'Commence' means to begin, and it is the more formal choice. You might read it in an announcement such as 'The ceremony will commence at noon'.",
+          "whyNot": "'Finish', 'conclude' and 'end' are all antonyms of 'begin'. 'Conclude' is formal in the way that 'commence' is, which makes it easy to confuse, but it means to bring something to a close."
         },
         {
           "ask": "Which is an antonym of 'ancient'?",
           "answer": "modern",
-          "distractors": ["old", "antique", "aged"]
+          "distractors": ["old", "antique", "aged"],
+          "whyRight": "'Ancient' means belonging to the very distant past. 'Modern' means belonging to the present or recent times, so the two are opposites.",
+          "whyNot": "'Old', 'antique' and 'aged' all describe things that have existed for a long time. They are synonyms or near-synonyms, though 'ancient' suggests a much greater age."
         },
         {
           "ask": "'Fragile' and 'delicate' are ___.",
           "answer": "synonyms",
-          "distractors": ["antonyms", "homophones", "prefixes"]
+          "distractors": ["antonyms", "homophones", "prefixes"],
+          "whyRight": "Both words describe something that is easily broken or damaged, such as fine china. Words with the same or similar meanings are synonyms.",
+          "whyNot": "Antonyms have opposite meanings, such as 'fragile' and 'sturdy'. Homophones sound the same but differ in meaning, such as 'pair' and 'pear'. Prefixes are letters added to the start of a word, such as 'un-'."
         },
         {
           "ask": "'Arrive' and 'depart' are ___.",
           "answer": "antonyms",
-          "distractors": ["synonyms", "homophones", "suffixes"]
+          "distractors": ["synonyms", "homophones", "suffixes"],
+          "whyRight": "To arrive is to reach a place, and to depart is to leave it. They have opposite meanings, so they are antonyms.",
+          "whyNot": "Synonyms would share a meaning, such as 'depart' and 'leave'. Homophones sound the same, which these clearly don't. Suffixes are letters added to the end of a word, such as '-ful' or '-ment'."
         },
         {
           "ask": "Which is a synonym for 'furious'?",
           "answer": "enraged",
-          "distractors": ["calm", "pleased", "content"]
+          "distractors": ["calm", "pleased", "content"],
+          "whyRight": "Both words describe extreme anger. You can see the root word 'rage' inside 'enraged', which is a useful clue to its meaning.",
+          "whyNot": "'Calm' is an antonym, because it describes someone who is peaceful and not angry. 'Pleased' and 'content' both describe feeling happy or satisfied, so they are far from 'furious' too."
         },
         {
           "ask": "Which is an antonym of 'scarce'?",
           "answer": "plentiful",
-          "distractors": ["rare", "few", "sparse"]
+          "distractors": ["rare", "few", "sparse"],
+          "whyRight": "'Scarce' means in short supply. 'Plentiful' contains 'plenty' and means that there is more than enough, so it is the opposite.",
+          "whyNot": "'Rare', 'few' and 'sparse' all suggest that there isn't much of something. That puts them close in meaning to 'scarce', so they are nearer to synonyms than antonyms."
         }
       ]
     },
@@ -163,42 +203,58 @@
         {
           "ask": "Add the question tag: 'He's your friend, ___?'",
           "answer": "isn't he",
-          "distractors": ["is he", "doesn't he", "wasn't it"]
+          "distractors": ["is he", "doesn't he", "wasn't it"],
+          "whyRight": "The statement is positive and uses 'is', hidden in the contraction 'He's'. The tag repeats that verb in the negative, giving 'isn't he?'.",
+          "whyNot": "'Is he' is positive, but a positive statement normally takes a negative tag. 'Doesn't he' uses 'does', although the verb is 'is'. 'Wasn't it' has the wrong tense and the wrong pronoun."
         },
         {
           "ask": "Add the question tag: 'You can swim, ___?'",
           "answer": "can't you",
-          "distractors": ["can you", "don't you", "won't you"]
+          "distractors": ["can you", "don't you", "won't you"],
+          "whyRight": "The modal verb in the statement is 'can', so the tag uses 'can' too. A positive statement takes a negative tag, which gives 'can't you?'.",
+          "whyNot": "'Can you' has the right verb, but it isn't negative. 'Don't you' uses 'do', and 'won't you' uses 'will'. Neither matches the modal verb 'can' in the statement."
         },
         {
           "ask": "Add the question tag: 'They didn't come, ___?'",
           "answer": "did they",
-          "distractors": ["didn't they", "do they", "were they"]
+          "distractors": ["didn't they", "do they", "were they"],
+          "whyRight": "The statement is negative, because of 'didn't', so the tag turns positive. It keeps the same helper verb, 'did', and the same pronoun, 'they'.",
+          "whyNot": "'Didn't they' would make both halves negative. 'Do they' changes the past tense into the present. 'Were they' uses the verb 'to be', but the statement uses 'did'."
         },
         {
           "ask": "Add the question tag: 'It's cold today, ___?'",
           "answer": "isn't it",
-          "distractors": ["is it", "doesn't it", "wasn't it"]
+          "distractors": ["is it", "doesn't it", "wasn't it"],
+          "whyRight": "'It's' stands for 'it is'. The tag repeats 'is' and 'it', and turns negative because the statement is positive.",
+          "whyNot": "'Is it' isn't negative, so it doesn't balance the positive statement. 'Doesn't it' uses 'does' instead of 'is'. 'Wasn't it' is in the past, but 'today' and 'it's' are about the present."
         },
         {
           "ask": "Question tags are typical of ___.",
           "answer": "informal speech",
-          "distractors": ["formal letters", "legal writing", "dictionaries"]
+          "distractors": ["formal letters", "legal writing", "dictionaries"],
+          "whyRight": "Question tags invite the listener to agree or reply, so they belong in conversation. They make speech sound friendly and chatty.",
+          "whyNot": "Formal letters and legal writing use complete, carefully worded statements and don't chat with the reader. Dictionaries give definitions and don't ask readers to agree."
         },
         {
           "ask": "Which is a more formal way to say 'find out'?",
           "answer": "discover",
-          "distractors": ["look up", "suss out", "get"]
+          "distractors": ["look up", "suss out", "get"],
+          "whyRight": "'Discover' is a single, precise verb that suits a report or an essay. Phrasal verbs such as 'find out' often have a more formal one-word partner like this.",
+          "whyNot": "'Suss out' is slang. 'Look up' is another phrasal verb, and it means to search for information, which isn't always the same as finding it. 'Get' is an everyday word and is too vague here."
         },
         {
           "ask": "Which is a more formal way to say 'ask for'?",
           "answer": "request",
-          "distractors": ["beg", "want", "nag"]
+          "distractors": ["beg", "want", "nag"],
+          "whyRight": "'Request' is a polite, formal verb, often seen in letters and notices, such as 'We request your attendance'.",
+          "whyNot": "'Beg' means to ask desperately, and 'nag' means to ask again and again in an annoying way, so both change the meaning. 'Want' describes a wish and doesn't mean that you ask."
         },
         {
           "ask": "Which is a more formal way to say 'go in'?",
           "answer": "enter",
-          "distractors": ["pop in", "get in", "come"]
+          "distractors": ["pop in", "get in", "come"],
+          "whyRight": "'Enter' is the formal single-word equivalent of 'go in'. You will often see it on signs, such as 'Do not enter'.",
+          "whyNot": "'Pop in' is chatty and suggests a short, casual visit. 'Get in' is informal and is often used for vehicles. 'Come' is an everyday word that means to move towards the speaker, not necessarily to go inside."
         },
         {
           "ask": "Which of these is the most formal?",
@@ -207,7 +263,9 @@
             "Sit down, mate.",
             "Grab a seat!",
             "Plonk yourself down."
-          ]
+          ],
+          "whyRight": "It is polite, impersonal and uses the passive form 'be seated'. That combination is typical of formal occasions, such as a ceremony.",
+          "whyNot": "'Sit down, mate' uses the friendly term 'mate'. 'Grab a seat!' is a casual expression. 'Plonk yourself down' uses the slangy verb 'plonk'. They would all suit friends better than a formal event."
         },
         {
           "ask": "Which of these is informal?",
@@ -216,7 +274,9 @@
             "I await your reply.",
             "Yours sincerely",
             "Kind regards"
-          ]
+          ],
+          "whyRight": "It leaves out the subject 'I', uses the contraction 'can't', and calls the listener 'mate'. All three are features of informal language.",
+          "whyNot": "'I await your reply' is a full sentence with the formal verb 'await'. 'Yours sincerely' is a traditional ending for a formal letter. 'Kind regards' is a polite ending often used in professional emails."
         }
       ]
     },
@@ -234,12 +294,16 @@
         {
           "ask": "Which marks separate items in a list when the items already contain commas?",
           "answer": "semi-colons",
-          "distractors": ["full stops", "apostrophes", "hyphens"]
+          "distractors": ["full stops", "apostrophes", "hyphens"],
+          "whyRight": "If commas appear inside the items, more commas between them would be confusing. Semi-colons act as stronger dividers and show clearly where each item ends.",
+          "whyNot": "Full stops would end the sentence in the middle of the list. Apostrophes show possession or missing letters. Hyphens join words together, as in 'well-known', so they don't separate items."
         },
         {
           "ask": "Which punctuation mark usually introduces a list?",
           "answer": "a colon",
-          "distractors": ["a semi-colon", "a hyphen", "a bracket"]
+          "distractors": ["a semi-colon", "a hyphen", "a bracket"],
+          "whyRight": "A colon signals that something is about to follow, such as a list or an explanation. For example: 'You will need three things: flour, eggs and milk.'",
+          "whyNot": "A semi-colon separates complicated items or links two main clauses, but it doesn't introduce a list. A hyphen joins words into a compound. Brackets enclose extra information."
         },
         {
           "ask": "'We visited Paris, France; Rome, Italy; and Oslo, Norway.' Why the semi-colons?",
@@ -248,22 +312,30 @@
             "to show speech",
             "to end the sentence",
             "to join words"
-          ]
+          ],
+          "whyRight": "Each item is a city with its country, and a comma sits between the two. The semi-colons separate the pairs, so the reader can see three places and not six.",
+          "whyNot": "Inverted commas are used to show speech, and there is none here. The full stop ends the sentence. Joining words together is the job of a hyphen, whereas these marks keep the items apart."
         },
         {
           "ask": "'It was late – everyone had gone home.' What does the dash join?",
           "answer": "two main clauses",
-          "distractors": ["two nouns", "a list", "a question"]
+          "distractors": ["two nouns", "a list", "a question"],
+          "whyRight": "'It was late' and 'everyone had gone home' each have a subject and a verb, and each makes sense alone. The dash marks the boundary between these two main clauses.",
+          "whyNot": "Two nouns would be single words such as 'clock' and 'home', but each side here contains a verb. There is no series of items, so it isn't a list. The sentence is a statement, so it isn't a question."
         },
         {
           "ask": "Which mark could replace the dash in 'I was tired – I went to bed.'?",
           "answer": "a semi-colon",
-          "distractors": ["a comma", "an apostrophe", "a hyphen"]
+          "distractors": ["a comma", "an apostrophe", "a hyphen"],
+          "whyRight": "Both sides are independent clauses, and they are closely linked in meaning. A semi-colon can mark that boundary: 'I was tired; I went to bed.'",
+          "whyNot": "A comma on its own can't join two main clauses; that mistake is called a comma splice. An apostrophe shows possession or missing letters. A hyphen is shorter than a dash and joins words, not clauses."
         },
         {
           "ask": "Bullet points in a list should be punctuated ___.",
           "answer": "consistently",
-          "distractors": ["randomly", "with speech marks", "with apostrophes"]
+          "distractors": ["randomly", "with speech marks", "with apostrophes"],
+          "whyRight": "Consistent means the same all the way through. If the first bullet point ends with a full stop, the others should match, so that the list looks clear and professional.",
+          "whyNot": "Random punctuation would distract the reader and look careless. Speech marks are only needed for spoken or quoted words. Apostrophes are for possession and missing letters, not for setting out lists."
         },
         {
           "ask": "If one bullet point starts with a capital letter, the others should ___.",
@@ -272,22 +344,30 @@
             "start lower case",
             "end with a comma",
             "be in brackets"
-          ]
+          ],
+          "whyRight": "Bullet points should follow one style throughout. Matching capital letters show the reader that all the points belong to the same list and are equally important.",
+          "whyNot": "Changing to lower case would break the pattern. Ending with a comma is about the end of the point, not its first letter. Brackets are for extra information, and they aren't needed around a bullet point."
         },
         {
           "ask": "Bullet points are mostly used to ___.",
           "answer": "list information",
-          "distractors": ["show speech", "join clauses", "show possession"]
+          "distractors": ["show speech", "join clauses", "show possession"],
+          "whyRight": "Bullet points break information into short, separate items, each on its own line. This makes it quick to scan and easy to remember.",
+          "whyNot": "Inverted commas show speech. Conjunctions, semi-colons, colons and dashes can join clauses. Apostrophes show possession. Bullet points don't do any of those jobs."
         },
         {
           "ask": "'Bring: a coat; a hat; boots.' Which mark introduces the list?",
           "answer": "the colon",
-          "distractors": ["the semi-colons", "the full stop", "the dash"]
+          "distractors": ["the semi-colons", "the full stop", "the dash"],
+          "whyRight": "The colon comes straight after 'Bring' and points ahead to the items. It tells the reader that a list is about to begin.",
+          "whyNot": "The semi-colons come later and separate one item from the next. The full stop ends the sentence after 'boots'. There isn't a dash in this sentence at all."
         },
         {
           "ask": "Which mark can show the boundary between two independent clauses?",
           "answer": "a dash",
-          "distractors": ["an apostrophe", "a hyphen", "speech marks"]
+          "distractors": ["an apostrophe", "a hyphen", "speech marks"],
+          "whyRight": "A dash can separate two clauses that could each stand alone, as in 'The door creaked – someone was there.' It often adds drama. Semi-colons and colons can do this job too.",
+          "whyNot": "An apostrophe shows possession or missing letters. A hyphen looks similar to a dash, but it is shorter and joins words, as in 'ice-cold'. Speech marks go around spoken words."
         }
       ]
     },
@@ -305,52 +385,72 @@
         {
           "ask": "'Sam likes apples and Ali does too.' Which device avoids repeating words?",
           "answer": "ellipsis",
-          "distractors": ["a heading", "a table", "a simile"]
+          "distractors": ["a heading", "a table", "a simile"],
+          "whyRight": "Here, ellipsis means leaving out words that the reader can work out. 'Does too' stands in for 'likes apples too', so the sentence is shorter and flows better.",
+          "whyNot": "A heading labels a section of text. A table sets out information in rows and columns. A simile compares two things using 'like' or 'as', but 'likes' is simply a verb here."
         },
         {
           "ask": "'I wanted to win, but I didn't.' Which word has been left out at the end?",
           "answer": "win",
-          "distractors": ["I", "wanted", "but"]
+          "distractors": ["I", "wanted", "but"],
+          "whyRight": "The full version would be 'but I didn't win'. The reader can supply the missing verb from the first half, so the writer leaves it out. This is ellipsis.",
+          "whyNot": "'I' does appear again, just before 'didn't'. 'But' is there too, joining the clauses. If you put 'wanted' at the end, 'I didn't wanted' would not be grammatical."
         },
         {
           "ask": "'Tom can swim, and so can Jo.' Which word is missed out at the end?",
           "answer": "swim",
-          "distractors": ["Tom", "and", "so"]
+          "distractors": ["Tom", "and", "so"],
+          "whyRight": "The second half means that Jo can swim too. The verb 'swim' has already been used, so the reader fills it in without needing to see it again.",
+          "whyNot": "'Tom' isn't missing, because the second half is about Jo. 'And' and 'so' both appear in the sentence, where they link the two parts. None of them would complete the meaning of 'can'."
         },
         {
           "ask": "Repeating a key word across paragraphs helps to ___.",
           "answer": "link ideas",
-          "distractors": ["add a rhyme", "end the text", "show speech"]
+          "distractors": ["add a rhyme", "end the text", "show speech"],
+          "whyRight": "Repetition is a cohesive device. When a key word such as 'rainforest' returns in each paragraph, it reminds the reader of the topic and ties the paragraphs together.",
+          "whyNot": "Repeating a word isn't the same as rhyming, which needs different words with matching sounds. A conclusion ends a text. Inverted commas show speech."
         },
         {
           "ask": "Which layout device is best for comparing the prices of three toys?",
           "answer": "a table",
-          "distractors": ["a poem", "speech marks", "a long paragraph"]
+          "distractors": ["a poem", "speech marks", "a long paragraph"],
+          "whyRight": "A table has rows and columns, so each toy can sit beside its price. The reader can compare the three figures at a glance.",
+          "whyNot": "A poem is for expressing ideas and feelings, not for setting out data. Speech marks show what someone says. In a long paragraph, the prices would be buried among the other words."
         },
         {
           "ask": "Newspapers often arrange their text in ___.",
           "answer": "columns",
-          "distractors": ["rhymes", "one long line", "speech bubbles"]
+          "distractors": ["rhymes", "one long line", "speech bubbles"],
+          "whyRight": "Columns are narrow vertical blocks of text. Short lines are easier for the eye to follow, and several stories can fit neatly on one page.",
+          "whyNot": "Rhymes belong mainly in poems and songs. One long line across a wide page would be very hard to read. Speech bubbles are a feature of comics."
         },
         {
           "ask": "Which layout device best lists the equipment for an experiment?",
           "answer": "bullet points",
-          "distractors": ["a long paragraph", "ellipsis", "a subtitle"]
+          "distractors": ["a long paragraph", "ellipsis", "a subtitle"],
+          "whyRight": "Each piece of equipment gets its own line, so the reader can check the items off one at a time. That makes bullet points ideal for a list like this.",
+          "whyNot": "In a long paragraph, an item could easily be missed. Ellipsis leaves words out, so it doesn't set out a list. A subtitle could introduce the list, but it couldn't show each item."
         },
         {
           "ask": "Which device tells the reader what a section is about?",
           "answer": "a sub-heading",
-          "distractors": ["a table", "ellipsis", "a column"]
+          "distractors": ["a table", "ellipsis", "a column"],
+          "whyRight": "A sub-heading is a short title above a section. It lets readers predict the content and find the part they need without reading everything.",
+          "whyNot": "A table organises data into rows and columns. Ellipsis leaves out words that can be understood. A column is a vertical block of text, so it affects the layout but doesn't describe the topic."
         },
         {
           "ask": "'Some animals hunt at night. These animals are nocturnal.' What links them?",
           "answer": "repeating 'animals'",
-          "distractors": ["a table", "a heading", "a question"]
+          "distractors": ["a table", "a heading", "a question"],
+          "whyRight": "The noun 'animals' appears in both sentences, and 'These' points back to the ones just mentioned. This makes it clear that both sentences are about the same creatures.",
+          "whyNot": "There are no rows and columns, so there is no table. There is no title above the text, so there is no heading. Both sentences are statements that end with full stops, so neither is a question."
         },
         {
           "ask": "Which phrase links paragraphs by showing a contrast?",
           "answer": "On the other hand",
-          "distractors": ["Firstly", "Also", "As well"]
+          "distractors": ["Firstly", "Also", "As well"],
+          "whyRight": "This phrase signals that a different or opposing point is coming. It is a cohesive device often used in balanced arguments, usually after giving one side.",
+          "whyNot": "'Firstly' shows the order of points. 'Also' and 'As well' add more information that agrees with or extends what came before. None of them prepares the reader for a contrast."
         }
       ]
     },
@@ -368,7 +468,9 @@
         {
           "ask": "Shorten: 'There was a dog. It was old. It was grey.'",
           "answer": "an old grey dog",
-          "distractors": ["a dog, old, grey", "old dog grey", "a grey dog old"]
+          "distractors": ["a dog, old, grey", "old dog grey", "a grey dog old"],
+          "whyRight": "Three short sentences are packed into one expanded noun phrase. The adjectives go before the noun, and in English age usually comes before colour, so 'old' comes before 'grey'.",
+          "whyNot": "'A dog, old, grey' leaves the adjectives trailing after the noun. 'Old dog grey' has no determiner and splits the adjectives up. 'A grey dog old' puts one of them after the noun, which isn't the usual order."
         },
         {
           "ask": "Shorten: 'a box. It is made of wood. It holds toys.'",
@@ -377,32 +479,44 @@
             "a box for toys wood",
             "a toy wooden",
             "a box wood toys"
-          ]
+          ],
+          "whyRight": "'It is made of wood' becomes the adjective 'wooden', and 'it holds toys' becomes the noun 'toy' in front of 'box'. The main noun, 'box', comes last.",
+          "whyNot": "'A box for toys wood' leaves 'wood' stranded at the end. 'A toy wooden' has lost the main noun, 'box'. 'A box wood toys' has the words in an order that doesn't make a noun phrase."
         },
         {
           "ask": "Which noun phrase gives the most information concisely?",
           "answer": "a rare blue moth",
-          "distractors": ["a moth", "a moth, it is blue", "a moth which flies"]
+          "distractors": ["a moth", "a moth, it is blue", "a moth which flies"],
+          "whyRight": "Two adjectives, 'rare' and 'blue', add facts about the moth in only four words. Concise means giving a lot of information briefly.",
+          "whyNot": "'A moth' is brief but gives no detail. 'A moth, it is blue' uses more words, isn't a single noun phrase, and leaves out that it is rare. 'A moth which flies' tells us little, because we expect moths to fly."
         },
         {
           "ask": "Shorten: 'a ship that is huge and is made of steel'",
           "answer": "a huge steel ship",
-          "distractors": ["a ship steel huge", "a huge ship", "steel is huge"]
+          "distractors": ["a ship steel huge", "a huge ship", "steel is huge"],
+          "whyRight": "'That is huge' becomes the adjective 'huge', and 'made of steel' becomes the noun 'steel' before 'ship'. Size normally comes before material, so 'huge' is first.",
+          "whyNot": "'A ship steel huge' puts the describing words after the noun. 'A huge ship' is correct English, but it loses the detail about steel. 'Steel is huge' is a clause about steel, and the ship has vanished."
         },
         {
           "ask": "Which noun phrase is the most precise for a report?",
           "answer": "a 3-metre python",
-          "distractors": ["a big snake", "a snake", "a long thing"]
+          "distractors": ["a big snake", "a snake", "a long thing"],
+          "whyRight": "It gives an exact measurement and names the type of snake. Reports need facts that a reader can rely on, and this provides two of them.",
+          "whyNot": "'A big snake' is vague, because people disagree about what counts as big. 'A snake' gives no size or type. 'A long thing' doesn't even tell us that it is an animal."
         },
         {
           "ask": "Shorten: 'a cake that is made of chocolate'",
           "answer": "a chocolate cake",
-          "distractors": ["a cake chocolate", "a cake", "a cake of brown"]
+          "distractors": ["a cake chocolate", "a cake", "a cake of brown"],
+          "whyRight": "'That is made of chocolate' can be replaced by one word in front of the noun. 'Chocolate' is a noun here, working like an adjective to describe the cake.",
+          "whyNot": "'A cake chocolate' has the words in the wrong order for English. 'A cake' leaves out the important detail. 'A cake of brown' gives a colour instead of the ingredient, and it isn't how we would phrase it."
         },
         {
           "ask": "Shorten: 'a coat. It is for rain. It is yellow.'",
           "answer": "a yellow raincoat",
-          "distractors": ["a coat yellow rain", "a rain yellow coat", "a coat"]
+          "distractors": ["a coat yellow rain", "a rain yellow coat", "a coat"],
+          "whyRight": "'A coat for rain' shrinks to the compound noun 'raincoat', and 'yellow' goes in front of it. Three sentences become three words.",
+          "whyNot": "'A coat yellow rain' puts the details after the noun. 'A rain yellow coat' separates 'rain' from 'coat', so the compound noun is lost. 'A coat' leaves out both the colour and the purpose."
         },
         {
           "ask": "Shorten: 'trainers that you wear for running and that are new'",
@@ -411,7 +525,9 @@
             "trainers new",
             "running new trainers",
             "new trainers"
-          ]
+          ],
+          "whyRight": "'Running' tells us the type of trainers, so it stays right next to the noun. 'New' is a more general description, so it goes first.",
+          "whyNot": "'Trainers new' puts the adjective after the noun and loses 'running'. 'Running new trainers' separates 'running' from 'trainers', which sounds wrong. 'New trainers' is correct English, but it leaves out what they are for."
         },
         {
           "ask": "Shorten: 'a lamp for the desk that is bright'",
@@ -420,12 +536,20 @@
             "a desk lamp",
             "a lamp desk bright",
             "a bright lamp desk"
-          ]
+          ],
+          "whyRight": "'For the desk' becomes the noun 'desk', placed next to 'lamp' to show its type. The adjective 'bright' then goes in front of the pair.",
+          "whyNot": "'A desk lamp' makes sense, but it has lost the word 'bright'. 'A lamp desk bright' puts the details after the noun. 'A bright lamp desk' swaps the nouns, so it would describe a desk and not a lamp."
         },
         {
           "ask": "Why do writers use expanded noun phrases in non-fiction?",
           "answer": "to pack in detail",
-          "distractors": ["to add speech", "to make a list", "to ask questions"]
+          "distractors": [
+            "to add speech",
+            "to make a list",
+            "to ask questions"
+          ],
+          "whyRight": "Non-fiction needs to be informative without being long-winded. An expanded noun phrase such as 'the steep volcanic slopes' gives several facts in a few words.",
+          "whyNot": "Speech is shown with inverted commas and is less common in non-fiction. A list is a series of separate items, not one detailed phrase. Questions need a question structure and a question mark."
         }
       ]
     }

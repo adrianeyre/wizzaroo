@@ -12,20 +12,38 @@ import {
   tightropeLetters,
   type TightropeWord,
 } from "./tightrope-words.js";
+import {
+  explainTightropeWord,
+  explainWrongLetters,
+  nameWrongLetter,
+  type WrongLetter,
+} from "./tightrope-words-explanations.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "start" }
   | { kind: "right"; letter: string; lettersLeft: number }
   | { kind: "wrong"; letter: string }
   | { kind: "hint"; letter: string; lettersLeft: number }
-  | { kind: "spelled"; word: string; rule: string; wordsLeft: number }
-  | { kind: "finished"; word: string; rule: string }
+  | { kind: "spelled"; word: string; isShown: boolean; wordsLeft: number }
+  | { kind: "finished"; word: string; isShown: boolean }
   | { kind: "next"; position: number };
 
 const describeLettersLeft = (lettersLeft: number): string =>
   lettersLeft === 1
     ? "1 letter to go."
     : `${String(lettersLeft)} letters to go.`;
+
+const describeSpelled = (word: string, isShown: boolean): string =>
+  isShown
+    ? `The word was ${word}. Read why it is spelled like that.`
+    : `You spelled ${word}!`;
 
 const describeFeedback = (feedback: Feedback): string => {
   switch (feedback.kind) {
@@ -38,13 +56,13 @@ const describeFeedback = (feedback: Feedback): string => {
     case "hint":
       return `The ringmaster whispers the next letter: "${feedback.letter}". ${describeLettersLeft(feedback.lettersLeft)}`;
     case "spelled":
-      return `You spelled ${feedback.word}! ${feedback.rule} ${
+      return `${describeSpelled(feedback.word, feedback.isShown)} ${
         feedback.wordsLeft === 1
           ? "One more word to cross."
           : `${String(feedback.wordsLeft)} more words to cross.`
       }`;
     case "finished":
-      return `You spelled ${feedback.word}! ${feedback.rule} The acrobat has crossed the whole tightrope. Take a bow!`;
+      return `${describeSpelled(feedback.word, feedback.isShown)} The acrobat has crossed the whole tightrope. Take a bow!`;
     case "next":
       return `Word ${String(feedback.position)}. Read the clue, then pick the first letter.`;
   }
@@ -442,6 +460,8 @@ export const TightropeWordsBoard = ({
   const [wordIndex, setWordIndex] = useState(0);
   const [filled, setFilled] = useState(0);
   const [wrongTries, setWrongTries] = useState(0);
+  const [wrongLetters, setWrongLetters] = useState<readonly WrongLetter[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [wobbles, setWobbles] = useState(0);
   const [lettersPlaced, setLettersPlaced] = useState(0);
   const [wrongLetter, setWrongLetter] = useState<string>();
@@ -473,6 +493,38 @@ export const TightropeWordsBoard = ({
     }
   }, [wordIndex]);
 
+  const settleWord = (
+    wrongTotal: number,
+    tried: readonly WrongLetter[],
+    isShown: boolean,
+  ) => {
+    const whyRight = explainTightropeWord(yearGroup, entry);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            word,
+            { whyRight, whyNot: explainWrongLetters(tried, entry) },
+            tried.map(nameWrongLetter),
+          )
+        : settleRight(word, whyRight),
+    ]);
+    setFilled(word.length);
+    setWrongLetter(undefined);
+    onStepAnswered(wrongTotal);
+    setIsRevealing(true);
+    if (wordIndex === words.length - 1) {
+      setFeedback({ kind: "finished", word, isShown });
+      onSolved();
+      return;
+    }
+    setFeedback({
+      kind: "spelled",
+      word,
+      isShown,
+      wordsLeft: words.length - wordIndex - 1,
+    });
+  };
+
   const addLetter = (wrongTotal: number, isHint: boolean) => {
     const letter = word[filled];
     const nowFilled = filled + 1;
@@ -488,19 +540,7 @@ export const TightropeWordsBoard = ({
       );
       return;
     }
-    onStepAnswered(wrongTotal);
-    setIsRevealing(true);
-    if (wordIndex === words.length - 1) {
-      setFeedback({ kind: "finished", word, rule: entry.rule });
-      onSolved();
-      return;
-    }
-    setFeedback({
-      kind: "spelled",
-      word,
-      rule: entry.rule,
-      wordsLeft: words.length - wordIndex - 1,
-    });
+    settleWord(wrongTotal, wrongLetters, false);
   };
 
   const pickLetter = (letter: string) => {
@@ -511,7 +551,13 @@ export const TightropeWordsBoard = ({
       addLetter(wrongTries, false);
       return;
     }
-    setWrongTries((count) => count + 1);
+    const nowWrongLetters = [...wrongLetters, { position: filled, letter }];
+    if (isOutOfTries(nowWrongLetters.length)) {
+      settleWord(wrongTries + 1, nowWrongLetters, true);
+      return;
+    }
+    setWrongLetters(nowWrongLetters);
+    setWrongTries(wrongTries + 1);
     setWobbles((count) => count + 1);
     setWrongLetter(letter);
     setFeedback({ kind: "wrong", letter });
@@ -533,6 +579,7 @@ export const TightropeWordsBoard = ({
     setWordIndex(wordIndex + 1);
     setFilled(0);
     setWrongTries(0);
+    setWrongLetters([]);
     setWrongLetter(undefined);
     setIsRevealing(false);
     setFeedback({ kind: "next", position: wordIndex + 2 });
@@ -635,7 +682,6 @@ export const TightropeWordsBoard = ({
               </p>
             ) : null}
             <PatternWord entry={entry} />
-            <p className="tightrope-words-rule">{entry.rule}</p>
             {isFinished ? null : (
               <button
                 type="button"
@@ -682,6 +728,7 @@ export const TightropeWordsBoard = ({
             {describeFeedback(feedback)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{wordsDone}</strong> of {words.length} words spelled
         </p>

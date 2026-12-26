@@ -16,47 +16,69 @@
         {
           "ask": "\"Il est trois heures.\" What time is it?",
           "answer": "3:00",
-          "distractors": ["2:00", "4:00", "3:30"]
+          "distractors": ["2:00", "4:00", "3:30"],
+          "whyRight": "Il est means \"it is\", and trois heures means three o'clock. French always includes the word heures, or heure after une, when giving a time.",
+          "whyNot": "2:00 would be deux heures and 4:00 would be quatre heures. 3:30 would be trois heures et demie, because et demie adds half an hour."
         },
         {
           "ask": "\"Il est huit heures et demie.\" What time is it?",
           "answer": "8:30",
-          "distractors": ["8:15", "8:45", "9:30"]
+          "distractors": ["8:15", "8:45", "9:30"],
+          "whyRight": "Huit heures is eight o'clock, and et demie means \"and a half\". Half past eight is 8:30.",
+          "whyNot": "8:15 would be huit heures et quart, and 8:45 would be neuf heures moins le quart. 9:30 would be neuf heures et demie, with neuf instead of huit."
         },
         {
           "ask": "\"Il est dix heures et quart.\" What time is it?",
           "answer": "10:15",
-          "distractors": ["10:45", "10:30", "11:15"]
+          "distractors": ["10:45", "10:30", "11:15"],
+          "whyRight": "Dix heures is ten o'clock, and et quart means \"and a quarter\". A quarter of an hour is 15 minutes, so it is 10:15.",
+          "whyNot": "10:45 would be onze heures moins le quart, and 10:30 would be dix heures et demie. 11:15 would be onze heures et quart, with onze instead of dix."
         },
         {
           "ask": "\"Il est cinq heures moins le quart.\" What time is it?",
           "answer": "4:45",
-          "distractors": ["5:45", "5:15", "4:15"]
+          "distractors": ["5:45", "5:15", "4:15"],
+          "whyRight": "Moins le quart means \"minus the quarter\", so you take 15 minutes away from five o'clock. That gives quarter to five, or 4:45.",
+          "whyNot": "5:45 would be six heures moins le quart, as it is quarter to six. 5:15 would be cinq heures et quart, and 4:15 would be quatre heures et quart, because et adds time and moins takes it away."
         },
         {
           "ask": "\"Il est midi.\" What time is it?",
           "answer": "Midday",
-          "distractors": ["Midnight", "12:30", "1:00"]
+          "distractors": ["Midnight", "12:30", "1:00"],
+          "whyRight": "Midi means midday, or twelve noon. The mi- means middle and the -di comes from the Latin for day, the same ending as in lundi and mardi.",
+          "whyNot": "Midnight is minuit, which contains nuit, the word for night. 12:30 in the day would be midi et demi, and 1:00 would be une heure."
         },
         {
           "ask": "\"Il est minuit.\" What time is it?",
           "answer": "Midnight",
-          "distractors": ["Midday", "11:00", "12:30"]
+          "distractors": ["Midday", "11:00", "12:30"],
+          "whyRight": "Minuit is made from mi-, meaning middle, and nuit, meaning night. So it is the middle of the night, 12 o'clock.",
+          "whyNot": "Midday is midi, which ends in -di for day. 11:00 would be onze heures, and 12:30 at night would be minuit et demi."
         },
         {
           "ask": "What does \"Quelle heure est-il ?\" mean?",
           "answer": "What time is it?",
-          "distractors": ["How old are you?", "What day is it?", "Where is it?"]
+          "distractors": [
+            "How old are you?",
+            "What day is it?",
+            "Where is it?"
+          ],
+          "whyRight": "Quelle means which or what, and heure means hour or time. So the question asks \"What hour is it?\", and you answer with Il est and the time.",
+          "whyNot": "How old are you is Quel âge as-tu ? What day is it is Quel jour est-on ? Where is it is Où est-ce ?, so each one has a different key word."
         },
         {
           "ask": "\"Il est sept heures vingt.\" What time is it?",
           "answer": "7:20",
-          "distractors": ["7:40", "8:20", "7:12"]
+          "distractors": ["7:40", "8:20", "7:12"],
+          "whyRight": "Sept heures is seven o'clock. Vingt means twenty, and French simply adds the minutes after the hour, so it is 7:20.",
+          "whyNot": "7:40 would be huit heures moins vingt, and 8:20 would be huit heures vingt. 7:12 would be sept heures douze, because douze is twelve."
         },
         {
           "ask": "\"Il est neuf heures moins dix.\" What time is it?",
           "answer": "8:50",
-          "distractors": ["9:10", "9:50", "8:10"]
+          "distractors": ["9:10", "9:50", "8:10"],
+          "whyRight": "Moins means minus, so you take ten minutes away from nine o'clock. Ten to nine is 8:50.",
+          "whyNot": "9:10 would be neuf heures dix, without moins. 9:50 would be dix heures moins dix, and 8:10 would be huit heures dix."
         }
       ]
     },
@@ -74,47 +96,65 @@
         {
           "ask": "Clue: on achète du pain et des croissants ici. What am I?",
           "answer": "la boulangerie",
-          "distractors": ["la piscine", "la bibliothèque", "la gare"]
+          "distractors": ["la piscine", "la bibliothèque", "la gare"],
+          "whyRight": "On achète means \"people buy\", and du pain is bread. A bakery is la boulangerie, where le boulanger, the baker, works.",
+          "whyNot": "La piscine is the swimming pool and la bibliothèque is the library. La gare is the railway station, where you catch a train."
         },
         {
           "ask": "Clue: on nage ici. What am I?",
           "answer": "la piscine",
-          "distractors": ["la gare", "la poste", "la boulangerie"]
+          "distractors": ["la gare", "la poste", "la boulangerie"],
+          "whyRight": "On nage means \"people swim\", from the verb nager. The place for swimming is la piscine, the swimming pool.",
+          "whyNot": "La gare is the railway station and la poste is the post office. La boulangerie is the bakery, where you buy bread."
         },
         {
           "ask": "Clue: on prend le train ici. What am I?",
           "answer": "la gare",
-          "distractors": ["le cinéma", "l'église", "le musée"]
+          "distractors": ["le cinéma", "l'église", "le musée"],
+          "whyRight": "On prend le train means \"people take the train\". You do that at la gare, the railway station.",
+          "whyNot": "Le cinéma is where you see films, and l'église is the church. Le musée is the museum."
         },
         {
           "ask": "Clue: on emprunte des livres ici. What am I?",
           "answer": "la bibliothèque",
-          "distractors": ["la librairie", "la boulangerie", "la piscine"]
+          "distractors": ["la librairie", "la boulangerie", "la piscine"],
+          "whyRight": "On emprunte means \"people borrow\", and des livres are books. You borrow books from la bibliothèque, the library.",
+          "whyNot": "La librairie is a false friend, because it looks like library but means a bookshop, where you buy books. La boulangerie is the bakery and la piscine is the swimming pool."
         },
         {
           "ask": "Clue: on regarde des films ici. What am I?",
           "answer": "le cinéma",
-          "distractors": ["le marché", "la gare", "le château"]
+          "distractors": ["le marché", "la gare", "le château"],
+          "whyRight": "On regarde des films means \"people watch films\". The place for that is le cinéma, a cognate that is almost the same in English.",
+          "whyNot": "Le marché is the market and la gare is the railway station. Le château is the castle."
         },
         {
           "ask": "Clue: on envoie des lettres ici. What am I?",
           "answer": "la poste",
-          "distractors": ["la gare", "le stade", "l'hôpital"]
+          "distractors": ["la gare", "le stade", "l'hôpital"],
+          "whyRight": "On envoie means \"people send\", and des lettres are letters. You send them from la poste, the post office.",
+          "whyNot": "La gare is the railway station, and le stade is the stadium, where matches are played. L'hôpital is the hospital."
         },
         {
           "ask": "Clue: les médecins travaillent ici. What am I?",
           "answer": "l'hôpital",
-          "distractors": ["l'école", "le parc", "la piscine"]
+          "distractors": ["l'école", "le parc", "la piscine"],
+          "whyRight": "Les médecins are doctors, and travaillent means work. Doctors work in l'hôpital, where the circumflex on the ô marks an s that survives in the English word hospital.",
+          "whyNot": "L'école is the school, where teachers work. Le parc is the park and la piscine is the swimming pool. Médecins looks like medicines, but it names the people."
         },
         {
           "ask": "Clue: on regarde des matchs de foot ici. What am I?",
           "answer": "le stade",
-          "distractors": ["la plage", "le cinéma", "la poste"]
+          "distractors": ["la plage", "le cinéma", "la poste"],
+          "whyRight": "On regarde des matchs de foot means \"people watch football matches\". They are played at le stade, the stadium.",
+          "whyNot": "La plage is the beach and la poste is the post office. Le cinéma is a place where you watch things too, but they are films and not live matches."
         },
         {
           "ask": "Clue: on achète des fruits et des légumes dehors ici. What am I?",
           "answer": "le marché",
-          "distractors": ["la gare", "la piscine", "l'église"]
+          "distractors": ["la gare", "la piscine", "l'église"],
+          "whyRight": "Des fruits et des légumes are fruit and vegetables, and dehors means outside. An outdoor place that sells them is le marché, the market.",
+          "whyNot": "La gare is the railway station and la piscine is the swimming pool. L'église is the church, so none of these is a place for buying food."
         }
       ]
     },
@@ -132,53 +172,73 @@
         {
           "ask": "Paris est la capitale de la France.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The sentence says that Paris is the capital of France. The French government is based there, and it is the country's largest city.",
+          "whyNot": "France has other big cities to think of, such as Lyon and Marseille, but neither is the capital. La capitale means the capital city, so the sentence is correct."
         },
         {
           "ask": "On parle français au Québec, au Canada.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The sentence says that people speak French in Quebec, in Canada. French is the official language of that province, because French settlers arrived there in the seventeenth century.",
+          "whyNot": "Much of Canada mainly speaks English, which might make this seem unlikely. In Quebec, though, most people speak French as their first language."
         },
         {
           "ask": "La tour Eiffel est à Londres.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "eiffel-tower"
+          "model": "eiffel-tower",
+          "whyRight": "The sentence says that the Eiffel Tower is in London, because Londres is the French name for London. The tower is really in Paris, where it was built for a world fair in 1889.",
+          "whyNot": "Londres can be a tricky word if you do not recognise it as London. The sentence would be right if it said La tour Eiffel est à Paris."
         },
         {
           "ask": "Le drapeau français est bleu, blanc et rouge.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The sentence says that the French flag is blue, white and red. It is called le tricolore, which means \"three-coloured\", and it has three vertical stripes.",
+          "whyNot": "Several flags have three stripes, so they are easy to muddle. Italy's is green, white and red, but bleu, blanc et rouge are the colours of France."
         },
         {
           "ask": "On parle français en Belgique et en Suisse.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The sentence says that people speak French in Belgium and Switzerland. Both countries have several official languages, and French is one of them in each.",
+          "whyNot": "It is easy to think that French belongs only to France. In fact many Belgians speak Dutch and many Swiss people speak German, but millions in both countries speak French."
         },
         {
           "ask": "Le 14 juillet est la fête nationale française.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The sentence says that 14 July is the French national holiday. It recalls the storming of the Bastille prison in 1789, at the start of the French Revolution, so in English it is called Bastille Day.",
+          "whyNot": "Une fête nationale is a national day, not just any party. France celebrates its own on le 14 juillet with parades and fireworks, so the sentence is correct."
         },
         {
           "ask": "La capitale de la Belgique est Paris.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The sentence says that the capital of Belgium is Paris. Paris is the capital of France, and the capital of Belgium is Brussels, or Bruxelles in French.",
+          "whyNot": "La Belgique means Belgium, which is a neighbour of France but a separate country. People speak French in both, but they do not share a capital."
         },
         {
           "ask": "Le français est une langue officielle au Sénégal.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The sentence says that French is an official language in Senegal. Senegal, in West Africa, was once ruled by France, and French stayed in use in schools and government after it became independent.",
+          "whyNot": "Many people in Senegal speak Wolof in daily life, but that does not mean French is absent there. French is spoken in many African countries as well as in Europe."
         },
         {
           "ask": "La Seine est une montagne.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Une montagne is a mountain, but la Seine is a river. It flows through Paris and out into the English Channel.",
+          "whyNot": "The sentence would be true if it said la Seine est un fleuve, which means a river that flows into the sea. Montagne looks like mountain, so the English word is a helpful clue."
         },
         {
           "ask": "Le mont Blanc est une rivière.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Une rivière is a river, but le mont Blanc is a mountain in the Alps. Its name means \"white mountain\", because snow covers the top all year.",
+          "whyNot": "The sentence would be true if it said le mont Blanc est une montagne. The word mont is a clue too, because it is related to mount and mountain."
         }
       ]
     },
@@ -197,50 +257,68 @@
           "ask": "I rhyme with \"gâteau\" and I float on water. What am I?",
           "answer": "un bateau",
           "distractors": ["un avion", "un train", "une voiture"],
-          "model": "boat"
+          "model": "boat",
+          "whyRight": "Gâteau and bateau both end in -eau, which sounds like \"oh\". Un bateau is a boat, which floats on water.",
+          "whyNot": "Un avion is a plane, which flies, and un train is a train, which runs on rails. Une voiture is a car, and none of these three ends with the \"oh\" sound."
         },
         {
           "ask": "I end in -tion, said like \"see-on\", and I mean swimming. What am I?",
           "answer": "la natation",
-          "distractors": ["la piscine", "la station", "la gare"]
+          "distractors": ["la piscine", "la station", "la gare"],
+          "whyRight": "La natation is the noun for swimming, and it ends in -tion. It is linked to the verb nager, to swim.",
+          "whyNot": "La station also ends in -tion, but it means a station, such as one on the metro. La piscine is the pool where you swim, and la gare is a railway station."
         },
         {
           "ask": "I have the \"oi\" sound and I shine in the night sky. What am I?",
           "answer": "une étoile",
           "distractors": ["la lune", "le soleil", "un nuage"],
-          "model": "star"
+          "model": "star",
+          "whyRight": "Une étoile is a star, and the letters oi in the middle sound like \"wa\". Stars shine in the night sky, so both clues fit.",
+          "whyNot": "La lune is the moon, which is in the night sky but has no oi sound. Le soleil is the sun, with the letters ei instead, and un nuage is a cloud."
         },
         {
           "ask": "My c has a cedilla (ç), so it sounds like s. I mean lesson. What am I?",
           "answer": "une leçon",
-          "distractors": ["un livre", "une école", "une règle"]
+          "distractors": ["un livre", "une école", "une règle"],
+          "whyRight": "Une leçon is a lesson. The cedilla under the c makes it sound like s, because a c before o would normally sound like k.",
+          "whyNot": "Un livre is a book and une règle is a ruler or a rule, and neither contains a c. Une école is a school, where the c has no cedilla and sounds like k."
         },
         {
           "ask": "I have the \"ou\" sound and I mean red. What am I?",
           "answer": "rouge",
-          "distractors": ["rose", "vert", "noir"]
+          "distractors": ["rose", "vert", "noir"],
+          "whyRight": "Rouge means red, and the letters ou in the middle sound like \"oo\".",
+          "whyNot": "Rose starts with the same letters but means pink and has an \"oh\" sound. Vert means green, and noir means black, with the oi sound \"wa\"."
         },
         {
           "ask": "My x at the end is silent and I mean two. What am I?",
           "answer": "deux",
-          "distractors": ["dix", "douze", "trois"]
+          "distractors": ["dix", "douze", "trois"],
+          "whyRight": "Deux means two, and its x is silent, so it rhymes with bleu. The x is only heard, as a z sound, when the next word starts with a vowel, as in deux amis.",
+          "whyNot": "Dix ends in x too, but it means ten and the x sounds like s when you say it alone. Douze means twelve and trois means three, and neither has an x."
         },
         {
           "ask": "I have the \"an\" sound spelt \"en\", and I mean child. What am I?",
           "answer": "un enfant",
           "distractors": ["un garçon", "une fille", "un bébé"],
-          "model": "child"
+          "model": "child",
+          "whyRight": "Un enfant means a child. The en at the start and the an near the end make the same nasal sound, which passes partly through the nose.",
+          "whyNot": "Un garçon is a boy, whose nasal sound is on, and une fille is a girl. Un bébé is a baby. These are all young people, but only enfant has the sound spelt en."
         },
         {
           "ask": "My h is silent and I am a place to stay on holiday. What am I?",
           "answer": "un hôtel",
           "distractors": ["une maison", "une gare", "un château"],
-          "model": "hotel"
+          "model": "hotel",
+          "whyRight": "Un hôtel is a place to stay on holiday. The h is silent, so it begins with the \"oh\" sound, and the circumflex on the ô marks a lost s, as in the English word hostel.",
+          "whyNot": "Une maison is a house and une gare is a railway station. Un château is a castle, where the h is part of the ch sound rather than a silent letter at the start."
         },
         {
           "ask": "My d at the end is silent and I mean big. What am I?",
           "answer": "grand",
-          "distractors": ["petit", "gros", "long"]
+          "distractors": ["petit", "gros", "long"],
+          "whyRight": "Grand means big or tall, and you stop before the final d. You do hear the d in the feminine form grande.",
+          "whyNot": "Petit means small, and its silent letter is t. Gros can also mean big, in the sense of fat or large, but it ends in a silent s. Long means long, and its silent letter is g."
         }
       ]
     },
@@ -258,12 +336,16 @@
         {
           "ask": "Finish the line: \"Une souris verte qui courait dans l'…\"",
           "answer": "herbe",
-          "distractors": ["eau", "huile", "maison"]
+          "distractors": ["eau", "huile", "maison"],
+          "whyRight": "The line says \"a green mouse who was running in the grass\". Herbe is grass, and l' is used because the h is silent.",
+          "whyNot": "Eau is water and huile is oil, and both come later in the rhyme when the mouse is dipped in them. Maison is a house, and it could not follow l' because it starts with m."
         },
         {
           "ask": "In \"Une souris verte\", what colour is the mouse?",
           "answer": "green",
-          "distractors": ["grey", "white", "brown"]
+          "distractors": ["grey", "white", "brown"],
+          "whyRight": "Verte is the feminine form of vert, which means green. It has an e because souris is a feminine noun.",
+          "whyNot": "Grey would be grise, white would be blanche and brown would be marron. A real mouse is often one of those colours, which makes a green one funny."
         },
         {
           "ask": "\"Qui courait dans l'herbe\" tells us the mouse was …",
@@ -272,27 +354,37 @@
             "sleeping in grass",
             "eating grass",
             "swimming in water"
-          ]
+          ],
+          "whyRight": "Courait is a past tense form of courir, to run, and it means \"was running\". Dans l'herbe means \"in the grass\".",
+          "whyNot": "Sleeping would be dormait and eating would be mangeait. Swimming in water would be nageait dans l'eau, so both the verb and the place would change."
         },
         {
           "ask": "\"Je l'attrape par la queue.\" I catch the mouse by its …",
           "answer": "tail",
-          "distractors": ["ear", "nose", "paw"]
+          "distractors": ["ear", "nose", "paw"],
+          "whyRight": "La queue means the tail, and par la queue means \"by the tail\". The English word queue comes from it, because a line of people is long and thin like a tail.",
+          "whyNot": "An ear is une oreille and a nose is un nez. A paw is une patte, so none of those is the word used in the line."
         },
         {
           "ask": "\"Je la montre à ces messieurs.\" I show the mouse to …",
           "answer": "these gentlemen",
-          "distractors": ["these ladies", "my mum", "the cats"]
+          "distractors": ["these ladies", "my mum", "the cats"],
+          "whyRight": "Messieurs is the plural of monsieur, which means sir or gentleman. Ces means these, so the line says \"I show it to these gentlemen\".",
+          "whyNot": "These ladies would be ces dames, and my mum would be ma maman. The cats would be les chats, but there are no cats in the rhyme."
         },
         {
           "ask": "\"Trempez-la dans l'huile, trempez-la dans l'eau.\" Dip it in …",
           "answer": "oil and water",
-          "distractors": ["milk and soup", "oil and milk", "water and juice"]
+          "distractors": ["milk and soup", "oil and milk", "water and juice"],
+          "whyRight": "L'huile is oil and l'eau is water. Trempez-la means \"dip her\", where la stands for the mouse, a feminine noun.",
+          "whyNot": "Milk is le lait, soup is la soupe and juice is le jus, and none of these appears in the rhyme. Each wrong pair has at least one of those words in it."
         },
         {
           "ask": "At the end the mouse becomes \"un escargot tout chaud\". That is …",
           "answer": "a hot snail",
-          "distractors": ["a cold snail", "a hot snack", "a green frog"]
+          "distractors": ["a cold snail", "a hot snack", "a green frog"],
+          "whyRight": "Un escargot is a snail, and chaud means hot. Tout adds emphasis here, so tout chaud means something like \"nice and hot\".",
+          "whyNot": "A cold snail would be un escargot froid. A snack would be un goûter or un casse-croûte, and a green frog would be une grenouille verte."
         },
         {
           "ask": "Which pair of words from the rhyme rhyme with each other?",
@@ -301,7 +393,9 @@
             "souris and herbe",
             "huile and queue",
             "verte and eau"
-          ]
+          ],
+          "whyRight": "Rhymes depend on sounds, not spellings. Eau sounds like \"oh\", and chaud is said \"shoh\" with a silent d, so the two words rhyme.",
+          "whyNot": "Souris ends in an \"ee\" sound, but herbe ends in a b sound. Huile ends in an l sound, whereas queue has the sound in bleu. Verte ends in a t sound, which does not match the \"oh\" of eau."
         },
         {
           "ask": "Why is \"verte\" spelt with an e at the end in \"une souris verte\"?",
@@ -310,7 +404,9 @@
             "souris is plural",
             "it is a verb",
             "it rhymes better"
-          ]
+          ],
+          "whyRight": "In French, an adjective agrees with its noun, which means that it matches its gender and number. Souris is feminine, as une shows, so vert gains an e.",
+          "whyNot": "Souris ends in s even when there is only one mouse, and a plural adjective would be vertes. Verte is an adjective and not a verb, and the extra e follows a grammar rule, not the rhyme."
         }
       ]
     },
@@ -328,52 +424,72 @@
         {
           "ask": "Use \"aller\": \"Je … au cinéma.\"",
           "answer": "vais",
-          "distractors": ["vas", "va", "allons"]
+          "distractors": ["vas", "va", "allons"],
+          "whyRight": "Aller, to go, is an irregular verb, so its forms must be learnt. With je it is vais, so Je vais au cinéma means \"I am going to the cinema\".",
+          "whyNot": "Vas goes with tu, and va goes with il, elle or on. Allons goes with nous."
         },
         {
           "ask": "Use \"aller\": \"Tu … à la piscine ?\"",
           "answer": "vas",
-          "distractors": ["vais", "va", "allez"]
+          "distractors": ["vais", "va", "allez"],
+          "whyRight": "Aller is irregular, and its form with tu is vas. The s is silent but it is still needed, as it is with most tu forms.",
+          "whyNot": "Vais goes with je, and va goes with il, elle or on. Allez is also used for you, but only with vous."
         },
         {
           "ask": "Use \"aller\": \"Nous … au parc.\"",
           "answer": "allons",
-          "distractors": ["allez", "vont", "va"]
+          "distractors": ["allez", "vont", "va"],
+          "whyRight": "With nous, aller becomes allons, which has the usual -ons ending. So Nous allons au parc means \"We are going to the park\".",
+          "whyNot": "Allez goes with vous, and vont goes with ils or elles. Va goes with il, elle or on."
         },
         {
           "ask": "Use \"aller\": \"Ils … à l'école.\"",
           "answer": "vont",
-          "distractors": ["va", "allons", "vais"]
+          "distractors": ["va", "allons", "vais"],
+          "whyRight": "Aller is irregular, and its form with ils is vont. So Ils vont à l'école means \"They go to school\".",
+          "whyNot": "Va is for one person, with il, elle or on. Allons goes with nous and vais goes with je."
         },
         {
           "ask": "Use \"faire\": \"Je … du vélo.\"",
           "answer": "fais",
-          "distractors": ["fait", "faisons", "font"]
+          "distractors": ["fait", "faisons", "font"],
+          "whyRight": "Faire, to do or make, is irregular, and its form with je is fais. Je fais du vélo means \"I go cycling\", or word for word \"I do some cycling\".",
+          "whyNot": "Fait sounds the same, but it goes with il, elle or on. Faisons goes with nous, and font goes with ils or elles."
         },
         {
           "ask": "Use \"faire\": \"Vous … vos devoirs ?\"",
           "answer": "faites",
-          "distractors": ["faisez", "font", "faisons"]
+          "distractors": ["faisez", "font", "faisons"],
+          "whyRight": "Faire is irregular, and its form with vous is faites, not the regular ending -ez. The question means \"Do you do your homework?\" or \"Are you doing your homework?\"",
+          "whyNot": "Faisez follows the usual -ez pattern, but French does not use it with faire. Font goes with ils or elles, and faisons goes with nous."
         },
         {
           "ask": "Use \"faire\": \"Elle … de la natation.\"",
           "answer": "fait",
-          "distractors": ["fais", "font", "faites"]
+          "distractors": ["fais", "font", "faites"],
+          "whyRight": "Faire is irregular, and its form with elle is fait. Elle fait de la natation means \"She goes swimming\".",
+          "whyNot": "Fais sounds the same, but it goes with je or tu. Font goes with ils or elles for more than one person, and faites goes with vous."
         },
         {
           "ask": "Use \"faire\": \"Nous … un gâteau.\"",
           "answer": "faisons",
-          "distractors": ["faites", "font", "fais"]
+          "distractors": ["faites", "font", "fais"],
+          "whyRight": "With nous, faire becomes faisons. So Nous faisons un gâteau means \"We are making a cake\", because faire can mean to make as well as to do.",
+          "whyNot": "Faites goes with vous, and font goes with ils or elles. Fais goes with je or tu."
         },
         {
           "ask": "Use \"aller\": \"On … à la plage.\"",
           "answer": "va",
-          "distractors": ["vont", "allons", "vais"]
+          "distractors": ["vont", "allons", "vais"],
+          "whyRight": "On often means we in everyday French, but it always takes the same verb form as il and elle. For aller that form is va, so On va à la plage means \"We are going to the beach\".",
+          "whyNot": "Allons would be right with nous, which also means we, so that is an easy mix-up. Vont goes with ils or elles, and vais goes with je."
         },
         {
           "ask": "Use \"faire\": \"Ils … du ski.\"",
           "answer": "font",
-          "distractors": ["faisent", "fait", "vont"]
+          "distractors": ["faisent", "fait", "vont"],
+          "whyRight": "Faire is irregular, and its form with ils is font. So Ils font du ski means \"They go skiing\".",
+          "whyNot": "Faisent adds the regular -ent ending, but French does not use it with faire. Fait goes with il, elle or on, and vont goes with ils but comes from aller, to go."
         }
       ]
     },
@@ -391,22 +507,30 @@
         {
           "ask": "In \"Dans ma ville, il y a un parc.\", what does \"il y a\" mean?",
           "answer": "there is",
-          "distractors": ["he has", "it is", "I have"]
+          "distractors": ["he has", "it is", "I have"],
+          "whyRight": "Il y a is a fixed phrase that means \"there is\" or \"there are\". So the sentence says \"In my town there is a park\".",
+          "whyNot": "Word for word it contains il a, which means \"he has\", but the y changes the meaning. It is would be c'est or il est, and I have would be j'ai."
         },
         {
           "ask": "Fill the gap for \"beautiful\": \"C'est une ville très …\"",
           "answer": "belle",
-          "distractors": ["beau", "bel", "belles"]
+          "distractors": ["beau", "bel", "belles"],
+          "whyRight": "Ville is feminine and singular, so it needs the feminine singular form of beau. That form is irregular: belle.",
+          "whyNot": "Beau is for masculine nouns, and bel is used before a masculine noun that starts with a vowel sound, as in un bel hôtel. Belles is feminine too, but it is plural."
         },
         {
           "ask": "\"Mon village est petit et calme.\" The village is …",
           "answer": "small and quiet",
-          "distractors": ["big and noisy", "small and busy", "old and quiet"]
+          "distractors": ["big and noisy", "small and busy", "old and quiet"],
+          "whyRight": "Petit means small and calme means calm or quiet. Both adjectives describe mon village, my village.",
+          "whyNot": "Big and noisy would be grand et bruyant. Busy or lively would be animé, and old would be vieux, so each wrong answer changes at least one adjective."
         },
         {
           "ask": "\"Il n'y a pas de cinéma.\" This means there is …",
           "answer": "no cinema",
-          "distractors": ["a cinema", "a big cinema", "two cinemas"]
+          "distractors": ["a cinema", "a big cinema", "two cinemas"],
+          "whyRight": "Il y a means \"there is\", and n' with pas makes it negative. After a negative, un changes to de, so it is pas de cinéma.",
+          "whyNot": "A cinema would be Il y a un cinéma, and a big one would be un grand cinéma. Two cinemas would be deux cinémas, and none of those sentences would contain n' and pas."
         },
         {
           "ask": "\"La plage est près de la maison.\" The beach is …",
@@ -415,12 +539,16 @@
             "far from the house",
             "in the house",
             "behind the house"
-          ]
+          ],
+          "whyRight": "Près de means \"near\". So the sentence says \"The beach is near the house\".",
+          "whyNot": "Far from is loin de, the opposite. In is dans and behind is derrière, so each of these would use a different preposition."
         },
         {
           "ask": "\"Le château est vieux.\" The castle is …",
           "answer": "old",
-          "distractors": ["new", "big", "pretty"]
+          "distractors": ["new", "big", "pretty"],
+          "whyRight": "Vieux means old. It has the masculine form because le château, the castle, is a masculine noun.",
+          "whyNot": "New would be nouveau or neuf, and big would be grand. Pretty would be joli."
         },
         {
           "ask": "Which is right for \"a big house\"?",
@@ -430,7 +558,9 @@
             "un grand maison",
             "une grand maison"
           ],
-          "model": "house"
+          "model": "house",
+          "whyRight": "Maison is feminine, so it needs une and the feminine form grande. Grand is one of the adjectives that normally go before the noun.",
+          "whyNot": "Une maison grande has the adjective after the noun. Un grand maison treats maison as masculine, and une grand maison forgets the feminine e."
         },
         {
           "ask": "Which is right for \"an old church\"?",
@@ -440,17 +570,23 @@
             "une église vieux",
             "une vieux église"
           ],
-          "model": "church"
+          "model": "church",
+          "whyRight": "Église is feminine, so it needs une and vieille, the irregular feminine form of vieux. Vieux is one of the adjectives that go before the noun.",
+          "whyNot": "Un vieux église treats the noun as masculine, and une vieux église mixes a feminine article with a masculine adjective. Une église vieux also has the masculine form, and it puts the adjective after the noun."
         },
         {
           "ask": "Which word makes \"La ville est …\" mean \"The town is lively\"?",
           "answer": "animée",
-          "distractors": ["animé", "calme", "petite"]
+          "distractors": ["animé", "calme", "petite"],
+          "whyRight": "Animée means lively and is related to the English word animated. Ville is feminine, so the adjective needs an extra e.",
+          "whyNot": "Animé is the masculine form, so it does not agree with la ville. Calme means quiet, which is nearly the opposite, and petite means small."
         },
         {
           "ask": "\"Il y a beaucoup de magasins.\" There are …",
           "answer": "lots of shops",
-          "distractors": ["a few shops", "no shops", "big shops"]
+          "distractors": ["a few shops", "no shops", "big shops"],
+          "whyRight": "Beaucoup de means \"a lot of\" or \"many\", and magasins are shops. Magasin looks like magazine, but it is a false friend.",
+          "whyNot": "A few shops would be quelques magasins, and no shops would be pas de magasins. Big shops would be de grands magasins, which describes size and not number."
         }
       ]
     },
@@ -472,7 +608,9 @@
             "Where are you from?",
             "How much is it?",
             "Are you ready?"
-          ]
+          ],
+          "whyRight": "Vous désirez ? is a polite question used by waiters and shopkeepers. Word for word it is \"You desire?\", so they are asking what you would like.",
+          "whyNot": "Where are you from is D'où venez-vous ? How much is it is C'est combien ? Are you ready is Vous êtes prêts ?, which a waiter might also ask but in different words."
         },
         {
           "ask": "You want to order a hot chocolate. What do you say?",
@@ -482,22 +620,30 @@
             "Une chocolat chaud.",
             "Un café chaud."
           ],
-          "model": "hot-chocolate"
+          "model": "hot-chocolate",
+          "whyRight": "Chocolat is masculine, so it takes un, and chaud, which means hot, follows the noun. The adjective stays masculine, with no extra e.",
+          "whyNot": "Un chocolat froid is a cold chocolate drink. Une chocolat chaud uses the feminine article with a masculine noun, and un café chaud is a hot coffee."
         },
         {
           "ask": "\"Pouvez-vous répéter, s'il vous plaît ?\" asks the person to …",
           "answer": "say it again",
-          "distractors": ["go away", "pay the bill", "sit down"]
+          "distractors": ["go away", "pay the bill", "sit down"],
+          "whyRight": "Pouvez-vous means \"can you\", and répéter is like the English word repeat. It is a very useful sentence when you have not understood something.",
+          "whyNot": "Go away would be allez-vous-en, and sit down would be asseyez-vous. Asking someone to pay the bill would use payer l'addition."
         },
         {
           "ask": "What does \"Je ne comprends pas.\" mean?",
           "answer": "I don't understand.",
-          "distractors": ["I don't know.", "I can't hear.", "I don't like it."]
+          "distractors": ["I don't know.", "I can't hear.", "I don't like it."],
+          "whyRight": "Comprends comes from comprendre, to understand, which is related to the English word comprehend. Ne and pas around the verb make it negative.",
+          "whyNot": "I don't know is Je ne sais pas, and I can't hear is Je n'entends pas. I don't like it is Je n'aime pas ça, so only the verb in the middle changes each time."
         },
         {
           "ask": "What does \"C'est combien ?\" mean?",
           "answer": "How much is it?",
-          "distractors": ["What is it?", "Where is it?", "Is it big?"]
+          "distractors": ["What is it?", "Where is it?", "Is it big?"],
+          "whyRight": "Combien means how much or how many, and c'est means \"it is\". You use the question to find out a price.",
+          "whyNot": "What is it is Qu'est-ce que c'est ? and where is it is Où est-ce ? Is it big would be C'est grand ?"
         },
         {
           "ask": "Your friend says \"Le tennis, c'est génial !\" Which reply disagrees?",
@@ -506,7 +652,9 @@
             "Oui, c'est super !",
             "Moi aussi, j'adore !",
             "Oui, c'est génial."
-          ]
+          ],
+          "whyRight": "Génial means great, so your friend likes tennis. Non, c'est ennuyeux means \"No, it's boring\", which gives the opposite opinion.",
+          "whyNot": "Oui, c'est super means \"Yes, it's great\", and Oui, c'est génial repeats your friend's opinion. Moi aussi, j'adore means \"Me too, I love it\", so all three of them agree."
         },
         {
           "ask": "Which question asks for someone's opinion?",
@@ -515,7 +663,9 @@
             "Tu as quel âge ?",
             "Où est le parc ?",
             "C'est combien ?"
-          ]
+          ],
+          "whyRight": "Tu aimes le sport ? means \"Do you like sport?\" The verb aimer, to like, asks about someone's feelings, so the answer is an opinion.",
+          "whyNot": "Tu as quel âge ? asks how old you are, and Où est le parc ? asks where the park is. C'est combien ? asks for a price, so all three want facts."
         },
         {
           "ask": "What does \"Comment dit-on « dog » en français ?\" ask?",
@@ -524,7 +674,9 @@
             "What is a dog?",
             "Do you have a dog?",
             "Where is the dog?"
-          ]
+          ],
+          "whyRight": "Comment means how, and dit-on means \"does one say\". So it asks how to say the English word dog in French, and the reply would be un chien.",
+          "whyNot": "What is a dog would be Qu'est-ce qu'un chien ? Do you have a dog would be As-tu un chien ? Where is the dog would be Où est le chien ?"
         },
         {
           "ask": "What does \"Qu'est-ce que ça veut dire ?\" mean?",
@@ -533,7 +685,9 @@
             "What do you want?",
             "What is your name?",
             "What time is it?"
-          ]
+          ],
+          "whyRight": "Vouloir dire means \"to mean\", although word for word it is \"to want to say\". So the question asks for the meaning of a word or phrase.",
+          "whyNot": "What do you want is Qu'est-ce que tu veux ?, which also uses vouloir, so it is easy to confuse. What is your name is Comment t'appelles-tu ? and what time is it is Quelle heure est-il ?"
         }
       ]
     },
@@ -555,7 +709,9 @@
             "Je joue ne pas.",
             "Je pas joue ne.",
             "Ne je joue pas."
-          ]
+          ],
+          "whyRight": "To make a sentence negative, ne goes before the verb and pas goes after it. The subject je stays at the front, which gives Je ne joue pas, \"I don't play\".",
+          "whyNot": "Je joue ne pas puts both parts after the verb. Je pas joue ne has them the wrong way round, and Ne je joue pas puts ne before the subject instead of before the verb."
         },
         {
           "ask": "Make it negative: \"Il mange.\"",
@@ -564,7 +720,9 @@
             "Il mange ne pas.",
             "Il ne pas mange.",
             "Il pas mange."
-          ]
+          ],
+          "whyRight": "Ne and pas wrap around the verb mange. So Il ne mange pas means \"He doesn't eat\" or \"He isn't eating\".",
+          "whyNot": "Il mange ne pas puts both parts after the verb, and Il ne pas mange puts both before it. Il pas mange leaves out ne and has pas in front of the verb."
         },
         {
           "ask": "Make it negative: \"Tu danses.\"",
@@ -573,7 +731,9 @@
             "Tu danses ne pas.",
             "Tu ne pas danses.",
             "Ne tu danses pas."
-          ]
+          ],
+          "whyRight": "Ne goes before the verb danses, and pas goes after it. So Tu ne danses pas means \"You don't dance\".",
+          "whyNot": "Tu danses ne pas puts both parts after the verb, and Tu ne pas danses puts both before it. Ne tu danses pas moves ne in front of the subject."
         },
         {
           "ask": "Make it negative: \"J'aime le thé.\"",
@@ -582,7 +742,9 @@
             "Je aime pas le thé",
             "Je n'aime le thé pas",
             "Ne j'aime pas le thé"
-          ]
+          ],
+          "whyRight": "The verb is aime, so ne goes before it and pas straight after it. Ne shortens to n' because aime begins with a vowel, and je is no longer next to the vowel, so it is written in full.",
+          "whyNot": "Je aime pas le thé leaves out n'. Je n'aime le thé pas puts pas after the noun instead of after the verb, and Ne j'aime pas le thé puts ne before the subject."
         },
         {
           "ask": "Make it negative: \"Il est grand.\"",
@@ -591,7 +753,9 @@
             "Il ne est pas grand.",
             "Il est ne pas grand.",
             "Il n'est grand pas."
-          ]
+          ],
+          "whyRight": "The verb is est, so ne goes before it and pas after it. Ne shortens to n' because est begins with a vowel, which gives Il n'est pas grand.",
+          "whyNot": "Il ne est pas grand forgets to shorten ne. Il est ne pas grand puts both parts after the verb, and Il n'est grand pas puts pas after the adjective."
         },
         {
           "ask": "What does \"Je ne parle pas allemand.\" mean?",
@@ -600,7 +764,9 @@
             "I speak German.",
             "I don't like German",
             "I don't learn German"
-          ]
+          ],
+          "whyRight": "Parle comes from parler, to speak, and allemand is German. Ne and pas make the verb negative, so it means \"I don't speak German\".",
+          "whyNot": "I speak German is Je parle allemand, without ne and pas. I don't like German would use n'aime pas, and I don't learn German would use n'apprends pas."
         },
         {
           "ask": "What does \"Il ne pleut pas.\" mean?",
@@ -609,7 +775,9 @@
             "It is raining.",
             "It isn't snowing.",
             "It isn't sunny."
-          ]
+          ],
+          "whyRight": "Il pleut means \"It is raining\", and ne and pas around the verb make it negative. So the sentence means that there is no rain.",
+          "whyNot": "It is raining would be Il pleut, without ne and pas. It isn't snowing is Il ne neige pas, and it isn't sunny is Il n'y a pas de soleil."
         },
         {
           "ask": "English adds \"don't\". Where do \"ne\" and \"pas\" go in French?",
@@ -618,12 +786,16 @@
             "before the verb",
             "after the verb",
             "at the very end"
-          ]
+          ],
+          "whyRight": "French uses two words where English uses one. Ne goes in front of the verb and pas goes behind it, like bread around a sandwich filling, as in Je ne joue pas.",
+          "whyNot": "Putting both words before the verb copies the position of don't in English. Putting both after it, or at the very end, separates ne from its usual place just in front of the verb."
         },
         {
           "ask": "Before a vowel, what does \"ne\" become?",
           "answer": "n'",
-          "distractors": ["na", "pas", "non"]
+          "distractors": ["na", "pas", "non"],
+          "whyRight": "French avoids two vowel sounds meeting, so ne drops its e before a vowel and gains an apostrophe. This is called elision, and you see it in Je n'aime pas.",
+          "whyNot": "Na is not a French negative word, because the e is dropped and not changed to a. Pas is the second half of the negative, and non means no as an answer to a question."
         },
         {
           "ask": "Make it negative: \"J'ai un chien.\"",
@@ -632,7 +804,9 @@
             "Je n'ai pas un chien",
             "Je n'ai un chien pas",
             "Je ne ai pas chien"
-          ]
+          ],
+          "whyRight": "N' goes before ai, and pas goes after it. After a negative, un usually changes to de, so the sentence becomes Je n'ai pas de chien.",
+          "whyNot": "Je n'ai pas un chien keeps un, which normally becomes de after pas. Je n'ai un chien pas puts pas in the wrong place, and Je ne ai pas chien forgets both the shortened n' and the word de."
         }
       ]
     },
@@ -650,12 +824,16 @@
         {
           "ask": "Which word means \"but\": \"J'aime le foot … je déteste le rugby.\"?",
           "answer": "mais",
-          "distractors": ["et", "parce que", "ou"]
+          "distractors": ["et", "parce que", "ou"],
+          "whyRight": "Mais means but, and it joins two contrasting ideas. Here the speaker likes football but hates rugby.",
+          "whyNot": "Et means and, which adds an idea without showing the contrast. Parce que means because and gives a reason, and ou means or, which offers a choice."
         },
         {
           "ask": "In \"… parce que c'est amusant\", what does \"parce que\" mean?",
           "answer": "because",
-          "distractors": ["but", "and", "so"]
+          "distractors": ["but", "and", "so"],
+          "whyRight": "Parce que is a conjunction, a joining word, that introduces a reason. So parce que c'est amusant means \"because it's fun\".",
+          "whyNot": "But is mais and and is et. So is donc, which introduces a result instead of a reason."
         },
         {
           "ask": "Which means \"I am going to the park\"?",
@@ -664,7 +842,9 @@
             "Je vais à le parc.",
             "Je suis au parc.",
             "Je va au parc."
-          ]
+          ],
+          "whyRight": "Aller becomes vais with je. À + le always joins up to make au, so \"to the park\" is au parc.",
+          "whyNot": "À le parc forgets to join the two words into au. Je suis au parc means \"I am at the park\", and va is the form for il, elle or on, not je."
         },
         {
           "ask": "Which means \"We are going to the pool\"? (on = we)",
@@ -673,7 +853,9 @@
             "On va au piscine.",
             "On vont à la piscine",
             "On est à la piscine"
-          ]
+          ],
+          "whyRight": "On takes the same verb form as il and elle, so aller becomes va. Piscine is feminine, so \"to the pool\" is à la piscine.",
+          "whyNot": "Au piscine uses the masculine form of \"to the\". On vont uses the verb form for ils or elles, and On est à la piscine means \"We are at the pool\"."
         },
         {
           "ask": "Which means \"My sister is funny\"?",
@@ -682,7 +864,9 @@
             "Mon sœur est drôle.",
             "Ma sœur a drôle.",
             "Ma sœur est drôles."
-          ]
+          ],
+          "whyRight": "Sœur is feminine, so \"my\" is ma. Est means is, and drôle means funny, with no s because there is only one sister.",
+          "whyNot": "Mon is for masculine nouns, or before a vowel sound, so it does not fit sœur. A means has, not is, and drôles has a plural s for just one sister."
         },
         {
           "ask": "Change \"Je joue au tennis.\" so it means \"He plays tennis\".",
@@ -691,7 +875,9 @@
             "Il jouent au tennis",
             "Il joues au tennis.",
             "Je joue au tennis."
-          ]
+          ],
+          "whyRight": "Je changes to il, which means he. The verb form with il is joue, which is spelt the same as with je.",
+          "whyNot": "Jouent goes with ils or elles, and joues goes with tu. Je joue au tennis is the first sentence unchanged, so it still means \"I play tennis\"."
         },
         {
           "ask": "Which means \"I have two brothers\"?",
@@ -700,7 +886,9 @@
             "J'ai deux frère.",
             "Je suis deux frères",
             "J'ai des deux frères"
-          ]
+          ],
+          "whyRight": "J'ai means \"I have\", and deux means two. More than one brother is plural, so frère needs an s.",
+          "whyNot": "J'ai deux frère is missing the plural s. Je suis deux frères means \"I am two brothers\", and des is not needed because deux already tells you how many."
         },
         {
           "ask": "Which means \"It's a big park\"?",
@@ -709,7 +897,9 @@
             "C'est un parc grand.",
             "C'est un grande parc",
             "Il est un grand parc"
-          ]
+          ],
+          "whyRight": "C'est means \"it is\" when it introduces a noun. Parc is masculine, so it takes un and grand, and grand goes before the noun.",
+          "whyNot": "C'est un parc grand has the adjective after the noun, and un grande parc uses the feminine form. Il est is not used before un and a noun like this, so French says c'est instead."
         },
         {
           "ask": "Which sentence uses \"et\" (and) correctly?",
@@ -718,7 +908,9 @@
             "Paul et Léa joue.",
             "Paul et Léa jouez.",
             "Paul est Léa jouent."
-          ]
+          ],
+          "whyRight": "Et joins two names, so the subject is plural: Paul and Léa together are they. The verb therefore takes the ils ending, which is -ent, giving jouent.",
+          "whyNot": "Joue is the form for one person, and jouez is the form for vous. Paul est Léa has est, which means is, instead of et. The two words sound alike, so check the spelling."
         }
       ]
     }

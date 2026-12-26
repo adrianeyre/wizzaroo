@@ -16,7 +16,9 @@
         {
           "ask": "Looking back at work to see what went well is called?",
           "answer": "Evaluating",
-          "distractors": ["Erasing", "Tracing", "Glazing"]
+          "distractors": ["Erasing", "Tracing", "Glazing"],
+          "whyRight": "Evaluating contains the word value. It means judging your work fairly: noticing which parts work well, which do not, and why.",
+          "whyNot": "Erasing means rubbing marks out. Tracing means copying lines through thin paper. Glazing means adding a shiny coat to pottery or a thin see-through layer of paint."
         },
         {
           "ask": "Which is the most helpful question when reviewing a sketch?",
@@ -25,37 +27,51 @@
             "Is it the biggest?",
             "Was it quick?",
             "Who has more pages?"
-          ]
+          ],
+          "whyRight": "This question makes you look closely at the sketch and gives you something to do next. That is how a review leads to stronger work.",
+          "whyNot": "Being the biggest, being quick or having more pages tells you nothing about how good the drawing is. Those questions compare size, speed and number instead of the art."
         },
         {
           "ask": "Trying the same idea in different materials is called?",
           "answer": "Experimenting",
-          "distractors": ["Copying", "Glazing", "Framing"]
+          "distractors": ["Copying", "Glazing", "Framing"],
+          "whyRight": "An experiment is a test to find out what happens. Drawing one leaf in ink, pastel and paint shows you which material suits your idea best.",
+          "whyNot": "Copying means making the same thing again. Glazing adds a shiny coat or a thin see-through layer. Framing puts a border round finished work."
         },
         {
           "ask": "Adding notes to explain your work is called?",
           "answer": "Annotating",
-          "distractors": ["Printing", "Blending", "Weaving"]
+          "distractors": ["Printing", "Blending", "Weaving"],
+          "whyRight": "To annotate means to add notes to something. Annotations can explain which materials you used, why you chose them and what you might change.",
+          "whyNot": "Printing means pressing an inked shape onto paper. Blending means mixing marks or colours smoothly. Weaving means passing threads over and under each other."
         },
         {
           "ask": "Why is it useful to date your sketchbook pages?",
           "answer": "To see progress",
-          "distractors": ["To fill space", "To look neat", "To hide work"]
+          "distractors": ["To fill space", "To look neat", "To hide work"],
+          "whyRight": "Dates put your work in order. You can compare a drawing from September with one from June and see exactly how your skills have grown.",
+          "whyNot": "A date is too small to fill much space, and it does not make drawings neater. It does not hide work either: it helps you find it again."
         },
         {
           "ask": "A page of collected pictures and colours for a project is a?",
           "answer": "Mood board",
-          "distractors": ["Viewfinder", "Palette", "Kiln"]
+          "distractors": ["Viewfinder", "Palette", "Kiln"],
+          "whyRight": "A mood board gathers pictures, colours and textures on one page. Seeing them together helps you choose the look and feeling, or mood, of a project.",
+          "whyNot": "A viewfinder is a card window for choosing a view. A palette is a surface for mixing paint. A kiln is a very hot oven for baking clay."
         },
         {
           "ask": "Going back to an old sketch can help you...?",
           "answer": "Develop an idea",
-          "distractors": ["Lose the idea", "Copy a friend", "Waste paper"]
+          "distractors": ["Lose the idea", "Copy a friend", "Waste paper"],
+          "whyRight": "To develop an idea means to make it grow. An old sketch gives you a starting point, and your newer skills can take it further.",
+          "whyNot": "Looking back helps you remember an idea, not lose it. The sketch is your own, so you are not copying a friend. Using a page again does not waste paper."
         },
         {
           "ask": "What should you do with a sketch that went wrong?",
           "answer": "Keep and learn",
-          "distractors": ["Rip it out", "Scribble on it", "Hide the book"]
+          "distractors": ["Rip it out", "Scribble on it", "Hide the book"],
+          "whyRight": "A sketch that went wrong is useful evidence. It shows what did not work, so you can add a note and try a different way next time.",
+          "whyNot": "Ripping it out or scribbling on it destroys the evidence. Hiding the book means you cannot learn from any of the pages."
         }
       ]
     },
@@ -73,42 +89,62 @@
         {
           "ask": "Collect ideas, then...?",
           "answer": "Make quick sketches",
-          "distractors": ["Frame the final", "Evaluate it", "Varnish it"]
+          "distractors": ["Frame the final", "Evaluate it", "Varnish it"],
+          "whyRight": "Quick sketches turn collected ideas into pictures you can compare. They take only minutes, so you can try several before choosing one.",
+          "whyNot": "Framing, evaluating and varnishing all need a finished piece. At this stage nothing has been made yet, so they come much later."
         },
         {
           "ask": "Make quick sketches, then...?",
           "answer": "Test materials",
-          "distractors": ["Collect ideas", "Frame the final", "Throw them away"]
+          "distractors": [
+            "Collect ideas",
+            "Frame the final",
+            "Throw them away"
+          ],
+          "whyRight": "Sketches show what you want to make, and testing shows how to make it. Trying paints, pens or papers first helps you avoid surprises later.",
+          "whyNot": "Collecting ideas has already been done before sketching. Framing comes after the final piece is finished. Throwing the sketches away would lose your plan."
         },
         {
           "ask": "Test materials, then...?",
           "answer": "Make the final piece",
-          "distractors": ["Collect ideas", "Evaluate it", "Buy a frame"]
+          "distractors": ["Collect ideas", "Evaluate it", "Buy a frame"],
+          "whyRight": "The tests have shown which materials work best, so you are ready to make the real thing. All the planning now comes together in one piece.",
+          "whyNot": "Ideas were collected at the very start. You cannot evaluate or frame a piece that has not been made yet, so those steps come afterwards."
         },
         {
           "ask": "Make the final piece, then...?",
           "answer": "Evaluate it",
-          "distractors": ["Collect ideas", "Test materials", "Start sketching"]
+          "distractors": ["Collect ideas", "Test materials", "Start sketching"],
+          "whyRight": "Evaluating means deciding what worked and what you would change. You can only judge the whole piece fairly once it is finished.",
+          "whyNot": "Collecting ideas, sketching and testing materials are all planning steps. They happen before the final piece, to help you get it right."
         },
         {
           "ask": "Choose a view with a viewfinder, then...?",
           "answer": "Sketch what you see",
-          "distractors": ["Frame it", "Glaze it", "Fire it"]
+          "distractors": ["Frame it", "Glaze it", "Fire it"],
+          "whyRight": "The viewfinder has helped you choose what to include. Now you can draw just that part, matching the edges of your page to the edges of the window.",
+          "whyNot": "You cannot frame a picture that has not been drawn yet. Glazing and firing are steps for pottery, not for drawing a view."
         },
         {
           "ask": "Draw a light outline, then...?",
           "answer": "Add tone and detail",
-          "distractors": ["Rub it all out", "Fire it", "Start again"]
+          "distractors": ["Rub it all out", "Fire it", "Start again"],
+          "whyRight": "The outline sets the size and position of everything. Tone, which means light and dark, then makes the shapes look solid, and details finish the drawing.",
+          "whyNot": "Rubbing it all out or starting again would waste a useful outline. Firing means baking clay in a kiln, so it has nothing to do with drawing."
         },
         {
           "ask": "Painting a landscape: sketch it, mix the colours, then...?",
           "answer": "Paint the sky first",
-          "distractors": ["Add tiny details", "Sign your name", "Frame it"]
+          "distractors": ["Add tiny details", "Sign your name", "Frame it"],
+          "whyRight": "The sky is usually the furthest thing away, so many painters begin there. Nearer things, such as trees, can then be painted over the top of it.",
+          "whyNot": "Tiny details go on near the end, or bigger areas of paint would cover them. Signing and framing happen when the painting is finished."
         },
         {
           "ask": "Evaluate your work, then...?",
           "answer": "Plan improvements",
-          "distractors": ["Hide it", "Rip it up", "Forget it"]
+          "distractors": ["Hide it", "Rip it up", "Forget it"],
+          "whyRight": "An evaluation tells you what could be better. Planning improvements turns that into action, so your next piece is stronger.",
+          "whyNot": "Hiding, ripping up or forgetting the work would waste everything you noticed. An evaluation is only useful if you do something with it."
         }
       ]
     },
@@ -126,22 +162,30 @@
         {
           "ask": "A colour mixed with white is called a...?",
           "answer": "Tint",
-          "distractors": ["Shade", "Tone", "Hue"]
+          "distractors": ["Shade", "Tone", "Hue"],
+          "whyRight": "A tint is a colour made paler with white. Pale pink is a tint of red, and sky blue is a tint of blue.",
+          "whyNot": "A shade is a colour mixed with black. A tone is a colour mixed with grey. A hue is the name of a pure colour, with nothing added."
         },
         {
           "ask": "A colour mixed with black is called a...?",
           "answer": "Shade",
-          "distractors": ["Tint", "Tone", "Hue"]
+          "distractors": ["Tint", "Tone", "Hue"],
+          "whyRight": "A shade is a colour made darker with black. Navy is a shade of blue, and maroon is a shade of red.",
+          "whyNot": "A tint is a colour mixed with white. A tone is a colour mixed with grey. A hue is the name of a pure colour, with nothing added."
         },
         {
           "ask": "A colour mixed with grey is called a...?",
           "answer": "Tone",
-          "distractors": ["Tint", "Shade", "Primary"]
+          "distractors": ["Tint", "Shade", "Primary"],
+          "whyRight": "Grey makes a colour softer and duller, and the result is called a tone. Artists use tones for quiet parts of a picture or for misty distance.",
+          "whyNot": "A tint is a colour mixed with white. A shade is a colour mixed with black. Primary colours are red, yellow and blue, which are not made by mixing."
         },
         {
           "ask": "Which of these is a tint of red?",
           "answer": "Pink",
-          "distractors": ["Maroon", "Orange", "Purple"]
+          "distractors": ["Maroon", "Orange", "Purple"],
+          "whyRight": "A tint has white added to it. When white is mixed into red, the red becomes paler and turns pink.",
+          "whyNot": "Maroon is a dark red, so it is a shade. Orange is red mixed with yellow. Purple is red mixed with blue. None of these have white in them."
         },
         {
           "ask": "Which pair are complementary colours?",
@@ -150,22 +194,30 @@
             "Red and orange",
             "Blue and green",
             "Yellow and orange"
-          ]
+          ],
+          "whyRight": "Complementary colours sit opposite each other on the colour wheel. Red faces green, because green is mixed from the other two primaries, blue and yellow.",
+          "whyNot": "Red and orange, blue and green, and yellow and orange are all neighbours on the wheel. Neighbours look harmonious, which means they blend calmly."
         },
         {
           "ask": "Mixing two complementary colours makes...?",
           "answer": "Brown or grey",
-          "distractors": ["Bright white", "A primary", "Pure red"]
+          "distractors": ["Bright white", "A primary", "Pure red"],
+          "whyRight": "Two complementary colours contain all three primaries between them. Red and green, for example, hold red, blue and yellow, and together these make a dull brown or grey.",
+          "whyNot": "Mixing paints makes them darker, so it cannot give bright white. Primary colours cannot be made by mixing. Pure red would need no other colour in it."
         },
         {
           "ask": "A painting using tints and shades of just one colour is...?",
           "answer": "Monochrome",
-          "distractors": ["Rainbow", "Complementary", "Tertiary"]
+          "distractors": ["Rainbow", "Complementary", "Tertiary"],
+          "whyRight": "Mono means one and chrome means colour. A monochrome painting uses light and dark versions of a single colour, so tone does all the work.",
+          "whyNot": "A rainbow painting uses many colours. Complementary means two opposite colours on the wheel. Tertiary colours are made from a primary mixed with a secondary beside it."
         },
         {
           "ask": "In a landscape, cool blues seem to...?",
           "answer": "Move back",
-          "distractors": ["Jump forward", "Turn warm", "Disappear"]
+          "distractors": ["Jump forward", "Turn warm", "Disappear"],
+          "whyRight": "Air makes faraway hills look pale and blue. Our eyes are used to this, so cool blues in a painting seem further away.",
+          "whyNot": "Warm colours, such as red and orange, are the ones that seem to jump forward. Blue is a cool colour, so it does not turn warm, and we can still see it clearly."
         }
       ]
     },
@@ -183,42 +235,58 @@
         {
           "ask": "In relief printing, ink sits on the raised parts of the block.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "In relief printing, parts of the block are cut away or pressed down. The roller only touches the raised parts, so they carry the ink to the paper.",
+          "whyNot": "It is not false, because ink that filled the hollows would belong to a different method, such as etching. In relief printing the hollows stay blank."
         },
         {
           "ask": "A print comes out as a mirror image of the block.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The block is turned face down to print, so left and right swap over. That is why printmakers must carve letters backwards.",
+          "whyNot": "It is not false, because the block and the paper meet face to face, like your hands pressed together. The picture has to come out reversed."
         },
         {
           "ask": "Lines pressed into a polystyrene tile print in ink.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Pressed lines sit lower than the surface, so the roller passes over them without inking them. They come out as blank lines in the colour of the paper.",
+          "whyNot": "It is not true, because only the raised, flat parts of the tile pick up ink. The lines you press in are the parts that stay empty."
         },
         {
           "ask": "A monoprint makes lots of identical copies.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Mono means one. In monoprinting you draw or paint in ink on a smooth plate, and most of that ink lifts off in one print, so each one is different.",
+          "whyNot": "It is not true, because identical copies need a block that keeps its design, such as a lino or wood block. A monoprint plate has no permanent design."
         },
         {
           "ask": "A brayer is a roller used to spread ink.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A brayer is a hand roller with a smooth, firm surface. Rolling it back and forth gives a thin, even coat of ink on the block.",
+          "whyNot": "It is not false, because brayer is simply the printmaker's name for this roller. A brush would leave streaks, which is why a roller is used."
         },
         {
           "ask": "Hokusai's 'The Great Wave' is a woodblock print.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Hokusai drew the design, and skilled workers carved it into blocks of wood. The blocks were inked and pressed onto paper, so thousands of copies could be made.",
+          "whyNot": "It is not false, although it is often mistaken for a painting. Many museums own a copy, which is only possible because it was printed."
         },
         {
           "ask": "In stencil printing, paint goes through cut-out holes.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A stencil is a sheet with shapes cut out of it. Paint passes through the holes, and the rest of the sheet protects the paper.",
+          "whyNot": "It is not false, because the holes are what make the picture. If paint could not go through them, the paper underneath would stay blank."
         },
         {
           "ask": "Printing ink should be spread thick and lumpy.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A thin, even layer of ink gives a crisp, clear print. When it is rolled out properly it looks smooth, a bit like velvet.",
+          "whyNot": "It is not true, because thick, lumpy ink squeezes into the cut lines and fills them up. The print then comes out smudged and loses its detail."
         }
       ]
     },
@@ -236,42 +304,58 @@
         {
           "ask": "Where are the eyes on a head?",
           "answer": "Halfway down",
-          "distractors": ["Near the top", "Near the chin", "A quarter down"]
+          "distractors": ["Near the top", "Near the chin", "A quarter down"],
+          "whyRight": "Measure from the top of the skull to the chin and the eyes fall in the middle. The forehead and the hair fill the whole top half.",
+          "whyNot": "Near the top and a quarter down are common mix-ups, because we forget how tall the forehead is. Near the chin there would be no room for the nose and mouth."
         },
         {
           "ask": "How big is the gap between the eyes?",
           "answer": "About one eye",
-          "distractors": ["About two eyes", "Half an eye", "Three eyes"]
+          "distractors": ["About two eyes", "Half an eye", "Three eyes"],
+          "whyRight": "Imagine a third eye fitting between the two real ones. That gap is about one eye wide, which is a handy way to check your drawing.",
+          "whyNot": "Two or three eyes would push the eyes out to the sides of the head. Half an eye would squeeze them too close to the nose."
         },
         {
           "ask": "The bottom of the nose is halfway between the eyes and the...?",
           "answer": "Chin",
-          "distractors": ["Hair", "Ears", "Forehead"]
+          "distractors": ["Hair", "Ears", "Forehead"],
+          "whyRight": "Start at the eye line and measure down to the chin. The bottom of the nose sits about halfway along that distance.",
+          "whyNot": "The hair and the forehead are above the eyes, but the nose is below them. The ears are at the sides of the head, so they do not mark the end of this distance."
         },
         {
           "ask": "The tops of the ears line up with the...?",
           "answer": "Eyebrows",
-          "distractors": ["Chin", "Mouth", "Top of the head"]
+          "distractors": ["Chin", "Mouth", "Top of the head"],
+          "whyRight": "Ears sit on the side of the head between the eyebrows and the bottom of the nose. A light line across from the eyebrows shows where the tops begin.",
+          "whyNot": "The chin and the mouth are much too low, as they are below the ears. The top of the head is much too high, because hair and forehead come in between."
         },
         {
           "ask": "The bottoms of the ears line up with the...?",
           "answer": "Bottom of the nose",
-          "distractors": ["Eyebrows", "Chin", "Top of the head"]
+          "distractors": ["Eyebrows", "Chin", "Top of the head"],
+          "whyRight": "Draw a light line across from the bottom of the nose and it meets the bottoms of the ears. So an ear is about as long as the space from eyebrow to nose.",
+          "whyNot": "The eyebrows line up with the tops of the ears. The chin is too low, and the top of the head is far too high."
         },
         {
           "ask": "The corners of the mouth line up below the...?",
           "answer": "Centre of the eyes",
-          "distractors": ["Ears", "Nostrils", "Eyebrow ends"]
+          "distractors": ["Ears", "Nostrils", "Eyebrow ends"],
+          "whyRight": "Look straight down from the centre of each eye, where the pupil is. The corners of a relaxed mouth sit about there.",
+          "whyNot": "The ears and the ends of the eyebrows are too far out and would make the mouth very wide. The nostrils are too close together and would make it tiny."
         },
         {
           "ask": "About how many eyes wide is a face from the front?",
           "answer": "Five",
-          "distractors": ["Two", "Ten", "One"]
+          "distractors": ["Two", "Ten", "One"],
+          "whyRight": "Five eye widths fit across the face: one for each eye, one between them and one on each outer side. Artists use this as a measuring guide.",
+          "whyNot": "One or two eyes would make a face too narrow, with no space around the eyes. Ten would make a very wide face with tiny eyes."
         },
         {
           "ask": "Drawing parts at the right size compared to each other is?",
           "answer": "Proportion",
-          "distractors": ["Texture", "Pattern", "Colour"]
+          "distractors": ["Texture", "Pattern", "Colour"],
+          "whyRight": "Proportion compares sizes. If the hands are as long as the face and the eyes are halfway down the head, the parts look right together.",
+          "whyNot": "Texture is how a surface feels or looks as if it would feel. Pattern is something that repeats. Colour is the hue you see, such as red or blue."
         }
       ]
     },
@@ -290,43 +374,59 @@
           "ask": "What fills the gaps between mosaic tiles?",
           "answer": "Grout",
           "distractors": ["Slip", "Glaze", "Paint"],
-          "model": "mosaic"
+          "model": "mosaic",
+          "whyRight": "Grout is a paste a bit like cement. It is pushed into the gaps and sets hard, which locks the tiles in place and keeps out water.",
+          "whyNot": "Slip is runny clay used to join pieces of clay. Glaze is a glassy coat for pottery. Paint adds colour, but it cannot fill gaps and hold tiles firmly."
         },
         {
           "ask": "'Collage' comes from a French word meaning...?",
           "answer": "To glue",
-          "distractors": ["To cut", "To paint", "To fold"]
+          "distractors": ["To cut", "To paint", "To fold"],
+          "whyRight": "The French word is coller, which means to glue or to stick. That fits, because a collage is made by sticking pieces onto a surface.",
+          "whyNot": "Cutting and folding can be part of making a collage, and paint can be added, but the name comes from the gluing."
         },
         {
           "ask": "Matisse said he was drawing with...?",
           "answer": "Scissors",
-          "distractors": ["Charcoal", "Clay", "Chalk"]
+          "distractors": ["Charcoal", "Clay", "Chalk"],
+          "whyRight": "Matisse cut shapes straight from painted paper without drawing them first. The scissors made the line, just as a pencil would.",
+          "whyNot": "Charcoal and chalk are ordinary drawing materials, so his saying would not be surprising. Clay is for modelling, not for cutting paper shapes."
         },
         {
           "ask": "Roman mosaics were often used to decorate...?",
           "answer": "Floors",
           "distractors": ["Clothes", "Books", "Food"],
-          "model": "mosaic"
+          "model": "mosaic",
+          "whyRight": "Mosaic floors were hard-wearing, easy to wash and beautiful. Rich Romans used them to show off their homes with pictures of gods, animals and sea creatures.",
+          "whyNot": "Stone tiles are much too heavy and stiff for clothes or books. Nobody would put them in food, although some mosaics do show pictures of it."
         },
         {
           "ask": "Picasso and Braque made early collages with...?",
           "answer": "Newspaper",
-          "distractors": ["Clay", "Wax", "Ice"]
+          "distractors": ["Clay", "Wax", "Ice"],
+          "whyRight": "From about 1912, Picasso and Braque glued real scraps of newspaper and patterned paper into their pictures. It brought bits of everyday life into art.",
+          "whyNot": "Clay and wax are hard to stick to a flat page, and ice would melt. Newspaper was cheap, flat and easy to cut and glue."
         },
         {
           "ask": "Which material is best for a long-lasting mosaic?",
           "answer": "Glazed tiles",
-          "distractors": ["Tissue paper", "Cotton wool", "Wet sand"]
+          "distractors": ["Tissue paper", "Cotton wool", "Wet sand"],
+          "whyRight": "Glazed tiles are baked hard and have a glassy coat. Water and footsteps do not easily harm them, so they can last for hundreds of years.",
+          "whyNot": "Tissue paper tears and fades. Cotton wool is soft and gets dirty. Wet sand falls apart as it dries."
         },
         {
           "ask": "A collage made from cut-up photographs is a...?",
           "answer": "Photomontage",
-          "distractors": ["Mosaic", "Weaving", "Etching"]
+          "distractors": ["Mosaic", "Weaving", "Etching"],
+          "whyRight": "The name joins photo with montage, a French word for putting things together. Pieces of different photographs are combined to make one new picture.",
+          "whyNot": "A mosaic is made from small tiles. A weaving is made from threads passed over and under. An etching is a print made from a metal plate."
         },
         {
           "ask": "Torn paper in a collage gives edges that are...?",
           "answer": "Soft and rough",
-          "distractors": ["Perfectly straight", "Sharp and neat", "Shiny"]
+          "distractors": ["Perfectly straight", "Sharp and neat", "Shiny"],
+          "whyRight": "Tearing pulls the paper fibres apart instead of slicing through them. The fibres stick out, which gives a soft, uneven edge that is good for clouds or hills.",
+          "whyNot": "Scissors make edges that are straight, sharp and neat. Tearing does not make paper shiny, because shine depends on the kind of paper."
         }
       ]
     },
@@ -345,44 +445,60 @@
           "ask": "A bowl of fruit and a jug on a table: which group?",
           "answer": "Still life",
           "distractors": ["Portrait", "Landscape", "Seascape"],
-          "model": "fruit-bowl"
+          "model": "fruit-bowl",
+          "whyRight": "A still life shows objects that do not move, such as fruit, jugs or flowers. The artist can arrange them and study how the light falls.",
+          "whyNot": "A portrait shows a person. A landscape shows the countryside. A seascape shows the sea. None of them focus on objects on a table."
         },
         {
           "ask": "A painting of a person's face: which group?",
           "answer": "Portrait",
-          "distractors": ["Still life", "Landscape", "Cityscape"]
+          "distractors": ["Still life", "Landscape", "Cityscape"],
+          "whyRight": "A portrait shows a particular person, often their face. It can tell you about their mood or character as well as how they look.",
+          "whyNot": "A still life shows objects that do not move. A landscape shows the countryside. A cityscape shows buildings and streets."
         },
         {
           "ask": "Waves crashing on a beach: which group?",
           "answer": "Seascape",
-          "distractors": ["Landscape", "Portrait", "Still life"]
+          "distractors": ["Landscape", "Portrait", "Still life"],
+          "whyRight": "The ending scape means a wide view, so a seascape is a view of the sea. Waves, beaches and boats all belong in this group.",
+          "whyNot": "A landscape is a view of the land, but here the waves are the main subject. A portrait shows a person. A still life shows objects that do not move."
         },
         {
           "ask": "Hills, fields and trees: which group?",
           "answer": "Landscape",
-          "distractors": ["Seascape", "Portrait", "Still life"]
+          "distractors": ["Seascape", "Portrait", "Still life"],
+          "whyRight": "The ending scape means a wide view, so a landscape is a view of the land. Hills, fields and trees are what we expect to see in one.",
+          "whyNot": "A seascape is a view of the sea. A portrait shows a person. A still life shows objects that do not move, such as fruit."
         },
         {
           "ask": "Busy streets and tall buildings: which group?",
           "answer": "Cityscape",
-          "distractors": ["Seascape", "Still life", "Portrait"]
+          "distractors": ["Seascape", "Still life", "Portrait"],
+          "whyRight": "The ending scape means a wide view, so a cityscape is a view of a city. Streets, towers and rooftops are its main subjects.",
+          "whyNot": "A seascape is a view of the sea. A still life shows objects such as fruit or jugs. A portrait shows a person."
         },
         {
           "ask": "An artist painting their own face: which group?",
           "answer": "Self-portrait",
-          "distractors": ["Landscape", "Still life", "Cityscape"]
+          "distractors": ["Landscape", "Still life", "Cityscape"],
+          "whyRight": "Self tells you that the artist and the person in the picture are the same. Artists often use a mirror to make one.",
+          "whyNot": "A landscape shows the countryside. A still life shows objects that do not move. A cityscape shows buildings and streets. None of them are about the artist's own face."
         },
         {
           "ask": "Flowers in a vase: which group?",
           "answer": "Still life",
           "distractors": ["Seascape", "Self-portrait", "Cityscape"],
-          "model": "flower-vase"
+          "model": "flower-vase",
+          "whyRight": "Cut flowers in a vase stay still and have been arranged by the artist. That makes them a still life, like fruit or bottles on a table.",
+          "whyNot": "A seascape is a view of the sea. A self-portrait shows the artist. A cityscape shows buildings. Flowers growing in a field would belong in a landscape."
         },
         {
           "ask": "A ship on a stormy ocean: which group?",
           "answer": "Seascape",
           "distractors": ["Still life", "Cityscape", "Portrait"],
-          "model": "ship"
+          "model": "ship",
+          "whyRight": "The sea is the main subject, with its waves, wind and sky, so this is a seascape. Ships appear in many paintings of this kind.",
+          "whyNot": "A still life shows objects that keep still, but this scene is full of movement. A cityscape shows buildings and streets. A portrait shows a person."
         }
       ]
     },
@@ -400,42 +516,58 @@
         {
           "ask": "I painted ballet dancers again and again. Who am I?",
           "answer": "Edgar Degas",
-          "distractors": ["Claude Monet", "Georges Seurat", "Paul Cézanne"]
+          "distractors": ["Claude Monet", "Georges Seurat", "Paul Cézanne"],
+          "whyRight": "Edgar Degas loved to catch movement. He sketched dancers in lessons and backstage as well as on the stage, often using soft pastels.",
+          "whyNot": "Monet is best known for gardens and water lilies. Seurat painted with tiny dots. Cézanne painted apples and a mountain in the south of France."
         },
         {
           "ask": "I painted with thousands of tiny dots of colour. Who am I?",
           "answer": "Georges Seurat",
-          "distractors": ["Edgar Degas", "Mary Cassatt", "Claude Monet"]
+          "distractors": ["Edgar Degas", "Mary Cassatt", "Claude Monet"],
+          "whyRight": "Georges Seurat put small dots of pure colour side by side, and your eyes blend them from a distance. This method is called pointillism.",
+          "whyNot": "Degas is known for ballet dancers. Cassatt painted mothers and children. Monet used quick dabs of paint, but not careful tiny dots."
         },
         {
           "ask": "I painted my water-lily pond at Giverny many times. Who am I?",
           "answer": "Claude Monet",
-          "distractors": ["Paul Cézanne", "Edgar Degas", "Auguste Renoir"]
+          "distractors": ["Paul Cézanne", "Edgar Degas", "Auguste Renoir"],
+          "whyRight": "Claude Monet designed the garden at Giverny himself. He painted the pond at different times of day to show how the light changed its colours.",
+          "whyNot": "Cézanne painted apples and a mountain. Degas painted ballet dancers. Renoir painted cheerful people and parties."
         },
         {
           "ask": "I painted 'Sunflowers' while living in Arles. Who am I?",
           "answer": "Vincent van Gogh",
-          "distractors": ["Georges Seurat", "Claude Monet", "Mary Cassatt"]
+          "distractors": ["Georges Seurat", "Claude Monet", "Mary Cassatt"],
+          "whyRight": "Van Gogh moved to Arles in the sunny south of France in 1888. He painted sunflowers to decorate a room for his friend, the artist Paul Gauguin.",
+          "whyNot": "Seurat painted with tiny dots. Monet did paint flowers, but he is best known for the water lilies at Giverny. Cassatt painted mothers and children."
         },
         {
           "ask": "I painted apples and the mountain Mont Sainte-Victoire. Who am I?",
           "answer": "Paul Cézanne",
-          "distractors": ["Edgar Degas", "Mary Cassatt", "Georges Seurat"]
+          "distractors": ["Edgar Degas", "Mary Cassatt", "Georges Seurat"],
+          "whyRight": "Paul Cézanne lived near this mountain in the south of France and painted it many times. He built up fruit and hills from simple, solid shapes.",
+          "whyNot": "Degas painted ballet dancers. Cassatt painted mothers and children. Seurat painted with tiny dots of colour."
         },
         {
           "ask": "I am an American painter of mothers and children. Who am I?",
           "answer": "Mary Cassatt",
-          "distractors": ["Auguste Renoir", "Paul Cézanne", "Edgar Degas"]
+          "distractors": ["Auguste Renoir", "Paul Cézanne", "Edgar Degas"],
+          "whyRight": "Mary Cassatt was born in the USA and worked in Paris with the Impressionists. She painted tender, everyday moments between mothers and children.",
+          "whyNot": "Renoir, Cézanne and Degas were all French. Degas was a friend of Cassatt, but he is best known for ballet dancers."
         },
         {
           "ask": "I painted happy crowds dancing at the Moulin de la Galette. Who am I?",
           "answer": "Auguste Renoir",
-          "distractors": ["Mary Cassatt", "Georges Seurat", "Paul Cézanne"]
+          "distractors": ["Mary Cassatt", "Georges Seurat", "Paul Cézanne"],
+          "whyRight": "The Moulin de la Galette was a place for outdoor dancing in Paris. Renoir painted people chatting and dancing there with spots of sunlight falling on them.",
+          "whyNot": "Cassatt painted mothers and children. Seurat painted calm scenes with tiny dots. Cézanne painted apples and mountains."
         },
         {
           "ask": "I am the art movement named after Monet's 'Impression, Sunrise'. What am I?",
           "answer": "Impressionism",
-          "distractors": ["Cubism", "Pop Art", "Surrealism"]
+          "distractors": ["Cubism", "Pop Art", "Surrealism"],
+          "whyRight": "A critic made fun of the word impression in Monet's title, but the artists kept the name. They used quick brush marks to catch light and a passing moment.",
+          "whyNot": "Cubism shows things from many sides in blocky shapes. Pop Art uses adverts and everyday products. Surrealism shows strange, dreamlike scenes."
         }
       ]
     },
@@ -454,44 +586,60 @@
           "ask": "Who made the 'Angel of the North'?",
           "answer": "Antony Gormley",
           "distractors": ["Henry Moore", "Auguste Rodin", "Michelangelo"],
-          "model": "angel-of-the-north"
+          "model": "angel-of-the-north",
+          "whyRight": "Antony Gormley often makes figures based on the human body. This steel angel was finished in 1998, and its wings are 54 metres across, almost as wide as a jumbo jet's.",
+          "whyNot": "Henry Moore is known for large reclining figures. Rodin made 'The Thinker'. Michelangelo carved 'David' about 500 years ago."
         },
         {
           "ask": "The 'Angel of the North' stands beside which town?",
           "answer": "Gateshead",
           "distractors": ["St Ives", "Wakefield", "Bristol"],
-          "model": "angel-of-the-north"
+          "model": "angel-of-the-north",
+          "whyRight": "Gateshead is in the north-east of England, near Newcastle. The angel stands on a hill beside a busy main road, so thousands of drivers see it every day.",
+          "whyNot": "St Ives is in Cornwall and Wakefield is in Yorkshire, and both have links with Barbara Hepworth. Bristol is in the south-west of England."
         },
         {
           "ask": "What is Michelangelo's 'David' carved from?",
           "answer": "Marble",
-          "distractors": ["Wood", "Clay", "Steel"]
+          "distractors": ["Wood", "Clay", "Steel"],
+          "whyRight": "Marble is a hard, smooth stone that can be polished until it almost looks like skin. Michelangelo carved the statue from one giant block.",
+          "whyNot": "Wood would show its grain and can rot. Clay is modelled by hand, not carved from a huge block. Steel was not used for statues like this at that time."
         },
         {
           "ask": "Who sculpted 'The Thinker'?",
           "answer": "Auguste Rodin",
           "distractors": ["Antony Gormley", "Henry Moore", "Barbara Hepworth"],
-          "model": "the-thinker"
+          "model": "the-thinker",
+          "whyRight": "Auguste Rodin was a French sculptor. His bronze figure rests his chin on his hand, and even his tense muscles seem to be thinking hard.",
+          "whyNot": "Gormley made the 'Angel of the North'. Moore is known for reclining figures. Hepworth is known for smooth shapes with holes."
         },
         {
           "ask": "Barbara Hepworth had her studio in which Cornish town?",
           "answer": "St Ives",
-          "distractors": ["Gateshead", "Salford", "Bath"]
+          "distractors": ["Gateshead", "Salford", "Bath"],
+          "whyRight": "Barbara Hepworth lived and worked in St Ives by the Cornish sea, which inspired her curved shapes. You can still visit her studio and garden there.",
+          "whyNot": "Gateshead has the 'Angel of the North'. Salford is linked with L.S. Lowry. Bath is famous for its Roman baths. None of the three are in Cornwall."
         },
         {
           "ask": "Henry Moore's famous figures are often...?",
           "answer": "Lying down",
-          "distractors": ["Running", "Upside down", "Tiny"]
+          "distractors": ["Running", "Upside down", "Tiny"],
+          "whyRight": "Moore's reclining figures lie back on one arm or hip. Their curves and hollows remind many people of hills and caves.",
+          "whyNot": "Running and upside-down figures would look full of action, but his are calm and still. They are not tiny either, as many are larger than a real person."
         },
         {
           "ask": "Alberto Giacometti made human figures that are...?",
           "answer": "Tall and very thin",
-          "distractors": ["Short and round", "Made of ice", "Cut from paper"]
+          "distractors": ["Short and round", "Made of ice", "Cut from paper"],
+          "whyRight": "Giacometti stretched his figures until they looked as thin as sticks, with rough, bumpy surfaces. Many people think they look lonely or fragile.",
+          "whyNot": "Short, round figures are the opposite of his style. He usually cast his figures in bronze, not ice, and cut paper is linked with Matisse."
         },
         {
           "ask": "Which metal is often cast to make big outdoor sculptures?",
           "answer": "Bronze",
-          "distractors": ["Gold", "Tin foil", "Mercury"]
+          "distractors": ["Gold", "Tin foil", "Mercury"],
+          "whyRight": "Bronze is a mixture of copper and tin. It flows into a mould when melted, sets hard and stands up well to rain, so it lasts outdoors.",
+          "whyNot": "Gold is far too expensive and heavy for huge sculptures. Tin foil is thin and tears. Mercury is a poisonous metal that is liquid at room temperature."
         }
       ]
     },
@@ -509,42 +657,58 @@
         {
           "ask": "William Morris is famous for designing...?",
           "answer": "Wallpaper",
-          "distractors": ["Skyscrapers", "Cars", "Statues"]
+          "distractors": ["Skyscrapers", "Cars", "Statues"],
+          "whyRight": "Morris designed repeating patterns of leaves, flowers and birds in the 1800s. They were printed by hand onto wallpaper and fabric, and people still buy them today.",
+          "whyNot": "Skyscrapers are designed by architects. Cars are designed by engineers, and they were only just being invented in his time. Statues are made by sculptors."
         },
         {
           "ask": "Which birds are in Morris's 'Strawberry Thief' pattern?",
           "answer": "Thrushes",
-          "distractors": ["Eagles", "Penguins", "Parrots"]
+          "distractors": ["Eagles", "Penguins", "Parrots"],
+          "whyRight": "Morris saw thrushes stealing strawberries from his garden. He turned these speckled birds into a pattern in 1883 and called it 'Strawberry Thief'.",
+          "whyNot": "Eagles, penguins and parrots would not be found stealing fruit in an English garden. Morris liked to use plants and birds that he knew well."
         },
         {
           "ask": "William Morris led which design movement?",
           "answer": "Arts and Crafts",
-          "distractors": ["Pop Art", "Cubism", "Op Art"]
+          "distractors": ["Pop Art", "Cubism", "Op Art"],
+          "whyRight": "The Arts and Crafts movement believed that everyday things should be beautiful and made with skill by hand. Morris disliked cheap, badly made factory goods.",
+          "whyNot": "Pop Art uses adverts and famous faces. Cubism shows things from many sides at once. Op Art plays tricks on your eyes. All three came after Morris's time."
         },
         {
           "ask": "Most of Morris's designs were inspired by...?",
           "answer": "Plants and birds",
-          "distractors": ["Cars and trains", "Robots", "Comic strips"]
+          "distractors": ["Cars and trains", "Robots", "Comic strips"],
+          "whyRight": "Morris loved nature and studied the plants in gardens and along riverbanks. Willow leaves, flowers and birds fill his repeating patterns.",
+          "whyNot": "Trains did exist, but he preferred nature to machines. Cars were only just being invented, and robots and most comic strips came later."
         },
         {
           "ask": "Bridget Riley's black-and-white patterns seem to...?",
           "answer": "Move or wobble",
-          "distractors": ["Smell nice", "Make sounds", "Glow at night"]
+          "distractors": ["Smell nice", "Make sounds", "Glow at night"],
+          "whyRight": "Riley places lines and shapes very carefully so that they confuse your eyes. The picture is completely still, but your brain sees it wobble.",
+          "whyNot": "Paintings do not make sounds or give off a special smell. They do not glow at night either, because she uses ordinary paint. The effect is only in what you see."
         },
         {
           "ask": "Bridget Riley's style of art is called...?",
           "answer": "Op Art",
-          "distractors": ["Pop Art", "Arts and Crafts", "Impressionism"]
+          "distractors": ["Pop Art", "Arts and Crafts", "Impressionism"],
+          "whyRight": "Op is short for optical, which means to do with seeing. Op Art uses lines, shapes and contrast to make a flat picture seem to move.",
+          "whyNot": "Pop Art sounds similar, but it is about popular things such as adverts. Arts and Crafts was led by William Morris. Impressionism is about light and quick moments."
         },
         {
           "ask": "Yayoi Kusama is famous for covering things in...?",
           "answer": "Polka dots",
-          "distractors": ["Stripes", "Tartan", "Zigzags"]
+          "distractors": ["Stripes", "Tartan", "Zigzags"],
+          "whyRight": "Kusama began drawing dots as a child in Japan. She has covered canvases, rooms, clothes and pumpkins with them, as if the pattern could go on for ever.",
+          "whyNot": "Stripes, tartan and zigzags are all patterns made from lines. Kusama is known for round spots instead."
         },
         {
           "ask": "Traditional Islamic art often uses...?",
           "answer": "Geometric patterns",
-          "distractors": ["Comic strips", "Soup cans", "Melting clocks"]
+          "distractors": ["Comic strips", "Soup cans", "Melting clocks"],
+          "whyRight": "Geometric patterns are built from shapes such as stars, squares and hexagons. They fit together and repeat, and you can see them on tiles in many mosques.",
+          "whyNot": "Comic strips are linked with Roy Lichtenstein, and soup cans with Andy Warhol. Melting clocks come from Salvador Dalí. All three belong to modern Western art."
         }
       ]
     }

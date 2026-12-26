@@ -12,7 +12,19 @@ import {
   numberTrailKeys,
   parseTrailNumber,
 } from "./number-trail.js";
+import {
+  explainTrailMisses,
+  explainTrailSquare,
+} from "./number-trail-explanations.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  capitalise,
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "none" }
@@ -21,11 +33,9 @@ type Feedback =
   | { kind: "nothing-typed" }
   | { kind: "right"; value: number; left: number }
   | { kind: "wrong"; typed: number }
+  | { kind: "shown"; value: number }
   | { kind: "hint"; direction: string; previous: number }
   | { kind: "solved"; rule: string };
-
-const capitalise = (text: string) =>
-  `${text.charAt(0).toUpperCase()}${text.slice(1)}`;
 
 const describeFeedback = (feedback: Feedback): string => {
   switch (feedback.kind) {
@@ -41,6 +51,8 @@ const describeFeedback = (feedback: Feedback): string => {
       return `Yes, ${formatTrailNumber(feedback.value)}! The elephant stomps on. ${String(feedback.left)} ${feedback.left === 1 ? "square" : "squares"} to go.`;
     case "wrong":
       return `${formatTrailNumber(feedback.typed)} doesn't fit there. Look at the squares on either side and try again.`;
+    case "shown":
+      return `The ringmaster chalked ${formatTrailNumber(feedback.value)} for you. Read why, then try the next square.`;
     case "hint":
       return `Hint: ${feedback.direction}. The square before this one is ${formatTrailNumber(feedback.previous)}.`;
     case "solved":
@@ -247,6 +259,10 @@ export const NumberTrailBoard = ({
   const [wrongCounts, setWrongCounts] = useState<number[]>(() =>
     path.map(() => 0),
   );
+  const [triedNumbers, setTriedNumbers] = useState<
+    readonly (readonly number[])[]
+  >(() => path.map(() => []));
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [shake, setShake] = useState<{ index: number; tick: number }>();
   const [justFilled, setJustFilled] = useState<number>();
   const [feedback, setFeedback] = useState<Feedback>({ kind: "none" });
@@ -315,27 +331,23 @@ export const NumberTrailBoard = ({
     setTyped((current) => current.slice(0, -1));
   };
 
-  const checkEntry = () => {
-    if (!isSelectedOpen) {
-      return;
-    }
-    const answer = parseTrailNumber(typed);
-    if (answer === undefined) {
-      setFeedback({ kind: "nothing-typed" });
-      return;
-    }
-    if (answer !== values[selected]) {
-      setWrongCounts((counts) =>
-        counts.map((count, index) => (index === selected ? count + 1 : count)),
-      );
-      setShake((current) => ({
-        index: selected,
-        tick: (current?.tick ?? 0) + 1,
-      }));
-      setTyped("");
-      setFeedback({ kind: "wrong", typed: answer });
-      return;
-    }
+  const settleSquare = (
+    wrongTotal: number,
+    tried: readonly number[],
+    isShown: boolean,
+  ) => {
+    const value = values[selected];
+    const answer = formatTrailNumber(value);
+    const whyRight = explainTrailSquare(yearGroup, trail, selected, known);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            answer,
+            { whyRight, whyNot: explainTrailMisses(tried, value, sequence) },
+            tried.map(formatTrailNumber),
+          )
+        : settleRight(answer, whyRight),
+    ]);
     const nowKnown = known.map(
       (isKnown, index) => isKnown || index === selected,
     );
@@ -343,7 +355,7 @@ export const NumberTrailBoard = ({
     setTyped("");
     setShake(undefined);
     setJustFilled(selected);
-    onStepAnswered(wrongCounts[selected]);
+    onStepAnswered(wrongTotal);
     const stillToFill = nowKnown.filter((isKnown) => !isKnown).length;
     if (stillToFill === 0) {
       setFeedback({
@@ -353,13 +365,52 @@ export const NumberTrailBoard = ({
       onSolved();
       return;
     }
-    setFeedback({ kind: "right", value: answer, left: stillToFill });
+    setFeedback(
+      isShown
+        ? { kind: "shown", value }
+        : { kind: "right", value, left: stillToFill },
+    );
     const nextBlank =
       blanks.find((index) => index > selected && !nowKnown[index]) ??
       blanks.find((index) => !nowKnown[index]);
     if (nextBlank !== undefined) {
       setSelected(nextBlank);
     }
+  };
+
+  const checkEntry = () => {
+    if (!isSelectedOpen) {
+      return;
+    }
+    const answer = parseTrailNumber(typed);
+    if (answer === undefined) {
+      setFeedback({ kind: "nothing-typed" });
+      return;
+    }
+    const tried = triedNumbers[selected];
+    if (answer === values[selected]) {
+      settleSquare(wrongCounts[selected], tried, false);
+      return;
+    }
+    const nowTried = [...tried, answer];
+    if (isOutOfTries(nowTried.length)) {
+      settleSquare(wrongCounts[selected] + 1, nowTried, true);
+      return;
+    }
+    setTriedNumbers(
+      triedNumbers.map((numbers, index) =>
+        index === selected ? nowTried : numbers,
+      ),
+    );
+    setWrongCounts((counts) =>
+      counts.map((count, index) => (index === selected ? count + 1 : count)),
+    );
+    setShake((current) => ({
+      index: selected,
+      tick: (current?.tick ?? 0) + 1,
+    }));
+    setTyped("");
+    setFeedback({ kind: "wrong", typed: answer });
   };
 
   const showHint = () => {
@@ -696,6 +747,7 @@ export const NumberTrailBoard = ({
             Hint
           </button>
         </div>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-tip">
           Tip: count on from the square before, or count back from the square
           after.

@@ -605,6 +605,10 @@ export const emberIsleQuest: IslandQuest = {
           "Melted rock under the ground is called magma. What is it called when it pours out of a volcano?",
         choices: ["Lava", "Steam", "Granite"],
         answer: 0,
+        whyRight:
+          "Magma and lava are both molten rock, and the name depends on where it is. Once magma erupts onto the Earth's surface, it is called lava.",
+        whyNot:
+          "Steam is water that has become a gas, and although volcanoes give it off, it is not rock. Granite is a solid rock, formed when magma cools slowly deep underground.",
         curriculumLink:
           "Year 5 Geography: describe and understand key aspects of physical geography, including volcanoes and earthquakes",
       },
@@ -652,6 +656,10 @@ export const emberIsleQuest: IslandQuest = {
           "Dissolving: the wood has mixed into the air like sugar in tea",
         ],
         answer: 0,
+        whyRight:
+          "Burning is a chemical change that makes new materials, such as ash, smoke and gases. The wood has been used up, so there is no way to get it back.",
+        whyNot:
+          "A reversible change can be undone, as when melted ice is frozen again, but ash never becomes wood. Dissolving is when a solid mixes into a liquid, and you can get it back by evaporating the liquid.",
         curriculumLink:
           "Year 5 Science: explain that some changes result in the formation of new materials, and that this kind of change is not usually reversible, including changes associated with burning",
       },
@@ -699,6 +707,10 @@ export const emberIsleQuest: IslandQuest = {
           "They switch off gravity",
         ],
         answer: 0,
+        whyRight:
+          "Levers, pulleys and gears are mechanisms. They let you use a smaller force to move something heavy, usually by pushing, pulling or turning through a greater distance.",
+        whyNot:
+          "The object still weighs exactly the same, and only the effort you need gets smaller. No machine can switch off gravity, which goes on pulling the load down all the time.",
         curriculumLink:
           "Year 5 Science: recognise that some mechanisms, including levers, pulleys and gears, allow a smaller force to have a greater effect",
       },
@@ -742,6 +754,10 @@ export const emberIsleQuest: IslandQuest = {
           "Which Anglo-Saxon king of Wessex fought the Vikings and became known as 'the Great'?",
         choices: ["Alfred", "Harold Godwinson", "Edward the Confessor"],
         answer: 0,
+        whyRight:
+          "Alfred became king of Wessex in 871 and defeated the Viking leader Guthrum at Edington in 878. He also built fortified towns and encouraged learning, so he is remembered as Alfred the Great.",
+        whyNot:
+          "Harold Godwinson was king almost 200 years later and was killed at the Battle of Hastings in 1066. Edward the Confessor ruled just before Harold and was known for being religious.",
         curriculumLink:
           "Year 5 History: the Viking and Anglo-Saxon struggle for the Kingdom of England to the time of Edward the Confessor",
       },
@@ -784,6 +800,10 @@ export const emberIsleQuest: IslandQuest = {
         prompt: "How long does the Earth take to travel once around the Sun?",
         choices: ["About 365 days", "About 24 hours", "About 7 days"],
         answer: 0,
+        whyRight:
+          "The Earth moves around the Sun on a path called an orbit. One full orbit takes about 365 and a quarter days, and that is what we call a year.",
+        whyNot:
+          "24 hours is the time the Earth takes to spin once on its own axis, which gives us day and night. Seven days make a week, which is not based on the Earth's journey around the Sun.",
         curriculumLink:
           "Year 5 Science: describe the movement of the Earth, and other planets, relative to the Sun in the solar system",
       },
@@ -826,6 +846,10 @@ export const emberIsleQuest: IslandQuest = {
         prompt: "The very first Olympic Games were held in which country?",
         choices: ["Greece", "Egypt", "Norway"],
         answer: 0,
+        whyRight:
+          "The first recorded Olympic Games took place at Olympia in Greece in 776 BC. They were part of a festival to honour the god Zeus, and the name Olympic comes from Olympia.",
+        whyNot:
+          "Ancient Egypt is famous for its pharaohs and pyramids, but the Games did not begin there. Norway has hosted the modern Winter Olympics, which only started in the twentieth century.",
         curriculumLink:
           "Year 5 History: Ancient Greece – a study of Greek life and achievements and their influence on the western world",
       },
@@ -869,6 +893,10 @@ export const emberIsleQuest: IslandQuest = {
           "The lift shaft is 3.5 metres tall. How many centimetres is that?",
         choices: ["350 cm", "35 cm", "3500 cm"],
         answer: 0,
+        whyRight:
+          "There are 100 centimetres in every metre, so multiply by 100. 3.5 × 100 = 350, as each digit moves two places to the left.",
+        whyNot:
+          "35 cm comes from multiplying by 10 instead of 100, and is about as long as a big ruler. 3500 comes from multiplying by 1000, which would change metres into millimetres.",
         curriculumLink:
           "Year 5 Maths: convert between different units of metric measure (for example, kilometre and metre; centimetre and metre)",
       },
@@ -911,6 +939,10 @@ export const emberIsleQuest: IslandQuest = {
         prompt: "What number do the Roman numerals DCCL stand for?",
         choices: ["750", "650", "1250"],
         answer: 0,
+        whyRight:
+          "D is 500, C is 100 and L is 50. The numerals go from largest to smallest, so you add them all: 500 + 100 + 100 + 50 = 750.",
+        whyNot:
+          "650 is DCL, which has only one C. 1250 is MCCL, which starts with M for 1000 instead of D for 500.",
         curriculumLink:
           "Year 5 Maths: read Roman numerals to 1000 (M) and recognise years written in Roman numerals",
       },
@@ -954,6 +986,10 @@ export const emberIsleQuest: IslandQuest = {
           "Which word in this sentence is a modal verb? 'The dragon might wake up soon.'",
         choices: ["might", "dragon", "soon"],
         answer: 0,
+        whyRight:
+          "A modal verb goes with another verb to show how certain, possible or necessary something is. Here, might tells us that waking up is possible but not certain.",
+        whyNot:
+          "Dragon is a noun, because it names the creature. Soon is an adverb, because it tells us when the dragon could wake up.",
         curriculumLink:
           "Year 5 English: indicate degrees of possibility using adverbs or modal verbs",
       },
@@ -996,6 +1032,10 @@ export const emberIsleQuest: IslandQuest = {
         prompt: "Which of these numbers is a prime number?",
         choices: ["13", "15", "21"],
         answer: 0,
+        whyRight:
+          "A prime number has exactly two factors, 1 and itself. Only 1 and 13 divide into 13 without a remainder, so it is prime.",
+        whyNot:
+          "15 is not prime because 3 × 5 = 15. 21 is not prime because 3 × 7 = 21. Numbers with extra factors like these are called composite numbers.",
         curriculumLink:
           "Year 5 Maths: know and use the vocabulary of prime numbers, prime factors and composite (non-prime) numbers",
       },

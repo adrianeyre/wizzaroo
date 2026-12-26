@@ -4,8 +4,8 @@ import { isPiperOffered, splitIntoSentences } from "./piper-speech.js";
 describe("splitIntoSentences", () => {
   it("splits words into sentences, so the first is heard while the next is made", () => {
     expect(
-      splitIntoSentences("Hello! I'm Cori. Can you count the fish?  "),
-    ).toStrictEqual(["Hello!", "I'm Cori.", "Can you count the fish?"]);
+      splitIntoSentences("Hello! I'm Helen. Can you count the fish?  "),
+    ).toStrictEqual(["Hello!", "I'm Helen.", "Can you count the fish?"]);
   });
 
   it("splits a long sentence at its commas", () => {

@@ -16,54 +16,74 @@
         {
           "ask": "Which of these is a gas?",
           "answer": "Steam",
-          "distractors": ["Ice cube", "Honey", "Sand"]
+          "distractors": ["Ice cube", "Honey", "Sand"],
+          "whyRight": "Steam is water that has been heated until it becomes a gas. Like all gases, it spreads out to fill the space around it.",
+          "whyNot": "An ice cube is solid water. Honey is a liquid, even though it pours slowly. Sand is made of tiny solid grains."
         },
         {
           "ask": "Which of these is a liquid?",
           "answer": "Orange juice",
-          "distractors": ["Salt", "Air", "Butter"]
+          "distractors": ["Salt", "Air", "Butter"],
+          "whyRight": "Orange juice flows, can be poured and takes the shape of its glass. Those are the properties of a liquid.",
+          "whyNot": "Salt is made of small solid crystals. Air is a mixture of gases. Butter is a solid when it is cool, although it melts easily."
         },
         {
           "ask": "Which of these is a solid?",
           "answer": "Wooden block",
-          "distractors": ["Milk", "Oxygen", "Shampoo"]
+          "distractors": ["Milk", "Oxygen", "Shampoo"],
+          "whyRight": "A wooden block keeps its own shape and always takes up the same amount of space. That is what makes it a solid.",
+          "whyNot": "Milk and shampoo are liquids, because they flow and take the shape of their container. Oxygen is a gas in the air."
         },
         {
           "ask": "Sand can be poured, but each grain keeps its shape. What is sand?",
           "answer": "A solid",
           "distractors": ["A liquid", "A gas", "Liquid and gas"],
-          "model": "sand"
+          "model": "sand",
+          "whyRight": "Each grain of sand is a tiny solid that keeps its own shape. Sand only seems to flow because lots of grains slide past each other.",
+          "whyNot": "A liquid has no grains and settles with a flat surface, but sand can make a pile. A gas would spread out through the air. Being pourable does not make sand part liquid."
         },
         {
           "ask": "Which gas makes the bubbles in a fizzy drink?",
           "answer": "Carbon dioxide",
           "distractors": ["Oxygen", "Helium", "Hydrogen"],
-          "model": "fizzy-drink"
+          "model": "fizzy-drink",
+          "whyRight": "Carbon dioxide gas is pushed into the drink under pressure. When you open the bottle, the gas escapes from the liquid as bubbles.",
+          "whyNot": "Oxygen is the gas our bodies use when we breathe. Helium fills party balloons. Hydrogen burns very easily, so it would not be safe in a drink."
         },
         {
           "ask": "Which of these is a liquid that pours very slowly?",
           "answer": "Honey",
-          "distractors": ["Wood", "Steam", "Pebble"]
+          "distractors": ["Wood", "Steam", "Pebble"],
+          "whyRight": "Honey flows and takes the shape of its jar, so it is a liquid. It is a thick liquid, which is why it pours so slowly.",
+          "whyNot": "Wood and a pebble are solids, so they keep their shape and can't be poured. Steam is a gas, which spreads out through the air."
         },
         {
           "ask": "Which of these spreads out to fill any container it is in?",
           "answer": "Air",
-          "distractors": ["Water", "Rice", "Ice"]
+          "distractors": ["Water", "Rice", "Ice"],
+          "whyRight": "Air is a mixture of gases. A gas has no fixed shape or size, so it spreads out until it fills the whole container.",
+          "whyNot": "Water takes the shape of the bottom of a container but doesn't spread to fill it all. Rice and ice are solids, and each piece keeps its shape."
         },
         {
           "ask": "Which group do milk, water and cooking oil all belong to?",
           "answer": "Liquids",
-          "distractors": ["Solids", "Gases", "Metals"]
+          "distractors": ["Solids", "Gases", "Metals"],
+          "whyRight": "Milk, water and cooking oil all flow, can be poured and take the shape of their container. That makes them liquids.",
+          "whyNot": "Solids keep their own shape, and gases spread out to fill a space. Metals such as iron are usually solid, and none of these three is a metal."
         },
         {
           "ask": "Which group do steam, air and helium all belong to?",
           "answer": "Gases",
-          "distractors": ["Liquids", "Solids", "Metals"]
+          "distractors": ["Liquids", "Solids", "Metals"],
+          "whyRight": "Steam, air and helium all spread out to fill the space they are in. They have no fixed shape or size, so they are gases.",
+          "whyNot": "Liquids can be poured and settle at the bottom of a container. Solids keep their own shape. Metals are materials such as iron and copper, which are usually solid."
         },
         {
           "ask": "Which group do ice, flour and a coin all belong to?",
           "answer": "Solids",
-          "distractors": ["Liquids", "Gases", "Powders"]
+          "distractors": ["Liquids", "Gases", "Powders"],
+          "whyRight": "Ice and a coin keep their shape. Flour is a powder, but each tiny grain keeps its shape too, so all three are solids.",
+          "whyNot": "Liquids flow to fit a container and gases spread out to fill it. Only flour is a powder, so that group doesn't fit ice or a coin."
         }
       ]
     },
@@ -82,29 +102,39 @@
           "ask": "A plant grew to 2 cm, 4 cm, then 6 cm in weeks 1 to 3. Predict week 4.",
           "answer": "8 cm",
           "distractors": ["7 cm", "6 cm", "10 cm"],
-          "model": "seedling"
+          "model": "seedling",
+          "whyRight": "The plant grew 2 cm every week: 2, 4, 6. If the pattern carries on, week 4 will be 6 + 2 = 8 cm.",
+          "whyNot": "7 cm adds only 1 cm. 6 cm would mean the plant had stopped growing. 10 cm adds 4 cm, which is two weeks of growth."
         },
         {
           "ask": "A ball bounced 20 cm when dropped from 50 cm, and 40 cm from 100 cm. Predict for 150 cm.",
           "answer": "60 cm",
           "distractors": ["50 cm", "80 cm", "40 cm"],
-          "model": "ball"
+          "model": "ball",
+          "whyRight": "The ball bounces 20 cm higher for every extra 50 cm it is dropped from. From 150 cm the pattern gives 40 + 20 = 60 cm.",
+          "whyNot": "40 cm is the bounce from 100 cm, so it should go higher now. 50 cm adds only 10 cm, and 80 cm adds 40 cm. The pattern adds 20 cm each time."
         },
         {
           "ask": "A car rolled 1 m off a 10 cm ramp and 2 m off a 20 cm ramp. Predict for 30 cm.",
           "answer": "3 m",
           "distractors": ["2 m", "4 m", "6 m"],
-          "model": "toy-car"
+          "model": "toy-car",
+          "whyRight": "Each extra 10 cm of ramp height makes the car roll 1 m further. A 30 cm ramp should give 2 + 1 = 3 m.",
+          "whyNot": "2 m is the result for the 20 cm ramp. 4 m and 6 m are bigger jumps than the pattern shows, because it goes up by just 1 m each time."
         },
         {
           "ask": "A room was 15 °C, 17 °C, 19 °C and 21 °C at 9, 10, 11 and 12 o'clock. Predict 1 o'clock.",
           "answer": "23 °C",
-          "distractors": ["21 °C", "22 °C", "25 °C"]
+          "distractors": ["21 °C", "22 °C", "25 °C"],
+          "whyRight": "The room warmed by 2 °C every hour. Continuing the pattern, 1 o'clock should be 21 + 2 = 23 °C.",
+          "whyNot": "21 °C was the temperature at 12 o'clock. 22 °C adds only 1 °C, and 25 °C adds 4 °C, which would be two hours of warming."
         },
         {
           "ask": "Sugar dissolved fastest in the warmest water tested. Predict for even hotter water.",
           "answer": "Faster still",
-          "distractors": ["Slower", "Not at all", "The same speed"]
+          "distractors": ["Slower", "Not at all", "The same speed"],
+          "whyRight": "The results show a pattern: the warmer the water, the faster the sugar dissolved. So we predict that even hotter water will dissolve it faster again.",
+          "whyNot": "Slower goes against the pattern in the results. The speed changed each time the water got warmer, so it is unlikely to stay the same, and sugar certainly dissolves in hot water."
         },
         {
           "ask": "Mia tested each paper towel only once. How could she improve her test?",
@@ -114,7 +144,9 @@
             "Stop sooner",
             "Change everything"
           ],
-          "model": "paper-towel"
+          "model": "paper-towel",
+          "whyRight": "One result might be a fluke or a mistake. Repeating each test shows whether the results are similar, so Mia can trust them more.",
+          "whyNot": "Colours have nothing to do with soaking up water. Stopping sooner gives less evidence. Changing everything would make the test unfair, because she couldn't tell what caused the result."
         },
         {
           "ask": "Sam poured a different amount of water on each towel. What should he change?",
@@ -124,12 +156,16 @@
             "Use hotter water",
             "Test fewer towels"
           ],
-          "model": "paper-towel"
+          "model": "paper-towel",
+          "whyRight": "In a fair test, only the thing you are testing should change. Using the same amount of water means any difference comes from the towels.",
+          "whyNot": "More or fewer towels would not fix the problem, and neither would hotter water. The amount of water would still be different each time, so the test would still be unfair."
         },
         {
           "ask": "Results were 3 cm, 3 cm, 9 cm and 3 cm. Which result should be checked again?",
           "answer": "9 cm",
-          "distractors": ["3 cm", "All of them", "None of them"]
+          "distractors": ["3 cm", "All of them", "None of them"],
+          "whyRight": "The other three results are all 3 cm, so 9 cm doesn't fit the pattern. It may be a mistake in measuring, so it is worth testing again.",
+          "whyNot": "The 3 cm results agree with each other, so they look reliable. Checking all of them isn't the main need, and checking none would ignore the odd one out."
         },
         {
           "ask": "Which change would make timings in a test more accurate?",
@@ -138,7 +174,9 @@
             "Count in your head",
             "Guess the time",
             "Look at the sky"
-          ]
+          ],
+          "whyRight": "A stopwatch measures time in seconds and parts of a second. It gives a much more exact result than a person can judge.",
+          "whyNot": "People count at different speeds, and a guess could be a long way out. The sky changes far too slowly to time an experiment."
         },
         {
           "ask": "After an ice-melting test, which is a good further question to test?",
@@ -147,7 +185,9 @@
             "Is ice pretty?",
             "Who likes ice?",
             "Is ice the best?"
-          ]
+          ],
+          "whyRight": "You can test this one. Put salt on one ice cube and none on another, then time how long each takes to melt.",
+          "whyNot": "Whether ice is pretty, or the best, is an opinion, so no test can settle it. Asking who likes ice is a survey about people, and doesn't follow on from how ice melts."
         }
       ]
     }

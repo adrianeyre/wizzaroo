@@ -11,6 +11,7 @@ import {
   findVoiceDownload,
   isPiperOffered,
   subscribeToVoiceDownloads,
+  type VoiceDownload,
 } from "./voice-over/piper-speech.js";
 import {
   findSpeakingReader,
@@ -49,6 +50,15 @@ export const describeVoiceDownloadDetail = (
   const { bytes } = voice.model.model;
   return `${String(toMegabytes(bytes * Math.min(1, Math.max(0, share))))} MB of ${String(toMegabytes(bytes))} MB downloaded`;
 };
+
+/** Why a voice can't read, and what to do about it. */
+export const describeVoiceProblem = (
+  voice: ReadAloudVoice,
+  { problem }: Extract<VoiceDownload, { state: "failed" }>,
+): string =>
+  problem === "download"
+    ? `The ${voice.name} voice couldn't finish downloading. Check the internet, then try again: it carries on from where it stopped.`
+    : `The ${voice.name} voice is here, but this device couldn't speak with it. Close other apps and tabs, then try again.`;
 
 const ReadAloudIcon = () => (
   <svg
@@ -135,7 +145,7 @@ export const ReadAloudButton = ({
     },
     [text, reader],
   );
-  // The voice this button asked for, while the device still had to download it.
+  // The voice this button asked for, so it can show it downloading, or why it can't read.
   const [waitedForVoice, setWaitedForVoice] = useState<ReadAloudVoice>();
   const voiceDownload = useSyncExternalStore(
     subscribeToVoiceDownloads,
@@ -203,12 +213,7 @@ export const ReadAloudButton = ({
           }
           const voiceName = loadReadAloudVoiceName();
           const voice = findReadAloudVoice(voiceName);
-          setWaitedForVoice(
-            isPiperOffered() &&
-              findVoiceDownload(voice.model).state !== "downloaded"
-              ? voice
-              : undefined,
-          );
+          setWaitedForVoice(isPiperOffered() ? voice : undefined);
           if (!readAloud(findWords(), voiceName, reader)) {
             fallback?.();
           }
@@ -233,6 +238,17 @@ export const ReadAloudButton = ({
             share={downloadingShare}
           />
         </div>
+      )}
+      {waitedForVoice === undefined ||
+      isSpeaking ||
+      voiceDownload?.state !== "failed" ? null : (
+        <p
+          className="read-aloud-busy read-aloud-problem"
+          role="status"
+          data-read-aloud-skip=""
+        >
+          {describeVoiceProblem(waitedForVoice, voiceDownload)}
+        </p>
       )}
     </>
   );

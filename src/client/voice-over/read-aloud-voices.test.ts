@@ -124,7 +124,7 @@ describe("the chosen voice", () => {
     expect(findReadAloudVoice("clean100-40").id).toBe("adrian");
   });
 
-  it("keeps a voice a device chose before, if it is still offered, such as Cori", () => {
+  it("keeps a voice a device chose before, if it is still offered, such as Helen, first called Cori", () => {
     localStorage.setItem(readAloudVoiceStorageKey, "cori-med");
     expect(loadReadAloudVoiceName()).toBe("cori-med");
   });

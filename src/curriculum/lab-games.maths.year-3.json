@@ -16,52 +16,72 @@
         {
           "ask": "What is 'three hundred and forty-two' in numerals?",
           "answer": "342",
-          "distractors": ["3042", "324", "30042"]
+          "distractors": ["3042", "324", "30042"],
+          "whyRight": "The number has 3 hundreds, 4 tens and 2 ones. Put one digit in each place, hundreds first, and you get 342.",
+          "whyNot": "3042 and 30042 write the 300 out with its zeros and then add 42 on the end. 324 swaps the tens and ones, so it says three hundred and twenty-four."
         },
         {
           "ask": "What is 'six hundred and five' in numerals?",
           "answer": "605",
-          "distractors": ["650", "6005", "65"]
+          "distractors": ["650", "6005", "65"],
+          "whyRight": "There are 6 hundreds, no tens and 5 ones. A zero goes in the tens place to show it is empty, which makes 605.",
+          "whyNot": "650 puts the 5 in the tens place, so it is six hundred and fifty. 6005 has one zero too many. 65 has no zero, so it is only sixty-five."
         },
         {
           "ask": "What is 'nine hundred and ninety' in numerals?",
           "answer": "990",
-          "distractors": ["909", "999", "9090"]
+          "distractors": ["909", "999", "9090"],
+          "whyRight": "There are 9 hundreds and ninety, which is 9 tens. There are no ones, so a zero goes in the ones place: 990.",
+          "whyNot": "909 has 9 ones instead of 9 tens. 999 has 9 extra ones. 9090 has too many digits, so it is nine thousand and ninety."
         },
         {
           "ask": "What is 'two hundred and twelve' in numerals?",
           "answer": "212",
-          "distractors": ["2012", "220", "221"]
+          "distractors": ["2012", "220", "221"],
+          "whyRight": "Two hundred is 2 hundreds. Twelve is 1 ten and 2 ones. Put the digits in their places and you get 212.",
+          "whyNot": "2012 has an extra zero, so it is two thousand and twelve. 220 is two hundred and twenty, and twenty is easy to mix up with twelve. 221 swaps the tens and ones."
         },
         {
           "ask": "In 784, what does the 7 stand for?",
           "answer": "7 hundreds",
-          "distractors": ["7 tens", "7 ones", "7 thousands"]
+          "distractors": ["7 tens", "7 ones", "7 thousands"],
+          "whyRight": "A digit's value depends on its place. In 784 the 7 is first of three digits, in the hundreds place, so it is worth 700.",
+          "whyNot": "The tens digit is 8, worth 80, and the ones digit is 4. Thousands would need a fourth digit, and 784 has only three digits."
         },
         {
           "ask": "Which is the greatest: 458, 485, 548 or 584?",
           "answer": "584",
-          "distractors": ["458", "485", "548"]
+          "distractors": ["458", "485", "548"],
+          "whyRight": "Compare the hundreds first: 548 and 584 both have 5 hundreds. Then compare the tens: 8 tens beats 4 tens, so 584 is greatest.",
+          "whyNot": "458 and 485 have only 4 hundreds, so they are smaller. 548 also has 5 hundreds, but it has 4 tens and 584 has 8 tens."
         },
         {
           "ask": "Which is the smallest: 709, 790, 907 or 970?",
           "answer": "709",
-          "distractors": ["790", "907", "970"]
+          "distractors": ["790", "907", "970"],
+          "whyRight": "Compare the hundreds first: 709 and 790 both have 7 hundreds. Then compare the tens: 709 has 0 tens, so it is smallest.",
+          "whyNot": "790 has 7 hundreds too, but it also has 9 tens. 907 and 970 both have 9 hundreds, so they are much bigger."
         },
         {
           "ask": "Which sign makes 640 ? 604 true?",
           "answer": ">",
-          "distractors": ["<", "=", "+"]
+          "distractors": ["<", "=", "+"],
+          "whyRight": "Both numbers have 6 hundreds, so look at the tens. 640 has 4 tens and 604 has none, so 640 is greater. The sign > means \"is greater than\".",
+          "whyNot": "The sign < means \"is less than\", but 640 is the bigger number. The sign = means the same, but the 4 is worth 40 in one and only 4 in the other. The sign + adds, so it does not compare."
         },
         {
           "ask": "Which list is in order, smallest first?",
           "answer": "199, 201, 210",
-          "distractors": ["210, 201, 199", "201, 199, 210", "199, 210, 201"]
+          "distractors": ["210, 201, 199", "201, 199, 210", "199, 210, 201"],
+          "whyRight": "199 has only 1 hundred, so it is smallest. 201 and 210 both have 2 hundreds, but 201 has 0 tens and 210 has 1 ten.",
+          "whyNot": "210, 201, 199 goes from biggest to smallest. 201, 199, 210 puts 201 before 199, which has fewer hundreds. 199, 210, 201 has its last two numbers the wrong way round."
         },
         {
           "ask": "What is 'one thousand' in numerals?",
           "answer": "1000",
-          "distractors": ["100", "10000", "1100"]
+          "distractors": ["100", "10000", "1100"],
+          "whyRight": "One thousand is ten hundreds. It is one more than 999, and we write it as 1 with three zeros: 1000.",
+          "whyNot": "100 has only two zeros, so it is one hundred. 10000 has four zeros, so it is ten thousand. 1100 is one thousand one hundred."
         }
       ]
     },
@@ -79,37 +99,51 @@
         {
           "ask": "Estimate 198 + 403 by rounding each number to the nearest hundred.",
           "answer": "600",
-          "distractors": ["500", "700", "601"]
+          "distractors": ["500", "700", "601"],
+          "whyRight": "198 is close to 200 and 403 is close to 400. To estimate means to find a sensible rough answer, and 200 + 400 = 600.",
+          "whyNot": "500 would mean rounding 198 down to 100, but it is much nearer 200. 700 would mean rounding 403 up to 500. 601 is the exact answer, not an estimate."
         },
         {
           "ask": "Estimate 52 + 39 by rounding each number to the nearest ten.",
           "answer": "90",
-          "distractors": ["80", "100", "91"]
+          "distractors": ["80", "100", "91"],
+          "whyRight": "52 is nearest to 50 and 39 is nearest to 40. Then 50 + 40 = 90.",
+          "whyNot": "80 would mean rounding 39 down to 30, but it is only 1 away from 40. 100 would mean rounding 52 up to 60. 91 is the exact answer, not an estimate."
         },
         {
           "ask": "Which is the best estimate for 299 + 101?",
           "answer": "400",
-          "distractors": ["300", "500", "200"]
+          "distractors": ["300", "500", "200"],
+          "whyRight": "299 is just 1 less than 300, and 101 is just 1 more than 100. So 300 + 100 = 400 is a very close estimate.",
+          "whyNot": "300 rounds 299 but forgets to add the 101. 500 is a whole hundred too big. 200 is what you get if you take away instead of adding."
         },
         {
           "ask": "Estimate 487 − 212 by rounding each number to the nearest hundred.",
           "answer": "300",
-          "distractors": ["200", "400", "275"]
+          "distractors": ["200", "400", "275"],
+          "whyRight": "487 is nearest to 500 and 212 is nearest to 200. Then 500 − 200 = 300.",
+          "whyNot": "200 comes from rounding 487 down to 400, but it is much nearer 500. 400 takes away only 100. 275 is the exact answer, not an estimate."
         },
         {
           "ask": "Estimate 71 + 18 + 29 by rounding each number to the nearest ten.",
           "answer": "120",
-          "distractors": ["100", "110", "130"]
+          "distractors": ["100", "110", "130"],
+          "whyRight": "Round each number: 71 becomes 70, 18 becomes 20 and 29 becomes 30. Then 70 + 20 + 30 = 120.",
+          "whyNot": "100 comes from rounding 18 and 29 down to 10 and 20. 110 rounds just one of them down. 130 is a ten too many, perhaps from rounding 71 up to 80."
         },
         {
           "ask": "312 + 145 = 457. Which calculation checks it?",
           "answer": "457 − 145",
-          "distractors": ["457 + 145", "312 − 145", "145 − 312"]
+          "distractors": ["457 + 145", "312 − 145", "145 − 312"],
+          "whyRight": "Subtracting undoes adding, so we call it the inverse. If you take the 145 back off 457, you should land on 312 again.",
+          "whyNot": "457 + 145 adds the 145 a second time. 312 − 145 and 145 − 312 do not use the answer 457 at all, so they cannot check it."
         },
         {
           "ask": "640 − 230 = 410. Which calculation checks it?",
           "answer": "410 + 230",
-          "distractors": ["640 + 230", "410 − 230", "230 − 410"]
+          "distractors": ["640 + 230", "410 − 230", "230 − 410"],
+          "whyRight": "Adding undoes subtracting, so we call it the inverse. Put the 230 back on to 410 and you should be back at 640.",
+          "whyNot": "640 + 230 adds to the starting number, not to the answer. 410 − 230 takes 230 away a second time. 230 − 410 is the wrong way round as well."
         },
         {
           "ask": "Ben says 523 − 198 = 325. Which check shows he is right?",
@@ -118,12 +152,20 @@
             "523 + 198 = 721",
             "325 − 198 = 127",
             "523 + 325 = 848"
-          ]
+          ],
+          "whyRight": "Adding undoes subtracting. Ben took away 198, so add 198 back to his answer: 325 + 198 = 523. That is where he started, so he is right.",
+          "whyNot": "523 + 198 adds to the starting number, not to Ben's answer. 325 − 198 takes 198 away again. 523 + 325 adds the start and the answer together. None of them gets back to 523."
         },
         {
           "ask": "Kim works out 250 + 380 = 530. Checking with 530 − 380 shows...",
           "answer": "It should be 630",
-          "distractors": ["It is right", "It should be 520", "It should be 730"]
+          "distractors": [
+            "It is right",
+            "It should be 520",
+            "It should be 730"
+          ],
+          "whyRight": "530 − 380 = 150, but Kim started with 250, so the check does not match. Adding again gives 250 + 380 = 630.",
+          "whyNot": "It cannot be right, because the check gave 150 and not 250. 520 is even smaller than Kim's answer, and hers is already 100 too small. 730 is 100 too big."
         }
       ]
     },
@@ -141,52 +183,72 @@
         {
           "ask": "What is 23 × 3?",
           "answer": "69",
-          "distractors": ["66", "63", "96"]
+          "distractors": ["66", "63", "96"],
+          "whyRight": "Split 23 into 20 and 3. Then 20 × 3 = 60 and 3 × 3 = 9, and 60 + 9 = 69.",
+          "whyNot": "66 adds 3 + 3 in the ones, but it should be 3 × 3. 63 does not multiply the 3 ones at all. 96 has the digits of the answer swapped."
         },
         {
           "ask": "What is 14 × 5?",
           "answer": "70",
-          "distractors": ["45", "55", "20"]
+          "distractors": ["45", "55", "20"],
+          "whyRight": "Split 14 into 10 and 4. Then 10 × 5 = 50 and 4 × 5 = 20, and 50 + 20 = 70.",
+          "whyNot": "20 is only 4 × 5, so the ten was left out. 55 adds just 5 to the 50 instead of 20. 45 is less than 10 × 5, so it must be too small."
         },
         {
           "ask": "What is 32 × 4?",
           "answer": "128",
-          "distractors": ["36", "98", "1208"]
+          "distractors": ["36", "98", "1208"],
+          "whyRight": "Split 32 into 30 and 2. Then 30 × 4 = 120 and 2 × 4 = 8, and 120 + 8 = 128.",
+          "whyNot": "36 adds 4 instead of multiplying by 4. 98 is 30 too small, and is even less than 30 × 4. 1208 writes 120 and 8 side by side instead of adding them."
         },
         {
           "ask": "What is 25 × 4?",
           "answer": "100",
-          "distractors": ["80", "90", "29"]
+          "distractors": ["80", "90", "29"],
+          "whyRight": "Split 25 into 20 and 5. Then 20 × 4 = 80 and 5 × 4 = 20, and 80 + 20 = 100.",
+          "whyNot": "80 is only 20 × 4, so the 5 was left out. 90 adds only one of the two tens from 5 × 4 = 20. 29 adds 4 instead of multiplying."
         },
         {
           "ask": "What is 12 × 6?",
           "answer": "72",
-          "distractors": ["62", "18", "612"]
+          "distractors": ["62", "18", "612"],
+          "whyRight": "Split 12 into 10 and 2. Then 10 × 6 = 60 and 2 × 6 = 12, and 60 + 12 = 72.",
+          "whyNot": "62 adds just 2 to the 60, but 2 × 6 is 12. 18 adds 6 instead of multiplying. 612 writes 6 and 12 side by side, but the ten in 12 joins the other tens."
         },
         {
           "ask": "What is 41 × 3?",
           "answer": "123",
-          "distractors": ["43", "120", "1203"]
+          "distractors": ["43", "120", "1203"],
+          "whyRight": "Split 41 into 40 and 1. Then 40 × 3 = 120 and 1 × 3 = 3, and 120 + 3 = 123.",
+          "whyNot": "43 multiplies only the 1 and leaves the 40 alone. 120 is only 40 × 3, so the 1 was left out. 1203 writes 120 and 3 side by side instead of adding them."
         },
         {
           "ask": "What is 18 × 2?",
           "answer": "36",
-          "distractors": ["26", "20", "16"]
+          "distractors": ["26", "20", "16"],
+          "whyRight": "Multiplying by 2 is doubling. Double 10 is 20 and double 8 is 16, and 20 + 16 = 36.",
+          "whyNot": "26 doubles the 8 but not the 10. 20 adds 2 instead of doubling. 16 is only double 8, so the ten was left out."
         },
         {
           "ask": "What is 13 × 8?",
           "answer": "104",
-          "distractors": ["84", "24", "94"]
+          "distractors": ["84", "24", "94"],
+          "whyRight": "Split 13 into 10 and 3. Then 10 × 8 = 80 and 3 × 8 = 24, and 80 + 24 = 104.",
+          "whyNot": "84 adds the 4 ones from 24 but forgets its 2 tens. 94 remembers only one of those tens. 24 is only 3 × 8, so the ten was left out."
         },
         {
           "ask": "What is 27 × 3?",
           "answer": "81",
-          "distractors": ["61", "30", "621"]
+          "distractors": ["61", "30", "621"],
+          "whyRight": "Split 27 into 20 and 7. Then 20 × 3 = 60 and 7 × 3 = 21, and 60 + 21 = 81.",
+          "whyNot": "61 adds the 1 from 21 but forgets its 2 tens. 30 adds 3 instead of multiplying. 621 writes 6 and 21 side by side, but the 2 tens in 21 join the other tens."
         },
         {
           "ask": "What is 15 × 4?",
           "answer": "60",
-          "distractors": ["45", "19", "50"]
+          "distractors": ["45", "19", "50"],
+          "whyRight": "Split 15 into 10 and 5. Then 10 × 4 = 40 and 5 × 4 = 20, and 40 + 20 = 60.",
+          "whyNot": "45 is only three 15s, so it is one 15 short. 19 adds 4 instead of multiplying. 50 adds only one of the two tens from 5 × 4 = 20."
         }
       ]
     },
@@ -204,52 +266,72 @@
         {
           "ask": "What is 1/4 of 20?",
           "answer": "5",
-          "distractors": ["4", "16", "10"]
+          "distractors": ["4", "16", "10"],
+          "whyRight": "To find 1/4, share into 4 equal parts. 20 ÷ 4 = 5, so each part has 5.",
+          "whyNot": "4 is the number of parts, not the size of one part. 16 is 20 take away 4, but we need to divide. 10 is half of 20."
         },
         {
           "ask": "What is 2/3 of 12?",
           "answer": "8",
-          "distractors": ["4", "6", "9"]
+          "distractors": ["4", "6", "9"],
+          "whyRight": "The denominator, the bottom number, says to share into 3 equal parts: 12 ÷ 3 = 4. The top number says to take 2 of them: 2 × 4 = 8.",
+          "whyNot": "4 is only 1/3 of 12. 6 is 1/2 of 12. 9 is 3/4 of 12, which is a little more than 2/3."
         },
         {
           "ask": "What is 3/5 of 10?",
           "answer": "6",
-          "distractors": ["2", "3", "5"]
+          "distractors": ["2", "3", "5"],
+          "whyRight": "The denominator, the bottom number, says to share into 5 equal parts: 10 ÷ 5 = 2. The top number says to take 3 of them: 3 × 2 = 6.",
+          "whyNot": "2 is only 1/5 of 10. 3 is how many parts we take, but each part is worth 2. 5 is how many parts there are altogether."
         },
         {
           "ask": "2/7 + 3/7 = ?",
           "answer": "5/7",
-          "distractors": ["5/14", "6/7", "1/7"]
+          "distractors": ["5/14", "6/7", "1/7"],
+          "whyRight": "Both fractions are in sevenths, so the pieces are the same size. Just add the pieces: 2 sevenths + 3 sevenths = 5 sevenths.",
+          "whyNot": "5/14 adds the bottom numbers too, but the pieces are still sevenths. 6/7 multiplies 2 and 3 instead of adding. 1/7 takes away instead of adding."
         },
         {
           "ask": "5/8 − 2/8 = ?",
           "answer": "3/8",
-          "distractors": ["7/8", "3/16", "2/8"]
+          "distractors": ["7/8", "3/16", "2/8"],
+          "whyRight": "Both fractions are in eighths, so the pieces are the same size. Take away the pieces: 5 eighths − 2 eighths = 3 eighths.",
+          "whyNot": "7/8 adds instead of taking away. 3/16 adds the bottom numbers, but the pieces are still eighths. 2/8 is the part we took away, not the part that is left."
         },
         {
           "ask": "9/10 − 4/10 = ?",
           "answer": "5/10",
-          "distractors": ["13/10", "4/10", "5/20"]
+          "distractors": ["13/10", "4/10", "5/20"],
+          "whyRight": "Both fractions are in tenths, so the pieces are the same size. 9 tenths − 4 tenths = 5 tenths.",
+          "whyNot": "13/10 adds instead of taking away. 4/10 is the part we took away, not the part that is left. 5/20 adds the bottom numbers, but the pieces are still tenths."
         },
         {
           "ask": "Which unit fraction is the biggest?",
           "answer": "1/2",
-          "distractors": ["1/3", "1/4", "1/8"]
+          "distractors": ["1/3", "1/4", "1/8"],
+          "whyRight": "A unit fraction has 1 on top. Sharing something between only 2 gives bigger pieces than sharing it between more, so 1/2 is the biggest.",
+          "whyNot": "3, 4 and 8 are bigger numbers than 2, but on the bottom they mean more pieces. Cutting a cake into 3, 4 or 8 makes each slice smaller than a half."
         },
         {
           "ask": "Which unit fraction is the smallest?",
           "answer": "1/10",
-          "distractors": ["1/3", "1/5", "1/6"]
+          "distractors": ["1/3", "1/5", "1/6"],
+          "whyRight": "A unit fraction has 1 on top. Cut a cake into 10 equal slices and each slice is tiny, so 1/10 is the smallest.",
+          "whyNot": "3, 5 and 6 are smaller numbers than 10, but on the bottom they mean fewer pieces. Fewer pieces means each piece is bigger than a tenth."
         },
         {
           "ask": "Which list is in order, smallest first?",
           "answer": "1/8, 1/4, 1/2",
-          "distractors": ["1/2, 1/4, 1/8", "1/4, 1/8, 1/2", "1/2, 1/8, 1/4"]
+          "distractors": ["1/2, 1/4, 1/8", "1/4, 1/8, 1/2", "1/2, 1/8, 1/4"],
+          "whyRight": "All three have 1 on top, so look at the bottom. Eighths are the smallest pieces, then quarters, then halves.",
+          "whyNot": "1/2, 1/4, 1/8 goes from biggest to smallest. 1/4, 1/8, 1/2 and 1/2, 1/8, 1/4 are both mixed up, because 1/8 is the smallest and has to come first."
         },
         {
           "ask": "Which fraction is the greatest?",
           "answer": "6/9",
-          "distractors": ["2/9", "4/9", "5/9"]
+          "distractors": ["2/9", "4/9", "5/9"],
+          "whyRight": "All the pieces are ninths, so they are the same size. The most pieces makes the greatest fraction, and 6 is the most.",
+          "whyNot": "2/9, 4/9 and 5/9 use the same size pieces, but they have fewer of them. Even 5/9 is one piece less than 6/9."
         }
       ]
     },
@@ -267,49 +349,67 @@
         {
           "ask": "350 g + 200 g = ?",
           "answer": "550 g",
-          "distractors": ["150 g", "5500 g", "570 g"]
+          "distractors": ["150 g", "5500 g", "570 g"],
+          "whyRight": "Add the hundreds: 300 + 200 = 500. The 50 stays the same, so the total is 550 g.",
+          "whyNot": "150 g takes away instead of adding. 5500 g has an extra digit, so it is ten times too big. 570 g has 7 tens, but there are only 5 tens to count."
         },
         {
           "ask": "How many grams are in 1 kg?",
           "answer": "1000 g",
-          "distractors": ["100 g", "10 g", "10000 g"]
+          "distractors": ["100 g", "10 g", "10000 g"],
+          "whyRight": "\"Kilo\" means one thousand. So 1 kilogram is 1000 grams, about as heavy as a bag of sugar.",
+          "whyNot": "100 g is about one small bar of chocolate, and 10 g is lighter still. 10000 g has an extra zero, so it is 10 kg."
         },
         {
           "ask": "A jug holds 750 ml. You pour out 250 ml. How much is left?",
           "answer": "500 ml",
           "distractors": ["1000 ml", "550 ml", "400 ml"],
-          "model": "measuring-jug"
+          "model": "measuring-jug",
+          "whyRight": "Pouring out means taking away. 750 − 250: take the 200 to get 550, then take the 50 to get 500 ml.",
+          "whyNot": "1000 ml adds the amounts instead of taking away. 550 ml takes away the 200 but forgets the 50. 400 ml takes away 100 too much."
         },
         {
           "ask": "400 ml + 600 ml = ?",
           "answer": "1 l",
-          "distractors": ["100 ml", "10 l", "1000 l"]
+          "distractors": ["100 ml", "10 l", "1000 l"],
+          "whyRight": "400 + 600 = 1000, so there is 1000 ml. 1000 ml is the same as 1 litre, which we write as 1 l.",
+          "whyNot": "100 ml is missing a zero, because 4 hundreds and 6 hundreds make 10 hundreds. 10 l is ten times too much. 1000 l has the right number but the wrong unit, as it should be millilitres."
         },
         {
           "ask": "A ribbon is 45 cm. Another is 38 cm. What is their total length?",
           "answer": "83 cm",
           "distractors": ["73 cm", "7 cm", "713 cm"],
-          "model": "ribbon"
+          "model": "ribbon",
+          "whyRight": "Total means add. The tens make 40 + 30 = 70 and the ones make 5 + 8 = 13. Then 70 + 13 = 83 cm.",
+          "whyNot": "73 cm forgets the extra ten from 5 + 8 = 13. 7 cm is the difference between the ribbons, not the total. 713 cm writes 7 and 13 side by side instead of adding the ten."
         },
         {
           "ask": "Add 2 m 30 cm and 1 m 50 cm.",
           "answer": "3 m 80 cm",
-          "distractors": ["3 m 20 cm", "1 m 80 cm", "4 m 80 cm"]
+          "distractors": ["3 m 20 cm", "1 m 80 cm", "4 m 80 cm"],
+          "whyRight": "Add the metres: 2 m + 1 m = 3 m. Add the centimetres: 30 cm + 50 cm = 80 cm. Together that is 3 m 80 cm.",
+          "whyNot": "3 m 20 cm takes the centimetres away instead of adding them. 1 m 80 cm takes the metres away instead of adding them. 4 m 80 cm has one metre too many."
         },
         {
           "ask": "One bag is 5 kg. Another is 3 kg. How much heavier is the first bag?",
           "answer": "2 kg",
-          "distractors": ["8 kg", "3 kg", "15 kg"]
+          "distractors": ["8 kg", "3 kg", "15 kg"],
+          "whyRight": "\"How much heavier\" asks for the difference, so take away: 5 kg − 3 kg = 2 kg.",
+          "whyNot": "8 kg is both bags added together. 3 kg is how heavy the second bag is. 15 kg multiplies the two numbers."
         },
         {
           "ask": "Which is the heaviest?",
           "answer": "1 kg",
-          "distractors": ["900 g", "500 g", "999 g"]
+          "distractors": ["900 g", "500 g", "999 g"],
+          "whyRight": "1 kg is the same as 1000 g. 1000 g is more than 999 g, 900 g or 500 g.",
+          "whyNot": "999 g is very close, but it is 1 g less than a kilogram. 900 g is 100 g less, and 500 g is only half a kilogram. The 1 looks small, but it is counting kilograms."
         },
         {
           "ask": "60 mm + 25 mm = ?",
           "answer": "85 mm",
-          "distractors": ["35 mm", "95 mm", "625 mm"]
+          "distractors": ["35 mm", "95 mm", "625 mm"],
+          "whyRight": "Both lengths are in millimetres, so just add. 60 + 20 = 80, and 80 + 5 = 85 mm.",
+          "whyNot": "35 mm takes away instead of adding. 95 mm has one ten too many. 625 mm writes 6 and 25 side by side, but the 6 tens and 2 tens need adding."
         }
       ]
     },
@@ -327,56 +427,76 @@
         {
           "ask": "£2.50 + £1.20 = ?",
           "answer": "£3.70",
-          "distractors": ["£3.50", "£1.30", "£3.07"]
+          "distractors": ["£3.50", "£1.30", "£3.07"],
+          "whyRight": "Add the pounds: £2 + £1 = £3. Add the pence: 50p + 20p = 70p. Together that is £3.70.",
+          "whyNot": "£3.50 forgets to add the 20p. £1.30 takes away instead of adding. £3.07 means only 7p, but 5 tens and 2 tens make 70p."
         },
         {
           "ask": "A book costs £3.45. You pay with £5. How much change?",
           "answer": "£1.55",
           "distractors": ["£2.55", "£1.65", "£8.45"],
-          "model": "book"
+          "model": "book",
+          "whyRight": "Count up from £3.45. Add 5p to reach £3.50, then 50p to reach £4, then £1 to reach £5. That is £1.55 altogether.",
+          "whyNot": "£2.55 is a pound too much, because £3.45 + £2.55 = £6. £1.65 is 10p too much. £8.45 adds the amounts, but change is what is left over."
         },
         {
           "ask": "A pen costs 85p and a ruler costs 60p. What is the total?",
           "answer": "£1.45",
-          "distractors": ["£1.35", "£14.50", "25p"]
+          "distractors": ["£1.35", "£14.50", "25p"],
+          "whyRight": "85p + 60p = 145p. Every 100p makes £1, so 145p is £1 and 45p, or £1.45.",
+          "whyNot": "£1.35 is 10p too small, because 8 tens and 6 tens make 14 tens. £14.50 has the point in the wrong place. 25p is the difference between the prices."
         },
         {
           "ask": "You pay £1 for a 37p lolly. How much change?",
           "answer": "63p",
           "distractors": ["73p", "37p", "67p"],
-          "model": "ice-lolly"
+          "model": "ice-lolly",
+          "whyRight": "£1 is 100p. Count up from 37p: 3p more makes 40p, then 60p more makes 100p. 3p + 60p = 63p.",
+          "whyNot": "73p is 10p too much, because 73p + 37p = 110p. 37p is the cost of the lolly, not the change. 67p is 4p too much, because 67p + 37p = 104p."
         },
         {
           "ask": "£4.20 − £1.50 = ?",
           "answer": "£2.70",
-          "distractors": ["£3.30", "£2.30", "£5.70"]
+          "distractors": ["£3.30", "£2.30", "£5.70"],
+          "whyRight": "Take away £1 first: £4.20 − £1 = £3.20. Then take away 50p: £3.20 − 50p = £2.70.",
+          "whyNot": "£3.30 works out 50p − 20p, which is the wrong way round for the pence. £2.30 is 40p too small. £5.70 adds instead of taking away."
         },
         {
           "ask": "Juice costs 75p and crisps cost 50p. What is the total?",
           "answer": "£1.25",
-          "distractors": ["£1.20", "25p", "£12.50"]
+          "distractors": ["£1.20", "25p", "£12.50"],
+          "whyRight": "75p + 50p = 125p. Every 100p makes £1, so 125p is £1 and 25p, or £1.25.",
+          "whyNot": "£1.20 loses the 5p from the 75p. 25p is the difference between the prices, not the total. £12.50 has the point in the wrong place."
         },
         {
           "ask": "You pay £10 for a £6.40 toy. How much change?",
           "answer": "£3.60",
-          "distractors": ["£4.60", "£4.40", "£16.40"]
+          "distractors": ["£4.60", "£4.40", "£16.40"],
+          "whyRight": "Count up from £6.40. Add 60p to reach £7, then £3 to reach £10. That makes £3.60.",
+          "whyNot": "£4.60 is a pound too much, because the 60p has already taken you to £7. £4.40 does 10 − 6 and keeps the 40p. £16.40 adds the amounts, but change is what is left over."
         },
         {
           "ask": "How much is £3 + 45p?",
           "answer": "£3.45",
-          "distractors": ["48p", "£3.54", "£7.50"]
+          "distractors": ["48p", "£3.54", "£7.50"],
+          "whyRight": "The pounds go before the point and the pence go after it. £3 and 45p together is £3.45.",
+          "whyNot": "48p adds 3 and 45 as if both were pence. £3.54 swaps the 4 and the 5. £7.50 adds £4.50, which is ten times as much as 45p."
         },
         {
           "ask": "You have £2. A comic costs £1.25. How much is left?",
           "answer": "75p",
           "distractors": ["85p", "£1.75", "£3.25"],
-          "model": "comic"
+          "model": "comic",
+          "whyRight": "Count up from £1.25 to £2. Add 5p to reach £1.30, then 70p to reach £2. That is 75p.",
+          "whyNot": "85p is 10p too much, because £1.25 + 85p = £2.10. £1.75 is a whole pound too much. £3.25 adds the amounts, but you spent the money."
         },
         {
           "ask": "Two cakes cost 65p each. How much for both?",
           "answer": "£1.30",
           "distractors": ["£1.20", "£1.10", "65p"],
-          "model": "cupcake"
+          "model": "cupcake",
+          "whyRight": "Double 60p is 120p and double 5p is 10p. 120p + 10p = 130p, which is £1.30.",
+          "whyNot": "£1.20 doubles the 60p but forgets the two 5ps. £1.10 is 20p too small. 65p is the price of just one cake."
         }
       ]
     },
@@ -394,52 +514,72 @@
         {
           "ask": "How many seconds are in a minute?",
           "answer": "60",
-          "distractors": ["100", "24", "30"]
+          "distractors": ["100", "24", "30"],
+          "whyRight": "A minute is made of 60 seconds. The second hand on a clock takes 60 ticks to go all the way round.",
+          "whyNot": "100 is how many pence are in £1 or centimetres in a metre. 24 is how many hours are in a day. 30 is only half a minute."
         },
         {
           "ask": "How many days are in a year that is not a leap year?",
           "answer": "365",
-          "distractors": ["366", "360", "52"]
+          "distractors": ["366", "360", "52"],
+          "whyRight": "An ordinary year has 365 days. That is about how long the Earth takes to travel round the Sun.",
+          "whyNot": "366 is a leap year, which has one extra day. 360 is a round number that is 5 days short. 52 is about how many weeks are in a year."
         },
         {
           "ask": "How many days are in a leap year?",
           "answer": "366",
-          "distractors": ["365", "364", "400"]
+          "distractors": ["365", "364", "400"],
+          "whyRight": "A leap year has one extra day, the 29th of February. So it has 365 + 1 = 366 days.",
+          "whyNot": "365 is an ordinary year. 364 takes a day away instead of adding one. 400 is far too many, because a leap year has only one day more than usual."
         },
         {
           "ask": "How many days does February have in a leap year?",
           "answer": "29",
-          "distractors": ["28", "30", "31"]
+          "distractors": ["28", "30", "31"],
+          "whyRight": "February usually has 28 days. A leap year adds one extra day, so 28 + 1 = 29.",
+          "whyNot": "28 is February in an ordinary year. 30 and 31 are for other months, because February is always the shortest month."
         },
         {
           "ask": "How many days does February have in a year that is not a leap year?",
           "answer": "28",
-          "distractors": ["29", "30", "31"]
+          "distractors": ["29", "30", "31"],
+          "whyRight": "February is the shortest month. It has 28 days, which is exactly 4 weeks, unless it is a leap year.",
+          "whyNot": "29 is February in a leap year, when it gets one extra day. 30 and 31 are the lengths of all the other months."
         },
         {
           "ask": "How many days does April have?",
           "answer": "30",
-          "distractors": ["31", "28", "29"]
+          "distractors": ["31", "28", "29"],
+          "whyRight": "There is a rhyme to help: \"30 days has September, April, June and November.\" April is in the rhyme, so it has 30 days.",
+          "whyNot": "31 is for months such as March and May, on each side of April. 28 and 29 are only ever for February."
         },
         {
           "ask": "Which month has 30 days?",
           "answer": "September",
-          "distractors": ["August", "July", "January"]
+          "distractors": ["August", "July", "January"],
+          "whyRight": "There is a rhyme to help: \"30 days has September, April, June and November.\" September is the first month in it.",
+          "whyNot": "January, July and August all have 31 days. July and August are next to each other, and they are both long months."
         },
         {
           "ask": "A race took 75 seconds. How long is that?",
           "answer": "1 min 15 s",
-          "distractors": ["1 min 75 s", "7 min 5 s", "1 min 5 s"]
+          "distractors": ["1 min 75 s", "7 min 5 s", "1 min 5 s"],
+          "whyRight": "There are 60 seconds in a minute. 75 − 60 = 15, so it is 1 minute with 15 seconds left over.",
+          "whyNot": "1 min 75 s forgets to take away the 60 seconds that made the minute. 7 min 5 s just splits the digits of 75. 1 min 5 s is only 65 seconds."
         },
         {
           "ask": "Mia's bath took 20 minutes. Jo's took 35 minutes. How much longer was Jo's?",
           "answer": "15 minutes",
-          "distractors": ["55 minutes", "25 minutes", "10 minutes"]
+          "distractors": ["55 minutes", "25 minutes", "10 minutes"],
+          "whyRight": "\"How much longer\" asks for the difference, so take away: 35 − 20 = 15 minutes.",
+          "whyNot": "55 minutes adds the two times together. 25 minutes is too much, because 20 + 25 = 45. 10 minutes is too little, because 20 + 10 = 30."
         },
         {
           "ask": "A film starts at 2:00 and ends at 3:30. How long is it?",
           "answer": "1 hour 30 min",
-          "distractors": ["1 hour", "2 hours", "3 hours 30 min"]
+          "distractors": ["1 hour", "2 hours", "3 hours 30 min"],
+          "whyRight": "From 2:00 to 3:00 is 1 hour. From 3:00 to 3:30 is another 30 minutes. Together that is 1 hour 30 minutes.",
+          "whyNot": "1 hour stops at 3:00 and misses the last 30 minutes. 2 hours would end at 4:00. 3 hours 30 min reads the end time as if it were the length."
         }
       ]
     },
@@ -458,19 +598,25 @@
           "ask": "At 2 o'clock, how does the angle between the clock hands compare with a right angle?",
           "answer": "Smaller",
           "distractors": ["Greater", "The same", "Two right angles"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "A right angle is a square corner, like the hands at 3 o'clock. At 2 o'clock the hands are closer together, so the angle is smaller.",
+          "whyNot": "The hands would need to be wider apart than at 3 o'clock to be greater. They are the same as a right angle at 3 o'clock itself. Two right angles make a straight line, as at 6 o'clock."
         },
         {
           "ask": "At 4 o'clock, how does the angle between the clock hands compare with a right angle?",
           "answer": "Greater",
           "distractors": ["Smaller", "The same", "Two right angles"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "A right angle is a square corner, like the hands at 3 o'clock. At 4 o'clock the hands have opened wider than that, so the angle is greater.",
+          "whyNot": "Smaller would be 1 o'clock or 2 o'clock, when the hands are closer together. The same would be 3 o'clock. Two right angles make a straight line, as at 6 o'clock."
         },
         {
           "ask": "At 3 o'clock, how does the angle between the clock hands compare with a right angle?",
           "answer": "The same",
           "distractors": ["Smaller", "Greater", "Two right angles"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "At 3 o'clock one hand points straight up and the other points straight across. They make a square corner, which is a right angle.",
+          "whyNot": "Smaller would be 1 o'clock or 2 o'clock, when the hands are closer together. Greater would be 4 o'clock or 5 o'clock. Two right angles make a straight line, as at 6 o'clock."
         },
         {
           "ask": "At 6 o'clock, the hands make a straight line. How big is that angle?",
@@ -480,38 +626,52 @@
             "Three right angles",
             "Half a right angle"
           ],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "A right angle is a quarter turn. A straight line is a half turn, and two quarter turns make a half turn.",
+          "whyNot": "One right angle is only a square corner, as at 3 o'clock. Three right angles make a three-quarter turn. Half a right angle is a narrow, pointed corner."
         },
         {
           "ask": "At 5 o'clock, how does the angle between the clock hands compare with a right angle?",
           "answer": "Greater",
           "distractors": ["Smaller", "The same", "Two right angles"],
-          "model": "clock"
+          "model": "clock",
+          "whyRight": "A right angle is a square corner, like the hands at 3 o'clock. At 5 o'clock the hands are much wider apart, so the angle is greater.",
+          "whyNot": "Smaller would be 1 o'clock or 2 o'clock, when the hands are closer together. The same would be 3 o'clock. Two right angles comes at 6 o'clock, when the hands make a straight line."
         },
         {
           "ask": "How does the corner of a square compare with a right angle?",
           "answer": "The same",
-          "distractors": ["Smaller", "Greater", "Two right angles"]
+          "distractors": ["Smaller", "Greater", "Two right angles"],
+          "whyRight": "Every corner of a square is a right angle. That is why we sometimes call a right angle a \"square corner\".",
+          "whyNot": "A smaller angle would look sharp, like the point of a slice of pizza. A greater angle would look wide open. Two right angles would make a straight line, so there would be no corner at all."
         },
         {
           "ask": "A line going straight across, like the horizon, is...",
           "answer": "horizontal",
-          "distractors": ["vertical", "diagonal", "curved"]
+          "distractors": ["vertical", "diagonal", "curved"],
+          "whyRight": "Horizontal means flat and level, going from side to side. The word comes from \"horizon\", the line where the sky seems to meet the sea.",
+          "whyNot": "Vertical lines go straight up and down. Diagonal lines slope. Curved lines bend, so they are not straight."
         },
         {
           "ask": "A line going straight up and down, like a flagpole, is...",
           "answer": "vertical",
-          "distractors": ["horizontal", "diagonal", "curved"]
+          "distractors": ["horizontal", "diagonal", "curved"],
+          "whyRight": "Vertical means straight up and down. A flagpole stands upright, so it is vertical.",
+          "whyNot": "Horizontal lines go flat from side to side. Diagonal lines slope, so the flagpole would be leaning. Curved lines bend, so they are not straight."
         },
         {
           "ask": "Lines that never meet and stay the same distance apart are...",
           "answer": "parallel",
-          "distractors": ["perpendicular", "vertical", "curved"]
+          "distractors": ["perpendicular", "vertical", "curved"],
+          "whyRight": "Parallel lines are like train tracks. They always stay the same distance apart, so they can never meet.",
+          "whyNot": "Perpendicular lines do meet, and they make a right angle. Vertical only tells us that a line goes straight up and down. Curved tells us that a line bends."
         },
         {
           "ask": "Two straight lines that meet at a right angle are...",
           "answer": "perpendicular",
-          "distractors": ["parallel", "horizontal", "curved"]
+          "distractors": ["parallel", "horizontal", "curved"],
+          "whyRight": "Perpendicular lines meet or cross to make a square corner, which is a right angle. The edges at the corner of a book are perpendicular.",
+          "whyNot": "Parallel lines never meet at all. Horizontal only tells us that a line goes flat from side to side. Curved lines bend, but these lines are straight."
         }
       ]
     }

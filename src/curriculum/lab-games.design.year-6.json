@@ -16,49 +16,67 @@
         {
           "ask": "CAM stands for computer-aided manufacture.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "CAM means using computer-controlled machines, such as laser cutters and 3D printers, to make a product. It often follows CAD: the design is drawn on a computer, and then the file tells the machine what to do.",
+          "whyNot": "It is easy to mix up CAM with CAD, which stands for computer-aided design. The D is for the drawing stage and the M is for the making stage. This CAM is also different from a cam in a mechanical toy."
         },
         {
           "ask": "An exploded diagram shows the parts of a product pulled apart.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The parts are drawn slightly apart but lined up in the order they fit together. This lets a maker see every component, including those that would be hidden once the product is assembled.",
+          "whyNot": "The word exploded can sound as if something has been damaged, but nothing is broken. It only describes the way the parts are spread out from one another on the page."
         },
         {
           "ask": "A cross-sectional diagram only shows the outside of a product.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A cross-section is drawn as if the product had been sliced through. Its whole purpose is to reveal the inside, such as the thickness of the walls, any hollow spaces and the parts hidden within.",
+          "whyNot": "A normal sketch or a photograph is what shows only the outside. If a cross-section did the same, it could not tell the maker anything about the hidden structure."
         },
         {
           "ask": "A 3D printer builds objects up layer by layer.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "3d-printer"
+          "model": "3d-printer",
+          "whyRight": "Software divides the 3D model into very thin slices. The printer lays down one slice at a time, often in melted plastic that hardens as it cools, until the full height has been built.",
+          "whyNot": "It does not carve the shape out of a solid block, although some other machines work that way. Because material is added and not cut away, this is called additive manufacturing."
         },
         {
           "ask": "A laser cutter can cut out shapes drawn using CAD.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "laser-cutter"
+          "model": "laser-cutter",
+          "whyRight": "The CAD file gives the machine exact coordinates for each line. A computer guides the powerful beam along them, so the shapes are very accurate and every copy is identical.",
+          "whyNot": "It might seem that a drawing on a screen could not affect a real machine. In fact the file is sent to the cutter as instructions, and this link between CAD and CAM is widely used in industry."
         },
         {
           "ask": "Prototypes are never tested.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Testing is the main reason for making a prototype. It shows what works and what fails, so the design can be improved before time and money are spent on the final product.",
+          "whyNot": "A prototype can look like a finished product, which may be why it seems complete. It is an early version, and if it were never tested, its faults would be passed on to the final design."
         },
         {
           "ask": "A pattern piece usually includes a seam allowance.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The seam allowance is an extra strip, often 1 to 1.5 cm wide, outside the stitching line. It keeps the stitches away from the raw edge, and it means the product is still the right size after sewing.",
+          "whyNot": "If the pattern showed only the finished size, sewing the seams would use up some of the fabric and the product would be too small. Stitches at the very edge could also pull out as the fabric frays."
         },
         {
           "ask": "Annotations should explain choices, such as materials and sizes.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A drawing can show shape, but it cannot say why something was chosen. Notes on materials, sizes and reasons let another person understand the design, and even make it, without having to ask you.",
+          "whyNot": "Annotations are more than labels that name each part. A label might say \"handle\", but a good annotation adds that it is made of soft foam and is 12 cm long so that it is comfortable to hold."
         },
         {
           "ask": "CAD designs are very hard to change once drawn.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A CAD design is saved as a digital file. You can resize a part, undo a step or try another colour in moments, and keep the earlier version as well.",
+          "whyNot": "This is more true of an ink drawing on paper, where a change can mean starting again. Being easy to edit is one of the main reasons designers use CAD."
         }
       ]
     },
@@ -76,47 +94,65 @@
         {
           "ask": "I have a thin blade in a C-shaped frame and cut curves. What am I?",
           "answer": "Coping saw",
-          "distractors": ["Tenon saw", "Bradawl", "Try square"]
+          "distractors": ["Tenon saw", "Bradawl", "Try square"],
+          "whyRight": "The deep C-shaped frame holds a narrow blade under tension. Because the blade is so thin, it can turn as it cuts, so it can follow curves in thin wood or plastic.",
+          "whyNot": "A tenon saw has a wide, stiff blade that can only cut straight lines. A bradawl makes small starter holes. A try square checks right angles and does not cut."
         },
         {
           "ask": "I hook over the edge of the table so you can saw safely. What am I?",
           "answer": "Bench hook",
-          "distractors": ["G-clamp", "Try square", "File"]
+          "distractors": ["G-clamp", "Try square", "File"],
+          "whyRight": "One lip of the bench hook catches on the table edge, and the wood is held against the lip on the other side. The force of each forward sawing stroke pushes the wood into the lip and keeps it steady.",
+          "whyNot": "A G-clamp also holds work, but it grips by tightening a screw and does not hook over the edge. A try square checks right angles. A file smooths edges."
         },
         {
           "ask": "I check that corners are exactly 90 degrees. What am I?",
           "answer": "Try square",
-          "distractors": ["Bench hook", "Bradawl", "Coping saw"]
+          "distractors": ["Bench hook", "Bradawl", "Coping saw"],
+          "whyRight": "A try square has a metal blade set at an exact right angle to its handle. You hold it against the corner, and if light shows through a gap, the corner is not square.",
+          "whyNot": "A bench hook steadies wood for sawing. A bradawl makes starter holes. A coping saw cuts curves. None of them has the accurate 90 degree edge needed for checking."
         },
         {
           "ask": "I screw tight to hold your work to the table. What am I?",
           "answer": "G-clamp",
-          "distractors": ["Bradawl", "File", "Try square"]
+          "distractors": ["Bradawl", "File", "Try square"],
+          "whyRight": "A G-clamp is a strong metal frame shaped like a letter G. Turning its screw squeezes the work against the table, so it cannot move and both of your hands are free.",
+          "whyNot": "A bradawl makes a small hole. A file wears away rough edges. A try square checks for right angles. They are all used on the work, but none of them can hold it still."
         },
         {
           "ask": "I am a pointed tool for making small starter holes. What am I?",
           "answer": "Bradawl",
-          "distractors": ["G-clamp", "Bench hook", "Tenon saw"]
+          "distractors": ["G-clamp", "Bench hook", "Tenon saw"],
+          "whyRight": "The sharp tip is pushed and twisted into the wood to leave a small dent or hole. This guides a screw or drill bit to the right place and makes the wood less likely to split.",
+          "whyNot": "A G-clamp and a bench hook both hold work steady. A tenon saw has a long toothed blade for making straight cuts. None of them is a pointed tool."
         },
         {
           "ask": "I am a metal tool with ridges for smoothing edges. What am I?",
           "answer": "File",
-          "distractors": ["Sandpaper", "Bench hook", "Bradawl"]
+          "distractors": ["Sandpaper", "Bench hook", "Bradawl"],
+          "whyRight": "A file is a hardened steel bar covered in rows of sharp ridges, which are called teeth. Each stroke shaves off tiny pieces, so it can smooth or shape metal, plastic and wood.",
+          "whyNot": "Sandpaper also smooths edges, but it is paper coated in hard grains and not a metal tool with ridges. A bench hook holds wood for sawing. A bradawl makes starter holes."
         },
         {
           "ask": "I melt glue sticks to join materials quickly. What am I?",
           "answer": "Glue gun",
-          "distractors": ["Hand drill", "Bradawl", "File"]
+          "distractors": ["Hand drill", "Bradawl", "File"],
+          "whyRight": "An electric heater inside the glue gun melts the solid stick, and the trigger pushes the hot glue out. It sets within a minute or so as it cools, which makes it much quicker than PVA.",
+          "whyNot": "A hand drill makes holes by turning a bit. A bradawl makes starter holes. A file smooths edges. None of them uses heat or joins materials together."
         },
         {
           "ask": "I cut card precisely with a safety ruler and cutting mat. What am I?",
           "answer": "Craft knife",
-          "distractors": ["Coping saw", "Bradawl", "G-clamp"]
+          "distractors": ["Coping saw", "Bradawl", "G-clamp"],
+          "whyRight": "A craft knife has a very sharp, narrow blade for accurate cuts. The safety ruler guides it and shields your fingers, while the mat protects the table and stops the blade from slipping.",
+          "whyNot": "A coping saw has a toothed blade for thin wood and would tear card. A bradawl makes holes. A G-clamp holds work still but cannot cut it."
         },
         {
           "ask": "I am a saw with a stiff back for straight cuts in wood. What am I?",
           "answer": "Tenon saw",
-          "distractors": ["Coping saw", "File", "Bradawl"]
+          "distractors": ["Coping saw", "File", "Bradawl"],
+          "whyRight": "The strip of metal along the top of the blade is called the back. It stops the blade from bending, so a tenon saw makes very accurate, straight cuts, such as those needed for wood joints.",
+          "whyNot": "A coping saw has a thin, flexible blade for cutting curves. A file smooths and shapes edges. A bradawl makes starter holes and has no saw teeth."
         }
       ]
     },
@@ -139,50 +175,68 @@
             "Soft and absorbent",
             "Bendy and soggy"
           ],
-          "model": "bike-helmet"
+          "model": "bike-helmet",
+          "whyRight": "A tough material can take a hard knock without shattering, so it helps to protect the head. Being light matters too, because a heavy helmet would tire the rider's neck and be uncomfortable.",
+          "whyNot": "A brittle, heavy shell could shatter on impact and would be hard to wear. A soft, absorbent one would soak up rain and spread very little of the blow. A bendy, soggy one would lose its shape."
         },
         {
           "ask": "Which material would insulate a lunch bag?",
           "answer": "Foam",
           "distractors": ["Copper sheet", "Steel mesh", "Thin tissue"],
-          "model": "lunch-bag"
+          "model": "lunch-bag",
+          "whyRight": "Foam is full of tiny pockets of trapped air, and air is a poor conductor of heat. This slows down the heat entering the bag, so the food stays cool for longer.",
+          "whyNot": "Copper and steel are metals, which conduct heat well, so warmth would pass in quickly. Steel mesh is also full of holes. Thin tissue traps very little air and would tear."
         },
         {
           "ask": "Which material suits a rigid, smooth phone stand?",
           "answer": "Acrylic",
-          "distractors": ["Felt", "Tissue", "Cotton"]
+          "distractors": ["Felt", "Tissue", "Cotton"],
+          "whyRight": "Acrylic is a stiff plastic that keeps its shape under the weight of a phone. It has a smooth surface that is easy to wipe, and it can be heated and bent into a stand.",
+          "whyNot": "Felt, tissue and cotton are all flexible, so they would flop over and could not support a phone. They also have a soft or fibrous surface, not a smooth, hard one."
         },
         {
           "ask": "Choosing a fabric because users like its pattern is about...",
           "answer": "Aesthetics",
-          "distractors": ["Strength", "Safety", "Cost"]
+          "distractors": ["Strength", "Safety", "Cost"],
+          "whyRight": "Aesthetics is about how a product appeals to our senses, especially how it looks. Pattern, colour, shape and texture are all aesthetic qualities, and they affect whether people want to use it.",
+          "whyNot": "Strength is about how much force the fabric can take. Safety is about preventing harm. Cost is about how much money it takes to make. A pattern could be attractive without improving any of these."
         },
         {
           "ask": "Which component lets a box lid open and close?",
           "answer": "Hinge",
-          "distractors": ["Cam", "Gear", "Buzzer"]
+          "distractors": ["Cam", "Gear", "Buzzer"],
+          "whyRight": "A hinge has two plates joined by a pin that acts as a pivot. One plate is fixed to the lid and the other to the box, so the lid can swing open and still stay attached.",
+          "whyNot": "A cam turns rotary motion into up-and-down motion. A gear passes on turning movement through its teeth. A buzzer is an electrical output that makes a sound."
         },
         {
           "ask": "Which component fastens a bag but opens easily?",
           "answer": "Zip",
-          "distractors": ["Glue", "Staple", "Nail"]
+          "distractors": ["Glue", "Staple", "Nail"],
+          "whyRight": "The slider on a zip pushes two rows of teeth together to close the bag, and pulls them apart to open it. It can be used thousands of times, so it is called a temporary or reusable fastening.",
+          "whyNot": "Glue, staples and nails are all meant to hold things together permanently. To open the bag you would have to break the join, and staples or nails could also scratch you."
         },
         {
           "ask": "Why is stainless steel used for cutlery?",
           "answer": "It does not rust",
           "distractors": ["It is soft", "It is see-through", "It melts easily"],
-          "model": "cutlery"
+          "model": "cutlery",
+          "whyRight": "Stainless steel contains a metal called chromium. It forms a thin, invisible layer on the surface that keeps out oxygen and water, so the cutlery can be washed again and again without rusting.",
+          "whyNot": "A soft metal would bend and lose its sharp edge. Stainless steel is shiny, but you cannot see through it. It melts only at well over 1,000 °C, far hotter than any food."
         },
         {
           "ask": "Which board is cheap and smooth for flat model bases?",
           "answer": "MDF",
-          "distractors": ["Oak", "Glass", "Felt"]
+          "distractors": ["Oak", "Glass", "Felt"],
+          "whyRight": "MDF is made by pressing fine wood fibres and glue into flat sheets. It has no grain or knots, so it is smooth, easy to paint and usually cheaper than solid hardwood.",
+          "whyNot": "Oak is a strong natural hardwood, but it is expensive and has a grain. Glass is smooth, but it is brittle and is not a board you can easily cut or join. Felt is a soft fabric."
         },
         {
           "ask": "Recycled plastic bottles can be made into which fabric?",
           "answer": "Polyester fleece",
           "distractors": ["Silk", "Wool", "Linen"],
-          "model": "plastic-bottle"
+          "model": "plastic-bottle",
+          "whyRight": "Most drinks bottles are made from PET, which is a type of polyester. They can be shredded, melted and drawn out into fine threads, which are then made into soft, warm fleece.",
+          "whyNot": "Silk comes from the cocoons of silkworms and wool comes from sheep. Linen is made from the flax plant. All three are natural fibres, so they cannot be made from plastic."
         }
       ]
     },
@@ -201,23 +255,31 @@
           "ask": "Criterion: 'carries 2 kg'. The bag tore at 1.5 kg. Verdict?",
           "answer": "Not met",
           "distractors": ["Met", "Beaten", "Not tested"],
-          "model": "tote-bag"
+          "model": "tote-bag",
+          "whyRight": "To meet the criterion, the bag had to hold the full 2 kg. It failed at 1.5 kg, which is 0.5 kg too little, so the design needs stronger material or better joints.",
+          "whyNot": "Met would need it to carry at least 2 kg without tearing. Beaten would mean that it held more than that. It was clearly tested, because we know the exact load at which it tore."
         },
         {
           "ask": "Criterion: 'costs under £5'. The materials cost £4.20. Verdict?",
           "answer": "Met",
-          "distractors": ["Not met", "Over budget", "Cannot tell"]
+          "distractors": ["Not met", "Over budget", "Cannot tell"],
+          "whyRight": "The limit was £5 and the materials cost £4.20. That is 80p less than the limit, so the product meets its cost criterion.",
+          "whyNot": "Not met and over budget would both mean spending £5 or more. We can tell, because both numbers are given and can be compared directly."
         },
         {
           "ask": "Your user says the handle hurts their hand. Best next step?",
           "answer": "Redesign the handle",
-          "distractors": ["Ignore them", "Paint it red", "Add more glue"]
+          "distractors": ["Ignore them", "Paint it red", "Add more glue"],
+          "whyRight": "A product should work well for the person who uses it. The feedback pinpoints a real problem, so the handle needs changing, perhaps with a wider shape or a softer grip, and then testing again.",
+          "whyNot": "Ignoring them would leave the product uncomfortable. Red paint changes the look but not the shape. More glue might make a join stronger, but it would not stop the handle from hurting."
         },
         {
           "ask": "What is the fairest way to test which phone stand is most stable?",
           "answer": "Same test for each",
           "distractors": ["Guess", "Ask one friend", "Test only one"],
-          "model": "phone-stand"
+          "model": "phone-stand",
+          "whyRight": "In a fair test, you change only one thing, which here is the stand, and keep everything else the same. Using the same phone, surface and push means that any difference is due to the stand itself.",
+          "whyNot": "A guess is not evidence. One friend can give only an opinion and may have a favourite. If you test only one stand, there is nothing to compare it with, so you cannot say which is the most stable."
         },
         {
           "ask": "Why do designers ask other people for feedback?",
@@ -226,17 +288,23 @@
             "To finish faster",
             "To skip testing",
             "To win a prize"
-          ]
+          ],
+          "whyRight": "A designer can get used to a product and stop noticing its faults. Other people see it with fresh eyes, and their comments point out what to change to make it work better.",
+          "whyNot": "Acting on feedback usually takes more time, not less. It goes alongside testing and does not replace it. A good design might win a prize, but that is not the reason for asking."
         },
         {
           "ask": "Which question analyses how a product was made?",
           "answer": "How is it joined?",
-          "distractors": ["Do I like it?", "What is its name?", "Who owns it?"]
+          "distractors": ["Do I like it?", "What is its name?", "Who owns it?"],
+          "whyRight": "Looking at the joints tells you about the manufacturing process. Screws, stitches, glue or moulded clips each show how the parts were put together, and in what order.",
+          "whyNot": "Asking whether you like it gives a personal opinion. Its name tells you about the brand. Asking who owns it is about a person. None of these explains the way it was made."
         },
         {
           "ask": "A product that is easy to repair is better for...",
           "answer": "The environment",
-          "distractors": ["Making waste", "Breaking faster", "Using more"]
+          "distractors": ["Making waste", "Breaking faster", "Using more"],
+          "whyRight": "If a broken part can be replaced, the whole product does not have to be thrown away. That means less waste in landfill, and fewer raw materials and less energy used to make new products.",
+          "whyNot": "Repairing cuts waste down and does not create more. Being repairable does not make a product break faster, and it often lasts longer. It also means that we use fewer new materials, not more."
         },
         {
           "ask": "Which feature helps a user with a weak grip?",
@@ -245,12 +313,16 @@
             "Thin metal handle",
             "Tiny buttons",
             "Slippery surface"
-          ]
+          ],
+          "whyRight": "A wide handle spreads the force across the whole hand, so the fingers do not have to close tightly. A soft surface adds friction, so it takes less effort to stop the product from slipping.",
+          "whyNot": "A thin metal handle digs into the hand and needs a tight grip. Tiny buttons need strong, precise fingers. A slippery surface has little friction, so the user would have to squeeze even harder."
         },
         {
           "ask": "An evaluation compares the finished product with the...",
           "answer": "Design criteria",
-          "distractors": ["Weather forecast", "Lunch menu", "Bus timetable"]
+          "distractors": ["Weather forecast", "Lunch menu", "Bus timetable"],
+          "whyRight": "The design criteria were written at the start to say what the product must do. Checking the finished product against each one shows fairly what succeeded and what could be improved.",
+          "whyNot": "A weather forecast, a lunch menu and a bus timetable have no link with the aims of the design. Comparing a product with them would tell you nothing about how well it works."
         }
       ]
     },
@@ -269,49 +341,67 @@
           "ask": "Gutenberg's printing press, from about 1440, made it easier to...",
           "answer": "Copy books",
           "distractors": ["Fly planes", "Cook food", "Light homes"],
-          "model": "printing-press"
+          "model": "printing-press",
+          "whyRight": "Gutenberg used movable metal letters that could be arranged, inked and pressed onto paper many times. Before that, most books in Europe were copied by hand, so his press helped ideas to spread quickly.",
+          "whyNot": "Aeroplanes did not fly until 1903. Cooking and lighting depended on fires, candles and oil lamps at that time, and a printing press did nothing to change them."
         },
         {
           "ask": "The Wright brothers made the first powered aeroplane flight in...",
           "answer": "1903",
           "distractors": ["1803", "1953", "1703"],
-          "model": "wright-flyer"
+          "model": "wright-flyer",
+          "whyRight": "Orville and Wilbur Wright flew their Wright Flyer at Kitty Hawk in North Carolina on 17 December 1903. The first flight lasted only about 12 seconds, but it was powered and controlled.",
+          "whyNot": "In 1703 and 1803 there were no engines light enough to lift an aeroplane, although balloons had carried people from 1783. By 1953, jet aircraft were already carrying passengers."
         },
         {
           "ask": "Alexander Graham Bell patented the...",
           "answer": "Telephone",
-          "distractors": ["Television", "Jet engine", "Toaster"]
+          "distractors": ["Television", "Jet engine", "Toaster"],
+          "whyRight": "Alexander Graham Bell was a Scottish-born inventor who taught deaf people. In 1876 he patented a device that turned the sound of a voice into an electrical signal, which could travel along a wire.",
+          "whyNot": "John Logie Baird demonstrated television in 1926. Frank Whittle patented a jet engine in 1930. The electric toaster was developed by other people, after homes had begun to have electricity."
         },
         {
           "ask": "Stephanie Kwolek invented Kevlar, a strong fibre used in...",
           "answer": "Protective vests",
-          "distractors": ["Chocolate bars", "Paper cups", "Wool hats"]
+          "distractors": ["Chocolate bars", "Paper cups", "Wool hats"],
+          "whyRight": "Stephanie Kwolek was an American chemist who made this fibre in 1965. Weight for weight it is about five times stronger than steel, so layers of it can stop a bullet while the vest stays light enough to wear.",
+          "whyNot": "Chocolate bars are food and contain no strong fibres. Paper cups need only to be cheap and waterproof. Wool hats are made from sheep's wool, which is chosen because it is warm."
         },
         {
           "ask": "Harry Beck's famous 1933 design was a map of the...",
           "answer": "London Underground",
-          "distractors": ["River Thames", "Lake District", "M25 motorway"]
+          "distractors": ["River Thames", "Lake District", "M25 motorway"],
+          "whyRight": "Beck realised that passengers needed to know the order of the stations and where to change, not the exact distances. He used straight lines, simple angles and colours, and many cities have copied the idea.",
+          "whyNot": "The Thames does appear on the map, but only as a simple guide. Lake District maps need accurate hills and distances for walkers. The M25 motorway was not finished until 1986."
         },
         {
           "ask": "Margaret Calvert helped design the UK's...",
           "answer": "Road signs",
-          "distractors": ["Bank notes", "Red buses", "Postboxes"]
+          "distractors": ["Bank notes", "Red buses", "Postboxes"],
+          "whyRight": "Margaret Calvert worked with Jock Kinneir in the 1950s and 1960s. They created clear lettering and simple pictures, such as the children crossing sign, that drivers can understand quickly at speed.",
+          "whyNot": "Bank notes are designed for the banks that issue them, with features to prevent forgery. Red buses and postboxes are famous British designs too, but other designers created them."
         },
         {
           "ask": "Ada Lovelace wrote notes about which machine?",
           "answer": "Analytical Engine",
-          "distractors": ["Steam engine", "Spinning jenny", "Printing press"]
+          "distractors": ["Steam engine", "Spinning jenny", "Printing press"],
+          "whyRight": "The Analytical Engine was a mechanical computer planned by Charles Babbage but never completed. In 1843 Ada Lovelace published notes on it, including a method for calculating numbers that is often called the first program.",
+          "whyNot": "Steam engines were improved by engineers such as James Watt. The spinning jenny was made by James Hargreaves to spin thread. The printing press was developed by Gutenberg some 400 years earlier."
         },
         {
           "ask": "George de Mestral invented hook-and-loop tape after studying...",
           "answer": "Burrs on his dog",
           "distractors": ["Spider webs", "Fish scales", "Bird feathers"],
-          "model": "hook-and-loop-tape"
+          "model": "hook-and-loop-tape",
+          "whyRight": "After a walk in 1941, he looked at the burrs through a microscope and saw tiny hooks caught in the loops of the dog's fur. He copied this to make a fastener, which is an example of biomimicry: taking ideas from nature.",
+          "whyNot": "Spider webs, fish scales and bird feathers have all inspired other scientists and designers. They do not cling to fur with little hooks, though, which was the clue behind this fastener."
         },
         {
           "ask": "Tim Berners-Lee's Web was not patented, so it...",
           "answer": "Was free for all",
-          "distractors": ["Stayed secret", "Was banned", "Cost a fortune"]
+          "distractors": ["Stayed secret", "Was banned", "Cost a fortune"],
+          "whyRight": "A patent gives an inventor control over an idea, so others may have to pay to use it. In 1993 CERN made the Web's technology available to everyone without charge, which helped it to spread across the world.",
+          "whyNot": "It was shared openly and did not stay secret. It was not banned, and the number of websites grew very quickly. With no patent, there were no fees to pay for using the idea, so it did not cost a fortune."
         }
       ]
     },
@@ -329,52 +419,70 @@
         {
           "ask": "In a series circuit, if one bulb breaks, the others...",
           "answer": "Go out",
-          "distractors": ["Get brighter", "Stay lit", "Change colour"]
+          "distractors": ["Get brighter", "Stay lit", "Change colour"],
+          "whyRight": "A series circuit has only one path for the current. A broken bulb leaves a gap in that path, so the current stops everywhere and every bulb goes out.",
+          "whyNot": "The others cannot get brighter or stay lit, because no current reaches them. They would stay lit in a parallel circuit, where each bulb has its own path. A break does not change the colour of a bulb."
         },
         {
           "ask": "In a steady-hand game, the wand and wire act as a...",
           "answer": "Switch",
           "distractors": ["Bulb", "Motor", "Cell"],
-          "model": "steady-hand-game"
+          "model": "steady-hand-game",
+          "whyRight": "A switch opens and closes a gap in a circuit. When the wand touches the wire, the gap closes and the current flows, so the buzzer sounds. When they are apart, the circuit is broken.",
+          "whyNot": "A bulb gives light and a motor gives movement, but these are outputs. A cell provides the electrical energy. The wand and wire do none of these jobs, because they only complete the circuit."
         },
         {
           "ask": "Which component could turn the propeller of a model boat?",
           "answer": "Motor",
           "distractors": ["Buzzer", "Bulb", "Reed switch"],
-          "model": "model-boat"
+          "model": "model-boat",
+          "whyRight": "A motor changes electrical energy into movement. Its spinning shaft can be joined to the propeller, which pushes water backwards and so drives the boat forwards.",
+          "whyNot": "A buzzer produces sound and a bulb produces light. A reed switch is worked by a magnet, so it could turn the motor on, but it cannot turn a propeller."
         },
         {
           "ask": "Which component would make a flashing light for a bike?",
           "answer": "LED",
-          "distractors": ["Buzzer", "Motor", "Reed switch"]
+          "distractors": ["Buzzer", "Motor", "Reed switch"],
+          "whyRight": "LED stands for light-emitting diode. It is bright, uses little energy and can be switched on and off very quickly, so it is ideal for a flashing light that runs on a small battery.",
+          "whyNot": "A buzzer makes sound and a motor makes movement, so neither gives light. A reed switch could control when the light comes on, but it does not shine."
         },
         {
           "ask": "A door alarm could use a magnet and a...",
           "answer": "Reed switch",
-          "distractors": ["Bulb", "Motor", "Pulley"]
+          "distractors": ["Bulb", "Motor", "Pulley"],
+          "whyRight": "The magnet is fixed to the door and the reed switch to the frame. When the door opens, the magnet moves away and the metal strips inside the switch change position, which triggers the alarm.",
+          "whyNot": "A bulb and a motor are outputs, so they cannot detect a door opening, and a bulb does not respond to a magnet. A pulley is a mechanical wheel for a rope or belt."
         },
         {
           "ask": "Adding more cells to a buzzer circuit makes it...",
           "answer": "Louder",
           "distractors": ["Quieter", "Silent", "Colder"],
-          "model": "buzzer"
+          "model": "buzzer",
+          "whyRight": "Each extra cell raises the voltage, which is the push that drives the current. More current flows through the buzzer, so it makes a louder sound, as long as it does not go over its safe voltage.",
+          "whyNot": "It would be quieter if you took cells away or added more components in series. It would be silent if the circuit had a gap. Extra cells would tend to warm the components slightly, not cool them."
         },
         {
           "ask": "Which material could make the contacts of a home-made switch?",
           "answer": "Aluminium foil",
-          "distractors": ["Card", "Plastic straw", "Wool"]
+          "distractors": ["Card", "Plastic straw", "Wool"],
+          "whyRight": "Aluminium is a metal, so it conducts electricity. When two pieces of foil touch, current can flow between them, and the foil is easy to cut and fold round card.",
+          "whyNot": "Card, plastic and wool are all electrical insulators. They can hold the switch together or keep the contacts apart, but the current could not pass through them to complete the circuit."
         },
         {
           "ask": "A motor won't spin in a circuit. A likely cause is...",
           "answer": "A loose wire",
           "distractors": ["The switch is on", "Copper wires", "A new cell"],
-          "model": "motor"
+          "model": "motor",
+          "whyRight": "A motor needs a complete circuit. A loose wire leaves a gap, so no current flows. Checking each connection is a sensible first step when you are looking for a fault.",
+          "whyNot": "If the switch is on, it closes the circuit, which helps the motor to run. Copper is an excellent conductor, so it is right for wires. A new cell should give plenty of energy."
         },
         {
           "ask": "Which component would sound a warning in a smoke alarm?",
           "answer": "Buzzer",
           "distractors": ["Motor", "Bulb", "Switch"],
-          "model": "smoke-alarm"
+          "model": "smoke-alarm",
+          "whyRight": "A smoke alarm must warn people who are asleep or in another room. A buzzer changes electrical energy into a loud, piercing sound that can be heard through the house.",
+          "whyNot": "A motor produces movement and a bulb produces light, and both would be easy to miss while asleep. A switch only controls the circuit, and it cannot make a warning sound itself."
         }
       ]
     },
@@ -392,47 +500,65 @@
         {
           "ask": "Two gears meshing together turn in...",
           "answer": "Opposite directions",
-          "distractors": ["The same direction", "No direction", "Random ways"]
+          "distractors": ["The same direction", "No direction", "Random ways"],
+          "whyRight": "Where the teeth meet, the edge of one gear pushes the edge of the other. If the first turns clockwise, its teeth carry the second one round anticlockwise.",
+          "whyNot": "Wheels joined by an uncrossed belt turn the same way, and so do gears with an idler between them. The teeth are locked together, so the motion always happens and it is never random."
         },
         {
           "ask": "The gear turned by the motor or handle is the...",
           "answer": "Driver gear",
-          "distractors": ["Driven gear", "Rack", "Follower"]
+          "distractors": ["Driven gear", "Rack", "Follower"],
+          "whyRight": "The driver is the gear where the movement enters the system. Its teeth push the next gear, passing on the turning force.",
+          "whyNot": "The driven gear is the one that is pushed round by the driver. A rack is a straight bar with teeth. A follower is the part that rests on a cam, so it does not belong in a pair of gears."
         },
         {
           "ask": "Driver has 10 teeth, driven has 20. Driver turns twice. Driven turns...",
           "answer": "Once",
-          "distractors": ["Twice", "Four times", "Ten times"]
+          "distractors": ["Twice", "Four times", "Ten times"],
+          "whyRight": "Two turns of the driver move 2 × 10 = 20 teeth past the meeting point. The driven gear has 20 teeth, so it is moved round exactly once.",
+          "whyNot": "Twice would be right only if both gears had the same number of teeth. Four times comes from doubling when you should halve, as a larger driven gear turns more slowly. Ten is the number of teeth on the driver, not a number of turns."
         },
         {
           "ask": "Driver has 30 teeth, driven has 10. Driver turns once. Driven turns...",
           "answer": "3 times",
-          "distractors": ["Once", "1/3 of a turn", "30 times"]
+          "distractors": ["Once", "1/3 of a turn", "30 times"],
+          "whyRight": "One turn of the driver moves 30 teeth. The driven gear has only 10 teeth, and 30 ÷ 10 = 3, so it has to turn three times to keep up.",
+          "whyNot": "Once would need gears of equal size. A third of a turn comes from dividing the wrong way round, as 10 ÷ 30. Thirty is the number of teeth on the driver, not the number of turns."
         },
         {
           "ask": "A small driver gear turning a large gear makes the output...",
           "answer": "Slower but stronger",
-          "distractors": ["Faster and weaker", "Stop", "Reverse twice"]
+          "distractors": ["Faster and weaker", "Stop", "Reverse twice"],
+          "whyRight": "The large gear has more teeth, so the small one must turn several times to move it round once. The output is slower, but its turning force is greater. Cyclists use this idea when they choose a low gear to climb a hill.",
+          "whyNot": "Faster and weaker is what happens the other way round, when a large gear drives a small one. The teeth are still meshed, so the output does not stop. Two gears reverse the direction only once."
         },
         {
           "ask": "An extra gear between driver and driven so they turn the same way is...",
           "answer": "An idler gear",
-          "distractors": ["A cam", "A crank", "A follower"]
+          "distractors": ["A cam", "A crank", "A follower"],
+          "whyRight": "The driver turns the idler the opposite way, and the idler then reverses the direction again. Two reversals bring the driven gear back to the same direction as the driver, and the speed ratio does not change.",
+          "whyNot": "A cam changes rotary motion into up-and-down motion. A crank is a bent arm or handle that turns a shaft. A follower is the part that rests on a cam. None of them is a gear."
         },
         {
           "ask": "Which gears change turning into straight-line motion?",
           "answer": "Rack and pinion",
-          "distractors": ["Bevel gears", "Idler gear", "Spur gears"]
+          "distractors": ["Bevel gears", "Idler gear", "Spur gears"],
+          "whyRight": "The pinion is a small round gear, and the rack is a straight bar with teeth. As the pinion turns, its teeth push the rack along in a line. Many cars use this in their steering.",
+          "whyNot": "Bevel gears change the direction of turning, usually through 90 degrees. An idler gear makes two gears turn the same way. Spur gears pass on rotation between parallel shafts. Their outputs all still rotate."
         },
         {
           "ask": "Which gears turn motion through 90 degrees?",
           "answer": "Bevel gears",
-          "distractors": ["Spur gears", "Idler gear", "Pulley belt"]
+          "distractors": ["Spur gears", "Idler gear", "Pulley belt"],
+          "whyRight": "Bevel gears are cone-shaped, with sloping teeth. This allows their shafts to meet at an angle, usually a right angle, as in a hand drill or a hand whisk where you turn a handle at the side.",
+          "whyNot": "Spur gears are flat and link shafts that are parallel. An idler gear only changes the direction of rotation. A pulley belt normally joins two wheels that are in line with each other."
         },
         {
           "ask": "Which gear is a screw that turns a gear wheel very slowly?",
           "answer": "Worm gear",
-          "distractors": ["Bevel gear", "Idler gear", "Spur gear"]
+          "distractors": ["Bevel gear", "Idler gear", "Spur gear"],
+          "whyRight": "A worm looks like the thread of a screw. Each full turn of it moves the gear wheel on by just one tooth, so a wheel with 40 teeth needs 40 turns. The output is very slow but has a strong turning force.",
+          "whyNot": "A bevel gear is cone-shaped and turns motion through an angle. An idler gear sits between two others to correct their direction. A spur gear is a flat wheel with straight teeth."
         }
       ]
     },
@@ -450,43 +576,59 @@
         {
           "ask": "Which nutrient mainly helps the body grow and repair?",
           "answer": "Protein",
-          "distractors": ["Sugar", "Salt", "Fat"]
+          "distractors": ["Sugar", "Salt", "Fat"],
+          "whyRight": "Muscles, skin and many other parts of the body are built largely from protein. The body breaks down the protein in foods such as fish, eggs, beans and meat, and uses it to make and mend cells.",
+          "whyNot": "Sugar mainly supplies quick energy. The body needs only a little salt, which helps nerves and muscles to work. Fat stores energy and helps us to absorb some vitamins, but it is not the main material for growth."
         },
         {
           "ask": "Which nutrient in pasta and bread gives us energy?",
           "answer": "Carbohydrate",
-          "distractors": ["Vitamin C", "Calcium", "Fibre"]
+          "distractors": ["Vitamin C", "Calcium", "Fibre"],
+          "whyRight": "Pasta and bread are rich in starch, which is a type of carbohydrate. The body breaks starch down into glucose, and this releases energy for moving, thinking and keeping warm.",
+          "whyNot": "Vitamin C helps to heal wounds and is found mainly in fruit and vegetables. Calcium builds bones and teeth. Fibre is found in wholegrain pasta and bread, but its main job is to help digestion."
         },
         {
           "ask": "Which mineral in dairy foods helps build strong bones?",
           "answer": "Calcium",
-          "distractors": ["Iron", "Sugar", "Sodium"]
+          "distractors": ["Iron", "Sugar", "Sodium"],
+          "whyRight": "Calcium is the mineral that makes bones and teeth hard. Milk, cheese and yoghurt are rich in it, and it is especially important while your skeleton is still growing.",
+          "whyNot": "Iron is a mineral too, but its main job is to help the blood carry oxygen. Sugar is not a mineral. Sodium is found in salt, and we need only small amounts of it."
         },
         {
           "ask": "Oranges are a good source of which vitamin?",
           "answer": "Vitamin C",
           "distractors": ["Vitamin D", "Iron", "Calcium"],
-          "model": "orange"
+          "model": "orange",
+          "whyRight": "Oranges and other citrus fruits are rich in vitamin C. It helps the body to heal wounds and keep skin and gums healthy. Sailors once ate citrus fruit to prevent a disease called scurvy, which is caused by a lack of it.",
+          "whyNot": "We get vitamin D mainly from sunlight on our skin, and from foods such as oily fish. Iron and calcium are both useful nutrients, but they are minerals and not vitamins."
         },
         {
           "ask": "Fibre in wholegrain foods helps our...",
           "answer": "Digestion",
-          "distractors": ["Eyesight", "Hair growth", "Hearing"]
+          "distractors": ["Eyesight", "Hair growth", "Hearing"],
+          "whyRight": "Fibre is the part of plant food that we cannot fully digest. It adds bulk, so food moves smoothly through the intestines, and this helps to prevent constipation.",
+          "whyNot": "Eyesight is helped by vitamin A, which the body can make from carrots and leafy vegetables. Hair is built from protein, so protein supports its growth. Fibre has no direct job in hearing."
         },
         {
           "ask": "A red traffic light on a food label for sugar means sugar is...",
           "answer": "High",
-          "distractors": ["Low", "Medium", "Zero"]
+          "distractors": ["Low", "Medium", "Zero"],
+          "whyRight": "Traffic light labels use colour so that shoppers can compare foods quickly. Red means that the food has a high amount of sugar, so it is best eaten less often or in small portions.",
+          "whyNot": "Green is the colour for low, and amber is the colour for medium. A food with zero sugar would be shown in green, because green covers the lowest amounts."
         },
         {
           "ask": "Which fat does the Eatwell Guide prefer?",
           "answer": "Olive oil",
-          "distractors": ["Butter", "Lard", "Cream"]
+          "distractors": ["Butter", "Lard", "Cream"],
+          "whyRight": "Olive oil is made from a plant and is mostly unsaturated fat. This type is better for the heart than saturated fat, although all fats are high in energy and should be used in small amounts.",
+          "whyNot": "Butter and cream come from milk, and lard is pig fat. All three are high in saturated fat, and too much of that can raise cholesterol in the blood and increase the risk of heart disease."
         },
         {
           "ask": "Iron, found in red meat and spinach, helps blood carry...",
           "answer": "Oxygen",
-          "distractors": ["Sound", "Light", "Heat"]
+          "distractors": ["Sound", "Light", "Heat"],
+          "whyRight": "Red blood cells contain haemoglobin, and the body needs iron to make it. Oxygen joins to the haemoglobin in the lungs and is carried round the body. Too little iron can leave a person tired and pale.",
+          "whyNot": "Sound and light are not substances that blood can carry. Blood does help to spread heat around the body, but that depends on its warm liquid and not on iron."
         },
         {
           "ask": "Which breakfast is the most balanced?",
@@ -495,7 +637,9 @@
             "Cola and crisps",
             "Cake and sweets",
             "Just a biscuit"
-          ]
+          ],
+          "whyRight": "Porridge oats give starchy carbohydrate for lasting energy, along with fibre. Berries add vitamins and count towards your 5 a day, and milk in the porridge would add protein and calcium.",
+          "whyNot": "Cola and crisps are high in sugar, salt and fat. Cake and sweets give a quick burst of sugar but few vitamins. Just a biscuit is mostly sugar and fat, and it is too small to keep you going."
         }
       ]
     },
@@ -513,52 +657,70 @@
         {
           "ask": "Which crop grown in the UK is processed to make sugar?",
           "answer": "Sugar beet",
-          "distractors": ["Sugar cane", "Barley", "Oats"]
+          "distractors": ["Sugar cane", "Barley", "Oats"],
+          "whyRight": "Sugar beet is a root vegetable that stores sugar and grows well in cool places, especially in the east of England. Factories slice it, soak out the sugar and turn the syrup into white crystals.",
+          "whyNot": "Sugar cane also makes sugar, but it is a tall tropical grass that needs a hot climate. Barley and oats do grow in the UK, but they are cereal crops used for animal feed, malt and porridge."
         },
         {
           "ask": "Most cocoa beans for chocolate come from...",
           "answer": "West Africa",
           "distractors": ["Scotland", "Antarctica", "Iceland"],
-          "model": "cocoa-pod"
+          "model": "cocoa-pod",
+          "whyRight": "Cacao trees need a hot, wet climate close to the equator. Ivory Coast and Ghana in West Africa have these conditions, and together they grow around half of the world's cocoa.",
+          "whyNot": "Scotland and Iceland are much too cool for cacao trees to grow outdoors. Antarctica is covered in ice, so no crops can be grown in its ground."
         },
         {
           "ask": "Rice is mostly grown in flooded fields called...",
           "answer": "Paddy fields",
           "distractors": ["Orchards", "Vineyards", "Allotments"],
-          "model": "rice"
+          "model": "rice",
+          "whyRight": "A paddy is a level field with low banks that hold in shallow water. Rice can grow with its roots under water, but many weeds cannot, so flooding helps to protect the crop.",
+          "whyNot": "An orchard is planted with fruit trees. A vineyard is where grapes are grown. An allotment is a small plot that people rent to grow their own fruit and vegetables."
         },
         {
           "ask": "Fish raised in nets or tanks instead of caught wild are...",
           "answer": "Farmed",
-          "distractors": ["Caught", "Picked", "Milled"]
+          "distractors": ["Caught", "Picked", "Milled"],
+          "whyRight": "Fish farming is also called aquaculture. Fish such as salmon are fed and looked after in net pens or tanks until they are big enough to sell, much like animals on a farm.",
+          "whyNot": "Caught describes wild fish taken from the sea or a river. Picked is used for fruit and vegetables. Milled describes grain that has been ground into flour."
         },
         {
           "ask": "Milk is heated to kill harmful bacteria. This is called...",
           "answer": "Pasteurisation",
           "distractors": ["Fermentation", "Germination", "Evaporation"],
-          "model": "milk"
+          "model": "milk",
+          "whyRight": "The process is named after the French scientist Louis Pasteur. Milk is commonly heated to about 72 °C for 15 seconds and then cooled quickly, which kills harmful bacteria without changing the taste very much.",
+          "whyNot": "Fermentation uses microbes to change food, as when milk becomes yoghurt. Germination is when a seed starts to grow. Evaporation is when a liquid turns into a gas."
         },
         {
           "ask": "Food miles measure how far food...",
           "answer": "Travels to you",
-          "distractors": ["Grows tall", "Lasts in a fridge", "Is thrown"]
+          "distractors": ["Grows tall", "Lasts in a fridge", "Is thrown"],
+          "whyRight": "Food miles are the distance from where food is produced to where it is eaten. Transport burns fuel and releases carbon dioxide, although the way food is grown and whether it goes by ship or plane matter too.",
+          "whyNot": "A mile measures distance, so it cannot tell you how long food lasts in a fridge. The height of a plant is measured in metres or centimetres. How far food could be thrown has nothing to do with its supply."
         },
         {
           "ask": "Heated greenhouses help UK farmers to...",
           "answer": "Extend the season",
           "distractors": ["Grow in snow", "Stop ripening", "Turn crops blue"],
-          "model": "greenhouse"
+          "model": "greenhouse",
+          "whyRight": "A greenhouse traps the sun's warmth, and heating adds more. Crops such as tomatoes can be planted earlier and picked later in the year, when it would be too cold for them outside.",
+          "whyNot": "The plants are sheltered indoors, so they are not growing in snow. Warmth helps fruit to ripen and does not stop it. Heat does not turn crops blue."
         },
         {
           "ask": "Which British fruit grows wild in hedges in late summer?",
           "answer": "Blackberry",
-          "distractors": ["Banana", "Pineapple", "Mango"]
+          "distractors": ["Banana", "Pineapple", "Mango"],
+          "whyRight": "Brambles are tough, thorny plants that grow well in British hedgerows. Their berries turn from green to red to black, and they are usually ripe from about August to September.",
+          "whyNot": "Bananas, pineapples and mangoes are tropical fruits. They need heat all year round and would be killed by frost, so they cannot grow wild in British hedges."
         },
         {
           "ask": "Free-range hens are...",
           "answer": "Able to go outside",
           "distractors": ["Kept in cages", "Never fed", "Kept indoors always"],
-          "model": "hen"
+          "model": "hen",
+          "whyRight": "Range means an area where animals can roam. Free-range hens must have daytime access to outdoor space, where they can scratch, peck and stretch their wings.",
+          "whyNot": "Hens kept in cages are part of a different system, and their eggs have to be labelled in that way. Barn hens are the ones usually kept indoors. All hens are fed, whichever way they are kept."
         }
       ]
     },
@@ -576,12 +738,16 @@
         {
           "ask": "UK traffic lights: red, then red and amber, then...?",
           "answer": "Green",
-          "distractors": ["Amber", "Red", "Off"]
+          "distractors": ["Amber", "Red", "Off"],
+          "whyRight": "The UK sequence is red, red and amber together, green, amber, and then red again. Red and amber means stop but get ready, so green for go comes next.",
+          "whyNot": "Amber on its own comes after green, to warn that red is on its way. Red alone comes before red and amber. The lights do not go off, because drivers would not know who should stop."
         },
         {
           "ask": "UK traffic lights: green, then amber, then...?",
           "answer": "Red",
-          "distractors": ["Green", "Red and amber", "Flashing green"]
+          "distractors": ["Green", "Red and amber", "Flashing green"],
+          "whyRight": "Amber on its own warns drivers to stop if it is safe to do so. It is followed by red, which gives the traffic time to clear before the other direction is allowed to go.",
+          "whyNot": "Green comes after red and amber, not after amber alone. Red and amber together come after red. Flashing green is not a signal for vehicles in the UK, although a green man may flash at some crossings."
         },
         {
           "ask": "Night light: if the light level is low, then...?",
@@ -590,39 +756,61 @@
             "Turn the LED off",
             "Sound the buzzer",
             "Stop the program"
-          ]
+          ],
+          "whyRight": "This is selection: the program checks a condition and acts only if it is true. A low light level means that it is dark, and that is when a night light needs to shine.",
+          "whyNot": "Turning the LED off is the right action when the room is bright. A buzzer would make a noise and wake people up. Stopping the program would mean that it could no longer check the light."
         },
         {
           "ask": "Fan: if the temperature is above 25 °C, then...?",
           "answer": "Switch the motor on",
           "distractors": ["Switch it off", "Turn heater on", "Flash the LED"],
-          "model": "desk-fan"
+          "model": "desk-fan",
+          "whyRight": "The temperature sensor is the input and the motor is the output. When the reading goes above 25 °C the condition is true, so the motor spins the fan to help people feel cooler.",
+          "whyNot": "Switching it off is what should happen when it is cool again. A heater would make the room even hotter. Flashing the LED could give a warning, but it would not move any air."
         },
         {
           "ask": "Flashing LED: LED on, wait 1 second, LED off, then...?",
           "answer": "Wait 1 second",
-          "distractors": ["Turn buzzer on", "Stop the program", "Unplug it"]
+          "distractors": ["Turn buzzer on", "Stop the program", "Unplug it"],
+          "whyRight": "A flash needs an equal time on and off. Without the second wait, the program would loop back and turn the LED on again so quickly that you would not see it go off.",
+          "whyNot": "A buzzer makes sound and is not part of a flashing light. Stopping the program or unplugging it would end the pattern after one flash, but the steps need to repeat in a loop."
         },
         {
           "ask": "Door alarm: if the door sensor opens, then...?",
           "answer": "Sound the buzzer",
-          "distractors": ["Switch off alarm", "Lock the program", "Dim the LED"]
+          "distractors": [
+            "Switch off alarm",
+            "Lock the program",
+            "Dim the LED"
+          ],
+          "whyRight": "The sensor is the input that detects the door opening. The program responds by switching on an output, and a buzzer gives a sound that warns people straight away.",
+          "whyNot": "Switching off the alarm would let somebody in without a warning. Locking the program would not alert anyone. Dimming the LED would be easy to miss, especially from another room."
         },
         {
           "ask": "Greenhouse monitor: read the temperature, record it, wait 1 hour, then...?",
           "answer": "Read it again",
           "distractors": ["Delete the data", "Water the house", "Turn it off"],
-          "model": "greenhouse"
+          "model": "greenhouse",
+          "whyRight": "Monitoring means taking readings at regular intervals. Going back to the reading step makes a loop, so the program builds up a set of results that shows how the temperature changes during the day.",
+          "whyNot": "Deleting the data would destroy the record you are trying to build. Watering the house is a different task and does not measure temperature. Turning it off would leave you with just one reading."
         },
         {
           "ask": "Plan the program, write the code, test it, then...?",
           "answer": "Fix any bugs",
-          "distractors": ["Delete it", "Never run it", "Unplug it"]
+          "distractors": ["Delete it", "Never run it", "Unplug it"],
+          "whyRight": "A bug is a mistake in the code. Testing shows where the program does not behave as planned, so the next step is debugging, which means finding and correcting the errors before testing again.",
+          "whyNot": "Deleting the program would waste all the work that has been done. If you never ran it, you could not know whether it works. Unplugging it stops the program but does not correct any mistakes."
         },
         {
           "ask": "Plant waterer: if the soil is dry, then...?",
           "answer": "Turn the pump on",
-          "distractors": ["Stop the program", "Play music", "Switch the fan on"]
+          "distractors": [
+            "Stop the program",
+            "Play music",
+            "Switch the fan on"
+          ],
+          "whyRight": "A moisture sensor in the soil is the input. When it reports that the soil is dry, the condition is true, so the pump is switched on to bring water to the plant.",
+          "whyNot": "Stopping the program would leave the plant without water. Playing music does nothing for dry soil. A fan would make water evaporate faster, so the soil would become even drier."
         }
       ]
     }

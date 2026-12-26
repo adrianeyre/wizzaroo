@@ -1,3 +1,4 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import {
   checkFormats,
   type CheckAttempt,
@@ -69,6 +70,74 @@ const pickWeightedPair = (
   return pickedIndex === -1 ? pairs.length - 1 : pickedIndex;
 };
 
+const buildTimes = (first: number, second: number): string =>
+  `${String(first)} × ${String(second)} = ${String(first * second)}`;
+
+const tableWorkings: Record<number, (other: number) => string> = {
+  1: (other) =>
+    `Multiplying by 1 means having just one group, so one group of ${String(other)} is ${String(other)}. Any number times 1 stays the same.`,
+  2: (other) =>
+    `Multiplying by 2 is the same as doubling. Double ${String(other)} is ${String(other)} + ${String(other)} = ${String(2 * other)}.`,
+  3: (other) =>
+    `To multiply by 3, double the number and then add one more group. Double ${String(other)} is ${String(2 * other)}, and ${String(2 * other)} + ${String(other)} = ${String(3 * other)}.`,
+  4: (other) =>
+    `To multiply by 4, double the number and then double again. Double ${String(other)} is ${String(2 * other)}, and double ${String(2 * other)} is ${String(4 * other)}.`,
+  5: (other) =>
+    `Multiplying by 5 is half of multiplying by 10. ${buildTimes(10, other)}, and half of ${String(10 * other)} is ${String(5 * other)}.`,
+  6: (other) =>
+    `Six groups are five groups and one more. ${buildTimes(5, other)}, and ${String(5 * other)} + ${String(other)} = ${String(6 * other)}.`,
+  7: (other) =>
+    `Seven groups are five groups and two groups. ${buildTimes(5, other)} and ${buildTimes(2, other)}, and ${String(5 * other)} + ${String(2 * other)} = ${String(7 * other)}.`,
+  8: (other) =>
+    `Multiplying by 8 is double multiplying by 4. ${buildTimes(4, other)}, and double ${String(4 * other)} is ${String(8 * other)}.`,
+  9: (other) =>
+    `Nine groups are one group fewer than ten. ${buildTimes(10, other)}, and ${String(10 * other)} − ${String(other)} = ${String(9 * other)}.`,
+  10: (other) =>
+    `Multiplying by 10 makes each digit worth ten times as much, so the digits move one place to the left. ${String(other)} ones become ${String(other)} tens, which is ${String(10 * other)}.`,
+  11: (other) =>
+    `Eleven groups are ten groups and one more. ${buildTimes(10, other)}, and ${String(10 * other)} + ${String(other)} = ${String(11 * other)}.`,
+  12: (other) =>
+    `Twelve groups are ten groups and two groups. ${buildTimes(10, other)} and ${buildTimes(2, other)}, and ${String(10 * other)} + ${String(2 * other)} = ${String(12 * other)}.`,
+};
+
+const easiestTablesFirst: readonly number[] = [
+  1, 10, 2, 5, 11, 9, 4, 3, 12, 8, 6, 7,
+];
+
+const explainTimesTablesSlip = (table: number, other: number): string => {
+  const product = table * other;
+  if (table === 1) {
+    return `The usual slip is to add the 1 and answer ${String(other + 1)}. The × sign asks for groups of a number, and there is only one group here.`;
+  }
+  if (table === 2 && other !== 2) {
+    return `The usual slip is to add the numbers: 2 + ${String(other)} = ${String(2 + other)}. The × sign means two groups of ${String(other)}, not 2 more than ${String(other)}.`;
+  }
+  if (table === 11 && other > 10) {
+    return `The pattern 11, 22, 33 only works up to 9 × 11 = 99, so you can't just write ${String(other)} twice. Another slip is to stop at ${buildTimes(10, other)}, which is one group of ${String(other)} too few.`;
+  }
+  const groupsTooFew = `${String(table - 1)} ${table === 2 ? "group" : "groups"}`;
+  return `The usual slip is to be one group of ${String(other)} out. ${String(product - other)} is only ${groupsTooFew} of ${String(other)}, and ${String(product + other)} is ${String(table + 1)} groups, but the question asks for ${String(table)} groups.`;
+};
+
+const explainTimesTablesFact = ({
+  first,
+  second,
+}: FactPair): AnswerExplanation => {
+  const table =
+    easiestTablesFirst.find(
+      (candidate) => candidate === first || candidate === second,
+    ) ?? first;
+  const other = table === first ? second : first;
+  const switched =
+    table === first
+      ? ""
+      : `${String(first)} × ${String(second)} is the same as ${String(second)} × ${String(first)}. `;
+  return {
+    whyRight: `${switched}${tableWorkings[table](other)}`,
+    whyNot: explainTimesTablesSlip(table, other),
+  };
+};
+
 const buildTimesTablesQuestion = (
   { first, second }: FactPair,
   questionType: string,
@@ -82,6 +151,7 @@ const buildTimesTablesQuestion = (
   answerShape: "number",
   choices: [],
   acceptedAnswers: [String(first * second)],
+  ...explainTimesTablesFact({ first, second }),
 });
 
 const orderFactors = (pair: FactPair, random: () => number): FactPair =>

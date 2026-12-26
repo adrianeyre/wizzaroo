@@ -17,13 +17,28 @@ import {
   type ClockCard,
   type PartOfDay,
 } from "./clock-pairs.js";
+import {
+  describeCardValue,
+  explainClockMisses,
+  explainClockPair,
+  nameMismatch,
+  type ClockMismatch,
+} from "./clock-pairs-explanations.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "none" }
   | { kind: "first"; face: CardFace }
   | { kind: "explored" }
   | { kind: "wrong" }
+  | { kind: "shown"; left: number }
   | { kind: "matched"; left: number }
   | { kind: "solved"; turns: number }
   | { kind: "already-found" }
@@ -49,6 +64,8 @@ const describeFeedback = (feedback: Feedback, yearGroup: YearGroup): string => {
       return "Not a pair, but now you know two more cards. Remember where they hide!";
     case "wrong":
       return "Oops, not a pair. Those two don't show the same time. Have another think.";
+    case "shown":
+      return `The ringmaster found that pair for you. Read why they match. ${String(feedback.left)} ${feedback.left === 1 ? "pair" : "pairs"} to go.`;
     case "matched":
       return `A pair! The crowd cheers. ${String(feedback.left)} ${feedback.left === 1 ? "pair" : "pairs"} to go.`;
     case "solved":
@@ -368,6 +385,8 @@ export const ClockPairsBoard = ({
   const [isWrongShowing, setIsWrongShowing] = useState(false);
   const [turns, setTurns] = useState(0);
   const [wrongSinceLastPair, setWrongSinceLastPair] = useState(0);
+  const [mismatches, setMismatches] = useState<readonly ClockMismatch[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [feedback, setFeedback] = useState<Feedback>({ kind: "none" });
   const cardButtons = useRef<(HTMLButtonElement | null)[]>([]);
   const pairCount = cards.length / 2;
@@ -398,6 +417,39 @@ export const ClockPairsBoard = ({
       clearTimeout(timer);
     };
   }, [hintIds]);
+
+  const settlePair = (
+    card: ClockCard,
+    partner: ClockCard,
+    wrongTotal: number,
+    wrongPairs: readonly ClockMismatch[],
+    isShown: boolean,
+  ) => {
+    const nowMatched = [...matchedIds, card.id, partner.id];
+    const answer = describeCardValue(yearGroup, card.pairKey);
+    const whyRight = explainClockPair(card.working);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            answer,
+            { whyRight, whyNot: explainClockMisses(yearGroup, wrongPairs) },
+            wrongPairs.map((pair) => nameMismatch(yearGroup, pair)),
+          )
+        : settleRight(answer, whyRight),
+    ]);
+    setMatchedIds(nowMatched);
+    setTurnedIds([]);
+    onStepAnswered(wrongTotal);
+    setWrongSinceLastPair(0);
+    setMismatches([]);
+    const left = pairCount - nowMatched.length / 2;
+    if (left === 0) {
+      setFeedback({ kind: "solved", turns: turns + 1 });
+      onSolved();
+      return;
+    }
+    setFeedback({ kind: isShown ? "shown" : "matched", left });
+  };
 
   const turnCard = (card: ClockCard) => {
     if (isSolved) {
@@ -431,26 +483,25 @@ export const ClockPairsBoard = ({
     setTurns((count) => count + 1);
     setSeenIds(new Set([...seenIds, first.id, card.id]));
     if (isClockPair(first, card)) {
-      const nowMatched = [...matchedIds, first.id, card.id];
-      setMatchedIds(nowMatched);
-      setTurnedIds([]);
-      onStepAnswered(wrongSinceLastPair);
-      setWrongSinceLastPair(0);
-      const left = pairCount - nowMatched.length / 2;
-      if (left === 0) {
-        setFeedback({ kind: "solved", turns: turns + 1 });
-        onSolved();
-        return;
-      }
-      setFeedback({ kind: "matched", left });
+      settlePair(first, card, wrongSinceLastPair, mismatches, false);
       return;
     }
     const isWrong = isWrongTry(cards, first, card, seenIds);
+    if (isWrong) {
+      const nowMismatches: readonly ClockMismatch[] = [
+        ...mismatches,
+        [first, card],
+      ];
+      const partner = findPartner(cards, first);
+      if (isOutOfTries(nowMismatches.length) && partner !== undefined) {
+        settlePair(first, partner, wrongSinceLastPair + 1, nowMismatches, true);
+        return;
+      }
+      setMismatches(nowMismatches);
+      setWrongSinceLastPair(wrongSinceLastPair + 1);
+    }
     setTurnedIds([first.id, card.id]);
     setIsWrongShowing(isWrong);
-    if (isWrong) {
-      setWrongSinceLastPair((count) => count + 1);
-    }
     setFeedback({ kind: isWrong ? "wrong" : "explored" });
   };
 
@@ -573,6 +624,7 @@ export const ClockPairsBoard = ({
             {describeFeedback(feedback, yearGroup)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{pairsFound}</strong> of {pairCount} pairs found
         </p>
@@ -587,7 +639,8 @@ export const ClockPairsBoard = ({
         </div>
         <p className="puzzle-tip">
           A hint counts as a wrong try, and so does turning over a card you have
-          already seen that isn&apos;t the pair.
+          already seen that isn&apos;t the pair. After three wrong pairs, the
+          ringmaster shows you the match.
         </p>
       </aside>
     </div>

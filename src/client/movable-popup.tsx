@@ -6,6 +6,7 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
   type PointerEvent as ReactPointerEvent,
 } from "react";
+import { arrowKeyNudges, findScreen, followDrag } from "./dragging.js";
 import {
   loadPopupPosition,
   storePopupPosition,
@@ -13,15 +14,7 @@ import {
 } from "./popup-positions.js";
 import { ReadAloudButton } from "./read-aloud-button.js";
 
-const nudgePixels = 24;
 const keptOnScreenPixels = 64;
-
-const popupNudges: Partial<Record<string, PopupOffset>> = {
-  ArrowLeft: { x: -nudgePixels, y: 0 },
-  ArrowRight: { x: nudgePixels, y: 0 },
-  ArrowUp: { x: 0, y: -nudgePixels },
-  ArrowDown: { x: 0, y: nudgePixels },
-};
 
 export const movePopupLabel = "Move this box: drag it, or use the arrow keys";
 
@@ -56,11 +49,6 @@ const findRestingBox = (popup: Element, offset: PopupOffset) => {
     height: box.height,
   };
 };
-
-const findScreen = () => ({
-  width: window.innerWidth,
-  height: window.innerHeight,
-});
 
 const MoveGripIcon = () => (
   <svg
@@ -117,36 +105,18 @@ export const MovablePopup = ({
     if (event.button !== 0 || isControl(event.target)) {
       return;
     }
-    event.preventDefault();
-    event.stopPropagation();
-    const popup = event.currentTarget;
-    const restingBox = findRestingBox(popup, offset);
-    const grabbedAt = {
-      x: event.clientX - offset.x,
-      y: event.clientY - offset.y,
-    };
-    let dragged = offset;
-    const followPointer = (moved: PointerEvent) => {
-      dragged = keepPopupOnScreen(
-        { x: moved.clientX - grabbedAt.x, y: moved.clientY - grabbedAt.y },
-        restingBox,
-        findScreen(),
-      );
-      setOffset(dragged);
-    };
-    const stopDragging = () => {
-      window.removeEventListener("pointermove", followPointer);
-      window.removeEventListener("pointerup", stopDragging);
-      window.removeEventListener("pointercancel", stopDragging);
-      moveTo(dragged);
-    };
-    window.addEventListener("pointermove", followPointer);
-    window.addEventListener("pointerup", stopDragging);
-    window.addEventListener("pointercancel", stopDragging);
+    const restingBox = findRestingBox(event.currentTarget, offset);
+    followDrag(event, {
+      offset,
+      keepOnScreen: (moved) =>
+        keepPopupOnScreen(moved, restingBox, findScreen()),
+      onDragged: setOffset,
+      onDropped: moveTo,
+    });
   };
 
   const nudgePopup = (event: ReactKeyboardEvent<HTMLButtonElement>) => {
-    const nudge = popupNudges[event.key];
+    const nudge = arrowKeyNudges[event.key];
     const popup = event.currentTarget.closest("section");
     if (nudge === undefined || popup === null) {
       return;

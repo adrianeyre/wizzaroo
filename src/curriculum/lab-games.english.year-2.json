@@ -16,52 +16,72 @@
         {
           "ask": "Yesterday, I ___ to the shop.",
           "answer": "walked",
-          "distractors": ["walk", "walking", "walks"]
+          "distractors": ["walk", "walking", "walks"],
+          "whyRight": "'Yesterday' tells us it has already happened. So we use the past tense. We add -ed to 'walk'.",
+          "whyNot": "'Walk' and 'walks' are for things that happen now or often. 'Walking' needs a helper word, like 'I was walking'."
         },
         {
           "ask": "Right now, Sam ___ a book.",
           "answer": "is reading",
-          "distractors": ["was reading", "readed", "will read"]
+          "distractors": ["was reading", "readed", "will read"],
+          "whyRight": "'Right now' means it is still going on. We use 'is' and a word ending in -ing.",
+          "whyNot": "'Was reading' is about the past. 'Will read' is about later on. 'Readed' is not a word, because the past of 'read' is spelt 'read' too."
         },
         {
           "ask": "Last night, we ___ when the phone rang.",
           "answer": "were eating",
-          "distractors": ["are eating", "eat", "is eating"]
+          "distractors": ["are eating", "eat", "is eating"],
+          "whyRight": "'Last night' is in the past. 'Were eating' shows they were in the middle of eating when the phone rang.",
+          "whyNot": "'Are eating' and 'eat' are about now, not last night. 'Is' is for one person, so it does not go with 'we'."
         },
         {
           "ask": "Is 'she is drumming' in the past or the present?",
           "answer": "Present",
-          "distractors": ["Past", "Future", "Both"]
+          "distractors": ["Past", "Future", "Both"],
+          "whyRight": "'Is' tells us it is happening now. The -ing shows she is still doing it.",
+          "whyNot": "The past would be 'she was drumming'. The future would be 'she will drum'. It cannot be both past and present, because 'is' only means now."
         },
         {
           "ask": "What is the past tense of 'run'?",
           "answer": "ran",
-          "distractors": ["runned", "runs", "running"]
+          "distractors": ["runned", "runs", "running"],
+          "whyRight": "Some verbs change in their own special way. 'Run' swaps its u for an a, so we say 'I ran'.",
+          "whyNot": "'Runned' adds -ed, but 'run' does not follow that rule. 'Runs' is about now. 'Running' needs a helper word, like 'was running'."
         },
         {
           "ask": "What is the past tense of 'jump'?",
           "answer": "jumped",
-          "distractors": ["jumpt", "jumping", "jumps"]
+          "distractors": ["jumpt", "jumping", "jumps"],
+          "whyRight": "Lots of verbs just add -ed for the past. 'Jump' and -ed make 'jumped'.",
+          "whyNot": "'Jumpt' is how it sounds, but the ending is spelt -ed. 'Jumps' is about now. 'Jumping' needs a helper word, like 'was jumping'."
         },
         {
           "ask": "Which is the past progressive of 'shout'?",
           "answer": "was shouting",
-          "distractors": ["is shouting", "shouted", "shouts"]
+          "distractors": ["is shouting", "shouted", "shouts"],
+          "whyRight": "The past progressive shows that something was still going on. It uses 'was' or 'were' and a word ending in -ing.",
+          "whyNot": "'Is shouting' is going on now, not in the past. 'Shouted' is past, but it has no 'was' or -ing. 'Shouts' is the present."
         },
         {
           "ask": "Which verb is in the present tense?",
           "answer": "sings",
-          "distractors": ["sang", "was singing", "danced"]
+          "distractors": ["sang", "was singing", "danced"],
+          "whyRight": "'Sings' is about now, as in 'she sings every day'. That makes it the present tense.",
+          "whyNot": "'Sang' is the past of 'sing'. 'Was singing' has 'was', so it is past too. 'Danced' ends in -ed, which shows the past."
         },
         {
           "ask": "Look! The baby ___ at us right now.",
           "answer": "is smiling",
-          "distractors": ["smiled", "was smiling", "smile"]
+          "distractors": ["smiled", "was smiling", "smile"],
+          "whyRight": "'Look!' and 'right now' tell us it is happening this minute. So we use 'is' and 'smiling'.",
+          "whyNot": "'Smiled' and 'was smiling' are about the past. 'Smile' does not match one baby. We would say 'the baby smiles'."
         },
         {
           "ask": "The dog ___ at the cat all day yesterday.",
           "answer": "barked",
-          "distractors": ["barks", "barking", "bark"]
+          "distractors": ["barks", "barking", "bark"],
+          "whyRight": "'Yesterday' is in the past. We add -ed to 'bark' to show that it is over.",
+          "whyNot": "'Barks' and 'bark' are about now. 'Barking' needs a helper word, like 'was barking'."
         }
       ]
     },
@@ -79,52 +99,72 @@
         {
           "ask": "Which is an expanded noun phrase?",
           "answer": "the blue butterfly",
-          "distractors": ["a butterfly", "flew away", "blue"]
+          "distractors": ["a butterfly", "flew away", "blue"],
+          "whyRight": "A noun is a naming word, like 'butterfly'. The phrase is expanded, or made bigger, by the word 'blue'.",
+          "whyNot": "'A butterfly' has no describing word. 'Flew away' tells us what it did. 'Blue' describes, but it has no noun with it."
         },
         {
           "ask": "Which word fits best? 'the ___ dragon'",
           "answer": "fiery",
-          "distractors": ["quickly", "ran", "and"]
+          "distractors": ["quickly", "ran", "and"],
+          "whyRight": "We need an adjective, which is a describing word. 'Fiery' tells us the dragon is hot and full of fire.",
+          "whyNot": "'Quickly' tells us how something is done. 'Ran' is a doing word. 'And' joins words together."
         },
         {
           "ask": "Which word is the noun in 'the tall green tree'?",
           "answer": "tree",
-          "distractors": ["the", "tall", "green"]
+          "distractors": ["the", "tall", "green"],
+          "whyRight": "A noun names a person, place or thing. A tree is a thing you can touch, so 'tree' is the noun.",
+          "whyNot": "'Tall' and 'green' are adjectives, which describe the tree. 'The' is a little word that comes before the noun."
         },
         {
           "ask": "Which word describes the noun in 'a fluffy cat'?",
           "answer": "fluffy",
-          "distractors": ["a", "cat", "an"]
+          "distractors": ["a", "cat", "an"],
+          "whyRight": "'Fluffy' is an adjective, or describing word. It tells us what the cat's fur is like.",
+          "whyNot": "'Cat' is the noun, the thing we are describing. 'A' just means one cat. 'An' is not in the phrase, and it does not describe anything."
         },
         {
           "ask": "Which phrase tells us the most about the dog?",
           "answer": "the big brown dog",
-          "distractors": ["the dog", "a dog", "dogs"]
+          "distractors": ["the dog", "a dog", "dogs"],
+          "whyRight": "'Big' and 'brown' are both describing words. They help us picture the dog's size and colour.",
+          "whyNot": "'The dog' and 'a dog' do not say what the dog is like. 'Dogs' only tells us there is more than one."
         },
         {
           "ask": "Which word could expand 'the ___ cake'?",
           "answer": "chocolate",
-          "distractors": ["eat", "slowly", "under"]
+          "distractors": ["eat", "slowly", "under"],
+          "whyRight": "'Chocolate' tells us what kind of cake it is. It makes the noun phrase bigger and tastier.",
+          "whyNot": "'Eat' is a doing word. 'Slowly' tells us how something is done. 'Under' tells us where something is."
         },
         {
           "ask": "Which is NOT a noun phrase?",
           "answer": "ran very fast",
-          "distractors": ["a red bus", "the old man", "some cold milk"]
+          "distractors": ["a red bus", "the old man", "some cold milk"],
+          "whyRight": "'Ran' is a verb, or doing word. There is no naming word here, so it is not a noun phrase.",
+          "whyNot": "The others are noun phrases, because each one names a thing or a person. Look for the nouns 'bus', 'man' and 'milk'."
         },
         {
           "ask": "Which noun phrase is the most descriptive?",
           "answer": "a tiny shiny shell",
-          "distractors": ["a shell", "the shell", "shells"]
+          "distractors": ["a shell", "the shell", "shells"],
+          "whyRight": "It has two describing words, 'tiny' and 'shiny'. We can picture just what the shell looks like.",
+          "whyNot": "'A shell', 'the shell' and 'shells' only name the thing. They do not tell us its size or how it looks."
         },
         {
           "ask": "In 'the man in the moon', which part adds detail about the man?",
           "answer": "in the moon",
-          "distractors": ["the man", "the", "man"]
+          "distractors": ["the man", "the", "man"],
+          "whyRight": "'In the moon' tells us which man we mean. It adds more about him.",
+          "whyNot": "'The man' and 'man' name who it is, but add no detail. 'The' is just a little word before the noun."
         },
         {
           "ask": "Which word fits? 'I saw a ___ rainbow.'",
           "answer": "colourful",
-          "distractors": ["colour", "colours", "colouring"]
+          "distractors": ["colour", "colours", "colouring"],
+          "whyRight": "We need a describing word before 'rainbow'. The ending -ful means full of, so 'colourful' means full of colour.",
+          "whyNot": "'Colour' and 'colours' are usually nouns, the names of things like red and blue. 'Colouring' is something you do with pencils."
         }
       ]
     },
@@ -142,27 +182,37 @@
         {
           "ask": "How do we write 'the book that belongs to the girl'?",
           "answer": "the girl's book",
-          "distractors": ["the girls book", "the girls' book", "the girl book"]
+          "distractors": ["the girls book", "the girls' book", "the girl book"],
+          "whyRight": "The book belongs to one girl. We write 'girl', then an apostrophe, then s.",
+          "whyNot": "'Girls' with no apostrophe just means more than one girl. If the apostrophe comes after the s, the book belongs to lots of girls. 'The girl book' has lost its 's."
         },
         {
           "ask": "Pick the right one: the ball belonging to Sam.",
           "answer": "Sam's ball",
-          "distractors": ["Sams ball", "Sams' ball", "Sam ball"]
+          "distractors": ["Sams ball", "Sams' ball", "Sam ball"],
+          "whyRight": "The ball belongs to Sam. So we add an apostrophe and then s to his name.",
+          "whyNot": "'Sams' has no apostrophe. In one, the apostrophe is in the wrong place, after the s. 'Sam ball' does not show who owns it."
         },
         {
           "ask": "The dog has a bone. Whose bone is it?",
           "answer": "the dog's bone",
-          "distractors": ["the dogs bone", "the dogs' bone", "the do'gs bone"]
+          "distractors": ["the dogs bone", "the dogs' bone", "the do'gs bone"],
+          "whyRight": "There is one dog and it owns the bone. We write 'dog', then an apostrophe, then s.",
+          "whyNot": "'Dogs' with no apostrophe means more than one dog. An apostrophe after the s means lots of dogs own it. In the last one, it has jumped into the middle of 'dog'."
         },
         {
           "ask": "One cat has a tail. Which is right?",
           "answer": "the cat's tail",
-          "distractors": ["the cats' tail", "the cats tail", "the cat's' tail"]
+          "distractors": ["the cats' tail", "the cats tail", "the cat's' tail"],
+          "whyRight": "One cat owns the tail. We write 'cat', then an apostrophe, then s.",
+          "whyNot": "With the apostrophe after the s, it means lots of cats. 'Cats' with no apostrophe does not show owning. The last one has two apostrophes, but we need just one."
         },
         {
           "ask": "Mum has a car. Which is right?",
           "answer": "Mum's car",
-          "distractors": ["Mums car", "Mum car", "Mums' car"]
+          "distractors": ["Mums car", "Mum car", "Mums' car"],
+          "whyRight": "The car belongs to Mum. We add an apostrophe and then s to 'Mum'.",
+          "whyNot": "'Mums' with no apostrophe means more than one mum. 'Mum car' has lost its 's. With the apostrophe after the s, the car would belong to lots of mums."
         },
         {
           "ask": "In 'Ben's hat', what does the 's show?",
@@ -171,7 +221,9 @@
             "more than one Ben",
             "Ben is a hat",
             "a letter is missing"
-          ]
+          ],
+          "whyRight": "The apostrophe and s tell us who owns something. The hat is Ben's, so he is the owner.",
+          "whyNot": "There is only one Ben here. 'Ben is a hat' does not make sense! A letter is missing in words like 'don't', but not here."
         },
         {
           "ask": "The teacher has a pen. Which is right?",
@@ -180,7 +232,9 @@
             "the teachers pen",
             "the teachers' pen",
             "the teacher pen's"
-          ]
+          ],
+          "whyRight": "One teacher owns the pen. We write 'teacher', then an apostrophe, then s.",
+          "whyNot": "'Teachers' with no apostrophe means more than one teacher. After the s, it means lots of teachers own it. In the last one, the 's is on the pen, but the pen is not the owner."
         },
         {
           "ask": "Which sentence uses the apostrophe correctly?",
@@ -189,12 +243,16 @@
             "Toms coat is red.",
             "Tom coat's is red.",
             "Toms' coat is red."
-          ]
+          ],
+          "whyRight": "The coat belongs to Tom. So the apostrophe and s go on the end of 'Tom'.",
+          "whyNot": "'Toms' has no apostrophe. In one, the 's is on 'coat', but Tom is the owner. In the last one, the apostrophe is after the s, but it goes before it."
         },
         {
           "ask": "The baby has a toy. Whose toy is it?",
           "answer": "the baby's toy",
-          "distractors": ["the babys toy", "the babies toy", "the babys' toy"]
+          "distractors": ["the babys toy", "the babies toy", "the babys' toy"],
+          "whyRight": "One baby owns the toy. We write 'baby', then an apostrophe, then s.",
+          "whyNot": "'Babys' needs an apostrophe before the s. 'Babies' means more than one baby. In the last one, the apostrophe is on the wrong side of the s."
         },
         {
           "ask": "The king has a crown. Which is right?",
@@ -203,7 +261,9 @@
             "the kings crown",
             "the kings' crown",
             "the king crown's"
-          ]
+          ],
+          "whyRight": "There is one king and he owns the crown. We write 'king', then an apostrophe, then s.",
+          "whyNot": "'Kings' with no apostrophe means more than one king. After the s, it means lots of kings own it. In the last one, the 's is on the crown, not on the king."
         }
       ]
     },
@@ -221,52 +281,72 @@
         {
           "ask": "Pick the right spelling: when tears fall, you ___.",
           "answer": "cry",
-          "distractors": ["crie", "crigh", "cri"]
+          "distractors": ["crie", "crigh", "cri"],
+          "whyRight": "The y at the end makes a long 'eye' sound. 'Fly', 'dry' and 'try' work the same way.",
+          "whyNot": "'Crie', 'crigh' and 'cri' could all sound right. But this word ends with the letter y."
         },
         {
           "ask": "Pick the right spelling: a round thing you kick or throw.",
           "answer": "ball",
-          "distractors": ["bawl", "borl", "baul"]
+          "distractors": ["bawl", "borl", "baul"],
+          "whyRight": "The a before ll makes an 'or' sound. 'Call', 'fall' and 'tall' are spelt the same way.",
+          "whyNot": "'Borl' and 'baul' sound right, but they are not real spellings. 'Bawl' is a real word, but it means to cry loudly."
         },
         {
           "ask": "Pick the right spelling: another word for mum.",
           "answer": "mother",
-          "distractors": ["muther", "mothur", "muvver"]
+          "distractors": ["muther", "mothur", "muvver"],
+          "whyRight": "The o in 'mother' makes an 'u' sound. 'Brother' and 'other' do the same.",
+          "whyNot": "'Muther' is how it sounds, but it needs an o. 'Mothur' should end in er. 'Muvver' has a v sound, but we write th."
         },
         {
           "ask": "Pick the right spelling: an animal that swings in trees.",
           "answer": "monkey",
-          "distractors": ["monky", "monkee", "munkey"]
+          "distractors": ["monky", "monkee", "munkey"],
+          "whyRight": "The o makes an 'u' sound here, and the end is spelt ey. 'Donkey' ends like that too.",
+          "whyNot": "'Monky' has lost its e. 'Monkee' ends in ee, not ey. 'Munkey' has u, but we write o."
         },
         {
           "ask": "Pick the right spelling: 'I ___ to go to the park.'",
           "answer": "want",
-          "distractors": ["wont", "whant", "wunt"]
+          "distractors": ["wont", "whant", "wunt"],
+          "whyRight": "After w, the letter a often makes an 'o' sound. 'Was' and 'wash' do it too.",
+          "whyNot": "'Whant' has an h it does not need. 'Wunt' has the wrong vowel. 'Wont' looks close, but it needs an a to be this word."
         },
         {
           "ask": "Pick the right spelling: to press something flat.",
           "answer": "squash",
-          "distractors": ["squosh", "skwosh", "sqush"]
+          "distractors": ["squosh", "skwosh", "sqush"],
+          "whyRight": "The letters qu make a 'kw' sound. After qu, the a often sounds like 'o'.",
+          "whyNot": "'Squosh' is how it sounds, but we write a. 'Skwosh' has kw, but we write qu. 'Sqush' has no a."
         },
         {
           "ask": "Pick the right spelling: 'Say the magic ___!'",
           "answer": "word",
-          "distractors": ["werd", "wurd", "whord"]
+          "distractors": ["werd", "wurd", "whord"],
+          "whyRight": "After w, the letters or often make an 'ur' sound. 'Work' and 'worm' do it too.",
+          "whyNot": "'Werd' and 'wurd' are how it sounds, but we write or. 'Whord' has an h it does not need."
         },
         {
           "ask": "Pick the right spelling: not cold, but ___.",
           "answer": "warm",
-          "distractors": ["worm", "wawm", "whorm"]
+          "distractors": ["worm", "wawm", "whorm"],
+          "whyRight": "After w, the letters ar make an 'or' sound. 'War' does it too.",
+          "whyNot": "'Worm' is a wiggly animal in the soil. 'Wawm' has lost its r. 'Whorm' has an h it does not need, and it should have ar."
         },
         {
           "ask": "Pick the right spelling: a pirate's chest of gold.",
           "answer": "treasure",
-          "distractors": ["trezure", "treazure", "tresher"]
+          "distractors": ["trezure", "treazure", "tresher"],
+          "whyRight": "The s makes a soft 'zh' sound here. You can hear it in 'measure' too. The start is spelt trea.",
+          "whyNot": "'Trezure' and 'treazure' have z, but we write s. 'Tresher' is just how it might sound when you say it fast."
         },
         {
           "ask": "Pick the right spelling: a place where trains stop.",
           "answer": "station",
-          "distractors": ["stashun", "stasion", "staytion"]
+          "distractors": ["stashun", "stasion", "staytion"],
+          "whyRight": "The letters tion make a 'shun' sound at the end. 'Fiction' ends like that too.",
+          "whyNot": "'Stashun' is how it sounds, not how we write it. 'Stasion' has s, but it needs t. 'Staytion' has a y it does not need."
         }
       ]
     },
@@ -284,52 +364,72 @@
         {
           "ask": "Pick the right spelling: 'I ___ like a drink, please.'",
           "answer": "would",
-          "distractors": ["wood", "wuld", "woud"]
+          "distractors": ["wood", "wuld", "woud"],
+          "whyRight": "'Would' has a silent l. It has the same ending as 'could' and 'should'.",
+          "whyNot": "'Wood' sounds the same, but it comes from trees. 'Wuld' needs ou, not u. 'Woud' has lost its silent l."
         },
         {
           "ask": "Pick the right spelling: '___ is at the door?'",
           "answer": "Who",
-          "distractors": ["Hoo", "Whoo", "Wo"]
+          "distractors": ["Hoo", "Whoo", "Wo"],
+          "whyRight": "'Who' starts with wh, like other question words. The w is silent, so we only hear the h.",
+          "whyNot": "'Hoo' is how it sounds, but it needs a w. 'Whoo' has one o too many. 'Wo' has lost its h."
         },
         {
           "ask": "Pick the right spelling: 'I ___ swim when I was five.'",
           "answer": "could",
-          "distractors": ["cud", "culd", "coud"]
+          "distractors": ["cud", "culd", "coud"],
+          "whyRight": "'Could' has a silent l. It is spelt with ould, just like 'would' and 'should'.",
+          "whyNot": "'Cud' is close to how it sounds, but not how we write it. 'Culd' has lost its o. 'Coud' has lost its silent l."
         },
         {
           "ask": "Pick the right spelling: 'You ___ wear a coat today.'",
           "answer": "should",
-          "distractors": ["shud", "shoud", "shuld"]
+          "distractors": ["shud", "shoud", "shuld"],
+          "whyRight": "'Should' has a silent l. It is spelt with ould, just like 'would' and 'could'.",
+          "whyNot": "'Shud' is how it sounds, not how we write it. 'Shoud' has lost its silent l. 'Shuld' has lost its o."
         },
         {
           "ask": "Pick the right spelling: 'Are you ___ it is right?'",
           "answer": "sure",
-          "distractors": ["shore", "shure", "shur"]
+          "distractors": ["shore", "shure", "shur"],
+          "whyRight": "'Sure' means you are certain. It is tricky, because the s makes a 'sh' sound.",
+          "whyNot": "'Shore' is the land by the sea. 'Shure' and 'shur' have an h, because we hear 'sh'. But we only write s."
         },
         {
           "ask": "Pick the right spelling: 'Are there ___ sweets left?'",
           "answer": "any",
-          "distractors": ["eny", "enny", "ani"]
+          "distractors": ["eny", "enny", "ani"],
+          "whyRight": "'Any' is a tricky word. The a makes an 'e' sound, and 'many' does the same.",
+          "whyNot": "'Eny' and 'enny' are how it sounds, but it starts with a. 'Ani' ends in i, but it should be y."
         },
         {
           "ask": "Pick the right spelling: 'My ___ came to see the school play.'",
           "answer": "parents",
-          "distractors": ["perents", "parrents", "parants"]
+          "distractors": ["perents", "parrents", "parants"],
+          "whyRight": "Your parents are your mum or dad, or both. It starts with par and ends with ents.",
+          "whyNot": "'Perents' has e where the first a should be. 'Parrents' has an r too many. 'Parants' has a where the e should be."
         },
         {
           "ask": "Pick the right spelling: 'We open presents on ___ Day.'",
           "answer": "Christmas",
-          "distractors": ["Crismas", "Chrismas", "Christmass"]
+          "distractors": ["Crismas", "Chrismas", "Christmass"],
+          "whyRight": "It is made from 'Christ' and 'mas'. That is why it has an h and a silent t.",
+          "whyNot": "'Crismas' has lost its h and its t. 'Chrismas' has lost its silent t. 'Christmass' has an s too many."
         },
         {
           "ask": "Pick the right spelling: 'I have ___ one apple left.'",
           "answer": "only",
-          "distractors": ["ownly", "onley", "onli"]
+          "distractors": ["ownly", "onley", "onli"],
+          "whyRight": "'Only' starts with 'on'. The o says its name here. It ends in ly.",
+          "whyNot": "'Ownly' has a w it does not need. 'Onley' has an e it does not need. 'Onli' ends in i, but it should be y."
         },
         {
           "ask": "Pick the right spelling: 'We went to the park ___ lunch.'",
           "answer": "after",
-          "distractors": ["arfter", "aftur", "afta"]
+          "distractors": ["arfter", "aftur", "afta"],
+          "whyRight": "'After' is spelt with a, f, t and then er. Some people say 'arfter', but there is no r near the start.",
+          "whyNot": "'Arfter' has an r it does not need. 'Aftur' ends in ur, not er. 'Afta' has lost its er."
         }
       ]
     },
@@ -351,12 +451,16 @@
             "Where is my hat.",
             "where is my hat?",
             "Where is my hat"
-          ]
+          ],
+          "whyRight": "It asks something, so it ends with a question mark. It also starts with a capital W.",
+          "whyNot": "One ends with a full stop, but it is a question. One starts with a small w. One has no mark at the end."
         },
         {
           "ask": "Which question ends correctly?",
           "answer": "Can we go now?",
-          "distractors": ["Can we go now.", "can we go now?", "Can we go now"]
+          "distractors": ["Can we go now.", "can we go now?", "Can we go now"],
+          "whyRight": "It starts with a capital C. It asks something, so it ends with a question mark.",
+          "whyNot": "One ends with a full stop, which is for telling. One starts with a small c. One has nothing at the end."
         },
         {
           "ask": "Which sentence keeps to one tense?",
@@ -365,7 +469,9 @@
             "I ran and jump.",
             "I run and jumped.",
             "I runs and jumped."
-          ]
+          ],
+          "whyRight": "'Ran' and 'jumped' are both in the past. The two verbs match.",
+          "whyNot": "'Ran and jump' starts in the past and then changes to now. 'Run and jumped' changes too. 'I runs' is not right, because we say 'I run'."
         },
         {
           "ask": "Which sentence uses the past tense all the way through?",
@@ -374,12 +480,16 @@
             "She sits and ate.",
             "She sat and eats.",
             "She sat and eat."
-          ]
+          ],
+          "whyRight": "'Sat' is the past of 'sit'. 'Ate' is the past of 'eat'. So both verbs are in the past.",
+          "whyNot": "'Sits' and 'eats' are about now, so they do not match a past verb. 'Eat' is not a past verb. The past is 'ate'."
         },
         {
           "ask": "Which sentence is correct?",
           "answer": "We were playing.",
-          "distractors": ["We was playing.", "We were play.", "We is playing."]
+          "distractors": ["We was playing.", "We were play.", "We is playing."],
+          "whyRight": "'We' is more than one person, so it goes with 'were'. Then we need 'playing' with -ing.",
+          "whyNot": "'Was' and 'is' do not go with 'we'. 'We were play' has lost its -ing."
         },
         {
           "ask": "Pick the correctly written sentence.",
@@ -388,7 +498,9 @@
             "tom has a red kite.",
             "Tom has a red kite",
             "Tom has a redkite."
-          ]
+          ],
+          "whyRight": "It has a capital T for Tom's name. The words have spaces between them. It ends with a full stop.",
+          "whyNot": "One starts with a small t. One has no full stop. One has 'red' and 'kite' stuck together."
         },
         {
           "ask": "Which sentence keeps the same tense?",
@@ -397,7 +509,9 @@
             "He was singing now.",
             "He is sang now.",
             "He singing now."
-          ]
+          ],
+          "whyRight": "'Now' tells us it is happening at this minute. So it needs 'is' and 'singing'.",
+          "whyNot": "'Was singing' is in the past, so it does not match 'now'. 'Is sang' mixes now with the past. 'He singing' has lost the word 'is'."
         },
         {
           "ask": "Pick the correctly punctuated list.",
@@ -406,7 +520,9 @@
             "red blue and green",
             "red blue, and green",
             "red, blue and, green"
-          ]
+          ],
+          "whyRight": "A comma goes between things in a list. The last two things have 'and' between them instead.",
+          "whyNot": "One has no comma between 'red' and 'blue'. One has the comma before 'and', not after 'red'. One has a comma after 'and', which splits it from 'green'."
         },
         {
           "ask": "Pick the best ending: 'Yesterday we ___'",
@@ -415,7 +531,9 @@
             "go to the zoo.",
             "are going to zoo.",
             "will go to the zoo."
-          ]
+          ],
+          "whyRight": "'Yesterday' means it is over. 'Went' is the past of 'go', so it matches.",
+          "whyNot": "'Go' is about now. 'Are going' is about now or soon, and it has lost the word 'the' too. 'Will go' is about later on."
         },
         {
           "ask": "Which exclamation is written correctly?",
@@ -424,7 +542,9 @@
             "what a big dog!",
             "What a big dog?",
             "What a big dog"
-          ]
+          ],
+          "whyRight": "An exclamation shows a strong feeling, like surprise. It starts with a capital letter and ends with an exclamation mark.",
+          "whyNot": "One starts with a small w. One ends with a question mark, but it does not ask anything. One has no mark at the end."
         }
       ]
     },
@@ -442,55 +562,75 @@
         {
           "ask": "'Once upon a time' tells you the story is set ___.",
           "answer": "long ago",
-          "distractors": ["tomorrow", "right now", "next year"]
+          "distractors": ["tomorrow", "right now", "next year"],
+          "whyRight": "'Once upon a time' is how old tales begin. 'Once' means at some time in the past.",
+          "whyNot": "'Tomorrow' and 'next year' have not happened yet. 'Right now' is today. Fairy tales are set in the past."
         },
         {
           "ask": "Why do poets often repeat words, like 'twinkle, twinkle'?",
           "answer": "for rhythm and fun",
-          "distractors": ["to fill space", "by mistake", "to end the poem"]
+          "distractors": ["to fill space", "by mistake", "to end the poem"],
+          "whyRight": "Saying a word again makes a beat, like music. That is called rhythm, and it is fun to say out loud.",
+          "whyNot": "Poets pick each word with care, so it is not a mistake or just to fill space. In this poem the words come at the start, not the end."
         },
         {
           "ask": "In fairy tales, how many wishes are often granted?",
           "answer": "three",
-          "distractors": ["ten", "one hundred", "none"]
+          "distractors": ["ten", "one hundred", "none"],
+          "whyRight": "Fairy tales love the number three. Think of three wishes, three bears and three little pigs.",
+          "whyNot": "Ten or one hundred wishes would make a very long story! With no wishes, there would be no magic to read about."
         },
         {
           "ask": "'Mirror, mirror, on the wall.' Which story is this from?",
           "answer": "Snow White",
           "distractors": ["Cinderella", "Rapunzel", "Goldilocks"],
-          "model": "mirror"
+          "model": "mirror",
+          "whyRight": "The wicked queen in Snow White has a magic mirror. She asks it who is the fairest of all.",
+          "whyNot": "Cinderella has a glass slipper. Rapunzel has very long hair. Goldilocks visits three bears. None of them has a talking mirror."
         },
         {
           "ask": "'Rapunzel, Rapunzel, let down your ___!'",
           "answer": "hair",
           "distractors": ["rope", "ladder", "basket"],
-          "model": "tower"
+          "model": "tower",
+          "whyRight": "Rapunzel is stuck in a tall tower with no stairs. Her hair is so long that people climb up it.",
+          "whyNot": "A rope or a ladder would help you climb, but she does not have one. A basket is for carrying things. Her long hair is the special part."
         },
         {
           "ask": "In a poem, 'the moon was a silver coin'. What does 'silver' tell us?",
           "answer": "its colour",
-          "distractors": ["its size", "its smell", "its sound"]
+          "distractors": ["its size", "its smell", "its sound"],
+          "whyRight": "Silver is a shiny, grey-white colour. The poet wants us to picture the moon shining like a coin.",
+          "whyNot": "Size would be a word like 'big' or 'small'. Smell would be a word like 'sweet'. The moon does not make a sound."
         },
         {
           "ask": "What does 'enormous' mean in 'an enormous turnip'?",
           "answer": "very big",
           "distractors": ["very small", "very old", "very soft"],
-          "model": "turnip"
+          "model": "turnip",
+          "whyRight": "'Enormous' means much bigger than usual. In the story, it takes lots of people to pull up the turnip.",
+          "whyNot": "'Very small' is the opposite. 'Very old' is about age, and 'very soft' is about how it feels. 'Enormous' is about size."
         },
         {
           "ask": "A 'feast' in a story is ___.",
           "answer": "a big special meal",
-          "distractors": ["a small snack", "a type of beast", "a party hat"]
+          "distractors": ["a small snack", "a type of beast", "a party hat"],
+          "whyRight": "A feast has lots of tasty food for many people. Kings and queens have feasts to celebrate.",
+          "whyNot": "A small snack is only a little food. A beast is an animal, and the word just rhymes with 'feast'. A party hat goes on your head."
         },
         {
           "ask": "'He gobbled his food.' What does 'gobbled' mean?",
           "answer": "ate quickly",
-          "distractors": ["ate slowly", "spat out", "cooked"]
+          "distractors": ["ate slowly", "spat out", "cooked"],
+          "whyRight": "To gobble means to eat very fast. You might do it when you are very hungry.",
+          "whyNot": "'Ate slowly' is the opposite. 'Spat out' means the food came back out. 'Cooked' is what you do before you eat."
         },
         {
           "ask": "'And they all lived happily ever after' comes at the ___ of a tale.",
           "answer": "end",
-          "distractors": ["start", "middle", "title"]
+          "distractors": ["start", "middle", "title"],
+          "whyRight": "'Ever after' means from then on. The problems are over, so the story is finished.",
+          "whyNot": "The start often has 'Once upon a time'. The middle is where the problems happen. The title is the name of the story."
         }
       ]
     }

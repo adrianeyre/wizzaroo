@@ -5,7 +5,9 @@
     "skillId": "maths.divide-large-numbers",
     "prompt": "456 pupils are going on a school trip. Each coach holds 52 pupils. How many coaches are needed so that every pupil has a seat?",
     "answerShape": "number",
-    "answers": ["9"]
+    "answers": ["9"],
+    "whyRight": "Divide to find how many coaches fill up: 52 × 8 = 416, which leaves 456 − 416 = 40 pupils. Those 40 pupils still need seats, so one more coach makes 9.",
+    "whyNot": "The most common slip is to answer 8 and ignore the remainder, but that would leave 40 pupils behind. When everyone must have a place, a remainder means rounding up."
   },
   {
     "id": "temperature-at-midday",
@@ -13,7 +15,9 @@
     "skillId": "maths.negative-numbers",
     "prompt": "At midnight the temperature was −6°C. By midday it had risen by 13 degrees. What was the temperature at midday, in °C?",
     "answerShape": "number",
-    "answers": ["7"]
+    "answers": ["7"],
+    "whyRight": "Rising means adding, so work out −6 + 13. Going up 6 degrees reaches zero, and there are 13 − 6 = 7 degrees still to go, so the temperature is 7°C.",
+    "whyNot": "A common slip is to add 6 and 13 to get 19, but that ignores the negative sign. Another is −7 or −19, but a rise of 13 is more than enough to pass zero."
   },
   {
     "id": "round-the-population",
@@ -21,7 +25,9 @@
     "skillId": "maths.numbers-to-ten-million",
     "prompt": "The population of a city is 2,456,789. Round this number to the nearest hundred thousand.",
     "answerShape": "number",
-    "answers": ["2500000"]
+    "answers": ["2500000"],
+    "whyRight": "The hundred thousands digit is 4, so the number lies between 2,400,000 and 2,500,000. The next digit, 5 in the ten thousands place, tells you to round up, giving 2,500,000.",
+    "whyNot": "A common slip is to look at the wrong place. Rounding to the nearest ten thousand gives 2,460,000, and to the nearest million gives 2,000,000. Another is to round down to 2,400,000, but a 5 rounds up."
   },
   {
     "id": "sticker-collection",
@@ -29,7 +35,9 @@
     "skillId": "maths.subtract-large-numbers",
     "prompt": "Amir has 3,250 stickers. He gives 875 to his sister, then buys 1,460 more. How many stickers does he have now?",
     "answerShape": "number",
-    "answers": ["3835"]
+    "answers": ["3835"],
+    "whyRight": "There are two steps. Giving away means subtracting: 3,250 − 875 = 2,375. Buying more means adding: 2,375 + 1,460 = 3,835.",
+    "whyNot": "A common slip is to stop after the first step at 2,375. Another is to subtract both numbers, which gives 915, or to add both, which gives 5,585. Only the stickers he buys are added."
   },
   {
     "id": "square-and-cube",
@@ -38,7 +46,9 @@
     "prompt": "Which of these numbers is both a square number and a cube number? Tick one.",
     "answerShape": "choice",
     "choices": ["16", "27", "64", "100"],
-    "answers": ["64"]
+    "answers": ["64"],
+    "whyRight": "A square number is a whole number times itself, and 8 × 8 = 64. A cube number uses the same number three times, and 4 × 4 × 4 = 64, so 64 is both.",
+    "whyNot": "16 is 4 × 4 and 100 is 10 × 10, so they are square, but no whole number cubed makes them. 27 is 3 × 3 × 3, so it is a cube, but it isn't a square number."
   },
   {
     "id": "common-multiple",
@@ -47,7 +57,9 @@
     "prompt": "Which number is a common multiple of 6 and 8? Tick one.",
     "answerShape": "choice",
     "choices": ["14", "16", "24", "30"],
-    "answers": ["24"]
+    "answers": ["24"],
+    "whyRight": "A common multiple is in both times tables. 6 × 4 = 24 and 8 × 3 = 24, so 24 is a multiple of 6 and of 8.",
+    "whyNot": "14 is 6 + 8, but it is in neither table. 16 is 8 × 2 but isn't a multiple of 6. 30 is 6 × 5 but isn't a multiple of 8."
   },
   {
     "id": "boxes-of-books",
@@ -55,7 +67,9 @@
     "skillId": "maths.divide-large-numbers",
     "prompt": "A library packs 1,344 books into boxes. Each box holds 24 books. How many boxes does the library fill?",
     "answerShape": "number",
-    "answers": ["56"]
+    "answers": ["56"],
+    "whyRight": "Sharing into equal boxes means dividing: 1,344 ÷ 24. 24 × 50 = 1,200, which leaves 144, and 24 × 6 = 144. That makes 50 + 6 = 56 boxes with none left over.",
+    "whyNot": "A common slip is to stop at 50 boxes and forget the 144 books that are left. Multiplying 24 × 56 is a good check, because it should bring you back to 1,344."
   },
   {
     "id": "walking-to-school",
@@ -63,7 +77,9 @@
     "skillId": "maths.multiply-divide-fractions",
     "prompt": "There are 32 children in a class. 3/8 of them walk to school. How many children walk to school?",
     "answerShape": "number",
-    "answers": ["12"]
+    "answers": ["12"],
+    "whyRight": "The denominator tells you to split the class into 8 equal parts: 32 ÷ 8 = 4. The numerator tells you to take 3 of those parts: 4 × 3 = 12.",
+    "whyNot": "A common slip is to stop at 4, which is only 1/8 of the class. Another is to answer 20, which is the number of children who don't walk."
   },
   {
     "id": "juice-left-in-the-jug",
@@ -71,7 +87,9 @@
     "skillId": "maths.convert-units",
     "prompt": "A jug holds 1.5 litres of juice. Mia pours 6 glasses of 175 ml each. How many millilitres of juice are left in the jug?",
     "answerShape": "number",
-    "answers": ["450"]
+    "answers": ["450"],
+    "whyRight": "Work in the same unit first: 1.5 litres is 1,500 ml. The glasses use 6 × 175 = 1,050 ml, and 1,500 − 1,050 = 450 ml is left.",
+    "whyNot": "A common slip is to stop at 1,050 ml, which is the juice poured out and not what is left. Another is to change 1.5 litres to 150 ml, but 1 litre is 1,000 ml."
   },
   {
     "id": "train-journey",
@@ -79,7 +97,9 @@
     "skillId": "maths.durations",
     "prompt": "A train leaves at 14:35 and arrives at 16:10. How many minutes does the journey take?",
     "answerShape": "number",
-    "answers": ["95"]
+    "answers": ["95"],
+    "whyRight": "Count on from the start time. 14:35 to 15:00 is 25 minutes, 15:00 to 16:00 is 60 minutes, and 16:00 to 16:10 is 10 minutes. 25 + 60 + 10 = 95.",
+    "whyNot": "A common slip is to subtract as if the times were ordinary numbers: 1610 − 1435 = 175. That doesn't work because an hour has 60 minutes, not 100. Another is to answer 135 by treating 1 hour 35 minutes as 1 and 35."
   },
   {
     "id": "ribbon-pieces",
@@ -87,7 +107,9 @@
     "skillId": "maths.convert-units",
     "prompt": "A ribbon is 3 m long. Sam cuts off 8 pieces, each 35 cm long. How many centimetres of ribbon are left?",
     "answerShape": "number",
-    "answers": ["20"]
+    "answers": ["20"],
+    "whyRight": "Change metres to centimetres first: 3 m is 300 cm. The pieces use 8 × 35 = 280 cm, and 300 − 280 = 20 cm is left.",
+    "whyNot": "A common slip is to stop at 280 cm, which is the ribbon that was cut off. Another is to forget to change the 3 m into 300 cm before subtracting."
   },
   {
     "id": "two-parcels",
@@ -95,7 +117,9 @@
     "skillId": "maths.convert-units",
     "prompt": "One parcel weighs 2.4 kg. Another parcel weighs 850 g. What is their total mass in grams?",
     "answerShape": "number",
-    "answers": ["3250"]
+    "answers": ["3250"],
+    "whyRight": "Both masses must be in grams. 1 kg is 1,000 g, so 2.4 kg is 2,400 g. Then 2,400 + 850 = 3,250 g.",
+    "whyNot": "A common slip is to change 2.4 kg to 240 g, which gives 1,090. There are 1,000 grams in a kilogram, not 100. Adding 2.4 and 850 doesn't work either, because the units are different."
   },
   {
     "id": "volume-of-a-box",
@@ -103,7 +127,9 @@
     "skillId": "maths.volume-of-cuboids",
     "prompt": "A cuboid is 6 cm long, 4 cm wide and 5 cm tall. What is its volume, in cm³?",
     "answerShape": "number",
-    "answers": ["120"]
+    "answers": ["120"],
+    "whyRight": "The volume of a cuboid is length × width × height. 6 × 4 = 24 cubes in each layer, and there are 5 layers, so 24 × 5 = 120 cm³.",
+    "whyNot": "A common slip is to add the lengths, 6 + 4 + 5 = 15, but that doesn't count the cubes inside. Another is to stop at 24, which is only the area of the base."
   },
   {
     "id": "width-of-a-garden",
@@ -111,7 +137,9 @@
     "skillId": "maths.perimeter-of-rectangles",
     "prompt": "A rectangular garden is 12 m long. Its perimeter is 40 m. How wide is the garden, in metres?",
     "answerShape": "number",
-    "answers": ["8"]
+    "answers": ["8"],
+    "whyRight": "The perimeter goes all the way round, so one length and one width make half of it: 40 ÷ 2 = 20 m. Then 20 − 12 = 8 m.",
+    "whyNot": "A common slip is to answer 28 by taking away only one length, but a rectangle has two. Another is 16, which is both widths together and still needs halving."
   },
   {
     "id": "miles-to-kilometres",
@@ -119,7 +147,9 @@
     "skillId": "maths.convert-units",
     "prompt": "5 miles is about the same as 8 km. About how many kilometres is 25 miles?",
     "answerShape": "number",
-    "answers": ["40"]
+    "answers": ["40"],
+    "whyRight": "Find how many groups of 5 miles there are: 25 ÷ 5 = 5. Each group is about 8 km, so 5 × 8 = 40 km.",
+    "whyNot": "A common slip is to add instead of scaling: 25 is 20 more than 5, but 8 + 20 = 28 doesn't keep the relationship. Both amounts must be multiplied by the same number."
   },
   {
     "id": "angles-on-a-straight-line",
@@ -127,7 +157,9 @@
     "skillId": "maths.missing-angles",
     "prompt": "Two angles sit side by side on a straight line. One of them is 127°. What is the size of the other angle, in degrees?",
     "answerShape": "number",
-    "answers": ["53"]
+    "answers": ["53"],
+    "whyRight": "Angles on a straight line add up to 180°. Take away the one you know: 180 − 127 = 53, so the other angle is 53°.",
+    "whyNot": "A common slip is to use 360°, which gives 233, but 360° is the total for a full turn around a point. A straight line is only half a turn, which is 180°."
   },
   {
     "id": "third-angle-of-a-triangle",
@@ -135,7 +167,9 @@
     "skillId": "maths.missing-angles",
     "prompt": "Two angles in a triangle are 48° and 75°. What is the size of the third angle, in degrees?",
     "answerShape": "number",
-    "answers": ["57"]
+    "answers": ["57"],
+    "whyRight": "The angles in any triangle add up to 180°. The two you know make 48 + 75 = 123, and 180 − 123 = 57, so the third angle is 57°.",
+    "whyNot": "A common slip is to stop at 123, which is the total of the two known angles. Another is to subtract from 360, which is the total for the angles in a quadrilateral."
   },
   {
     "id": "angles-around-a-point",
@@ -143,7 +177,9 @@
     "skillId": "maths.missing-angles",
     "prompt": "Three angles meet at a point. Two of them are 140° and 95°. What is the size of the third angle, in degrees?",
     "answerShape": "number",
-    "answers": ["125"]
+    "answers": ["125"],
+    "whyRight": "Angles that meet at a point make a full turn of 360°. The two you know add up to 140 + 95 = 235, and 360 − 235 = 125, so the third is 125°.",
+    "whyNot": "A common slip is to stop at 235, the total of the two known angles. Another is to use 180°, but that is the total on a straight line, and 235 is already more than that."
   },
   {
     "id": "isosceles-triangle",
@@ -151,7 +187,9 @@
     "skillId": "maths.missing-angles",
     "prompt": "One angle of an isosceles triangle is 40°. The other two angles are equal to each other. What is the size of each of them, in degrees?",
     "answerShape": "number",
-    "answers": ["70"]
+    "answers": ["70"],
+    "whyRight": "The angles in a triangle add up to 180°, so the two equal angles share 180 − 40 = 140°. Halving that gives 140 ÷ 2 = 70° each.",
+    "whyNot": "A common slip is to stop at 140, which is both equal angles together. Another is to answer 40, but the question says that the two unknown angles are the ones that match."
   },
   {
     "id": "hexagon-sides",
@@ -159,7 +197,9 @@
     "skillId": "maths.regular-and-irregular-polygons",
     "prompt": "A regular hexagon has a perimeter of 54 cm. How long is each side, in cm?",
     "answerShape": "number",
-    "answers": ["9"]
+    "answers": ["9"],
+    "whyRight": "A hexagon has 6 sides, and in a regular hexagon they are all the same length. The perimeter is shared equally: 54 ÷ 6 = 9 cm.",
+    "whyNot": "A common slip is to divide by the wrong number of sides. Dividing by 5 would be for a pentagon and by 8 for an octagon. Multiplying 54 by 6 would make a side longer than the whole perimeter."
   },
   {
     "id": "net-of-six-squares",
@@ -168,7 +208,9 @@
     "prompt": "A net is made of six squares, all the same size. Which 3-D shape does it fold into? Tick one.",
     "answerShape": "choice",
     "choices": ["Square-based pyramid", "Triangular prism", "Cube", "Cylinder"],
-    "answers": ["Cube"]
+    "answers": ["Cube"],
+    "whyRight": "A cube has six faces, and every one of them is a square of the same size. Six matching squares joined in a net can fold up to make those faces.",
+    "whyNot": "A square-based pyramid has one square and four triangles. A triangular prism has two triangles and three rectangles. A cylinder has two circles and a curved surface that opens into a rectangle."
   },
   {
     "id": "area-of-a-triangle",
@@ -176,7 +218,9 @@
     "skillId": "maths.area-of-rectangles",
     "prompt": "A triangle has a base of 10 cm and a perpendicular height of 7 cm. What is its area, in cm²?",
     "answerShape": "number",
-    "answers": ["35"]
+    "answers": ["35"],
+    "whyRight": "A triangle is half of a rectangle or parallelogram with the same base and height. 10 × 7 = 70, and half of 70 is 35 cm².",
+    "whyNot": "The most common slip is to answer 70 by forgetting to halve, but that is the area of the whole rectangle. Another is to add 10 and 7, which has nothing to do with area."
   },
   {
     "id": "one-pair-of-parallel-sides",
@@ -185,7 +229,9 @@
     "prompt": "Which quadrilateral has exactly one pair of parallel sides? Tick one.",
     "answerShape": "choice",
     "choices": ["Rhombus", "Rectangle", "Kite", "Trapezium"],
-    "answers": ["Trapezium"]
+    "answers": ["Trapezium"],
+    "whyRight": "A trapezium has one pair of opposite sides that are parallel, and its other two sides are not. That is exactly one pair.",
+    "whyNot": "A rhombus and a rectangle each have two pairs of parallel sides, because both are parallelograms. A kite has two pairs of equal sides that are next to each other, but no parallel sides."
   },
   {
     "id": "mean-spelling-score",
@@ -193,7 +239,9 @@
     "skillId": "maths.mean-and-tables",
     "prompt": "Five children scored 7, 9, 6, 10 and 8 in a spelling test. What was the mean score?",
     "answerShape": "number",
-    "answers": ["8"]
+    "answers": ["8"],
+    "whyRight": "The mean shares the total equally. The scores add up to 7 + 9 + 6 + 10 + 8 = 40, and there are 5 children, so 40 ÷ 5 = 8.",
+    "whyNot": "A common slip is to stop at the total, 40. Another is to pick the middle score as it is written, 6, but the mean uses every score and then divides by how many there are."
   },
   {
     "id": "missing-number-from-a-mean",
@@ -201,7 +249,9 @@
     "skillId": "maths.mean-and-tables",
     "prompt": "The mean of four numbers is 15. Three of the numbers are 12, 18 and 11. What is the fourth number?",
     "answerShape": "number",
-    "answers": ["19"]
+    "answers": ["19"],
+    "whyRight": "If the mean of four numbers is 15, their total must be 4 × 15 = 60. The three you know add up to 12 + 18 + 11 = 41, so the fourth is 60 − 41 = 19.",
+    "whyNot": "A common slip is to answer 15, thinking that the missing number must equal the mean. Another is to stop at 41, the total of the three known numbers, without comparing it with 60."
   },
   {
     "id": "library-books-table",
@@ -209,7 +259,9 @@
     "skillId": "maths.mean-and-tables",
     "prompt": "A table shows the books a library lent. Monday: 145. Tuesday: 98. Wednesday: 167. Thursday: 120. How many more books were lent on Wednesday than on Tuesday?",
     "answerShape": "number",
-    "answers": ["69"]
+    "answers": ["69"],
+    "whyRight": "How many more asks for a difference. Wednesday was 167 and Tuesday was 98. 98 + 2 = 100, and 100 + 67 = 167, so the difference is 2 + 67 = 69.",
+    "whyNot": "A common slip is to add the two days and answer 265, but how many more means subtract. Another is to read the wrong row: 167 − 145 = 22 compares Wednesday with Monday."
   },
   {
     "id": "pie-chart-quarter",
@@ -217,7 +269,9 @@
     "skillId": "maths.mean-and-tables",
     "prompt": "60 children chose their favourite fruit. In a pie chart of their answers, the apple section is exactly one quarter of the circle. How many children chose apple?",
     "answerShape": "number",
-    "answers": ["15"]
+    "answers": ["15"],
+    "whyRight": "The whole circle stands for all 60 children. One quarter of the circle is one quarter of the children, and 60 ÷ 4 = 15.",
+    "whyNot": "A common slip is to answer 25, because a quarter is 25%, but that is a percentage and not the number of children. Another is 45, which is the number who did not choose apple."
   },
   {
     "id": "plant-growth-graph",
@@ -225,7 +279,9 @@
     "skillId": "maths.mean-and-tables",
     "prompt": "A line graph shows that a plant was 12 cm tall on Monday and 19.5 cm tall on Friday. How many centimetres did it grow?",
     "answerShape": "number",
-    "answers": ["7.5"]
+    "answers": ["7.5"],
+    "whyRight": "Growth is the difference between the two heights. 12 up to 19 is 7, and the extra 0.5 makes 7.5 cm.",
+    "whyNot": "A common slip is to add the heights and get 31.5, but that isn't how much the plant changed. Another is to answer 7 and leave off the extra half centimetre."
   },
   {
     "id": "mean-lap-time",
@@ -233,7 +289,9 @@
     "skillId": "maths.mean-and-tables",
     "prompt": "Ali ran three laps of the field. His times were 96 seconds, 102 seconds and 99 seconds. What was his mean time, in seconds?",
     "answerShape": "number",
-    "answers": ["99"]
+    "answers": ["99"],
+    "whyRight": "Add the times and divide by the number of laps. 96 + 102 + 99 = 297, and 297 ÷ 3 = 99 seconds.",
+    "whyNot": "A common slip is to stop at 297, which is the total time for all three laps. Another is to divide by 2 instead of by 3, but there are three times to share the total between."
   },
   {
     "id": "orange-paint",
@@ -241,7 +299,9 @@
     "skillId": "maths.ratio-and-scale",
     "prompt": "To make orange paint, red and yellow paint are mixed in the ratio 2 : 3. How many litres of red paint are needed to make 20 litres of orange paint?",
     "answerShape": "number",
-    "answers": ["8"]
+    "answers": ["8"],
+    "whyRight": "The ratio 2 : 3 has 2 + 3 = 5 equal parts altogether. Each part is 20 ÷ 5 = 4 litres, and red has 2 parts, so 2 × 4 = 8 litres.",
+    "whyNot": "A common slip is to answer 12, which is the yellow paint, 3 parts. Another is to divide 20 by 2 and get 10, but red is 2 parts out of 5, which is less than half."
   },
   {
     "id": "flour-for-ten",
@@ -249,7 +309,9 @@
     "skillId": "maths.ratio-and-scale",
     "prompt": "A recipe for 4 people uses 300 g of flour. How many grams of flour are needed to make the recipe for 10 people?",
     "answerShape": "number",
-    "answers": ["750"]
+    "answers": ["750"],
+    "whyRight": "Find the amount for one person first: 300 ÷ 4 = 75 g. For 10 people you need 10 times as much: 75 × 10 = 750 g.",
+    "whyNot": "A common slip is to add 6 for the 6 extra people and answer 306, but each person needs 75 g. Another is to answer 600, which is only enough for 8 people."
   },
   {
     "id": "coat-in-a-sale",
@@ -257,7 +319,9 @@
     "skillId": "maths.percentages-of-amounts",
     "prompt": "A coat costs £60. In a sale, the price is reduced by 15%. What is the sale price, in pounds?",
     "answerShape": "number",
-    "answers": ["51"]
+    "answers": ["51"],
+    "whyRight": "Find 15% of £60: 10% is £6 and 5% is £3, so 15% is £9. The price is reduced, so take it away: 60 − 9 = £51.",
+    "whyNot": "A common slip is to answer 9, which is the amount taken off and not the sale price. Another is to subtract 15 and get 45, but 15% isn't the same as £15."
   },
   {
     "id": "blue-and-red-beads",
@@ -265,7 +329,9 @@
     "skillId": "maths.ratio-and-scale",
     "prompt": "A necklace has 3 blue beads for every 2 red beads. There are 30 beads altogether. How many blue beads are there?",
     "answerShape": "number",
-    "answers": ["18"]
+    "answers": ["18"],
+    "whyRight": "Each repeating group has 3 blue and 2 red, which is 5 beads. There are 30 ÷ 5 = 6 groups, so there are 6 × 3 = 18 blue beads.",
+    "whyNot": "A common slip is to answer 12, which is the number of red beads. Another is to divide 30 by 3 and get 10, but blue is 3 out of every 5 beads, not 1 out of every 3."
   },
   {
     "id": "map-scale",
@@ -273,7 +339,9 @@
     "skillId": "maths.ratio-and-scale",
     "prompt": "On a map, 1 cm stands for 5 km. Two towns are 7.5 cm apart on the map. How far apart are they in real life, in km?",
     "answerShape": "number",
-    "answers": ["37.5"]
+    "answers": ["37.5"],
+    "whyRight": "Every centimetre on the map stands for 5 km, so multiply. 7 × 5 = 35 and 0.5 × 5 = 2.5, so the distance is 37.5 km.",
+    "whyNot": "A common slip is to divide and get 1.5, but the real distance must be a bigger number than the one on the map. Another is to answer 35 and leave out the last half centimetre."
   },
   {
     "id": "children-with-pets",
@@ -281,7 +349,9 @@
     "skillId": "maths.percentages-of-amounts",
     "prompt": "There are 25 children in a class. 40% of them have a pet. How many children have a pet?",
     "answerShape": "number",
-    "answers": ["10"]
+    "answers": ["10"],
+    "whyRight": "10% of 25 is 25 ÷ 10 = 2.5. 40% is four times as much, and 2.5 × 4 = 10 children.",
+    "whyNot": "A common slip is to answer 40, but that is the percentage, and there are only 25 children. Another is 15, which is the number of children who don't have a pet."
   },
   {
     "id": "bike-hire-formula",
@@ -289,7 +359,9 @@
     "skillId": "maths.simple-formulae",
     "prompt": "The cost in pounds of hiring a bike for h hours is worked out with the formula: cost = 5 + 3h. What is the cost, in pounds, of hiring a bike for 6 hours?",
     "answerShape": "number",
-    "answers": ["23"]
+    "answers": ["23"],
+    "whyRight": "Put 6 in place of h. 3h means 3 × h, so 3 × 6 = 18. Then add the fixed 5: 5 + 18 = 23 pounds.",
+    "whyNot": "A common slip is to add 5 and 3 first and get 8 × 6 = 48, but multiplication comes before addition. Another is to read 3h as 36, but a number next to a letter means multiply."
   },
   {
     "id": "two-unknowns",
@@ -297,7 +369,9 @@
     "skillId": "maths.simple-formulae",
     "prompt": "a + b = 12 and a − b = 4. What is the value of a?",
     "answerShape": "number",
-    "answers": ["8"]
+    "answers": ["8"],
+    "whyRight": "Add the two equations: the +b and −b cancel, leaving 2a = 12 + 4 = 16, so a = 8. Check it: b is 4, because 8 + 4 = 12 and 8 − 4 = 4.",
+    "whyNot": "A common slip is to answer 4, which is the value of b. Another is to answer 6 by halving 12, but if a and b were both 6, a − b would be 0 and not 4."
   },
   {
     "id": "tenth-term",
@@ -305,7 +379,9 @@
     "skillId": "maths.linear-sequences",
     "prompt": "A sequence starts at 5 and goes up by 7 each time: 5, 12, 19, 26, … What is the 10th number in the sequence?",
     "answerShape": "number",
-    "answers": ["68"]
+    "answers": ["68"],
+    "whyRight": "The 10th number is 9 jumps after the first, not 10. 9 × 7 = 63, and 5 + 63 = 68.",
+    "whyNot": "The most common slip is to answer 75 by adding 10 jumps of 7, but the first number, 5, is there before any jumps are made. Another is 70, which is 10 × 7 and leaves out the starting number."
   },
   {
     "id": "solve-for-n",
@@ -313,7 +389,9 @@
     "skillId": "maths.simple-formulae",
     "prompt": "3n + 4 = 31. What is the value of n?",
     "answerShape": "number",
-    "answers": ["9"]
+    "answers": ["9"],
+    "whyRight": "Undo the steps in reverse order. Take 4 from both sides: 3n = 27. Then divide both sides by 3: n = 9. Check it: 3 × 9 + 4 = 31.",
+    "whyNot": "A common slip is to stop at 27, which is the value of 3n and not of n. Another is to add 4 instead of subtracting it, but the opposite of + 4 is − 4."
   },
   {
     "id": "sequence-below-zero",
@@ -321,7 +399,9 @@
     "skillId": "maths.linear-sequences",
     "prompt": "This sequence goes down by the same amount each time: 50, 43, 36, 29, … What is the first number in the sequence that is less than zero?",
     "answerShape": "number",
-    "answers": ["-6"]
+    "answers": ["-6"],
+    "whyRight": "The sequence goes down by 7 each time: 29, 22, 15, 8, 1. The next step crosses zero, because 1 − 7 = −6.",
+    "whyNot": "A common slip is to answer 1, but 1 is still greater than zero. Another is to answer 6 without its negative sign, or 0, but the jumps of 7 go straight from 1 to −6."
   },
   {
     "id": "brothers-age",
@@ -330,6 +410,8 @@
     "prompt": "Ella is n years old. Her brother is 4 years older than her. Which expression shows her brother's age? Tick one.",
     "answerShape": "choice",
     "choices": ["n − 4", "4n", "n + 4", "n ÷ 4"],
-    "answers": ["n + 4"]
+    "answers": ["n + 4"],
+    "whyRight": "Four years older means 4 more than Ella's age. Her age is n, so adding 4 gives n + 4. If Ella were 10, her brother would be 14.",
+    "whyNot": "n − 4 would make him 4 years younger. 4n means 4 × n, so he would be four times her age, and n ÷ 4 would make him a quarter of her age."
   }
 ]

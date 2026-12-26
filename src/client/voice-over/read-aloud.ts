@@ -176,8 +176,19 @@ export const readAloud = (
       setSpeakingReader(undefined);
     }
   };
+  const speakAnotherWay = () => {
+    if (waitingFor !== ask) {
+      return;
+    }
+    waitingFor = undefined;
+    if (speech !== undefined && isDeviceVoiceAllowed) {
+      speakWithDevice(speech, words, reader, voice.id);
+    } else {
+      setSpeakingReader(undefined);
+    }
+  };
   const speakInVoice = (): boolean => {
-    if (speakWithPiper(voice, words, finish)) {
+    if (speakWithPiper(voice, words, finish, speakAnotherWay)) {
       return true;
     }
     finish();
@@ -196,17 +207,7 @@ export const readAloud = (
       speakInVoice();
     } else if (state === "failed") {
       unsubscribe();
-      waitingFor = undefined;
-      if (speech !== undefined && isDeviceVoiceAllowed) {
-        speakWithDevice(
-          speech,
-          words,
-          reader,
-          findReadAloudVoice(voiceName).id,
-        );
-      } else {
-        setSpeakingReader(undefined);
-      }
+      speakAnotherWay();
     }
   });
   return true;
@@ -219,10 +220,13 @@ export const readAloud = (
  * that can't run Piper, or before the chosen voice has arrived. A voice the
  * device hasn't got yet starts downloading then, so the lines after it are
  * heard in it, and a Game never sits silent while one downloads.
+ * `onFailed` is called when the voice turns out not to work on this device,
+ * so the recording can play after all.
  */
 export const readLineInChosenVoice = (
   text: string,
   reader: string,
+  onFailed: () => void,
   voiceName: ReadAloudVoiceName = loadReadAloudVoiceName(),
 ): boolean => {
   const words = toSpokenWords(text);
@@ -250,7 +254,13 @@ export const readLineInChosenVoice = (
       setSpeakingReader(undefined);
     }
   };
-  if (speakWithPiper(voice, words, finish)) {
+  const failed = () => {
+    if (waitingFor === ask) {
+      onFailed();
+      finish();
+    }
+  };
+  if (speakWithPiper(voice, words, finish, failed)) {
     return true;
   }
   finish();

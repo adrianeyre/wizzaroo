@@ -16,42 +16,58 @@
         {
           "ask": "Red, blue, red, blue, red, ... What comes next?",
           "answer": "Blue",
-          "distractors": ["Red", "Green", "Yellow"]
+          "distractors": ["Red", "Green", "Yellow"],
+          "whyRight": "The colours take turns: red, then blue, then red again. The last one was red, so blue is next.",
+          "whyNot": "Red has just had its turn. Green and yellow are not in this pattern at all."
         },
         {
           "ask": "Circle, square, circle, square, circle, ... What comes next?",
           "answer": "Square",
-          "distractors": ["Circle", "Triangle", "Star"]
+          "distractors": ["Circle", "Triangle", "Star"],
+          "whyRight": "The pattern has two parts that repeat: circle, square. After a circle there is always a square.",
+          "whyNot": "Another circle would make two circles together, which never happens here. The triangle and the star are not in the pattern."
         },
         {
           "ask": "Big dot, small dot, big dot, small dot, big dot, ... What comes next?",
           "answer": "Small dot",
-          "distractors": ["Big dot", "Line", "Star"]
+          "distractors": ["Big dot", "Line", "Star"],
+          "whyRight": "The dots swap between big and small. A big dot came last, so a small dot follows it.",
+          "whyNot": "Two big dots are never side by side in this pattern. A line and a star are not part of it, because it only uses dots."
         },
         {
           "ask": "Star, star, moon, star, star, ... What comes next?",
           "answer": "Moon",
-          "distractors": ["Star", "Sun", "Heart"]
+          "distractors": ["Star", "Sun", "Heart"],
+          "whyRight": "The part that repeats is star, star, moon. Two stars have just gone by, so the moon finishes the group.",
+          "whyNot": "Another star would make three in a row, but the pattern only has two. The sun and the heart are not in the pattern."
         },
         {
           "ask": "Zigzag, wavy, zigzag, wavy, zigzag, ... What comes next?",
           "answer": "Wavy",
-          "distractors": ["Zigzag", "Spiral", "Dotted"]
+          "distractors": ["Zigzag", "Spiral", "Dotted"],
+          "whyRight": "Zigzag and wavy take turns. The last line was a zigzag, so a wavy line comes next.",
+          "whyNot": "A second zigzag would break the turns. Spiral and dotted lines are not used in this pattern."
         },
         {
           "ask": "Red, yellow, green, red, yellow, ... What comes next?",
           "answer": "Green",
-          "distractors": ["Red", "Yellow", "Blue"]
+          "distractors": ["Red", "Yellow", "Blue"],
+          "whyRight": "Three colours repeat in order: red, yellow, green. Red and yellow have been used again, so green comes next.",
+          "whyNot": "Red starts the group, so it comes after green. Yellow has just had its turn. Blue is not in the pattern."
         },
         {
           "ask": "Dot, dot, line, dot, dot, ... What comes next?",
           "answer": "Line",
-          "distractors": ["Dot", "Circle", "Square"]
+          "distractors": ["Dot", "Circle", "Square"],
+          "whyRight": "The part that repeats is dot, dot, line. Two dots have just gone by, so a line is next.",
+          "whyNot": "A third dot would be one too many, because dots come in twos here. The circle and the square are not in the pattern."
         },
         {
           "ask": "Triangle up, triangle down, triangle up, ... What comes next?",
           "answer": "Triangle down",
-          "distractors": ["Triangle up", "Square", "Circle"]
+          "distractors": ["Triangle up", "Square", "Circle"],
+          "whyRight": "The triangle flips each time: up, then down, then up. After pointing up, it points down.",
+          "whyNot": "Two triangles pointing up are never side by side here. A square and a circle do not belong, because every shape is a triangle."
         }
       ]
     },
@@ -69,7 +85,9 @@
         {
           "ask": "Which of these is a secondary colour?",
           "answer": "Green",
-          "distractors": ["Red", "Blue", "Yellow"]
+          "distractors": ["Red", "Blue", "Yellow"],
+          "whyRight": "A secondary colour is made by mixing two primary colours. Blue and yellow mix to make green.",
+          "whyNot": "Red, blue and yellow are the three primary colours. You cannot make them by mixing other paints."
         },
         {
           "ask": "Which two primary colours make purple?",
@@ -78,37 +96,51 @@
             "Red and yellow",
             "Blue and yellow",
             "Yellow and white"
-          ]
+          ],
+          "whyRight": "Purple sits between red and blue. Mix the two together and you can see a bit of both.",
+          "whyNot": "Red and yellow make orange. Blue and yellow make green. Yellow and white just make pale yellow."
         },
         {
           "ask": "Which two primary colours make green?",
           "answer": "Blue and yellow",
-          "distractors": ["Red and blue", "Red and yellow", "Red and white"]
+          "distractors": ["Red and blue", "Red and yellow", "Red and white"],
+          "whyRight": "Blue and yellow mix to make green. More yellow gives a bright, leafy green, and more blue gives a darker one.",
+          "whyNot": "Red and blue make purple. Red and yellow make orange. Red and white make pink."
         },
         {
           "ask": "Which two primary colours make orange?",
           "answer": "Red and yellow",
-          "distractors": ["Blue and yellow", "Red and blue", "Blue and white"]
+          "distractors": ["Blue and yellow", "Red and blue", "Blue and white"],
+          "whyRight": "Red and yellow mix to make orange. More red makes it look hotter, and more yellow makes it brighter.",
+          "whyNot": "Blue and yellow make green. Red and blue make purple. Blue and white make pale blue."
         },
         {
           "ask": "Which of these is a warm colour?",
           "answer": "Orange",
-          "distractors": ["Blue", "Green", "Turquoise"]
+          "distractors": ["Blue", "Green", "Turquoise"],
+          "whyRight": "Warm colours make us think of fire and sunshine. Orange is the colour of flames, so it is warm.",
+          "whyNot": "Blue, green and turquoise are cool colours. They make us think of water, grass and the sea."
         },
         {
           "ask": "Which of these is a cool colour?",
           "answer": "Blue",
-          "distractors": ["Red", "Orange", "Yellow"]
+          "distractors": ["Red", "Orange", "Yellow"],
+          "whyRight": "Cool colours make us think of water, ice and shade. Blue is the colour of cold water, so it is cool.",
+          "whyNot": "Red, orange and yellow are warm colours. They make us think of fire and sunshine."
         },
         {
           "ask": "What happens to a colour when you add white?",
           "answer": "It gets lighter",
-          "distractors": ["It gets darker", "It gets warmer", "It turns black"]
+          "distractors": ["It gets darker", "It gets warmer", "It turns black"],
+          "whyRight": "White is the lightest paint, so it makes other colours paler. A colour mixed with white is called a tint.",
+          "whyNot": "Adding black makes a colour darker, and lots of black can turn it black. White does not make colours look warmer either."
         },
         {
           "ask": "What colour do you usually get by mixing all three primaries?",
           "answer": "Brown",
-          "distractors": ["White", "Pink", "Yellow"]
+          "distractors": ["White", "Pink", "Yellow"],
+          "whyRight": "Red, yellow and blue together make a dull, muddy colour. We call it brown.",
+          "whyNot": "White cannot be made by mixing paints. Pink needs red and white. Yellow is a primary colour, so mixing cannot make it."
         }
       ]
     },
@@ -127,46 +159,62 @@
           "ask": "A football has the form of a...?",
           "answer": "Sphere",
           "distractors": ["Cube", "Cone", "Cylinder"],
-          "model": "football"
+          "model": "football",
+          "whyRight": "A sphere is a solid shape that is round all over, like a ball. It has no corners, so it can roll any way.",
+          "whyNot": "A cube has flat square faces. A cone has a point. A cylinder has two flat circle ends, like a tin."
         },
         {
           "ask": "A dice has the form of a...?",
           "answer": "Cube",
           "distractors": ["Sphere", "Cone", "Pyramid"],
-          "model": "dice"
+          "model": "dice",
+          "whyRight": "A cube has six square faces that are all the same size. A dice has six faces too, one for each number.",
+          "whyNot": "A sphere is round like a ball. A cone has one point and a round end. A pyramid has sloping sides that meet at a point."
         },
         {
           "ask": "An ice cream cone has the form of a...?",
           "answer": "Cone",
           "distractors": ["Cube", "Sphere", "Cuboid"],
-          "model": "ice-cream-cone"
+          "model": "ice-cream-cone",
+          "whyRight": "A cone has a round end and gets thinner until it reaches a point. That is just like an ice cream cone.",
+          "whyNot": "A cube has square faces. A sphere is round like a ball. A cuboid is shaped like a box."
         },
         {
           "ask": "A tin of beans has the form of a...?",
           "answer": "Cylinder",
           "distractors": ["Cone", "Cube", "Sphere"],
-          "model": "tin-can"
+          "model": "tin-can",
+          "whyRight": "A cylinder has two flat circles, one at each end, and a curved side. A tin has a round top and bottom just like that.",
+          "whyNot": "A cone has only one circle and a point. A cube has square faces. A sphere has no flat ends at all."
         },
         {
           "ask": "A cereal box has the form of a...?",
           "answer": "Cuboid",
           "distractors": ["Sphere", "Cone", "Cylinder"],
-          "model": "cereal-box"
+          "model": "cereal-box",
+          "whyRight": "A cuboid is a box shape with six flat faces. A cereal box has rectangles for its faces, so it is a cuboid.",
+          "whyNot": "A sphere, a cone and a cylinder all have curved sides. A cereal box has only flat sides."
         },
         {
           "ask": "In art, what word means a solid 3D shape?",
           "answer": "Form",
-          "distractors": ["Line", "Colour", "Pattern"]
+          "distractors": ["Line", "Colour", "Pattern"],
+          "whyRight": "Form means a shape you can hold or walk around. It has height, width and depth, which means how far back it goes.",
+          "whyNot": "A line is a mark made by a moving point. Colour is what we see, like red or blue. Pattern is something that repeats."
         },
         {
           "ask": "Which of these artworks is 3D?",
           "answer": "Clay sculpture",
-          "distractors": ["Pencil drawing", "Watercolour", "Crayon rubbing"]
+          "distractors": ["Pencil drawing", "Watercolour", "Crayon rubbing"],
+          "whyRight": "3D means solid, not flat. A clay sculpture has a front, a back and sides, so you can look all round it.",
+          "whyNot": "A pencil drawing, a watercolour and a crayon rubbing are all made on flat paper. They are 2D, which means flat."
         },
         {
           "ask": "Which flat 2D shape matches the side view of a sphere?",
           "answer": "Circle",
-          "distractors": ["Square", "Triangle", "Rectangle"]
+          "distractors": ["Square", "Triangle", "Rectangle"],
+          "whyRight": "A sphere is a ball. If you look at a ball from the side, you see a round outline, and that is a circle.",
+          "whyNot": "A square, a triangle and a rectangle all have straight sides and corners. A ball has none of those."
         }
       ]
     },
@@ -184,42 +232,58 @@
         {
           "ask": "In a picture, things far away look...?",
           "answer": "Smaller",
-          "distractors": ["Bigger", "Closer", "Brighter"]
+          "distractors": ["Bigger", "Closer", "Brighter"],
+          "whyRight": "The further away something is, the smaller it seems. A real bus is huge, but a bus far down the road looks tiny.",
+          "whyNot": "Things look bigger when they are closer to you. Faraway things often look paler too, not brighter."
         },
         {
           "ask": "In a picture, things close to you look...?",
           "answer": "Bigger",
-          "distractors": ["Smaller", "Paler", "Further away"]
+          "distractors": ["Smaller", "Paler", "Further away"],
+          "whyRight": "Close things fill more of what you see, so they look big. Hold your hand near your eyes and it can hide a whole house.",
+          "whyNot": "Things look smaller, paler and further away when there is a long way between you and them."
         },
         {
           "ask": "What is the part of a picture closest to you called?",
           "answer": "Foreground",
-          "distractors": ["Background", "Sky", "Frame"]
+          "distractors": ["Background", "Sky", "Frame"],
+          "whyRight": "Fore means front. The foreground is the front part of the picture, which seems nearest to you.",
+          "whyNot": "The background is the part furthest away. The sky is often in the background. The frame goes round the outside of a picture."
         },
         {
           "ask": "What is the part of a picture furthest away called?",
           "answer": "Background",
-          "distractors": ["Foreground", "Middle", "Border"]
+          "distractors": ["Foreground", "Middle", "Border"],
+          "whyRight": "The background is at the back of the scene, behind everything else. It often shows hills, trees or sky.",
+          "whyNot": "The foreground is the front part, closest to you. The middle comes between the two. A border is a strip round the edge."
         },
         {
           "ask": "If one shape covers part of another, which looks nearer?",
           "answer": "The front one",
-          "distractors": ["The back one", "The hidden one", "Neither one"]
+          "distractors": ["The back one", "The hidden one", "Neither one"],
+          "whyRight": "A near thing can block your view of what is behind it. So the shape you can see all of looks closer. This is called overlapping.",
+          "whyNot": "The back shape is partly hidden, so it looks further away. They cannot be the same, because one is clearly in front."
         },
         {
           "ask": "Faraway hills in a painting often look...?",
           "answer": "Paler",
-          "distractors": ["Brighter", "Bigger", "Darker"]
+          "distractors": ["Brighter", "Bigger", "Darker"],
+          "whyRight": "There is lots of air between you and faraway hills. The air makes them look pale and misty, so artists use lighter colours.",
+          "whyNot": "Bright, dark colours make things seem close. Things that look bigger seem closer too."
         },
         {
           "ask": "What is the line where the land meets the sky called?",
           "answer": "Horizon",
-          "distractors": ["Equator", "Border", "Frame"]
+          "distractors": ["Equator", "Border", "Frame"],
+          "whyRight": "The horizon is where the land or sea seems to touch the sky. Look far away outside and you may spot it.",
+          "whyNot": "The equator is a pretend line round the middle of the Earth. A border and a frame both go round the edge of a picture."
         },
         {
           "ask": "In a landscape picture, where is the sky usually?",
           "answer": "At the top",
-          "distractors": ["At the bottom", "In the middle", "Down the side"]
+          "distractors": ["At the bottom", "In the middle", "Down the side"],
+          "whyRight": "When you stand outside, you look up to see the sky and down to see the ground. Landscape pictures match that.",
+          "whyNot": "The bottom of the picture usually shows the ground. The middle often shows hills or trees. The sky spreads across, not down one side."
         }
       ]
     },
@@ -237,42 +301,58 @@
         {
           "ask": "Roll a ball of clay and push your thumb in. What have you made?",
           "answer": "Pinch pot",
-          "distractors": ["Coil pot", "Slab", "Print"]
+          "distractors": ["Coil pot", "Slab", "Print"],
+          "whyRight": "You pinch the clay between your thumb and fingers to make the sides thin. That is how a pinch pot gets its name.",
+          "whyNot": "A coil pot is built from long rolls of clay. A slab is a flat sheet of clay. A print is made by pressing paint or ink onto paper."
         },
         {
           "ask": "What do you call long sausages of rolled clay?",
           "answer": "Coils",
-          "distractors": ["Slabs", "Pinches", "Tiles"]
+          "distractors": ["Slabs", "Pinches", "Tiles"],
+          "whyRight": "A coil is a long, thin roll of clay. You can wind coils round and round to build a pot.",
+          "whyNot": "Slabs are flat sheets of clay. A pinch is a squeeze with your fingers. Tiles are flat pieces that go on walls or floors."
         },
         {
           "ask": "What is a flat sheet of rolled-out clay called?",
           "answer": "Slab",
-          "distractors": ["Coil", "Pinch", "Ball"]
+          "distractors": ["Coil", "Pinch", "Ball"],
+          "whyRight": "A slab is flat and even, like a big biscuit. You can cut shapes from it to make tiles or boxes.",
+          "whyNot": "A coil is a long, thin roll. A pinch is a squeeze with your fingers. A ball is round, before any rolling flat."
         },
         {
           "ask": "What should you do before joining two bits of clay?",
           "answer": "Scratch and wet them",
-          "distractors": ["Paint them", "Freeze them", "Dry them"]
+          "distractors": ["Paint them", "Freeze them", "Dry them"],
+          "whyRight": "Scratches make the clay rough so the two bits can grip. Water makes it sticky, so they hold together when they dry.",
+          "whyNot": "Paint does not work like glue. Freezing can crack wet clay. Dry clay is too hard to stick together."
         },
         {
           "ask": "Which tool is best for cutting and shaping clay?",
           "answer": "Modelling tool",
-          "distractors": ["Paintbrush", "Glue stick", "Crayon"]
+          "distractors": ["Paintbrush", "Glue stick", "Crayon"],
+          "whyRight": "Modelling tools have firm ends for cutting, scraping and smoothing. They push into soft clay without bending.",
+          "whyNot": "A paintbrush is too soft to cut. A glue stick is for paper. A crayon is for drawing."
         },
         {
           "ask": "What is the very hot oven for baking clay called?",
           "answer": "Kiln",
-          "distractors": ["Fridge", "Freezer", "Kettle"]
+          "distractors": ["Fridge", "Freezer", "Kettle"],
+          "whyRight": "A kiln gets much hotter than the oven at home. The heat makes clay hard and strong for good.",
+          "whyNot": "A fridge and a freezer make things cold. A kettle is hot, but it only boils water."
         },
         {
           "ask": "What can you put over clay to stop it drying out?",
           "answer": "Damp cloth",
-          "distractors": ["Hairdryer", "Sandpaper", "Dry paper"]
+          "distractors": ["Hairdryer", "Sandpaper", "Dry paper"],
+          "whyRight": "Clay goes hard when its water dries up into the air. A damp cloth keeps the clay wet and soft.",
+          "whyNot": "A hairdryer blows warm air, which dries clay faster. Dry paper soaks up water. Sandpaper just scratches the clay."
         },
         {
           "ask": "Which of these is a kind of sculpture?",
           "answer": "Statue",
-          "distractors": ["Poster", "Sketch", "Collage"]
+          "distractors": ["Poster", "Sketch", "Collage"],
+          "whyRight": "A statue is a solid 3D figure, often of a person or an animal. Sculptures are 3D artworks, so a statue is one of them.",
+          "whyNot": "A poster and a sketch are flat pictures on paper. A collage is made by sticking bits onto a flat page."
         }
       ]
     },
@@ -291,48 +371,64 @@
           "ask": "You should wash your brush in water before using a new colour.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "paintbrush"
+          "model": "paintbrush",
+          "whyRight": "Old paint stays between the bristles, which are the hairs of the brush. Water rinses it out, so the next colour stays clean.",
+          "whyNot": "It is not false, because a dirty brush mixes the old colour into the new one. Bright paints soon turn muddy."
         },
         {
           "ask": "A big, thick brush is best for painting tiny details.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "paintbrush"
+          "model": "paintbrush",
+          "whyRight": "Tiny details need a thin brush with a fine point. A big, thick brush makes wide marks that would cover them up.",
+          "whyNot": "It is not true, because big brushes are for large spaces, such as a sky. They are too wide for small things like eyelashes."
         },
         {
           "ask": "A palette is used for mixing paint.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "paint-palette"
+          "model": "paint-palette",
+          "whyRight": "A palette is a flat board or tray. It gives you clean spaces to mix new colours before you paint with them.",
+          "whyNot": "It is not false, because mixing is just what a palette is for. The stand that holds the picture is the easel."
         },
         {
           "ask": "Watercolour paint is mixed with water.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "watercolour-paint-box"
+          "model": "watercolour-paint-box",
+          "whyRight": "Water makes watercolour paint thin and see-through. The more water you add, the paler the colour gets.",
+          "whyNot": "It is not false, because the clue is in the name: water and colour. Without water the paint stays a dry, hard block."
         },
         {
           "ask": "Brushes should be left standing on their bristles in water.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "paintbrush"
+          "model": "paintbrush",
+          "whyRight": "Standing on its bristles bends a brush out of shape. It is better to rinse it and lay it flat or store it bristles up.",
+          "whyNot": "It is not true, because the bristles get squashed and bent. Then the brush cannot paint neat lines."
         },
         {
           "ask": "Thin brushes are good for painting fine lines.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "paintbrush"
+          "model": "paintbrush",
+          "whyRight": "A thin brush has only a few hairs that come to a point. It touches a small bit of paper, so the line is fine, which means thin.",
+          "whyNot": "It is not false, because the size of the brush changes the size of the line. A thick brush makes a thick line."
         },
         {
           "ask": "Dabbing a sponge in paint can make a bumpy texture.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sponge"
+          "model": "sponge",
+          "whyRight": "A sponge is full of little holes. The holes leave gaps in the paint, so it looks bumpy, like leaves or clouds.",
+          "whyNot": "It is not false, because a sponge does not paint smoothly. Its holes and bumps always show in the marks."
         },
         {
           "ask": "You can never plan a painting with a sketch first.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A sketch is a quick, light drawing. Many artists use one to plan where things will go before they paint.",
+          "whyNot": "It is not true, because the word never is wrong here. You can always sketch first, and it makes painting easier."
         }
       ]
     },
@@ -350,44 +446,60 @@
         {
           "ask": "How is a print made?",
           "answer": "Pressing on paint",
-          "distractors": ["Drawing in pencil", "Folding paper", "Rolling clay"]
+          "distractors": ["Drawing in pencil", "Folding paper", "Rolling clay"],
+          "whyRight": "You put paint or ink on something and press it onto paper. When you lift it off, its shape is left behind. That is a print.",
+          "whyNot": "Drawing in pencil makes a drawing. Folding paper is called origami. Rolling clay helps to make pots and models."
         },
         {
           "ask": "Which vegetable is often cut to make a simple print?",
           "answer": "Potato",
-          "distractors": ["Banana", "Lettuce", "Tomato"]
+          "distractors": ["Banana", "Lettuce", "Tomato"],
+          "whyRight": "A potato is firm, so you can cut a shape into it. It also has a flat side to dip in paint and press down.",
+          "whyNot": "A banana and a tomato are soft and squashy, and a tomato is full of juice. A lettuce is just loose leaves, so you cannot carve it."
         },
         {
           "ask": "What goes on a printing block before you press it down?",
           "answer": "Paint",
           "distractors": ["Water", "Glue", "Clay"],
-          "model": "printing-block"
+          "model": "printing-block",
+          "whyRight": "The paint sits on the raised parts of the block. Pressing down moves the paint onto the paper.",
+          "whyNot": "Water has no colour, so nothing would show. Glue would make the block stick. Clay is for making models."
         },
         {
           "ask": "What do you make by printing the same shape again and again?",
           "answer": "A pattern",
-          "distractors": ["A portrait", "A sculpture", "A sketch"]
+          "distractors": ["A portrait", "A sculpture", "A sketch"],
+          "whyRight": "A pattern is something that repeats. A print block makes the same shape every time, so it is great for patterns.",
+          "whyNot": "A portrait is a picture of a person. A sculpture is solid, not flat. A sketch is a quick drawing."
         },
         {
           "ask": "Which object makes a print showing veins?",
           "answer": "A leaf",
-          "distractors": ["A pebble", "A button", "A coin"]
+          "distractors": ["A pebble", "A button", "A coin"],
+          "whyRight": "Veins are the thin lines that carry water through a leaf. They stick up a little, so they show in the print.",
+          "whyNot": "A pebble is smooth. A button has holes, and a coin has a picture on it. None of them have veins."
         },
         {
           "ask": "What tool rolls ink out flat for printing?",
           "answer": "Roller",
-          "distractors": ["Easel", "Palette", "Kiln"]
+          "distractors": ["Easel", "Palette", "Kiln"],
+          "whyRight": "A roller spreads the ink into a thin, even layer. Then the whole block gets the same amount of ink.",
+          "whyNot": "An easel holds up a picture. A palette is for mixing paint. A kiln is a hot oven for baking clay."
         },
         {
           "ask": "What do you get by pressing a painted hand on paper?",
           "answer": "A handprint",
-          "distractors": ["A sculpture", "A weaving", "A collage"]
+          "distractors": ["A sculpture", "A weaving", "A collage"],
+          "whyRight": "The paint moves from your hand to the paper. It leaves the shape of your palm and fingers, so it is a handprint.",
+          "whyNot": "A sculpture is solid, not flat. A weaving is made from threads. A collage is made by sticking bits down."
         },
         {
           "ask": "What do you press a print block onto?",
           "answer": "Paper",
           "distractors": ["Water", "Sand", "Clay"],
-          "model": "printing-block"
+          "model": "printing-block",
+          "whyRight": "Paper is flat and soaks up a little paint. That lets it hold a clear picture of the block.",
+          "whyNot": "Paint would float away in water. Sand is loose and will not stay still. Clay is soft, so the block would leave a dent."
         }
       ]
     },
@@ -405,42 +517,58 @@
         {
           "ask": "Weaving goes over, under, over, under... What comes next?",
           "answer": "Over",
-          "distractors": ["Under", "Around", "Through"]
+          "distractors": ["Under", "Around", "Through"],
+          "whyRight": "Weaving takes turns between over and under. The last one was under, so over comes next. This locks the threads together.",
+          "whyNot": "Going under twice would leave a loose gap. Around and through are not part of this pattern."
         },
         {
           "ask": "What is a frame for weaving called?",
           "answer": "Loom",
-          "distractors": ["Kiln", "Easel", "Palette"]
+          "distractors": ["Kiln", "Easel", "Palette"],
+          "whyRight": "A loom holds one set of threads tight and still. Then you can pass other threads over and under them.",
+          "whyNot": "A kiln is a hot oven for clay. An easel holds a painting. A palette is for mixing paint."
         },
         {
           "ask": "Which material is good for weaving?",
           "answer": "Wool",
-          "distractors": ["Clay", "Paint", "Chalk"]
+          "distractors": ["Clay", "Paint", "Chalk"],
+          "whyRight": "Wool comes in long, bendy strands. They are easy to pass over and under without snapping.",
+          "whyNot": "Clay is lumpy, and it cracks when it dries. Paint is runny. Chalk is a hard stick that snaps if you bend it."
         },
         {
           "ask": "Which of these is made by weaving?",
           "answer": "A basket",
-          "distractors": ["A clay pot", "A statue", "A drawing"]
+          "distractors": ["A clay pot", "A statue", "A drawing"],
+          "whyRight": "Many baskets are made by passing bendy twigs over and under each other. That over and under is weaving.",
+          "whyNot": "A clay pot is shaped from soft clay. A statue is carved or modelled. A drawing is made with marks on paper."
         },
         {
           "ask": "If row one starts by going over, how does row two start?",
           "answer": "Under",
-          "distractors": ["Over", "Around", "Backwards"]
+          "distractors": ["Over", "Around", "Backwards"],
+          "whyRight": "Each new row does the opposite of the row before. So if row one starts over, row two starts under. That holds the weaving together.",
+          "whyNot": "If both rows started over, the strips would slide about and fall out. Around and backwards are not weaving steps."
         },
         {
           "ask": "What could you weave through a card loom?",
           "answer": "Paper strips",
-          "distractors": ["Wet paint", "Glue", "Sand"]
+          "distractors": ["Wet paint", "Glue", "Sand"],
+          "whyRight": "Paper strips are long, thin and bendy. You can slide them over and under the strands on the loom.",
+          "whyNot": "Wet paint and glue are runny, so you cannot thread them. Sand is made of tiny loose grains."
         },
         {
           "ask": "Which of these is a natural material for weaving?",
           "answer": "Wool",
-          "distractors": ["Plastic", "Foil", "Polystyrene"]
+          "distractors": ["Plastic", "Foil", "Polystyrene"],
+          "whyRight": "Natural means it comes from plants, animals or the ground. Wool comes from sheep, so it is natural.",
+          "whyNot": "People make plastic, foil and polystyrene in factories. They do not come straight from a plant or an animal."
         },
         {
           "ask": "Woven cloth is also called...?",
           "answer": "Fabric",
-          "distractors": ["Clay", "Canvas board", "Card"]
+          "distractors": ["Clay", "Canvas board", "Card"],
+          "whyRight": "Fabric is another word for cloth. Your school jumper and your curtains are made from fabric.",
+          "whyNot": "Clay is soft earth for making pots. Canvas board is a stiff board to paint on. Card is thick paper."
         }
       ]
     },
@@ -458,42 +586,58 @@
         {
           "ask": "Odd one out: Monet, Van Gogh, Matisse, Hepworth",
           "answer": "Hepworth",
-          "distractors": ["Monet", "Van Gogh", "Matisse"]
+          "distractors": ["Monet", "Van Gogh", "Matisse"],
+          "whyRight": "Barbara Hepworth is best known as a sculptor. She carved solid shapes from wood and stone.",
+          "whyNot": "Monet, Van Gogh and Matisse are all famous for their paintings, so those three belong together."
         },
         {
           "ask": "Odd one out: paintbrush, palette, easel, kiln",
           "answer": "Kiln",
-          "distractors": ["Paintbrush", "Palette", "Easel"]
+          "distractors": ["Paintbrush", "Palette", "Easel"],
+          "whyRight": "A kiln is a very hot oven for baking clay. The other three things are used for painting.",
+          "whyNot": "A paintbrush puts paint on. A palette is for mixing paint. An easel holds the painting up. They all belong to a painter."
         },
         {
           "ask": "Odd one out: clay, kiln, glaze, loom",
           "answer": "Loom",
-          "distractors": ["Clay", "Kiln", "Glaze"]
+          "distractors": ["Clay", "Kiln", "Glaze"],
+          "whyRight": "A loom is a frame for weaving threads into cloth. The other three are all used to make pots.",
+          "whyNot": "Clay is what the pot is made from. A kiln bakes it hard. Glaze gives it a shiny coat. They all belong together."
         },
         {
           "ask": "Odd one out: loom, wool, thread, chalk",
           "answer": "Chalk",
-          "distractors": ["Loom", "Wool", "Thread"]
+          "distractors": ["Loom", "Wool", "Thread"],
+          "whyRight": "Chalk is a hard stick for drawing. The other three are all used for weaving.",
+          "whyNot": "A loom is the frame that holds the weaving. Wool and thread go over and under on it. They all belong together."
         },
         {
           "ask": "Odd one out: architect, builder, bricklayer, weaver",
           "answer": "Weaver",
-          "distractors": ["Architect", "Builder", "Bricklayer"]
+          "distractors": ["Architect", "Builder", "Bricklayer"],
+          "whyRight": "A weaver makes cloth from threads. The other three all help to make buildings.",
+          "whyNot": "An architect draws the plans. A builder puts the building up. A bricklayer builds the walls. They all belong together."
         },
         {
           "ask": "Odd one out (William Morris designs): wallpaper, fabric, curtains, statue",
           "answer": "Statue",
-          "distractors": ["Wallpaper", "Fabric", "Curtains"]
+          "distractors": ["Wallpaper", "Fabric", "Curtains"],
+          "whyRight": "William Morris is famous for flat patterns full of leaves and flowers. A statue is solid, so it does not fit with them.",
+          "whyNot": "His patterns were printed on wallpaper and used on fabric and curtains. Those three all belong together."
         },
         {
           "ask": "Odd one out: sculpture, statue, clay model, watercolour",
           "answer": "Watercolour",
-          "distractors": ["Sculpture", "Statue", "Clay model"]
+          "distractors": ["Sculpture", "Statue", "Clay model"],
+          "whyRight": "A watercolour is a flat painting made with watery paint. The other three are solid, so you can look all round them.",
+          "whyNot": "A sculpture is any 3D artwork. A statue and a clay model are two kinds of sculpture. They all belong together."
         },
         {
           "ask": "Odd one out (things to draw with): pencil, charcoal, crayon, clay",
           "answer": "Clay",
-          "distractors": ["Pencil", "Charcoal", "Crayon"]
+          "distractors": ["Pencil", "Charcoal", "Crayon"],
+          "whyRight": "Clay is soft and you shape it into models. It is not a stick you use to draw lines.",
+          "whyNot": "Pencil, charcoal and crayon all leave marks when you rub them on paper. They are all for drawing."
         }
       ]
     },
@@ -511,7 +655,9 @@
         {
           "ask": "I made 'The Snail' from cut-out paper shapes. Who am I?",
           "answer": "Henri Matisse",
-          "distractors": ["Pablo Picasso", "Andy Warhol", "William Morris"]
+          "distractors": ["Pablo Picasso", "Andy Warhol", "William Morris"],
+          "whyRight": "Henri Matisse cut shapes from painted paper. He set the bright blocks in a curl, like the shell of a snail.",
+          "whyNot": "Picasso painted faces from many sides at once. Warhol made pictures of soup cans. Morris designed leafy wallpaper."
         },
         {
           "ask": "I painted circles and lines that I said were like music. Who am I?",
@@ -520,12 +666,16 @@
             "Henri Matisse",
             "Georgia O'Keeffe",
             "Leonardo da Vinci"
-          ]
+          ],
+          "whyRight": "Wassily Kandinsky loved music. He felt that colours and shapes could make you feel things, just like sounds do.",
+          "whyNot": "Matisse cut out paper shapes. O'Keeffe painted giant flowers. Leonardo da Vinci painted the Mona Lisa."
         },
         {
           "ask": "I painted the 'Mona Lisa'. Who am I?",
           "answer": "Leonardo da Vinci",
-          "distractors": ["Pablo Picasso", "Andy Warhol", "Henri Matisse"]
+          "distractors": ["Pablo Picasso", "Andy Warhol", "Henri Matisse"],
+          "whyRight": "Leonardo da Vinci painted this lady with her small, quiet smile about 500 years ago. He lived in Italy.",
+          "whyNot": "Picasso, Warhol and Matisse all lived hundreds of years later. Their pictures use bold shapes and colours."
         },
         {
           "ask": "I designed wallpaper full of flowers, leaves and birds. Who am I?",
@@ -534,12 +684,20 @@
             "Wassily Kandinsky",
             "Barbara Hepworth",
             "Andy Warhol"
-          ]
+          ],
+          "whyRight": "William Morris loved plants and birds. He drew them in patterns that repeat, so they could cover a whole wall.",
+          "whyNot": "Kandinsky painted circles and lines. Hepworth carved sculptures. Warhol made pictures of soup cans."
         },
         {
           "ask": "I carved smooth sculptures with holes through them. Who am I?",
           "answer": "Barbara Hepworth",
-          "distractors": ["Georgia O'Keeffe", "William Morris", "Pablo Picasso"]
+          "distractors": [
+            "Georgia O'Keeffe",
+            "William Morris",
+            "Pablo Picasso"
+          ],
+          "whyRight": "Barbara Hepworth carved wood and stone until it was smooth. The holes let you look right through to the other side.",
+          "whyNot": "O'Keeffe painted giant flowers. Morris designed wallpaper. Picasso made sculptures too, but he is best known for blocky faces."
         },
         {
           "ask": "I painted giant close-up flowers in America. Who am I?",
@@ -548,7 +706,9 @@
             "Barbara Hepworth",
             "Leonardo da Vinci",
             "Pablo Picasso"
-          ]
+          ],
+          "whyRight": "Georgia O'Keeffe painted flowers so big that they filled the picture. She wanted people to stop and really look.",
+          "whyNot": "Hepworth carved sculptures. Leonardo da Vinci painted the Mona Lisa in Italy. Picasso painted blocky faces."
         },
         {
           "ask": "I made famous pictures of soup cans. Who am I?",
@@ -557,12 +717,20 @@
             "William Morris",
             "Wassily Kandinsky",
             "Henri Matisse"
-          ]
+          ],
+          "whyRight": "Andy Warhol liked to make art from everyday things. He made rows of soup cans that look like a shop shelf.",
+          "whyNot": "Morris designed leafy wallpaper. Kandinsky painted circles and lines. Matisse cut out paper shapes."
         },
         {
           "ask": "I painted faces from many sides at once, in blocky shapes. Who am I?",
           "answer": "Pablo Picasso",
-          "distractors": ["Georgia O'Keeffe", "Barbara Hepworth", "Andy Warhol"]
+          "distractors": [
+            "Georgia O'Keeffe",
+            "Barbara Hepworth",
+            "Andy Warhol"
+          ],
+          "whyRight": "Pablo Picasso might show the front and side of a face in one picture. This blocky way of painting is called Cubism.",
+          "whyNot": "O'Keeffe painted giant flowers. Hepworth carved smooth sculptures. Warhol made pictures of soup cans."
         }
       ]
     }

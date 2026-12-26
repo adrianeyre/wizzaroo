@@ -13,6 +13,20 @@ import {
   type ParadeToken,
   type ParadeWagon,
 } from "./sentence-parade.js";
+import {
+  explainSentence,
+  explainWrongWagons,
+  nameWrongWagon,
+  type WrongWagon,
+} from "./sentence-parade-explanations.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  capitalise,
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "none" }
@@ -20,15 +34,13 @@ type Feedback =
   | { kind: "wrong"; text: string }
   | { kind: "hint"; text: string }
   | { kind: "paraded"; left: number }
+  | { kind: "shown"; left: number }
   | { kind: "finished" };
 
 const nameWagon = (text: string): string =>
   isPunctuationWagon(text)
     ? `the ${describeWagon(text)} wagon`
     : `the “${text}” wagon`;
-
-const capitalise = (text: string): string =>
-  `${text.charAt(0).toUpperCase()}${text.slice(1)}`;
 
 const describeFeedback = (feedback: Feedback): string => {
   switch (feedback.kind) {
@@ -46,6 +58,10 @@ const describeFeedback = (feedback: Feedback): string => {
       return feedback.left === 1
         ? "Toot toot! Your sentence chugs round the ring. One more sentence to build."
         : `Toot toot! Your sentence chugs round the ring. ${String(feedback.left)} more sentences to build.`;
+    case "shown":
+      return feedback.left === 1
+        ? "The ringmaster coupled the rest of the wagons for you. Read why they go like that. One more sentence to build."
+        : `The ringmaster coupled the rest of the wagons for you. Read why they go like that. ${String(feedback.left)} more sentences to build.`;
     case "finished":
       return "What a grand parade! Every sentence is built and the crowd is cheering.";
   }
@@ -262,8 +278,11 @@ export const SentenceParadeBoard = ({
   const [roundIndex, setRoundIndex] = useState(0);
   const [coupled, setCoupled] = useState<readonly ParadeWagon[]>([]);
   const [wrongCount, setWrongCount] = useState(0);
+  const [wrongWagons, setWrongWagons] = useState<readonly WrongWagon[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [wobble, setWobble] = useState<{ id: number; tick: number }>();
   const [hintedId, setHintedId] = useState<number>();
+  const [isShownSentence, setIsShownSentence] = useState(false);
   const [paraded, setParaded] = useState<readonly (readonly ParadeToken[])[]>(
     [],
   );
@@ -300,6 +319,69 @@ export const SentenceParadeBoard = ({
     target?.focus();
   });
 
+  const settleSentence = (
+    nextCoupled: readonly ParadeWagon[],
+    wrongTotal: number,
+    tried: readonly WrongWagon[],
+    isShown: boolean,
+  ) => {
+    if (round === undefined) {
+      return;
+    }
+    const order = findMatchingOrder(
+      round,
+      nextCoupled.map(({ text }) => text),
+    );
+    if (order !== undefined) {
+      const answer = joinTokens(order);
+      const whyRight = explainSentence(yearGroup, round);
+      setParaded((list) => [...list, order]);
+      setSettledSteps([
+        isShown
+          ? settleShown(
+              answer,
+              { whyRight, whyNot: explainWrongWagons(round, tried, order) },
+              tried.map(nameWrongWagon),
+            )
+          : settleRight(answer, whyRight),
+      ]);
+    }
+    setIsShownSentence(isShown);
+    onStepAnswered(wrongTotal);
+    if (roundIndex === rounds.length - 1) {
+      setFeedback({ kind: "finished" });
+      onSolved();
+      return;
+    }
+    setFeedback({
+      kind: isShown ? "shown" : "paraded",
+      left: rounds.length - roundIndex - 1,
+    });
+  };
+
+  const coupleTheRest = (wrongTotal: number, tried: readonly WrongWagon[]) => {
+    if (round === undefined) {
+      return;
+    }
+    const nowCoupled = [...coupled];
+    for (;;) {
+      const next = findHintWagon(
+        round,
+        nowCoupled.map(({ text }) => text),
+        round.wagons.filter((wagon) => !nowCoupled.includes(wagon)),
+      );
+      if (next === undefined) {
+        break;
+      }
+      nowCoupled.push(next);
+    }
+    setCoupled(nowCoupled);
+    setWobble(undefined);
+    setHintedId(undefined);
+    focusIndex.current = 0;
+    settleSentence(nowCoupled, wrongTotal, tried, true);
+  };
+
   const couple = (
     wagon: ParadeWagon,
     stationIndex: number,
@@ -327,17 +409,7 @@ export const SentenceParadeBoard = ({
       );
       return;
     }
-    const order = findMatchingOrder(round, nextTexts);
-    if (order !== undefined) {
-      setParaded((list) => [...list, order]);
-    }
-    onStepAnswered(wrongSoFar);
-    if (roundIndex === rounds.length - 1) {
-      setFeedback({ kind: "finished" });
-      onSolved();
-      return;
-    }
-    setFeedback({ kind: "paraded", left: rounds.length - roundIndex - 1 });
+    settleSentence(nextCoupled, wrongSoFar, wrongWagons, false);
   };
 
   const pickWagon = (wagon: ParadeWagon, stationIndex: number) => {
@@ -345,7 +417,16 @@ export const SentenceParadeBoard = ({
       return;
     }
     if (!isRightNextWagon(round, placedTexts, wagon.text)) {
-      setWrongCount((count) => count + 1);
+      const nowWrongWagons = [
+        ...wrongWagons,
+        { text: wagon.text, placed: placedTexts },
+      ];
+      if (isOutOfTries(nowWrongWagons.length)) {
+        coupleTheRest(wrongCount + 1, nowWrongWagons);
+        return;
+      }
+      setWrongWagons(nowWrongWagons);
+      setWrongCount(wrongCount + 1);
       setWobble((last) => ({ id: wagon.id, tick: (last?.tick ?? 0) + 1 }));
       setHintedId(undefined);
       setFeedback({ kind: "wrong", text: wagon.text });
@@ -370,6 +451,7 @@ export const SentenceParadeBoard = ({
     setRoundIndex((index) => index + 1);
     setCoupled([]);
     setWrongCount(0);
+    setWrongWagons([]);
     setWobble(undefined);
     setHintedId(undefined);
     setFeedback({ kind: "none" });
@@ -440,7 +522,9 @@ export const SentenceParadeBoard = ({
             {isFinished ? (
               <p className="sentence-parade-finale-title">Grand parade!</p>
             ) : null}
-            <p className="sentence-parade-built-label">You built:</p>
+            <p className="sentence-parade-built-label">
+              {isShownSentence ? "The sentence is:" : "You built:"}
+            </p>
             <p className="sentence-parade-built-sentence">
               <HighlightedSentence tokens={builtOrder} />
             </p>
@@ -494,6 +578,7 @@ export const SentenceParadeBoard = ({
             {describeFeedback(feedback)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{paraded.length}</strong> of {rounds.length} sentences paraded
         </p>

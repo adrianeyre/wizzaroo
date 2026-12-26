@@ -91,7 +91,8 @@ export const PuzzlePlay = ({
 }: PuzzlePlayProps) => {
   const [activityId] = useState(buildId);
   const [startedAt] = useState(readTime);
-  const isSolved = useRef(false);
+  const hasRecordedFinish = useRef(false);
+  const [isSolved, setIsSolved] = useState(false);
   const skillId = findPuzzleSkillId(gameType, yearGroup);
   const skillName = skills.find(({ id }) => id === skillId)?.name ?? "";
   const Board = boards[gameType];
@@ -107,10 +108,10 @@ export const PuzzlePlay = ({
   };
 
   const finishPuzzle = () => {
-    if (isSolved.current) {
+    if (hasRecordedFinish.current) {
       return;
     }
-    isSolved.current = true;
+    hasRecordedFinish.current = true;
     recordPractice({
       kind: "activity-finished",
       activityId,
@@ -120,7 +121,7 @@ export const PuzzlePlay = ({
         Math.round((readTime() - startedAt) / millisecondsPerSecond),
       ),
     });
-    onSolved();
+    setIsSolved(true);
   };
 
   return (
@@ -140,6 +141,14 @@ export const PuzzlePlay = ({
           onStepAnswered={answerStep}
           onSolved={finishPuzzle}
         />
+        {isSolved ? (
+          <div className="puzzle-finish">
+            <p>You finished the puzzle! Read why the last answer is right.</p>
+            <button type="button" onClick={onSolved}>
+              Finish
+            </button>
+          </div>
+        ) : null}
       </div>
       {leaveButton}
     </div>

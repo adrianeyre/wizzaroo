@@ -1,4 +1,9 @@
 import {
+  explanationFields,
+  readExplanation,
+  type AnswerExplanation,
+} from "./answer-explanations.js";
+import {
   findRepeat,
   InvalidCurriculumFileError,
   isNonEmptyList,
@@ -33,7 +38,7 @@ export const phonicsChoiceProps = [
 
 export type PhonicsChoiceProp = (typeof phonicsChoiceProps)[number];
 
-export interface PhonicsGameQuestion {
+export interface PhonicsGameQuestion extends AnswerExplanation {
   prompt: string;
   answer: string;
   distractors: string[];
@@ -87,7 +92,12 @@ const phonicsGameFields = [
   "hint",
   "questions",
 ];
-const questionFields = ["prompt", "answer", "distractors"];
+const questionFields = [
+  "prompt",
+  "answer",
+  "distractors",
+  ...explanationFields,
+];
 
 const isPhonicsGameScene = (value: unknown): value is PhonicsGameScene =>
   phonicsGameScenes.some((scene) => scene === value);
@@ -162,7 +172,15 @@ const parseQuestion = (
       `The prompt "${prompt}" in Phonics game "${gameId}" has a choice longer than ${String(largestChoiceLength)} characters`,
     );
   }
-  return { prompt, answer, distractors };
+  return {
+    prompt,
+    answer,
+    distractors,
+    ...readExplanation(
+      fields,
+      `the prompt "${prompt}" in Phonics game "${gameId}"`,
+    ),
+  };
 };
 
 const parsePhonicsGame = (

@@ -16,32 +16,44 @@
         {
           "ask": "Leonardo da Vinci wrote his notes in...?",
           "answer": "Mirror writing",
-          "distractors": ["Hieroglyphs", "Morse code", "Capital letters"]
+          "distractors": ["Hieroglyphs", "Morse code", "Capital letters"],
+          "whyRight": "Leonardo wrote from right to left with each letter reversed, so his notes are easiest to read in a mirror. He was left-handed, and writing this way may have stopped him smudging the ink.",
+          "whyNot": "Hieroglyphs are the picture writing of ancient Egypt. Morse code uses dots and dashes and was invented over 300 years after Leonardo died. Capital letters are only a style of ordinary writing."
         },
         {
           "ask": "Leonardo filled his notebooks with designs for a...?",
           "answer": "Flying machine",
-          "distractors": ["Mobile phone", "Steam train", "Television"]
+          "distractors": ["Mobile phone", "Steam train", "Television"],
+          "whyRight": "Leonardo studied how birds and bats fly, then drew machines with flapping wings. His sketches worked like experiments on paper, long before anyone built a real aeroplane.",
+          "whyNot": "Steam trains came about 300 years after Leonardo, and televisions and mobile phones came later still. All of them needed discoveries that had not been made in his time."
         },
         {
           "ask": "A detailed practice drawing of part of a subject is a...?",
           "answer": "Study",
-          "distractors": ["Mosaic", "Print", "Frame"]
+          "distractors": ["Mosaic", "Print", "Frame"],
+          "whyRight": "A study looks closely at one part, such as a hand or a fold of cloth. Artists make studies to solve tricky details before they begin the full picture.",
+          "whyNot": "A mosaic is a picture made from small tiles. A print is made by pressing an inked surface onto paper. A frame is the border round finished work. None of them are practice drawings."
         },
         {
           "ask": "Notes written next to a sketch are called...?",
           "answer": "Annotations",
-          "distractors": ["Captions only", "Signatures", "Titles"]
+          "distractors": ["Captions only", "Signatures", "Titles"],
+          "whyRight": "Annotations are notes that explain a sketch. They might record colours, materials, the weather or ideas for improvement, so the page is far more useful later on.",
+          "whyNot": "A caption is a short line saying what a picture shows, so it is only one small kind of note. A signature is the artist's name. A title is the name of the artwork."
         },
         {
           "ask": "A small, quick plan of a whole picture is a...?",
           "answer": "Thumbnail sketch",
-          "distractors": ["Final piece", "Self-portrait", "Still life"]
+          "distractors": ["Final piece", "Self-portrait", "Still life"],
+          "whyRight": "A thumbnail sketch is tiny, a little like a thumbnail. Because each one takes only a minute, you can compare several layouts before choosing the best.",
+          "whyNot": "A final piece is the finished artwork, not a plan. A self-portrait shows the artist, and a still life shows objects that do not move. Those two names describe a subject, not a quick plan."
         },
         {
           "ask": "Fast drawing in 30 seconds to catch movement is...?",
           "answer": "Gesture drawing",
-          "distractors": ["Tracing", "Stippling", "Etching"]
+          "distractors": ["Tracing", "Stippling", "Etching"],
+          "whyRight": "A gesture drawing uses loose, fast lines to catch the energy and direction of a pose. There is no time for detail, so you learn to see the whole movement.",
+          "whyNot": "Tracing copies lines slowly through thin paper. Stippling builds up tone with many dots, which takes a long time. Etching is a printing method that uses a metal plate and acid."
         },
         {
           "ask": "Why sketch one object from different angles?",
@@ -50,12 +62,16 @@
             "To use more paper",
             "To finish quickly",
             "To copy a friend"
-          ]
+          ],
+          "whyRight": "Form means an object's solid, 3D shape. One view shows only some of its sides, so drawing it from several angles helps you understand how it is really built.",
+          "whyNot": "Using more paper is not a goal in itself. Several drawings take longer than one, so it is not a way to finish quickly. You are studying the object, not a friend's work."
         },
         {
           "ask": "Which sketchbook note is most useful?",
           "answer": "Used 4B for darks",
-          "distractors": ["This is nice", "Done", "Art"]
+          "distractors": ["This is nice", "Done", "Art"],
+          "whyRight": "This note names the exact pencil and what it was used for. When you want the same dark tone again, you know how to get it.",
+          "whyNot": "'This is nice' gives no reason, so you cannot learn from it. 'Done' only says that you stopped. 'Art' could describe any page in the book."
         }
       ]
     },
@@ -73,42 +89,58 @@
         {
           "ask": "Composition means how things are arranged in an artwork.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Composition is the artist's plan for where everything goes: what is large or small, central or at the edge. A strong composition guides your eye around the picture.",
+          "whyNot": "False would mean that arrangement is not part of composition, but that is exactly what the word describes. To compose means to put parts together, in music as well as in art."
         },
         {
           "ask": "Helpful feedback should only say what is bad.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Helpful feedback is balanced. It says what works well and why, then suggests something specific to improve, so the artist knows what to keep and what to change.",
+          "whyNot": "True would mean leaving out everything that works. The artist might then change their best parts, and a list of faults with no suggestions does not show how to improve."
         },
         {
           "ask": "Artists often revisit ideas from old sketchbooks.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "An idea that was too hard at first may work later, when the artist has more skill. Old sketchbooks are a store of starting points to return to and develop.",
+          "whyNot": "False would mean that artists never look back, but many keep their sketchbooks for years. Monet, for example, returned to the same subjects again and again."
         },
         {
           "ask": "Comparing your work with an artist's can help you improve.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Comparing helps you notice how an artist solved a problem, such as showing light or movement. You can then try that method in your own way.",
+          "whyNot": "False would mean there is nothing to gain from looking at others' work. Comparing is not about deciding who is better: it is about finding techniques to learn from."
         },
         {
           "ask": "A focal point is the part your eye goes to first.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Artists create a focal point with strong contrast, bright colour, size or position. It draws your eye in and tells you what matters most in the picture.",
+          "whyNot": "False would mean the focal point goes unnoticed. That describes quieter areas, such as a plain background, which are kept simple so that the focal point stands out."
         },
         {
           "ask": "Annotating means rubbing out your notes.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Annotating means adding notes, not removing them. The notes explain your choices, materials and next steps beside the drawing.",
+          "whyNot": "True would mix up two opposite actions. Rubbing out is erasing, and it would take away the very information that annotations are meant to keep."
         },
         {
           "ask": "A sketchbook should only show finished work.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A sketchbook shows the journey as well as the result. Rough ideas, tests, mistakes and notes all belong there, because they show how your thinking developed.",
+          "whyNot": "True would turn the sketchbook into a display album. With only finished pieces, you could not look back to see how an idea began or what you tried on the way."
         },
         {
           "ask": "Experimenting with a new material is a waste of time.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Trying a new material shows you what it can and cannot do. Even a messy result teaches you something that you can use in a later piece.",
+          "whyNot": "True would mean that only finished pieces are worth making. Many techniques, such as early collage, came from artists who were willing to experiment."
         }
       ]
     },
@@ -126,44 +158,60 @@
         {
           "ask": "In one-point perspective, lines meet at the...?",
           "answer": "Vanishing point",
-          "distractors": ["Focal point", "Highlight", "Foreground"]
+          "distractors": ["Focal point", "Highlight", "Foreground"],
+          "whyRight": "In real life parallel lines never meet, but as they go away from you they seem to close together. The vanishing point is where they appear to meet and vanish.",
+          "whyNot": "The focal point is the part of a picture that attracts your eye first. A highlight is the brightest spot on an object. The foreground is the part of a scene nearest to you."
         },
         {
           "ask": "The vanishing point sits on the...?",
           "answer": "Horizon line",
-          "distractors": ["Bottom edge", "Frame", "Foreground"]
+          "distractors": ["Bottom edge", "Frame", "Foreground"],
+          "whyRight": "The horizon line marks your eye level, and flat ground stretches away until it seems to reach it. Lines along the ground, such as roads, therefore vanish at a point on that line.",
+          "whyNot": "The bottom edge and the foreground show what is nearest to you, not furthest away. The frame is the border round the picture and is not part of the scene."
         },
         {
           "ask": "In a drawing, railway lines going into the distance seem to...?",
           "answer": "Meet far away",
           "distractors": ["Get wider", "Curve upwards", "Disappear sideways"],
-          "model": "railway-track"
+          "model": "railway-track",
+          "whyRight": "The rails always stay the same distance apart, but the gap looks smaller the further away it is. In the distance it looks so small that the rails seem to touch.",
+          "whyNot": "Getting wider is the opposite of what we see, because distant things look smaller. Straight rails do not appear to curve upwards, and they fade away ahead of you, not off to the side."
         },
         {
           "ask": "The horizon line is always at the viewer's...?",
           "answer": "Eye level",
-          "distractors": ["Feet", "Knees", "Shoulders"]
+          "distractors": ["Feet", "Knees", "Shoulders"],
+          "whyRight": "The horizon line is drawn at the height of the viewer's eyes. If you sit down it drops with you, and if you climb a hill it rises too.",
+          "whyNot": "Feet, knees and shoulders are all lower than your eyes. You see the scene from your eyes, so only their height decides where the horizon appears."
         },
         {
           "ask": "How many vanishing points does two-point perspective use?",
           "answer": "Two",
-          "distractors": ["One", "Three", "None"]
+          "distractors": ["One", "Three", "None"],
+          "whyRight": "When you look at the corner of a building, one wall goes away to the left and the other to the right. Each wall needs its own vanishing point on the horizon line.",
+          "whyNot": "One vanishing point is for looking straight along a road or at a flat front. Three adds an extra point for looking steeply up or down. With none, the drawing would not use this kind of perspective."
         },
         {
           "ask": "Which Florentine architect showed how linear perspective works?",
           "answer": "Brunelleschi",
-          "distractors": ["Monet", "Hokusai", "Kusama"]
+          "distractors": ["Monet", "Hokusai", "Kusama"],
+          "whyRight": "Brunelleschi was an architect in Florence in the early 1400s. He showed that a flat picture could match a real view if its lines met at a vanishing point, and other artists soon used the idea.",
+          "whyNot": "Monet was a French Impressionist painter, and Hokusai was a Japanese printmaker. Kusama is a modern Japanese artist. All three lived hundreds of years after the method was worked out."
         },
         {
           "ask": "Looking up at a tower from the ground gives a...?",
           "answer": "Worm's-eye view",
           "distractors": ["Bird's-eye view", "Side view", "Close-up"],
-          "model": "tower"
+          "model": "tower",
+          "whyRight": "A worm lives at ground level, so everything towers above it. Drawing from this low view makes a building look huge and powerful, with its sides narrowing towards the sky.",
+          "whyNot": "A bird's-eye view looks down from above, which is the opposite. A side view looks straight at one side. A close-up shows a small part from very near."
         },
         {
           "ask": "Looking down from high above gives a...?",
           "answer": "Bird's-eye view",
-          "distractors": ["Worm's-eye view", "Eye-level view", "Close-up"]
+          "distractors": ["Worm's-eye view", "Eye-level view", "Close-up"],
+          "whyRight": "A flying bird sees rooftops, roads and fields spread out below it. This view is good for showing a layout, much as a map does.",
+          "whyNot": "A worm's-eye view looks up from the ground, which is the opposite. An eye-level view looks straight ahead. A close-up shows a small part from very near."
         }
       ]
     },
@@ -181,42 +229,58 @@
         {
           "ask": "What word means the name of a pure colour, like red?",
           "answer": "Hue",
-          "distractors": ["Tint", "Tone", "Shade"]
+          "distractors": ["Tint", "Tone", "Shade"],
+          "whyRight": "Hue is the basic name of a colour, such as red, blue or yellow-green. It describes the pure colour before any white, black or grey is mixed in.",
+          "whyNot": "A tint has white added, a shade has black added, and a tone has grey added. All three are changed versions of a hue."
         },
         {
           "ask": "How bright or dull a colour is, is its...?",
           "answer": "Saturation",
-          "distractors": ["Hue", "Form", "Texture"]
+          "distractors": ["Hue", "Form", "Texture"],
+          "whyRight": "A highly saturated colour is strong and vivid, like a new red post box. A colour with low saturation looks greyish and dull, as if it has faded.",
+          "whyNot": "Hue is the name of the colour. Form is the solid, 3D shape of something. Texture is how a surface feels or looks as if it would feel."
         },
         {
           "ask": "Colours next to each other on the wheel are...?",
           "answer": "Analogous",
-          "distractors": ["Complementary", "Triadic", "Neutral"]
+          "distractors": ["Complementary", "Triadic", "Neutral"],
+          "whyRight": "Analogous colours are neighbours, such as yellow, yellow-orange and orange. They share a colour, so they sit together calmly and create harmony.",
+          "whyNot": "Complementary colours are opposite each other. Triadic colours are three that are evenly spaced around the wheel. Neutral colours, such as grey and beige, are not usually shown on the wheel."
         },
         {
           "ask": "A colour scheme using one hue only is...?",
           "answer": "Monochromatic",
-          "distractors": ["Analogous", "Triadic", "Complementary"]
+          "distractors": ["Analogous", "Triadic", "Complementary"],
+          "whyRight": "Mono means one and chroma means colour. The artist uses tints, tones and shades of a single hue, so contrast comes from light and dark.",
+          "whyNot": "An analogous scheme uses neighbouring hues. A triadic scheme uses three evenly spaced hues. A complementary scheme uses two opposite hues. Each of them has more than one hue."
         },
         {
           "ask": "What is the complementary colour of blue-violet?",
           "answer": "Yellow-orange",
-          "distractors": ["Red-violet", "Blue-green", "Yellow-green"]
+          "distractors": ["Red-violet", "Blue-green", "Yellow-green"],
+          "whyRight": "Complementary colours face each other on the wheel. Blue is opposite orange and violet is opposite yellow, so blue-violet, which lies between them, is opposite yellow-orange.",
+          "whyNot": "Red-violet and blue-green sit close to blue-violet, so they are not opposites. Yellow-green is the opposite of red-violet, which makes it an easy one to mix up."
         },
         {
           "ask": "What is the complementary colour of red-orange?",
           "answer": "Blue-green",
-          "distractors": ["Yellow-green", "Red-violet", "Blue-violet"]
+          "distractors": ["Yellow-green", "Red-violet", "Blue-violet"],
+          "whyRight": "Red is opposite green and orange is opposite blue. Red-orange lies between red and orange, so its opposite lies between green and blue: blue-green.",
+          "whyNot": "Yellow-green is the opposite of red-violet, and blue-violet is the opposite of yellow-orange. Red-violet contains red, so it is quite close to red-orange on the wheel."
         },
         {
           "ask": "Three colours evenly spaced on the wheel form a...?",
           "answer": "Triadic scheme",
-          "distractors": ["Analogous scheme", "Monochrome", "Tint"]
+          "distractors": ["Analogous scheme", "Monochrome", "Tint"],
+          "whyRight": "Tri means three. On a 12-colour wheel, the colours in a triadic scheme are four steps apart, like red, yellow and blue. The result is lively but balanced.",
+          "whyNot": "Analogous colours sit next to each other, so they are not evenly spaced. Monochrome uses only one hue. A tint is a single colour mixed with white, not a scheme of three."
         },
         {
           "ask": "Placing complementary colours side by side makes them look?",
           "answer": "Brighter",
-          "distractors": ["Duller", "Invisible", "Grey"]
+          "distractors": ["Duller", "Invisible", "Grey"],
+          "whyRight": "Complementary colours have the strongest contrast in hue. Placed next to each other, each one makes the other look more vivid, which is why red berries glow among green leaves.",
+          "whyNot": "Duller or grey is what happens when complementary paints are mixed together, not placed side by side. They do not become invisible either, because strong contrast makes them easy to see."
         }
       ]
     },
@@ -234,42 +298,58 @@
         {
           "ask": "Carving away material, like stone or wood, is...?",
           "answer": "Subtractive",
-          "distractors": ["Additive", "Casting", "Relief"]
+          "distractors": ["Additive", "Casting", "Relief"],
+          "whyRight": "To subtract means to take away. A carver begins with a whole block and removes pieces until the shape is left, so every cut must be planned with care.",
+          "whyNot": "Additive means building up by adding material. Casting means pouring a liquid into a mould to set. A relief is a kind of sculpture that stands out from a flat background, not a way of removing material."
         },
         {
           "ask": "Building a sculpture up by adding clay is...?",
           "answer": "Additive",
-          "distractors": ["Subtractive", "Etching", "Weaving"]
+          "distractors": ["Subtractive", "Etching", "Weaving"],
+          "whyRight": "To add means to put more on. A clay modeller can keep joining new pieces and can also change them, so this method is more forgiving than carving.",
+          "whyNot": "Subtractive means taking material away, as in carving. Etching is a printing method that uses acid on metal. Weaving means passing threads over and under each other."
         },
         {
           "ask": "A wire frame inside a sculpture to support it is an...?",
           "answer": "Armature",
-          "distractors": ["Easel", "Palette", "Kiln"]
+          "distractors": ["Easel", "Palette", "Kiln"],
+          "whyRight": "An armature works like a skeleton. It holds up soft material, such as clay or papier-mâché, so that thin parts like arms and legs do not droop.",
+          "whyNot": "An easel is a stand that holds a painting. A palette is a surface for mixing paint. A kiln is a very hot oven for baking clay. None of these go inside a sculpture."
         },
         {
           "ask": "Pouring liquid metal into a mould is called...?",
           "answer": "Casting",
-          "distractors": ["Carving", "Glazing", "Weaving"]
+          "distractors": ["Carving", "Glazing", "Weaving"],
+          "whyRight": "In casting, a hot liquid metal such as bronze fills a hollow mould. It cools, sets hard and takes the mould's shape, so the artist can make several copies.",
+          "whyNot": "Carving cuts material away from a solid block. Glazing adds a glassy coat to pottery. Weaving passes threads over and under each other. None of them use a mould."
         },
         {
           "ask": "Clay fired once without glaze is called...?",
           "answer": "Bisque",
-          "distractors": ["Slip", "Grout", "Plaster"]
+          "distractors": ["Slip", "Grout", "Plaster"],
+          "whyRight": "The first firing turns dry clay hard, but it can still soak up water. This porous bisque is ready to take glaze before it goes into the kiln again.",
+          "whyNot": "Slip is runny clay used to join pieces. Grout fills the gaps between mosaic tiles. Plaster is a powder that sets hard with water. None of them are clay that has been fired once."
         },
         {
           "ask": "A design that stands out from a flat background is a...?",
           "answer": "Relief",
-          "distractors": ["Collage", "Mosaic", "Monoprint"]
+          "distractors": ["Collage", "Mosaic", "Monoprint"],
+          "whyRight": "In a relief, the design is raised but still joined to its background, like the head on a coin. It is a halfway stage between a flat picture and a full sculpture.",
+          "whyNot": "A collage is made by gluing materials to a surface. A mosaic is a picture made from small tiles. A monoprint is a flat print that can be made only once."
         },
         {
           "ask": "Papier-mâché is made from...?",
           "answer": "Paper and paste",
-          "distractors": ["Clay and water", "Wire and wax", "Sand and glass"]
+          "distractors": ["Clay and water", "Wire and wax", "Sand and glass"],
+          "whyRight": "The name is French for chewed paper. Strips or pulp of paper are soaked in paste and layered over a shape, and they dry into a light, strong shell.",
+          "whyNot": "Clay and water make slip. Wire and wax can be used to make models for casting. Sand is an ingredient of glass. None of these contain paper, which the word papier means."
         },
         {
           "ask": "A sculpture you can walk all the way around is...?",
           "answer": "Free-standing",
-          "distractors": ["A relief", "A print", "A collage"]
+          "distractors": ["A relief", "A print", "A collage"],
+          "whyRight": "A free-standing sculpture supports itself and has something to see on every side. The artist must think about how it looks from all directions.",
+          "whyNot": "A relief is joined to its background, so you see it only from the front. A print and a collage are normally flat works that hang on a wall."
         }
       ]
     },
@@ -287,42 +367,58 @@
         {
           "ask": "Painting wet paint onto wet paper is called...?",
           "answer": "Wet-on-wet",
-          "distractors": ["Dry brush", "Impasto", "Sgraffito"]
+          "distractors": ["Dry brush", "Impasto", "Sgraffito"],
+          "whyRight": "Both the paper and the paint are wet, so the colour spreads and its edges turn soft and blurry. It is ideal for misty skies and water.",
+          "whyNot": "Dry brush uses hardly any water and leaves scratchy marks. Impasto uses thick paint. Sgraffito means scratching through one layer to show the colour beneath."
         },
         {
           "ask": "A thin, even layer of watercolour across paper is a...?",
           "answer": "Wash",
-          "distractors": ["Glaze", "Impasto", "Stencil"]
+          "distractors": ["Glaze", "Impasto", "Stencil"],
+          "whyRight": "A wash is made by mixing plenty of water with a little paint and sweeping it across the page. It is often used first, for a sky or a background.",
+          "whyNot": "A glaze is a see-through layer added over paint that has already dried. Impasto is thick paint, which is the opposite of a wash. A stencil is a sheet with holes cut out for making shapes."
         },
         {
           "ask": "Thick paint with brush marks you can see is called...?",
           "answer": "Impasto",
-          "distractors": ["Wash", "Wet-on-wet", "Stippling"]
+          "distractors": ["Wash", "Wet-on-wet", "Stippling"],
+          "whyRight": "Impasto paint stands up from the surface, so you can see every stroke and it catches the light. Van Gogh used it to give his skies and flowers energy.",
+          "whyNot": "A wash is thin and even. Wet-on-wet makes soft, blurry edges with watery paint. Stippling uses many small dots. None of them depend on thick strokes of paint."
         },
         {
           "ask": "Scratching through a top layer to show colour beneath is?",
           "answer": "Sgraffito",
-          "distractors": ["Impasto", "Wash", "Blending"]
+          "distractors": ["Impasto", "Wash", "Blending"],
+          "whyRight": "Sgraffito comes from the Italian for scratched. The artist covers one colour with another, then scratches lines so that the lower colour shows through. It is used on pottery as well as in painting.",
+          "whyNot": "Impasto adds thick paint instead of scratching it away. A wash is a thin, watery layer. Blending mixes colours smoothly, so no sharp lines are left."
         },
         {
           "ask": "Using an almost dry brush for a scratchy texture is...?",
           "answer": "Dry brush",
-          "distractors": ["Wet-on-wet", "Wash", "Glazing"]
+          "distractors": ["Wet-on-wet", "Wash", "Glazing"],
+          "whyRight": "With very little water on the brush, the paint catches only the raised bumps of the paper. The broken marks suit rough things such as bark, grass or stone.",
+          "whyNot": "Wet-on-wet gives soft, blurry edges because there is plenty of water. A wash is a smooth, thin layer. Glazing adds a see-through layer over dry paint. None of them look scratchy."
         },
         {
           "ask": "Painting with small dots of pure colour is called...?",
           "answer": "Pointillism",
-          "distractors": ["Cubism", "Impasto", "Hatching"]
+          "distractors": ["Cubism", "Impasto", "Hatching"],
+          "whyRight": "The name comes from point, meaning a dot. Dots of pure colour are placed side by side, and from a distance your eyes blend them. Georges Seurat made this method famous.",
+          "whyNot": "Cubism breaks objects into blocky shapes seen from many sides. Impasto uses thick strokes of paint. Hatching uses parallel lines to build up tone."
         },
         {
           "ask": "In watercolour painting, white usually comes from...?",
           "answer": "The paper",
-          "distractors": ["White paint", "Chalk", "Black paint"]
+          "distractors": ["White paint", "Chalk", "Black paint"],
+          "whyRight": "Watercolour is transparent, which means light passes through it and bounces off the white paper. Artists plan ahead and leave the paper bare where they want the brightest white.",
+          "whyNot": "White paint can be used for small touches, but it looks flat beside glowing paper. Chalk does not mix well with watercolour. Black paint only makes colours darker."
         },
         {
           "ask": "Compared with acrylic, oil paint dries...?",
           "answer": "More slowly",
-          "distractors": ["Instantly", "More quickly", "Never"]
+          "distractors": ["Instantly", "More quickly", "Never"],
+          "whyRight": "Acrylic dries when its water evaporates, often within an hour. Oil paint hardens slowly as it reacts with the air, which can take days or weeks, so artists have longer to blend.",
+          "whyNot": "It cannot be instant or quicker, because oil does not evaporate as water does. It is not never either: oil paintings do harden, although thick paint can take many months."
         }
       ]
     },
@@ -340,42 +436,58 @@
         {
           "ask": "The main point of interest in an artwork is the...?",
           "answer": "Focal point",
-          "distractors": ["Vanishing point", "Background", "Border"]
+          "distractors": ["Vanishing point", "Background", "Border"],
+          "whyRight": "The focal point is where your eye settles first. Artists create it with contrast, colour, size or position, so that the viewer notices the most important part.",
+          "whyNot": "The vanishing point is where lines going into the distance seem to meet. The background is the area furthest away and is often kept quiet. The border is just the edge of the picture."
         },
         {
           "ask": "The rule of thirds splits a picture into how many parts?",
           "answer": "Nine",
-          "distractors": ["Three", "Four", "Six"]
+          "distractors": ["Three", "Four", "Six"],
+          "whyRight": "Two lines across and two lines down divide the picture into thirds each way. Three rows of three make 3 × 3 = 9 parts, and the main subject goes near a place where the lines cross.",
+          "whyNot": "Three would be right if you divided the picture in only one direction. Four parts come from halving it both ways. Six would need thirds one way and halves the other."
         },
         {
           "ask": "Empty space around and between objects is...?",
           "answer": "Negative space",
-          "distractors": ["Positive space", "Foreground", "Texture"]
+          "distractors": ["Positive space", "Foreground", "Texture"],
+          "whyRight": "Negative space is the area that the subject does not fill, such as the gap between a jug and its handle. Drawing those gaps accurately helps you get the object right too.",
+          "whyNot": "Positive space is the area filled by the subject itself. The foreground is the part of a scene nearest to you. Texture is how a surface feels or looks as if it would feel."
         },
         {
           "ask": "The space taken up by the subject is...?",
           "answer": "Positive space",
-          "distractors": ["Negative space", "Horizon", "Background"]
+          "distractors": ["Negative space", "Horizon", "Background"],
+          "whyRight": "Positive space is the area filled by the main object or figure. It works together with the empty space around it, and a good composition balances the two.",
+          "whyNot": "Negative space is the empty area around the subject. The horizon is the line where the land or sea seems to meet the sky. The background is what lies behind the subject."
         },
         {
           "ask": "A layout that is the same on both sides is...?",
           "answer": "Symmetrical",
-          "distractors": ["Asymmetrical", "Abstract", "Monochrome"]
+          "distractors": ["Asymmetrical", "Abstract", "Monochrome"],
+          "whyRight": "If you folded a symmetrical picture down the middle, the two halves would match. This gives a calm, formal feeling, as in a picture of a butterfly or a grand building.",
+          "whyNot": "Asymmetrical means the two sides are different. Abstract art does not try to show real objects. Monochrome means using a single colour. The last two describe style and colour, not matching sides."
         },
         {
           "ask": "A balanced layout with different things on each side is...?",
           "answer": "Asymmetrical",
-          "distractors": ["Symmetrical", "Tertiary", "Monochrome"]
+          "distractors": ["Symmetrical", "Tertiary", "Monochrome"],
+          "whyRight": "The a at the start means not, so asymmetrical means not symmetrical. One large shape might be balanced by several small ones on the other side, which often feels lively.",
+          "whyNot": "Symmetrical means both sides match, so it is the opposite. Tertiary describes colours mixed from a primary and a neighbouring secondary. Monochrome means using a single colour."
         },
         {
           "ask": "Lines that guide your eye to the focal point are...?",
           "answer": "Leading lines",
-          "distractors": ["Hatching lines", "Grid lines", "Contour lines"]
+          "distractors": ["Hatching lines", "Grid lines", "Contour lines"],
+          "whyRight": "Roads, fences, rivers or even a pointing arm can act as leading lines. Your eye naturally follows them, so artists aim them at the part that matters most.",
+          "whyNot": "Hatching lines sit side by side to make shading. Grid lines divide up a picture to help with copying or measuring. Contour lines show the edges and surface of a form."
         },
         {
           "ask": "A picture that is wider than it is tall is in...?",
           "answer": "Landscape format",
-          "distractors": ["Portrait format", "Square format", "Round format"]
+          "distractors": ["Portrait format", "Square format", "Round format"],
+          "whyRight": "Landscape format takes its name from wide views of the countryside, which suit a wide page. Think of turning a sheet of paper on its side.",
+          "whyNot": "Portrait format is taller than it is wide, which suits a standing person or a face. A square has sides of equal length. A round picture has the same width and height, so it is not wider."
         }
       ]
     },
@@ -393,50 +505,68 @@
         {
           "ask": "Who painted the ceiling of the Sistine Chapel?",
           "answer": "Michelangelo",
-          "distractors": ["Leonardo da Vinci", "Raphael", "Botticelli"]
+          "distractors": ["Leonardo da Vinci", "Raphael", "Botticelli"],
+          "whyRight": "Michelangelo painted the ceiling in Rome for the Pope between 1508 and 1512, standing on high scaffolding. It includes the famous scene of two hands almost touching.",
+          "whyNot": "Botticelli did paint in the Sistine Chapel, but on its walls. Raphael painted rooms nearby and designed tapestries for the chapel. Leonardo painted 'The Last Supper' in Milan."
         },
         {
           "ask": "Who painted 'The Last Supper'?",
           "answer": "Leonardo da Vinci",
-          "distractors": ["Michelangelo", "Raphael", "Botticelli"]
+          "distractors": ["Michelangelo", "Raphael", "Botticelli"],
+          "whyRight": "Leonardo painted this scene on the wall of a dining hall in Milan in the 1490s. The lines of the room meet behind the head of Jesus, which makes him the focal point.",
+          "whyNot": "Michelangelo painted the Sistine Chapel ceiling. Raphael painted 'The School of Athens'. Botticelli painted 'The Birth of Venus'. They were all working in Italy during the Renaissance too."
         },
         {
           "ask": "Who painted 'The Birth of Venus'?",
           "answer": "Botticelli",
-          "distractors": ["Raphael", "Michelangelo", "Albrecht Dürer"]
+          "distractors": ["Raphael", "Michelangelo", "Albrecht Dürer"],
+          "whyRight": "Botticelli painted Venus, the Roman goddess of love, arriving at the shore on a giant shell. His flowing outlines and long, wavy hair are easy to recognise.",
+          "whyNot": "Raphael painted 'The School of Athens'. Michelangelo painted the Sistine Chapel ceiling. Dürer was a German artist, famous for detailed prints such as his rhinoceros."
         },
         {
           "ask": "Who painted 'The School of Athens'?",
           "answer": "Raphael",
-          "distractors": ["Botticelli", "Leonardo da Vinci", "Albrecht Dürer"]
+          "distractors": ["Botticelli", "Leonardo da Vinci", "Albrecht Dürer"],
+          "whyRight": "Raphael painted a crowd of ancient Greek thinkers in a grand hall in the Vatican, in Rome. The arches lead back to one vanishing point, between Plato and Aristotle.",
+          "whyNot": "Botticelli painted 'The Birth of Venus'. Leonardo painted 'The Last Supper'. Dürer was a German artist known for his detailed prints."
         },
         {
           "ask": "Which German artist made a famous woodcut of a rhinoceros?",
           "answer": "Albrecht Dürer",
           "distractors": ["Raphael", "Michelangelo", "Botticelli"],
-          "model": "rhinoceros"
+          "model": "rhinoceros",
+          "whyRight": "Dürer made this woodcut in 1515 without ever seeing a rhinoceros. He worked from a sketch and a description, which is why the animal seems to wear plates of armour.",
+          "whyNot": "Raphael, Michelangelo and Botticelli were all Italian, not German. They are best known for paintings and, in Michelangelo's case, sculpture as well."
         },
         {
           "ask": "In which country did the Renaissance begin?",
           "answer": "Italy",
-          "distractors": ["France", "England", "Spain"]
+          "distractors": ["France", "England", "Spain"],
+          "whyRight": "The Renaissance began in Italy, especially in Florence, in the 1300s and 1400s. Rich families paid for art, and the remains of ancient Rome were all around to inspire people.",
+          "whyNot": "France, England and Spain all had a Renaissance too, but later. The new ideas spread to them from Italy through travellers, artists and printed books."
         },
         {
           "ask": "What does the word 'Renaissance' mean?",
           "answer": "Rebirth",
-          "distractors": ["Painting", "Kingdom", "Darkness"]
+          "distractors": ["Painting", "Kingdom", "Darkness"],
+          "whyRight": "Renaissance is a French word meaning born again. People at the time were rediscovering the art and learning of ancient Greece and Rome, as if they had come back to life.",
+          "whyNot": "Painting was an important part of the period, but it is not what the word means. Kingdom is a land ruled by a king or queen. Darkness is almost the opposite of this time of fresh ideas."
         },
         {
           "ask": "In which city is Michelangelo's statue of David?",
           "answer": "Florence",
           "distractors": ["Paris", "London", "Athens"],
-          "model": "david-statue"
+          "model": "david-statue",
+          "whyRight": "David was made for Florence, the city where Michelangelo grew up. The original stands indoors in the Accademia Gallery, while a copy stands in the square where it was first shown.",
+          "whyNot": "Paris has the 'Mona Lisa'. London has a plaster copy of David in the V&A, so that is an easy mix-up. Athens is known for ancient Greek art, which inspired Michelangelo."
         },
         {
           "ask": "In which museum does the 'Mona Lisa' hang?",
           "answer": "The Louvre",
           "distractors": ["Tate Modern", "The Uffizi", "The Prado"],
-          "model": "mona-lisa"
+          "model": "mona-lisa",
+          "whyRight": "The 'Mona Lisa' hangs in the Louvre in Paris. Leonardo took the painting with him to France near the end of his life, and it later belonged to the French king.",
+          "whyNot": "Tate Modern in London shows modern art. The Uffizi in Florence holds works such as 'The Birth of Venus'. The Prado in Madrid has a very early copy, but not Leonardo's original."
         }
       ]
     },
@@ -455,48 +585,64 @@
           "ask": "Who designed St Paul's Cathedral in London?",
           "answer": "Christopher Wren",
           "distractors": ["Zaha Hadid", "Renzo Piano", "Antoni Gaudí"],
-          "model": "st-pauls-cathedral"
+          "model": "st-pauls-cathedral",
+          "whyRight": "Sir Christopher Wren designed the cathedral with its huge dome, and it was finished in about 1710. He was also in charge of rebuilding more than 50 other London churches.",
+          "whyNot": "Zaha Hadid designed the London Aquatics Centre. Renzo Piano designed The Shard. Antoni Gaudí designed the Sagrada Família in Barcelona. All of them lived long after Wren."
         },
         {
           "ask": "St Paul's Cathedral was rebuilt after which event?",
           "answer": "Great Fire of London",
           "distractors": ["The Plague", "World War Two", "The Gunpowder Plot"],
-          "model": "st-pauls-cathedral"
+          "model": "st-pauls-cathedral",
+          "whyRight": "The fire of 1666 burnt for days and destroyed the old cathedral along with thousands of houses. Wren was then asked to design a new one.",
+          "whyNot": "The Plague of 1665 killed people but did not damage buildings. The Gunpowder Plot of 1605 was stopped before anything exploded. Wren's cathedral was already standing in World War Two, and it survived the bombing."
         },
         {
           "ask": "Who designed the London Aquatics Centre for the 2012 Olympics?",
           "answer": "Zaha Hadid",
           "distractors": ["Christopher Wren", "Joseph Paxton", "Antoni Gaudí"],
-          "model": "london-aquatics-centre"
+          "model": "london-aquatics-centre",
+          "whyRight": "Zaha Hadid gave the pool building a sweeping roof that curves like a wave, which suits a place for swimming. Flowing shapes are typical of her work.",
+          "whyNot": "Christopher Wren designed St Paul's Cathedral in the 1600s. Joseph Paxton designed the Crystal Palace in the 1800s. Antoni Gaudí, who worked in Barcelona, died in 1926. None were alive in 2012."
         },
         {
           "ask": "Zaha Hadid was the first woman to win which architecture prize?",
           "answer": "Pritzker Prize",
-          "distractors": ["Turner Prize", "Nobel Prize", "Booker Prize"]
+          "distractors": ["Turner Prize", "Nobel Prize", "Booker Prize"],
+          "whyRight": "The Pritzker Prize is one of the highest awards in architecture. Zaha Hadid won it in 2004, 25 years after it was first given.",
+          "whyNot": "The Turner Prize is for artists. Nobel Prizes are for subjects such as science, literature and peace. The Booker Prize is for novels. None of them are for architecture."
         },
         {
           "ask": "Who designed the Sagrada Família in Barcelona?",
           "answer": "Antoni Gaudí",
           "distractors": ["Renzo Piano", "Zaha Hadid", "Christopher Wren"],
-          "model": "sagrada-familia"
+          "model": "sagrada-familia",
+          "whyRight": "Gaudí took over this church in 1883 and worked on it for the rest of his life. Its columns branch like trees, because he took many ideas from nature.",
+          "whyNot": "Renzo Piano designed The Shard. Zaha Hadid designed the London Aquatics Centre. Christopher Wren designed St Paul's Cathedral. None of them designed this Barcelona church."
         },
         {
           "ask": "Who designed The Shard in London?",
           "answer": "Renzo Piano",
           "distractors": ["Christopher Wren", "Antoni Gaudí", "Joseph Paxton"],
-          "model": "the-shard"
+          "model": "the-shard",
+          "whyRight": "The Italian architect Renzo Piano designed The Shard, which was completed in 2012. Its sloping glass sides rise to a point about 310 metres high, like a splinter of glass.",
+          "whyNot": "Christopher Wren, Joseph Paxton and Antoni Gaudí all died long before The Shard was planned. Paxton did design a famous glass building in London, but that was the Crystal Palace."
         },
         {
           "ask": "Who designed Fallingwater, a house built over a waterfall?",
           "answer": "Frank Lloyd Wright",
           "distractors": ["Joseph Paxton", "Renzo Piano", "Christopher Wren"],
-          "model": "fallingwater"
+          "model": "fallingwater",
+          "whyRight": "Frank Lloyd Wright designed Fallingwater in Pennsylvania, USA, in 1935. He believed buildings should belong to their surroundings, so its balconies stretch out over the stream.",
+          "whyNot": "Joseph Paxton designed the Crystal Palace. Renzo Piano designed The Shard. Christopher Wren designed St Paul's Cathedral. None of them are known for a house in an American forest."
         },
         {
           "ask": "Who designed the Crystal Palace for the Great Exhibition of 1851?",
           "answer": "Joseph Paxton",
           "distractors": ["Zaha Hadid", "Frank Lloyd Wright", "Antoni Gaudí"],
-          "model": "crystal-palace"
+          "model": "crystal-palace",
+          "whyRight": "Joseph Paxton had built large greenhouses, and he used the same ideas of iron and glass on a huge scale. The parts were made in factories, so it went up in only months.",
+          "whyNot": "Zaha Hadid and Frank Lloyd Wright were not born until after 1851. Antoni Gaudí was born in 1852, a year after the Great Exhibition, and he worked in Barcelona."
         }
       ]
     },
@@ -514,49 +660,67 @@
         {
           "ask": "Picasso's blocky faces seen from many sides: which movement?",
           "answer": "Cubism",
-          "distractors": ["Pop Art", "Surrealism", "Op Art"]
+          "distractors": ["Pop Art", "Surrealism", "Op Art"],
+          "whyRight": "Cubism breaks a subject into flat, angular shapes and shows several viewpoints at once. Picasso and Georges Braque developed it in Paris from about 1907.",
+          "whyNot": "Pop Art uses adverts, products and famous faces. Surrealism shows strange, dreamlike scenes. Op Art uses patterns that seem to move. None of them are based on showing many viewpoints."
         },
         {
           "ask": "Warhol's soup can pictures: which movement?",
           "answer": "Pop Art",
           "distractors": ["Cubism", "Impressionism", "Surrealism"],
-          "model": "soup-can"
+          "model": "soup-can",
+          "whyRight": "Pop is short for popular. Pop Art took everyday things from shops, adverts and magazines and treated them as art, just as Warhol did with soup cans.",
+          "whyNot": "Cubism breaks objects into many viewpoints, but Warhol's cans look like the real product. Impressionism is about changing light. Surrealism is about dreams."
         },
         {
           "ask": "Dalí's melting clocks: which movement?",
           "answer": "Surrealism",
           "distractors": ["Pop Art", "Op Art", "Impressionism"],
-          "model": "melting-clock"
+          "model": "melting-clock",
+          "whyRight": "Surrealism explores dreams and the imagination. Dalí painted ordinary clocks very realistically but made them soft and droopy, so they feel like something from a dream.",
+          "whyNot": "Pop Art uses adverts and products. Op Art uses patterns that trick the eye. Impressionism shows quick moments of real light. None of them aim to look like dreams."
         },
         {
           "ask": "Lichtenstein's comic-strip paintings: which movement?",
           "answer": "Pop Art",
-          "distractors": ["Surrealism", "Cubism", "Op Art"]
+          "distractors": ["Surrealism", "Cubism", "Op Art"],
+          "whyRight": "Comics are part of popular culture, which is what Pop Art is all about. Lichtenstein enlarged single pictures, with bold outlines, speech bubbles and printed dots.",
+          "whyNot": "Surrealism shows dreamlike scenes. Cubism shows many viewpoints at once. Op Art also uses bold shapes, but it aims to trick your eyes instead of telling a comic-strip story."
         },
         {
           "ask": "Riley's dizzy black-and-white stripes: which movement?",
           "answer": "Op Art",
-          "distractors": ["Pop Art", "Cubism", "Impressionism"]
+          "distractors": ["Pop Art", "Cubism", "Impressionism"],
+          "whyRight": "Op is short for optical, which means to do with sight. Riley's carefully spaced stripes confuse the eye, so a still picture seems to bend and shimmer.",
+          "whyNot": "Pop Art sounds similar, but it uses products and famous faces. Cubism breaks real objects into shapes. Impressionism uses soft dabs of colour to show light."
         },
         {
           "ask": "Monet's quick, light-filled outdoor scenes: which movement?",
           "answer": "Impressionism",
-          "distractors": ["Cubism", "Op Art", "Surrealism"]
+          "distractors": ["Cubism", "Op Art", "Surrealism"],
+          "whyRight": "Impressionists often painted outdoors, using quick strokes to catch the light before it changed. Monet's 'Impression, Sunrise' gave the movement its name.",
+          "whyNot": "Cubism uses flat, angular shapes. Op Art uses exact patterns that seem to move. Surrealism shows dreamlike scenes. None of them set out to catch real sunlight in a passing moment."
         },
         {
           "ask": "Kandinsky's shapes that show no real objects: which movement?",
           "answer": "Abstract art",
-          "distractors": ["Impressionism", "Pop Art", "Op Art"]
+          "distractors": ["Impressionism", "Pop Art", "Op Art"],
+          "whyRight": "Abstract art does not try to show real objects. Kandinsky used colour, line and shape on their own to express feelings, much as music does without words.",
+          "whyNot": "Impressionism shows real scenes in changing light. Pop Art shows products and famous people that you can recognise. Op Art can be abstract too, but its main aim is to trick the eye."
         },
         {
           "ask": "Magritte's man with an apple for a face: which movement?",
           "answer": "Surrealism",
-          "distractors": ["Impressionism", "Op Art", "Cubism"]
+          "distractors": ["Impressionism", "Op Art", "Cubism"],
+          "whyRight": "Magritte painted everyday things in impossible ways. A man in a bowler hat with an apple hiding his face looks real and dreamlike together, which is typical of Surrealism.",
+          "whyNot": "Impressionism shows real moments of light with quick strokes. Op Art uses patterns that seem to move. Cubism would break the man into angular shapes seen from several sides."
         },
         {
           "ask": "Braque's guitars broken into flat shapes: which movement?",
           "answer": "Cubism",
-          "distractors": ["Op Art", "Pop Art", "Impressionism"]
+          "distractors": ["Op Art", "Pop Art", "Impressionism"],
+          "whyRight": "Georges Braque worked closely with Picasso to develop Cubism. They split instruments and bottles into flat pieces, showing the front, side and inside in one picture.",
+          "whyNot": "Op Art uses exact patterns that trick the eye. Pop Art shows adverts and products clearly. Impressionism uses dabs of colour to show light. None of them break objects into viewpoints."
         }
       ]
     }

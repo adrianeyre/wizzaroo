@@ -15,7 +15,9 @@
             "highlight": "tropic-of-cancer"
           },
           "answer": "Tropic of Cancer",
-          "wrongAnswers": ["Tropic of Capricorn", "Equator", "Arctic Circle"]
+          "wrongAnswers": ["Tropic of Capricorn", "Equator", "Arctic Circle"],
+          "whyRight": "The Tropic of Cancer circles the Earth north of the Equator, at about 23.5° N. It marks the furthest north that the Sun can ever be directly overhead, which happens in June.",
+          "whyNot": "The Tropic of Capricorn is its partner, the same distance south of the Equator. The Equator itself runs round the middle at 0°. The Arctic Circle is much further north, at about 66.5° N."
         },
         {
           "ask": "Which line of latitude is glowing?",
@@ -23,7 +25,9 @@
             "highlight": "tropic-of-capricorn"
           },
           "answer": "Tropic of Capricorn",
-          "wrongAnswers": ["Tropic of Cancer", "Antarctic Circle", "Equator"]
+          "wrongAnswers": ["Tropic of Cancer", "Antarctic Circle", "Equator"],
+          "whyRight": "The Tropic of Capricorn circles the Earth south of the Equator, at about 23.5° S. It crosses southern Africa, Australia and South America.",
+          "whyNot": "The Tropic of Cancer is its partner, the same distance north of the Equator. The Antarctic Circle is much further south, at about 66.5° S. The Equator runs round the middle at 0°."
         },
         {
           "ask": "Which line of latitude is glowing?",
@@ -31,7 +35,9 @@
             "highlight": "arctic-circle"
           },
           "answer": "Arctic Circle",
-          "wrongAnswers": ["Antarctic Circle", "Tropic of Cancer", "Equator"]
+          "wrongAnswers": ["Antarctic Circle", "Tropic of Cancer", "Equator"],
+          "whyRight": "The Arctic Circle rings the top of the globe at about 66.5° N. Everywhere north of it has at least one day a year when the Sun never sets, and one when it never rises.",
+          "whyNot": "The Antarctic Circle is its partner at the other end of the globe. The Tropic of Cancer is much closer to the Equator, at about 23.5° N, and the Equator is at 0°."
         },
         {
           "ask": "Which line of latitude is glowing?",
@@ -39,7 +45,9 @@
             "highlight": "antarctic-circle"
           },
           "answer": "Antarctic Circle",
-          "wrongAnswers": ["Arctic Circle", "Tropic of Capricorn", "Equator"]
+          "wrongAnswers": ["Arctic Circle", "Tropic of Capricorn", "Equator"],
+          "whyRight": "The Antarctic Circle rings the bottom of the globe at about 66.5° S. Most of the frozen continent of Antarctica lies inside it.",
+          "whyNot": "The Arctic Circle is its partner near the North Pole. The Tropic of Capricorn is south of the Equator too, but only at about 23.5° S. The Equator runs round the middle at 0°."
         },
         {
           "ask": "Which line of latitude is glowing?",
@@ -51,7 +59,9 @@
             "Tropic of Cancer",
             "Tropic of Capricorn",
             "Arctic Circle"
-          ]
+          ],
+          "whyRight": "The Equator is the longest line of latitude because it goes round the widest part of the Earth. It is halfway between the poles and splits the globe into northern and southern hemispheres.",
+          "whyNot": "The Tropic of Cancer is about 23.5° north of it, and the Tropic of Capricorn is about 23.5° south of it. The Arctic Circle is much closer to the North Pole."
         },
         {
           "ask": "About what latitude is the glowing line?",
@@ -59,7 +69,9 @@
             "highlight": "equator"
           },
           "answer": "0°",
-          "wrongAnswers": ["23.5° N", "66.5° N", "90° N"]
+          "wrongAnswers": ["23.5° N", "66.5° N", "90° N"],
+          "whyRight": "The glowing line is the Equator. Latitude measures how far north or south of the Equator a place is, so the Equator itself has to be 0°.",
+          "whyNot": "23.5° N is the Tropic of Cancer and 66.5° N is the Arctic Circle. 90° N is not a line at all. It is the single point at the North Pole."
         },
         {
           "ask": "About what latitude is the glowing line?",
@@ -67,7 +79,9 @@
             "highlight": "tropic-of-cancer"
           },
           "answer": "23.5° N",
-          "wrongAnswers": ["23.5° S", "66.5° N", "0°"]
+          "wrongAnswers": ["23.5° S", "66.5° N", "0°"],
+          "whyRight": "The glowing line is the Tropic of Cancer. It is about 23.5 degrees north of the Equator, so its latitude is written 23.5° N.",
+          "whyNot": "23.5° S is the Tropic of Capricorn, the matching line south of the Equator. 66.5° N is the Arctic Circle. 0° is the Equator, where latitude starts."
         },
         {
           "ask": "About what latitude is the glowing line?",
@@ -75,7 +89,9 @@
             "highlight": "tropic-of-capricorn"
           },
           "answer": "23.5° S",
-          "wrongAnswers": ["23.5° N", "66.5° S", "90° S"]
+          "wrongAnswers": ["23.5° N", "66.5° S", "90° S"],
+          "whyRight": "The glowing line is the Tropic of Capricorn. It is about 23.5 degrees south of the Equator, so its latitude is written 23.5° S.",
+          "whyNot": "23.5° N is the Tropic of Cancer, the matching line north of the Equator. 66.5° S is the Antarctic Circle. 90° S is the South Pole, which is a point and not a line."
         },
         {
           "ask": "About what latitude is the glowing line?",
@@ -83,7 +99,9 @@
             "highlight": "arctic-circle"
           },
           "answer": "66.5° N",
-          "wrongAnswers": ["66.5° S", "23.5° N", "90° N"]
+          "wrongAnswers": ["66.5° S", "23.5° N", "90° N"],
+          "whyRight": "The glowing line is the Arctic Circle. It is about 66.5 degrees north of the Equator, which is much closer to the North Pole than to the Equator.",
+          "whyNot": "66.5° S is the Antarctic Circle, at the other end of the globe. 23.5° N is the Tropic of Cancer. 90° N is the North Pole itself, which is a point in the middle of the Arctic."
         },
         {
           "ask": "The pin is at the North Pole. What is its latitude?",
@@ -94,7 +112,9 @@
             }
           },
           "answer": "90° N",
-          "wrongAnswers": ["0°", "66.5° N", "90° S"]
+          "wrongAnswers": ["0°", "66.5° N", "90° S"],
+          "whyRight": "Latitude counts up from 0° at the Equator to 90° at each pole. The North Pole is as far north as you can go, so it is 90° N.",
+          "whyNot": "0° is the Equator. 66.5° N is the Arctic Circle, which is still some way from the pole. 90° S is the South Pole, at the opposite end of the Earth."
         },
         {
           "ask": "The pin is in Uganda. Which line of latitude passes through it?",
@@ -109,7 +129,9 @@
             "Tropic of Cancer",
             "Tropic of Capricorn",
             "Arctic Circle"
-          ]
+          ],
+          "whyRight": "Uganda is in East Africa, and the Equator runs through it at 0°. You can stand with one foot in the Northern Hemisphere and one in the Southern Hemisphere.",
+          "whyNot": "The Tropic of Cancer crosses Africa too, but much further north, through the Sahara. The Tropic of Capricorn crosses it in the far south. The Arctic Circle does not touch Africa."
         },
         {
           "ask": "Which of these continents does the glowing line NOT cross?",
@@ -117,7 +139,9 @@
             "highlight": "tropic-of-cancer"
           },
           "answer": "South America",
-          "wrongAnswers": ["Africa", "Asia", "North America"]
+          "wrongAnswers": ["Africa", "Asia", "North America"],
+          "whyRight": "The glowing line is the Tropic of Cancer, at about 23.5° N. The whole of South America lies further south than that, so the line passes above it.",
+          "whyNot": "The line crosses Africa through the Sahara, Asia through countries such as India and China, and North America through Mexico."
         }
       ]
     },
@@ -135,7 +159,9 @@
             "highlight": "prime-meridian"
           },
           "answer": "Prime Meridian",
-          "wrongAnswers": ["Equator", "Tropic of Cancer", "Arctic Circle"]
+          "wrongAnswers": ["Equator", "Tropic of Cancer", "Arctic Circle"],
+          "whyRight": "The Prime Meridian runs from the North Pole to the South Pole. Lines that run this way are called meridians, or lines of longitude.",
+          "whyNot": "The Equator, the Tropic of Cancer and the Arctic Circle are lines of latitude. They circle the globe from east to west and never touch the poles."
         },
         {
           "ask": "What is the longitude of the glowing line?",
@@ -143,7 +169,9 @@
             "highlight": "prime-meridian"
           },
           "answer": "0°",
-          "wrongAnswers": ["90° E", "90° W", "180°"]
+          "wrongAnswers": ["90° E", "90° W", "180°"],
+          "whyRight": "The glowing line is the Prime Meridian. Longitude is measured east and west from it, so it is the starting line and has a longitude of 0°.",
+          "whyNot": "90° E and 90° W are a quarter of the way round the globe on each side. 180° is the line on the exact opposite side of the Earth."
         },
         {
           "ask": "The glowing line passes through which part of London?",
@@ -151,7 +179,9 @@
             "highlight": "prime-meridian"
           },
           "answer": "Greenwich",
-          "wrongAnswers": ["Westminster", "Camden", "Wimbledon"]
+          "wrongAnswers": ["Westminster", "Camden", "Wimbledon"],
+          "whyRight": "The Prime Meridian passes through the Royal Observatory in Greenwich, in south-east London. In 1884 many countries agreed to measure longitude from there.",
+          "whyNot": "Westminster and Camden are in central and north London, and Wimbledon is in the south-west. All three lie a little to the west of the line."
         },
         {
           "ask": "The glowing line passes through the UK and which other country?",
@@ -159,7 +189,9 @@
             "highlight": "prime-meridian"
           },
           "answer": "France",
-          "wrongAnswers": ["Italy", "Germany", "Ireland"]
+          "wrongAnswers": ["Italy", "Germany", "Ireland"],
+          "whyRight": "After leaving the south coast of England, the Prime Meridian crosses the English Channel into France. It then carries on through Spain and into Africa.",
+          "whyNot": "Germany and Italy are both too far east for the line to touch them. Ireland is too far west."
         },
         {
           "ask": "Which half of the Earth is glowing?",
@@ -171,7 +203,9 @@
             "Western Hemisphere",
             "Northern Hemisphere",
             "Southern Hemisphere"
-          ]
+          ],
+          "whyRight": "The Eastern Hemisphere stretches from the Prime Meridian eastwards to 180°. It holds most of Africa and Asia, and all of Australia.",
+          "whyNot": "The Western Hemisphere is the other side of the Prime Meridian and holds the Americas. The Northern and Southern Hemispheres are split by the Equator, not by a meridian."
         },
         {
           "ask": "Which half of the Earth is glowing?",
@@ -183,7 +217,9 @@
             "Eastern Hemisphere",
             "Northern Hemisphere",
             "Southern Hemisphere"
-          ]
+          ],
+          "whyRight": "The Western Hemisphere stretches from the Prime Meridian westwards to 180°. North and South America are both inside it.",
+          "whyNot": "The Eastern Hemisphere is the other side of the Prime Meridian and holds most of Asia. The Northern and Southern Hemispheres are split by the Equator, not by a meridian."
         },
         {
           "ask": "The pin is at Greenwich. What is its longitude?",
@@ -194,7 +230,9 @@
             }
           },
           "answer": "0°",
-          "wrongAnswers": ["51° E", "90° W", "180°"]
+          "wrongAnswers": ["51° E", "90° W", "180°"],
+          "whyRight": "Greenwich is the place chosen for the Prime Meridian, the line from which all longitude is measured. That makes its longitude 0°.",
+          "whyNot": "51 is close to the latitude of Greenwich, which is about 51° N, so it is easy to mix the two up. 90° W is a quarter of the way round the globe, and 180° is on the opposite side."
         },
         {
           "ask": "About what longitude is the pin at Tokyo?",
@@ -205,7 +243,9 @@
             }
           },
           "answer": "140° E",
-          "wrongAnswers": ["140° W", "40° E", "35° W"]
+          "wrongAnswers": ["140° W", "40° E", "35° W"],
+          "whyRight": "Tokyo is in Japan, far to the east of the Prime Meridian. Its longitude is about 140 degrees east.",
+          "whyNot": "140° W is the same distance the other way, in the Pacific Ocean. 40° E is only as far as East Africa and the Middle East. 35° W is out in the Atlantic, and 35 is close to Tokyo's latitude."
         },
         {
           "ask": "About what longitude is the pin at New York?",
@@ -216,7 +256,9 @@
             }
           },
           "answer": "74° W",
-          "wrongAnswers": ["74° E", "41° W", "0°"]
+          "wrongAnswers": ["74° E", "41° W", "0°"],
+          "whyRight": "New York is on the east coast of the United States, west of the Prime Meridian. Its longitude is about 74 degrees west.",
+          "whyNot": "74° E is the same distance the other way, in Asia. 41 is close to New York's latitude, which is about 41° N, so 41° W mixes the two up. 0° is the Prime Meridian itself."
         },
         {
           "ask": "The pin is on the line opposite the Prime Meridian. What longitude is it?",
@@ -227,7 +269,9 @@
             }
           },
           "answer": "180°",
-          "wrongAnswers": ["0°", "90° E", "90° W"]
+          "wrongAnswers": ["0°", "90° E", "90° W"],
+          "whyRight": "The Earth is a full circle of 360°. Half of that is 180°, so the line exactly opposite the Prime Meridian is at 180°. East and west longitudes meet there.",
+          "whyNot": "0° is the Prime Meridian itself. 90° E and 90° W are only a quarter of the way round the globe, so they are halfway to the opposite side."
         },
         {
           "ask": "Which pair gives the position of the pin at Cairo?",
@@ -238,7 +282,9 @@
             }
           },
           "answer": "30° N, 31° E",
-          "wrongAnswers": ["30° S, 31° E", "30° N, 31° W", "30° S, 31° W"]
+          "wrongAnswers": ["30° S, 31° E", "30° N, 31° W", "30° S, 31° W"],
+          "whyRight": "Cairo is in Egypt, north of the Equator and east of the Prime Meridian. That makes its latitude 30° N and its longitude 31° E.",
+          "whyNot": "30° S would put it south of the Equator, near the southern end of Africa. 31° W would put it out in the Atlantic Ocean. The pair with both 30° S and 31° W has both directions the wrong way round."
         },
         {
           "ask": "Which pair gives the position of the pin at Rio de Janeiro?",
@@ -249,7 +295,9 @@
             }
           },
           "answer": "23° S, 43° W",
-          "wrongAnswers": ["23° N, 43° W", "23° S, 43° E", "43° S, 23° W"]
+          "wrongAnswers": ["23° N, 43° W", "23° S, 43° E", "43° S, 23° W"],
+          "whyRight": "Rio de Janeiro is in Brazil, south of the Equator and west of the Prime Meridian. That makes its latitude 23° S and its longitude 43° W.",
+          "whyNot": "23° N would put it north of the Equator, in the Atlantic Ocean. 43° E would put it near Madagascar. 43° S, 23° W swaps the two numbers. Latitude always comes first."
         }
       ]
     },
@@ -269,7 +317,9 @@
             "y": 45.7
           },
           "answer": "234457",
-          "wrongAnswers": ["457234", "244457", "234467"]
+          "wrongAnswers": ["457234", "244457", "234467"],
+          "whyRight": "The pin is past easting 23, about 4 tenths of the way to the next line, so the easting is 234. It is 7 tenths above northing 45, which gives 457. Together they make 234457.",
+          "whyNot": "457234 puts the northing first, but eastings always come first. 244457 starts from line 24, one whole square too far east. 234467 starts from line 46, one whole square too far north."
         },
         {
           "ask": "Eastings first, then northings: what is the pin's six-figure reference?",
@@ -279,7 +329,9 @@
             "y": 38.2
           },
           "answer": "126382",
-          "wrongAnswers": ["382126", "136382", "126372"]
+          "wrongAnswers": ["382126", "136382", "126372"],
+          "whyRight": "The pin is 6 tenths of the way past easting 12, which gives 126. It is 2 tenths above northing 38, which gives 382. Eastings first makes 126382.",
+          "whyNot": "382126 has the northing first, so the two halves are swapped. 136382 starts from line 13, one whole square too far east. 126372 starts from line 37, one whole square too far south."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -289,7 +341,9 @@
             "y": 17.8
           },
           "answer": "413178",
-          "wrongAnswers": ["178413", "418173", "403178"]
+          "wrongAnswers": ["178413", "418173", "403178"],
+          "whyRight": "The pin is 3 tenths of the way past easting 41, which gives 413. It is 8 tenths above northing 17, which gives 178. Together they make 413178.",
+          "whyNot": "178413 has the northing first. 418173 has the right square, but the tenths have swapped places. 403178 starts from line 40, one whole square too far west."
         },
         {
           "ask": "What is the six-figure grid reference of the red pin?",
@@ -299,7 +353,9 @@
             "y": 32.9
           },
           "answer": "305329",
-          "wrongAnswers": ["329305", "315329", "305339"]
+          "wrongAnswers": ["329305", "315329", "305339"],
+          "whyRight": "The pin is 5 tenths, or halfway, past easting 30, which gives 305. It is 9 tenths above northing 32, which gives 329. Together they make 305329.",
+          "whyNot": "329305 has the northing first. 315329 starts from line 31, one whole square too far east. 305339 starts from line 33. The pin is close to that line, but it is still below it."
         },
         {
           "ask": "Eastings first, then northings: what is the pin's six-figure reference?",
@@ -309,7 +365,9 @@
             "y": 61.4
           },
           "answer": "562614",
-          "wrongAnswers": ["614562", "572614", "562624"]
+          "wrongAnswers": ["614562", "572614", "562624"],
+          "whyRight": "The pin is 2 tenths of the way past easting 56, which gives 562. It is 4 tenths above northing 61, which gives 614. Eastings first makes 562614.",
+          "whyNot": "614562 has the northing first, so the two halves are swapped. 572614 starts from line 57, one whole square too far east. 562624 starts from line 62, one whole square too far north."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -319,7 +377,9 @@
             "y": 22.3
           },
           "answer": "078223",
-          "wrongAnswers": ["223078", "088223", "078213"]
+          "wrongAnswers": ["223078", "088223", "078213"],
+          "whyRight": "The pin is 8 tenths of the way past easting 07, which gives 078. The zero keeps the easting three digits long. It is 3 tenths above northing 22, which gives 223, so the reference is 078223.",
+          "whyNot": "223078 has the northing first. 088223 starts from line 08, one whole square too far east. 078213 starts from line 21, one whole square too far south."
         },
         {
           "ask": "What is the six-figure grid reference of the red pin?",
@@ -329,7 +389,9 @@
             "y": 53.1
           },
           "answer": "647531",
-          "wrongAnswers": ["531647", "657531", "647541"]
+          "wrongAnswers": ["531647", "657531", "647541"],
+          "whyRight": "The pin is 7 tenths of the way past easting 64, which gives 647. It is just 1 tenth above northing 53, which gives 531. Together they make 647531.",
+          "whyNot": "531647 has the northing first. 657531 starts from line 65, one whole square too far east. 647541 starts from line 54, one whole square too far north."
         },
         {
           "ask": "Eastings first, then northings: what is the pin's six-figure reference?",
@@ -339,7 +401,9 @@
             "y": 9.5
           },
           "answer": "189095",
-          "wrongAnswers": ["095189", "199095", "189085"]
+          "wrongAnswers": ["095189", "199095", "189085"],
+          "whyRight": "The pin is 9 tenths of the way past easting 18, which gives 189. It is 5 tenths above northing 09, which gives 095. The zero keeps the northing three digits long, so the reference is 189095.",
+          "whyNot": "095189 has the northing first. 199095 starts from line 19. The pin is close to that line, but has not reached it. 189085 starts from line 08, one whole square too far south."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -349,7 +413,9 @@
             "y": 72.6
           },
           "answer": "851726",
-          "wrongAnswers": ["726851", "861726", "851716"]
+          "wrongAnswers": ["726851", "861726", "851716"],
+          "whyRight": "The pin is just 1 tenth of the way past easting 85, which gives 851. It is 6 tenths above northing 72, which gives 726. Together they make 851726.",
+          "whyNot": "726851 has the northing first. 861726 starts from line 86, one whole square too far east. 851716 starts from line 71, one whole square too far south."
         },
         {
           "ask": "What is the six-figure grid reference of the red pin?",
@@ -359,7 +425,9 @@
             "y": 84.3
           },
           "answer": "477843",
-          "wrongAnswers": ["843477", "487843", "477833"]
+          "wrongAnswers": ["843477", "487843", "477833"],
+          "whyRight": "The pin is 7 tenths of the way past easting 47, which gives 477. It is 3 tenths above northing 84, which gives 843. Together they make 477843.",
+          "whyNot": "843477 has the northing first. 487843 starts from line 48, one whole square too far east. 477833 starts from line 83, one whole square too far south."
         },
         {
           "ask": "Eastings first, then northings: what is the pin's six-figure reference?",
@@ -369,7 +437,9 @@
             "y": 26.6
           },
           "answer": "333266",
-          "wrongAnswers": ["266333", "343266", "333256"]
+          "wrongAnswers": ["266333", "343266", "333256"],
+          "whyRight": "The pin is 3 tenths of the way past easting 33, which gives 333. It is 6 tenths above northing 26, which gives 266. Eastings first makes 333266.",
+          "whyNot": "266333 has the northing first, so the two halves are swapped. 343266 starts from line 34, one whole square too far east. 333256 starts from line 25, one whole square too far south."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -379,7 +449,9 @@
             "y": 90.8
           },
           "answer": "924908",
-          "wrongAnswers": ["908924", "914908", "924918"]
+          "wrongAnswers": ["908924", "914908", "924918"],
+          "whyRight": "The pin is 4 tenths of the way past easting 92, which gives 924. It is 8 tenths above northing 90, which gives 908. Together they make 924908.",
+          "whyNot": "908924 has the northing first. 914908 starts from line 91, one whole square too far west. 924918 starts from line 91 up the side, one whole square too far north."
         }
       ]
     },
@@ -400,7 +472,9 @@
             }
           },
           "answer": "Mount Everest",
-          "wrongAnswers": ["K2", "Kilimanjaro", "Mont Blanc"]
+          "wrongAnswers": ["K2", "Kilimanjaro", "Mont Blanc"],
+          "whyRight": "Mount Everest is in the Himalayas, on the border of Nepal and China. It is about 8,849 metres above sea level, higher than any other mountain on Earth.",
+          "whyNot": "K2 is the second highest, at 8,611 metres, and is further west on the border of Pakistan and China. Kilimanjaro is the highest in Africa. Mont Blanc is the highest in the Alps."
         },
         {
           "ask": "The pin marks Africa's highest mountain. Which is it?",
@@ -411,7 +485,9 @@
             }
           },
           "answer": "Kilimanjaro",
-          "wrongAnswers": ["Aconcagua", "Ben Nevis", "Mont Blanc"]
+          "wrongAnswers": ["Aconcagua", "Ben Nevis", "Mont Blanc"],
+          "whyRight": "Kilimanjaro is an old volcano in Tanzania, in East Africa. It is 5,895 metres high, so there is ice at the top even though it is close to the Equator.",
+          "whyNot": "Aconcagua is the highest mountain in South America. Ben Nevis is the highest in the UK. Mont Blanc is the highest in the Alps, in Europe."
         },
         {
           "ask": "The pin is on the highest peak in South America. Which is it?",
@@ -422,7 +498,9 @@
             }
           },
           "answer": "Aconcagua",
-          "wrongAnswers": ["Kilimanjaro", "Denali", "Mount Fuji"]
+          "wrongAnswers": ["Kilimanjaro", "Denali", "Mount Fuji"],
+          "whyRight": "Aconcagua is in the Andes, in Argentina near the border with Chile. At about 6,961 metres, it is the highest mountain outside Asia.",
+          "whyNot": "Kilimanjaro is the highest mountain in Africa. Denali is the highest in North America. Mount Fuji is the highest in Japan, which is in Asia."
         },
         {
           "ask": "The pin marks North America's highest mountain. Which is it?",
@@ -433,7 +511,9 @@
             }
           },
           "answer": "Denali",
-          "wrongAnswers": ["Aconcagua", "Mount Everest", "Mount Elbrus"]
+          "wrongAnswers": ["Aconcagua", "Mount Everest", "Mount Elbrus"],
+          "whyRight": "Denali is in Alaska, a part of the United States in the far north-west of North America. It is about 6,190 metres high. It is also known as Mount McKinley.",
+          "whyNot": "Aconcagua is the highest mountain in South America. Mount Everest is in Asia, and is the highest in the world. Mount Elbrus is in Russia, and is the highest in Europe."
         },
         {
           "ask": "The pin is on the highest mountain in the Alps. Which is it?",
@@ -444,7 +524,9 @@
             }
           },
           "answer": "Mont Blanc",
-          "wrongAnswers": ["Kilimanjaro", "Mount Fuji", "Ben Nevis"]
+          "wrongAnswers": ["Kilimanjaro", "Mount Fuji", "Ben Nevis"],
+          "whyRight": "Mont Blanc stands on the border of France and Italy and is about 4,806 metres high. Its name is French for white mountain, because snow covers the top all year.",
+          "whyNot": "Kilimanjaro is in Tanzania, in Africa. Mount Fuji is in Japan. Ben Nevis is in Scotland and is less than a third as high as Mont Blanc."
         },
         {
           "ask": "The pin is on Japan's highest mountain, a volcano. Which is it?",
@@ -455,7 +537,9 @@
             }
           },
           "answer": "Mount Fuji",
-          "wrongAnswers": ["Mount Everest", "Mont Blanc", "Kilimanjaro"]
+          "wrongAnswers": ["Mount Everest", "Mont Blanc", "Kilimanjaro"],
+          "whyRight": "Mount Fuji is on Honshu, Japan's largest island, not far from Tokyo. It is 3,776 metres high and is famous for its smooth cone shape, built by layers of lava and ash.",
+          "whyNot": "Mount Everest is in the Himalayas and is not a volcano. Mont Blanc is in the Alps, and is not a volcano either. Kilimanjaro is a volcano, but it is in Tanzania, in Africa."
         },
         {
           "ask": "The pin marks the UK's highest mountain. Which is it?",
@@ -470,7 +554,9 @@
             "Scafell Pike",
             "Yr Wyddfa (Snowdon)",
             "Slieve Donard"
-          ]
+          ],
+          "whyRight": "Ben Nevis is in the Scottish Highlands, near Fort William. It is 1,345 metres above sea level.",
+          "whyNot": "Scafell Pike is the highest mountain in England, at 978 metres. Yr Wyddfa is the highest in Wales, at 1,085 metres. Slieve Donard is the highest in Northern Ireland, at about 850 metres."
         },
         {
           "ask": "Which mountain range is this summit part of?",
@@ -481,7 +567,9 @@
             }
           },
           "answer": "Himalayas",
-          "wrongAnswers": ["Andes", "Alps", "Rocky Mountains"]
+          "wrongAnswers": ["Andes", "Alps", "Rocky Mountains"],
+          "whyRight": "The pin is on Mount Everest, which is part of the Himalayas in Asia. This range formed when two of the Earth's plates pushed into each other and crumpled the land upwards.",
+          "whyNot": "The Andes are in South America. The Alps are in Europe, and stretch across countries such as France, Switzerland and Austria. The Rocky Mountains are in North America."
         },
         {
           "ask": "Which mountain range is this summit part of?",
@@ -492,7 +580,9 @@
             }
           },
           "answer": "Andes",
-          "wrongAnswers": ["Himalayas", "Alps", "Atlas Mountains"]
+          "wrongAnswers": ["Himalayas", "Alps", "Atlas Mountains"],
+          "whyRight": "The pin is on Aconcagua, which is part of the Andes. They run all the way down the west side of South America and are the longest mountain range on land.",
+          "whyNot": "The Himalayas are in Asia and include Mount Everest. The Alps are in Europe. The Atlas Mountains are in north-west Africa."
         },
         {
           "ask": "The pin is in the long range running down western North America. Which?",
@@ -503,7 +593,9 @@
             }
           },
           "answer": "Rocky Mountains",
-          "wrongAnswers": ["Andes", "Himalayas", "Alps"]
+          "wrongAnswers": ["Andes", "Himalayas", "Alps"],
+          "whyRight": "The Rocky Mountains stretch for thousands of kilometres through Canada and the western United States. The pin is on their highest peak, Mount Elbert in Colorado.",
+          "whyNot": "The Andes are a long western range too, but they are in South America. The Himalayas are in Asia. The Alps are in Europe."
         },
         {
           "ask": "About how high is the summit at the pin?",
@@ -514,7 +606,9 @@
             }
           },
           "answer": "8,849 m",
-          "wrongAnswers": ["4,806 m", "5,895 m", "1,345 m"]
+          "wrongAnswers": ["4,806 m", "5,895 m", "1,345 m"],
+          "whyRight": "The pin is on Mount Everest, the highest mountain in the world. A survey by China and Nepal in 2020 gave its height as about 8,849 metres above sea level.",
+          "whyNot": "4,806 m is the height of Mont Blanc, in the Alps. 5,895 m is Kilimanjaro, in Africa. 1,345 m is Ben Nevis, in Scotland, so Everest is more than six times as high."
         },
         {
           "ask": "Which country is the summit at the pin in?",
@@ -525,7 +619,9 @@
             }
           },
           "answer": "Tanzania",
-          "wrongAnswers": ["Nigeria", "Egypt", "South Africa"]
+          "wrongAnswers": ["Nigeria", "Egypt", "South Africa"],
+          "whyRight": "The pin is on Kilimanjaro, Africa's highest mountain. It stands in the north of Tanzania, close to the border with Kenya.",
+          "whyNot": "Nigeria is in West Africa and Egypt is in the north-east corner of the continent. South Africa is at the southern tip. None of them is in East Africa, where the pin is."
         }
       ]
     },
@@ -543,7 +639,9 @@
             "resource": "iron-ore"
           },
           "answer": "Iron ore",
-          "wrongAnswers": ["Coal", "Copper", "Gold"]
+          "wrongAnswers": ["Coal", "Copper", "Gold"],
+          "whyRight": "Iron ore is a reddish-brown rock with iron locked inside it. Its rusty colour comes from the iron, and the rock has to be heated in a furnace to get the metal out.",
+          "whyNot": "Coal is a black rock that is burned as a fuel. Copper is an orange-brown metal that can turn green in the air. Gold is a shiny yellow metal."
         },
         {
           "ask": "What natural resource is in this crate?",
@@ -551,7 +649,9 @@
             "resource": "copper"
           },
           "answer": "Copper",
-          "wrongAnswers": ["Iron ore", "Gold", "Coal"]
+          "wrongAnswers": ["Iron ore", "Gold", "Coal"],
+          "whyRight": "Copper is a metal with an orange-brown shine. It can turn green when it has been out in the air for a long time.",
+          "whyNot": "Iron ore is a rusty red-brown rock, not a shiny orange metal. Gold is bright yellow and never turns green or rusts. Coal is a black rock that is burned as a fuel."
         },
         {
           "ask": "Which precious metal is in this crate?",
@@ -559,7 +659,9 @@
             "resource": "gold"
           },
           "answer": "Gold",
-          "wrongAnswers": ["Copper", "Iron", "Tin"]
+          "wrongAnswers": ["Copper", "Iron", "Tin"],
+          "whyRight": "Gold is a shiny yellow metal that never rusts. It is called precious because it is rare and beautiful, so people pay a lot for it.",
+          "whyNot": "Copper is orange-brown and much more common. Iron is grey and goes rusty. Tin is a silvery metal that was used to coat food cans."
         },
         {
           "ask": "What is this metal mostly used to make?",
@@ -567,7 +669,9 @@
             "resource": "copper"
           },
           "answer": "Electric wires",
-          "wrongAnswers": ["Writing paper", "T-shirts", "Chocolate bars"]
+          "wrongAnswers": ["Writing paper", "T-shirts", "Chocolate bars"],
+          "whyRight": "This metal is copper. Electricity flows through it very easily, and it can be pulled into long, thin wires that bend without snapping.",
+          "whyNot": "Writing paper is made from wood. T-shirts are usually made from cotton. Chocolate bars are made from cocoa beans. All of those come from plants, not from metal."
         },
         {
           "ask": "Which country mines the most of this metal?",
@@ -575,7 +679,9 @@
             "resource": "copper"
           },
           "answer": "Chile",
-          "wrongAnswers": ["Iceland", "United Kingdom", "Egypt"]
+          "wrongAnswers": ["Iceland", "United Kingdom", "Egypt"],
+          "whyRight": "This metal is copper. Chile has enormous copper mines in its northern desert and mountains, and it mines about a quarter of the world's copper.",
+          "whyNot": "Iceland is known for its volcanoes and hot springs, not for copper. The United Kingdom had copper mines long ago, mostly in Cornwall and Wales, but they have closed. Egypt mines very little."
         },
         {
           "ask": "What is this resource mainly used to make?",
@@ -583,7 +689,9 @@
             "resource": "iron-ore"
           },
           "answer": "Steel",
-          "wrongAnswers": ["Glass", "Plastic", "Paper"]
+          "wrongAnswers": ["Glass", "Plastic", "Paper"],
+          "whyRight": "This resource is iron ore. The iron is taken out of the rock and mixed with a little carbon to make steel, a very strong metal used for buildings, cars and ships.",
+          "whyNot": "Glass is made by melting sand. Most plastic is made from oil. Paper is made from wood."
         },
         {
           "ask": "Which country mines the most of this resource?",
@@ -591,7 +699,9 @@
             "resource": "iron-ore"
           },
           "answer": "Australia",
-          "wrongAnswers": ["Iceland", "Ireland", "Fiji"]
+          "wrongAnswers": ["Iceland", "Ireland", "Fiji"],
+          "whyRight": "This resource is iron ore. Australia has huge amounts of it in the red, rusty rocks of its north-west, and ships carry much of it to China.",
+          "whyNot": "Iceland and Fiji are small volcanic islands without large iron ore mines. Ireland is known more for farming than for mining iron."
         },
         {
           "ask": "What natural resource is in this crate?",
@@ -599,7 +709,9 @@
             "resource": "timber"
           },
           "answer": "Timber",
-          "wrongAnswers": ["Coal", "Cotton", "Iron ore"]
+          "wrongAnswers": ["Coal", "Cotton", "Iron ore"],
+          "whyRight": "Timber is wood that has been cut from trees so that it can be used for things like houses, furniture and paper. You can see the logs in the crate.",
+          "whyNot": "Coal is a black rock used as fuel. Cotton is a soft, white fluff from a plant. Iron ore is a rusty red rock that holds metal."
         },
         {
           "ask": "What sort of resource is this, if new trees are planted?",
@@ -607,7 +719,9 @@
             "resource": "timber"
           },
           "answer": "Renewable resource",
-          "wrongAnswers": ["Fossil fuel", "Metal ore", "Nuclear fuel"]
+          "wrongAnswers": ["Fossil fuel", "Metal ore", "Nuclear fuel"],
+          "whyRight": "Renewable means it can be replaced. If new trees are planted when old ones are cut down, more timber will grow, so it need not run out.",
+          "whyNot": "Fossil fuels, such as coal, take millions of years to form. Metal ores are rocks, and they do not grow back. Nuclear fuel is made from uranium, which is a metal dug from the ground."
         },
         {
           "ask": "Which vital natural resource is in this crate?",
@@ -615,7 +729,9 @@
             "resource": "fresh-water"
           },
           "answer": "Fresh water",
-          "wrongAnswers": ["Oil", "Natural gas", "Iron ore"]
+          "wrongAnswers": ["Oil", "Natural gas", "Iron ore"],
+          "whyRight": "This is fresh water, which has very little salt in it. It is vital because people, animals and crops cannot live without it.",
+          "whyNot": "Oil is a thick, dark liquid used to make fuel. Natural gas is an invisible fuel. Iron ore is a rock. They are useful, but we do not need to drink them to stay alive."
         },
         {
           "ask": "About how much of all the water on Earth is fresh water?",
@@ -623,7 +739,9 @@
             "resource": "fresh-water"
           },
           "answer": "About 3%",
-          "wrongAnswers": ["About 50%", "About 75%", "About 97%"]
+          "wrongAnswers": ["About 50%", "About 75%", "About 97%"],
+          "whyRight": "Nearly all of the Earth's water is salty and in the oceans. Only about 3% is fresh, and most of that is frozen in ice or hidden underground.",
+          "whyNot": "About 97% is the share that is salty, so that number is the other way round. About 75% is close to how much of the Earth's surface is covered by water. Even 50% is far too much."
         },
         {
           "ask": "This crop is grown to make what?",
@@ -631,7 +749,9 @@
             "resource": "cotton"
           },
           "answer": "Clothes and fabric",
-          "wrongAnswers": ["Chocolate", "Steel", "Plastic bottles"]
+          "wrongAnswers": ["Chocolate", "Steel", "Plastic bottles"],
+          "whyRight": "This crop is cotton. The fluffy white fibres are spun into thread and then woven into fabric for things like T-shirts, jeans and sheets.",
+          "whyNot": "Chocolate is made from cocoa beans. Steel is made from iron ore. Plastic bottles are made from oil."
         },
         {
           "ask": "Which resource from the ocean is in this crate?",
@@ -639,7 +759,9 @@
             "resource": "fish"
           },
           "answer": "Fish",
-          "wrongAnswers": ["Timber", "Cotton", "Copper"]
+          "wrongAnswers": ["Timber", "Cotton", "Copper"],
+          "whyRight": "Fish are a natural resource from the sea. They can replace themselves by breeding, but only if people do not catch too many of them.",
+          "whyNot": "Timber comes from trees in forests. Cotton comes from a plant grown in fields. Copper is a metal that is mined from rocks."
         }
       ]
     },
@@ -657,7 +779,9 @@
             "resource": "cocoa"
           },
           "answer": "Cocoa beans",
-          "wrongAnswers": ["Coffee beans", "Tea leaves", "Rice"]
+          "wrongAnswers": ["Coffee beans", "Tea leaves", "Rice"],
+          "whyRight": "Cocoa beans are the seeds of the cacao tree. They grow inside large pods, which hang from the tree's trunk and branches in hot, wet places.",
+          "whyNot": "Coffee beans are smaller, with a groove down one side, and grow inside red fruits. Tea leaves are picked from bushes. Rice is a small, pale grain that grows in flooded fields."
         },
         {
           "ask": "Which country grows the most of this crop?",
@@ -665,7 +789,9 @@
             "resource": "cocoa"
           },
           "answer": "Côte d'Ivoire",
-          "wrongAnswers": ["Canada", "Norway", "Mongolia"]
+          "wrongAnswers": ["Canada", "Norway", "Mongolia"],
+          "whyRight": "This crop is cocoa. It needs a hot, wet climate all year, and Côte d'Ivoire in West Africa grows more than a third of the world's supply.",
+          "whyNot": "Canada, Norway and Mongolia all have long, freezing winters. Cocoa trees are tropical plants and could not survive outdoors there."
         },
         {
           "ask": "This crop is the main ingredient of which food?",
@@ -673,7 +799,9 @@
             "resource": "cocoa"
           },
           "answer": "Chocolate",
-          "wrongAnswers": ["Bread", "Cheese", "Pasta"]
+          "wrongAnswers": ["Bread", "Cheese", "Pasta"],
+          "whyRight": "This crop is cocoa. The beans are dried, roasted and ground up, and then mixed with sugar, and often milk, to make chocolate.",
+          "whyNot": "Bread and pasta are both made from wheat. Cheese is made from milk."
         },
         {
           "ask": "Which food crop is in this crate?",
@@ -681,7 +809,9 @@
             "resource": "coffee"
           },
           "answer": "Coffee beans",
-          "wrongAnswers": ["Cocoa beans", "Rice", "Wheat"]
+          "wrongAnswers": ["Cocoa beans", "Rice", "Wheat"],
+          "whyRight": "Coffee beans are the seeds found inside the red fruits of the coffee plant. Roasting them turns them dark brown and gives coffee its strong smell.",
+          "whyNot": "Cocoa beans are larger and come from big pods. Rice and wheat are both pale grains. Rice grows in flooded fields, and wheat grows in drier ones."
         },
         {
           "ask": "Which country grows the most of this crop?",
@@ -689,7 +819,9 @@
             "resource": "coffee"
           },
           "answer": "Brazil",
-          "wrongAnswers": ["Iceland", "United Kingdom", "Canada"]
+          "wrongAnswers": ["Iceland", "United Kingdom", "Canada"],
+          "whyRight": "This crop is coffee. Brazil has large areas with a warm climate and the right mix of rain and dry weather, so it grows about a third of the world's coffee.",
+          "whyNot": "Iceland, the United Kingdom and Canada are all too cold. Frost kills coffee plants, so farmers cannot grow them outdoors there."
         },
         {
           "ask": "Which country exports the most of this fruit?",
@@ -697,7 +829,9 @@
             "resource": "bananas"
           },
           "answer": "Ecuador",
-          "wrongAnswers": ["Iceland", "Norway", "Finland"]
+          "wrongAnswers": ["Iceland", "Norway", "Finland"],
+          "whyRight": "This fruit is the banana. Export means to sell to other countries. Ecuador is hot and wet, and it sells more bananas abroad than any other country.",
+          "whyNot": "Iceland, Norway and Finland are all in the cold north of the world. Banana plants need warm weather all year, so these countries have to buy their bananas from elsewhere."
         },
         {
           "ask": "Why does the UK import this fruit instead of growing it?",
@@ -709,7 +843,9 @@
             "The UK has no farms",
             "It is banned in the UK",
             "UK soil is too salty"
-          ]
+          ],
+          "whyRight": "Import means to buy from other countries. Banana plants need heat all year, and UK winters are far too cold for them, so it makes sense to ship the fruit in.",
+          "whyNot": "The UK has plenty of farms, but they grow crops that suit a cooler climate. Growing bananas is not against the law. Most UK soil is not salty either, because rain keeps it fresh."
         },
         {
           "ask": "Which food crop is in this crate?",
@@ -717,7 +853,9 @@
             "resource": "tea"
           },
           "answer": "Tea",
-          "wrongAnswers": ["Coffee", "Cocoa", "Wheat"]
+          "wrongAnswers": ["Coffee", "Cocoa", "Wheat"],
+          "whyRight": "Tea is made from the young leaves of a bush. The leaves are picked, dried and then soaked in hot water to make the drink.",
+          "whyNot": "Coffee is made from roasted seeds. Cocoa is made from beans that grow in large pods. Wheat is a grain from a kind of grass."
         },
         {
           "ask": "Which country grows the most of this crop?",
@@ -725,7 +863,9 @@
             "resource": "tea"
           },
           "answer": "China",
-          "wrongAnswers": ["Iceland", "Canada", "Egypt"]
+          "wrongAnswers": ["Iceland", "Canada", "Egypt"],
+          "whyRight": "This crop is tea. China was the first place to grow it, thousands of years ago, and its warm, rainy hills still produce more than any other country.",
+          "whyNot": "Iceland and Canada are too cold for large tea farms. Egypt is mostly desert, and tea bushes need plenty of rain."
         },
         {
           "ask": "Which two countries grow the most of this crop?",
@@ -737,7 +877,9 @@
             "UK and Ireland",
             "Canada and Norway",
             "Iceland and Finland"
-          ]
+          ],
+          "whyRight": "This crop is rice. It grows best in warm places with a lot of water, often in flooded fields called paddies. China and India have those conditions and huge numbers of people to feed.",
+          "whyNot": "The UK, Ireland, Canada, Norway, Iceland and Finland all have summers that are too cool or too short for growing large amounts of rice."
         },
         {
           "ask": "Which food crop is in this crate?",
@@ -745,7 +887,9 @@
             "resource": "wheat"
           },
           "answer": "Wheat",
-          "wrongAnswers": ["Rice", "Cotton", "Tea"]
+          "wrongAnswers": ["Rice", "Cotton", "Tea"],
+          "whyRight": "Wheat is a kind of grass with golden ears full of grains. It grows well in places with mild summers, including the east of England.",
+          "whyNot": "Rice is a grain too, but it usually grows in flooded fields. Cotton is a fluffy white fibre used for cloth. Tea is made from leaves."
         },
         {
           "ask": "This crop is ground into flour to make which food?",
@@ -753,7 +897,9 @@
             "resource": "wheat"
           },
           "answer": "Bread",
-          "wrongAnswers": ["Chocolate", "Butter", "Cheese"]
+          "wrongAnswers": ["Chocolate", "Butter", "Cheese"],
+          "whyRight": "This crop is wheat. Its grains are ground into flour, which is mixed with water and usually yeast to make dough, and then baked.",
+          "whyNot": "Chocolate is made from cocoa beans. Butter and cheese are both made from milk, which comes from animals and not from a crop."
         },
         {
           "ask": "Bananas travel a long way to the UK. What do food miles measure?",
@@ -765,7 +911,9 @@
             "How heavy food is",
             "Calories in food",
             "The price of food"
-          ]
+          ],
+          "whyRight": "Food miles are the distance food travels from where it is grown to where it is eaten. Transport burns fuel, so people often count food miles when they think about the environment.",
+          "whyNot": "Weight is measured in grams and kilograms. Energy in food is measured in calories. Price is measured in money. None of those tells you how far the food has come."
         }
       ]
     },
@@ -810,7 +958,9 @@
             ]
           },
           "answer": "November",
-          "wrongAnswers": ["January", "March", "July"]
+          "wrongAnswers": ["January", "March", "July"],
+          "whyRight": "The wettest month has the tallest tower. November reaches 60 mm, which is more than any other month shown.",
+          "whyNot": "January is close behind with 56 mm. July has 45 mm. March has only 41 mm, which makes it the driest month on the graph."
         },
         {
           "ask": "Which month on this graph is the driest?",
@@ -845,7 +995,9 @@
             ]
           },
           "answer": "March",
-          "wrongAnswers": ["January", "September", "November"]
+          "wrongAnswers": ["January", "September", "November"],
+          "whyRight": "The driest month has the shortest tower. March has only 41 mm of rain, less than any other month shown.",
+          "whyNot": "January has 56 mm, September has 50 mm and November has 60 mm. November is actually the wettest month on the graph."
         },
         {
           "ask": "How much more rain falls in November than in March?",
@@ -880,7 +1032,9 @@
             ]
           },
           "answer": "19 mm",
-          "wrongAnswers": ["15 mm", "20 mm", "9 mm"]
+          "wrongAnswers": ["15 mm", "20 mm", "9 mm"],
+          "whyRight": "Read both towers and find the difference. November has 60 mm and March has 41 mm, and 60 take away 41 is 19 mm.",
+          "whyNot": "15 mm is the difference between November and July, which had 45 mm. 20 mm is what you get if you round 41 down to 40. 9 mm loses a ten in the subtraction."
         },
         {
           "ask": "Which month on this graph is the warmest?",
@@ -915,7 +1069,9 @@
             ]
           },
           "answer": "July",
-          "wrongAnswers": ["May", "September", "January"]
+          "wrongAnswers": ["May", "September", "January"],
+          "whyRight": "The warmest month has the tallest tower on a temperature graph. July reaches 19 °C, because it is the middle of summer in the UK.",
+          "whyNot": "September is 16 °C and May is 14 °C, so both are milder. January is only 5 °C, which makes it the coldest month on the graph."
         },
         {
           "ask": "What is the temperature range: warmest month minus coldest?",
@@ -950,7 +1106,9 @@
             ]
           },
           "answer": "14 °C",
-          "wrongAnswers": ["19 °C", "5 °C", "11 °C"]
+          "wrongAnswers": ["19 °C", "5 °C", "11 °C"],
+          "whyRight": "The range is the gap between the highest and lowest values. July is 19 °C and January is 5 °C, and 19 take away 5 is 14 °C.",
+          "whyNot": "19 °C is just the warmest month, and 5 °C is just the coldest. 11 °C is the gap between July and March, which was 8 °C, but March is not the coldest month."
         },
         {
           "ask": "What does this graph show about the temperature in Manaus?",
@@ -989,7 +1147,9 @@
             "Cold all year round",
             "Below freezing in July",
             "Hot summer, icy winter"
-          ]
+          ],
+          "whyRight": "Every tower is between 26 °C and 28 °C, so the temperature hardly changes. Manaus is very near the Equator, where the Sun is strong in every month.",
+          "whyNot": "It is never cold, because the lowest value is 26 °C. July is 27 °C, which is far above freezing. There is no icy winter either, because the towers are almost the same height."
         },
         {
           "ask": "Which month on this graph is the wettest?",
@@ -1024,7 +1184,9 @@
             ]
           },
           "answer": "March",
-          "wrongAnswers": ["January", "July", "November"]
+          "wrongAnswers": ["January", "July", "November"],
+          "whyRight": "The wettest month has the tallest tower. March has 320 mm, which is in the middle of the rainy season in Manaus.",
+          "whyNot": "January has 260 mm and November has 180 mm, so both are wet but not as wet as March. July has only 90 mm, because it is in the drier season."
         },
         {
           "ask": "Which month on this graph is the driest?",
@@ -1059,7 +1221,9 @@
             ]
           },
           "answer": "September",
-          "wrongAnswers": ["July", "November", "January"]
+          "wrongAnswers": ["July", "November", "January"],
+          "whyRight": "The driest month has the shortest tower. September has 80 mm, which is less than any other month shown.",
+          "whyNot": "July is very close, with 90 mm, so it is worth reading the scale with care. November has 180 mm and January has 260 mm, so both are much wetter."
         },
         {
           "ask": "How much more rain falls in March than in July?",
@@ -1094,7 +1258,9 @@
             ]
           },
           "answer": "230 mm",
-          "wrongAnswers": ["320 mm", "90 mm", "200 mm"]
+          "wrongAnswers": ["320 mm", "90 mm", "200 mm"],
+          "whyRight": "Read both towers and find the difference. March has 320 mm and July has 90 mm, and 320 take away 90 is 230 mm.",
+          "whyNot": "320 mm is just March's rainfall, and 90 mm is just July's. 200 mm is too small, because 90 add 200 only reaches 290."
         },
         {
           "ask": "Cairo gets almost no rain. Which biome is Cairo in?",
@@ -1129,7 +1295,9 @@
             ]
           },
           "answer": "Desert",
-          "wrongAnswers": ["Rainforest", "Tundra", "Taiga"]
+          "wrongAnswers": ["Rainforest", "Tundra", "Taiga"],
+          "whyRight": "A desert is a place that gets less than about 250 mm of rain in a year. Cairo gets just a few millimetres a month, and it lies on the edge of the Sahara.",
+          "whyNot": "Rainforests need heavy rain, often more than 2,000 mm a year. Tundra is cold, treeless land near the Arctic. Taiga is a cold northern forest of conifers."
         },
         {
           "ask": "Which month on this graph is the warmest?",
@@ -1164,7 +1332,9 @@
             ]
           },
           "answer": "January",
-          "wrongAnswers": ["July", "May", "September"]
+          "wrongAnswers": ["July", "May", "September"],
+          "whyRight": "The warmest month has the tallest tower. January reaches 23 °C, because Sydney is in the Southern Hemisphere, where January is in the summer.",
+          "whyNot": "July would be right for the UK, but in Sydney it is winter and only 13 °C. May and September are both 16 °C, because they fall in autumn and spring there."
         },
         {
           "ask": "Why is July the coldest month in Sydney?",
@@ -1203,7 +1373,9 @@
             "It is summer there",
             "It is spring there",
             "It is autumn there"
-          ]
+          ],
+          "whyRight": "Sydney is in the Southern Hemisphere, which tilts away from the Sun in July. The Sun is lower and the days are shorter, so it is winter.",
+          "whyNot": "In July it is summer in the Northern Hemisphere, where the UK is, so the seasons are swapped. In Sydney, autumn runs from March to May and spring runs from September to November."
         }
       ]
     },
@@ -1223,7 +1395,9 @@
             "points": 8
           },
           "answer": "North-east",
-          "wrongAnswers": ["North-west", "South-east", "South-west"]
+          "wrongAnswers": ["North-west", "South-east", "South-west"],
+          "whyRight": "Wizz faces north, so east is on the right. The lighthouse is halfway between north and east, in front and to the right, which makes it north-east.",
+          "whyNot": "North-west is in front on the left, by the castle. South-east is behind on the right, by the cave. South-west is behind on the left, by the bridge."
         },
         {
           "ask": "Wizz walks to the cave. Which way does Wizz go?",
@@ -1233,7 +1407,9 @@
             "points": 8
           },
           "answer": "South-west",
-          "wrongAnswers": ["South-east", "North-west", "North-east"]
+          "wrongAnswers": ["South-east", "North-west", "North-east"],
+          "whyRight": "Wizz faces north, so south is behind and west is on the left. The cave is halfway between them, which makes it south-west.",
+          "whyNot": "South-east is behind on the right, by the castle. North-west is in front on the left, by the volcano. North-east is in front on the right, by the treasure chest."
         },
         {
           "ask": "Wizz faces the castle and turns right 90°. Which way now?",
@@ -1243,7 +1419,9 @@
             "points": 8
           },
           "answer": "South",
-          "wrongAnswers": ["North", "East", "West"]
+          "wrongAnswers": ["North", "East", "West"],
+          "whyRight": "The castle is to the east. Turning right means turning clockwise, and 90° is a quarter turn. A quarter turn clockwise from east is south.",
+          "whyNot": "North is what you get by turning left instead of right. East is where Wizz started. West would need a half turn of 180°."
         },
         {
           "ask": "Wizz faces the windmill, then turns left 90°. Which way now?",
@@ -1253,7 +1431,9 @@
             "points": 8
           },
           "answer": "South-west",
-          "wrongAnswers": ["North-east", "South-east", "North"]
+          "wrongAnswers": ["North-east", "South-east", "North"],
+          "whyRight": "The windmill is to the north-west. Turning left means turning anticlockwise, and 90° is two steps on an eight-point compass. Two steps from north-west are west and then south-west.",
+          "whyNot": "North-east is what you get by turning right 90° instead. South-east is a half turn away from north-west. North is one step of 45° to the right."
         },
         {
           "ask": "Which direction is opposite to the volcano?",
@@ -1263,7 +1443,9 @@
             "points": 8
           },
           "answer": "North-west",
-          "wrongAnswers": ["South-east", "North-east", "South-west"]
+          "wrongAnswers": ["South-east", "North-east", "South-west"],
+          "whyRight": "The volcano is to the south-east. For the opposite direction, turn halfway round and swap both parts. South becomes north and east becomes west, which gives north-west.",
+          "whyNot": "South-east is where the volcano itself is. North-east only swaps south for north. South-west only swaps east for west. Both parts have to change."
         },
         {
           "ask": "Wizz faces the bridge and turns right 45°. Which way now?",
@@ -1273,7 +1455,9 @@
             "points": 8
           },
           "answer": "South-west",
-          "wrongAnswers": ["South-east", "West", "North"]
+          "wrongAnswers": ["South-east", "West", "North"],
+          "whyRight": "The bridge is to the south. A 45° turn is one step on an eight-point compass, and turning right means going clockwise. One step clockwise from south is south-west.",
+          "whyNot": "South-east is one step the other way, to the left. West is two steps to the right, which is 90°. North is a half turn away, which is 180°."
         },
         {
           "ask": "Wizz faces the treasure chest, then makes a half turn. Which way now?",
@@ -1283,7 +1467,9 @@
             "points": 8
           },
           "answer": "East",
-          "wrongAnswers": ["West", "North", "South"]
+          "wrongAnswers": ["West", "North", "South"],
+          "whyRight": "The treasure chest is to the west. A half turn is 180°, which leaves you facing exactly the opposite way. The opposite of west is east.",
+          "whyNot": "West is where Wizz started. North is a quarter turn to the right from west, and south is a quarter turn to the left. A half turn is twice as far as that."
         },
         {
           "ask": "Wizz faces the palm tree, then turns right 135°. Which way now?",
@@ -1293,7 +1479,9 @@
             "points": 8
           },
           "answer": "South-east",
-          "wrongAnswers": ["South-west", "East", "South"]
+          "wrongAnswers": ["South-west", "East", "South"],
+          "whyRight": "The palm tree is to the north. Each step on an eight-point compass is 45°, and 135 is three lots of 45. Three steps clockwise from north are north-east, east and south-east.",
+          "whyNot": "South-west is what you get by turning left 135° instead. East is only 90°, or two steps. South is 180°, or four steps, which is one too many."
         },
         {
           "ask": "Wizz faces the lighthouse and turns left 45°. Which way now?",
@@ -1303,7 +1491,9 @@
             "points": 8
           },
           "answer": "East",
-          "wrongAnswers": ["South", "North-east", "South-west"]
+          "wrongAnswers": ["South", "North-east", "South-west"],
+          "whyRight": "The lighthouse is to the south-east. A 45° turn is one step on an eight-point compass, and turning left means going anticlockwise. One step anticlockwise from south-east is east.",
+          "whyNot": "South is one step the other way, to the right. North-east is two steps to the left, which is 90°. South-west is two steps to the right."
         },
         {
           "ask": "Wizz is at the castle. Which way must Wizz walk to get back to the middle?",
@@ -1313,7 +1503,9 @@
             "points": 8
           },
           "answer": "South-east",
-          "wrongAnswers": ["North-west", "North-east", "South-west"]
+          "wrongAnswers": ["North-west", "North-east", "South-west"],
+          "whyRight": "The castle is north-west of the middle. To go back, Wizz must walk in exactly the opposite direction. North becomes south and west becomes east, which gives south-east.",
+          "whyNot": "North-west is the way Wizz walked to get there, so it leads further away. North-east only swaps west for east. South-west only swaps north for south."
         },
         {
           "ask": "Wizz faces north, then turns to face the cave. What turn is that?",
@@ -1327,7 +1519,9 @@
             "Half turn",
             "Quarter turn left",
             "Eighth turn right"
-          ]
+          ],
+          "whyRight": "The cave is to the east. Going clockwise from north to east is 90°. That is a quarter of a full 360° turn, and clockwise means turning right.",
+          "whyNot": "A half turn would leave Wizz facing south. A quarter turn left would leave Wizz facing west. An eighth turn right is only 45°, which would be north-east."
         },
         {
           "ask": "Wizz faces north. Which turn makes Wizz face the windmill?",
@@ -1341,7 +1535,9 @@
             "135° clockwise",
             "90° anticlockwise",
             "45° clockwise"
-          ]
+          ],
+          "whyRight": "The windmill is to the south-west. Turning anticlockwise from north, the steps are north-west, west and south-west. That is three steps of 45°, which makes 135°.",
+          "whyNot": "135° clockwise would leave Wizz facing south-east. 90° anticlockwise stops at west, one step too soon. 45° clockwise would leave Wizz facing north-east."
         }
       ]
     },
@@ -1362,7 +1558,9 @@
             }
           },
           "answer": "Nile",
-          "wrongAnswers": ["Amazon", "Mississippi", "Yangtze"]
+          "wrongAnswers": ["Amazon", "Mississippi", "Yangtze"],
+          "whyRight": "The Nile starts in the highlands of East Africa and flows north through Sudan and Egypt to the Mediterranean Sea. Rivers always run downhill, and here the land slopes down towards the north.",
+          "whyNot": "The Amazon flows east across South America. The Mississippi flows south through the United States. The Yangtze flows east across China. None of them reaches the Mediterranean."
         },
         {
           "ask": "This river flows east through the rainforest to the Atlantic. Which?",
@@ -1373,7 +1571,9 @@
             }
           },
           "answer": "Amazon",
-          "wrongAnswers": ["Nile", "Danube", "Ganges"]
+          "wrongAnswers": ["Nile", "Danube", "Ganges"],
+          "whyRight": "The Amazon starts high in the Andes and flows east across Peru and Brazil, through the world's largest rainforest, to the Atlantic Ocean.",
+          "whyNot": "The Nile flows north through Africa. The Danube flows east too, but across Europe to the Black Sea. The Ganges flows through India to the Bay of Bengal."
         },
         {
           "ask": "This river flows south into the Gulf of Mexico. Which is it?",
@@ -1384,7 +1584,9 @@
             }
           },
           "answer": "Mississippi",
-          "wrongAnswers": ["Amazon", "Nile", "Danube"]
+          "wrongAnswers": ["Amazon", "Nile", "Danube"],
+          "whyRight": "The Mississippi starts in the north of the United States and flows south through the middle of the country. It reaches the sea near New Orleans, on the Gulf of Mexico.",
+          "whyNot": "The Amazon flows east across South America to the Atlantic. The Nile flows north through Africa to the Mediterranean. The Danube flows east across Europe to the Black Sea."
         },
         {
           "ask": "Asia's longest river flows east across China to the sea. Which is it?",
@@ -1395,7 +1597,9 @@
             }
           },
           "answer": "Yangtze",
-          "wrongAnswers": ["Ganges", "Volga", "Amazon"]
+          "wrongAnswers": ["Ganges", "Volga", "Amazon"],
+          "whyRight": "The Yangtze is about 6,300 kilometres long. It flows from the high land of Tibet, across China and out to sea near Shanghai.",
+          "whyNot": "The Ganges is in Asia too, but it is much shorter and flows through India. The Volga is in Russia and is the longest river in Europe. The Amazon is in South America."
         },
         {
           "ask": "This holy river flows east across India to the Bay of Bengal. Which?",
@@ -1406,7 +1610,9 @@
             }
           },
           "answer": "Ganges",
-          "wrongAnswers": ["Yangtze", "Nile", "Danube"]
+          "wrongAnswers": ["Yangtze", "Nile", "Danube"],
+          "whyRight": "The Ganges begins in the Himalayas and crosses the plains of northern India. It is holy to Hindus, and many people travel to cities such as Varanasi to bathe in it.",
+          "whyNot": "The Yangtze flows across China. The Nile flows north through Africa to the Mediterranean. The Danube flows across Europe to the Black Sea."
         },
         {
           "ask": "This river flows east through four capitals into the Black Sea. Which?",
@@ -1417,7 +1623,9 @@
             }
           },
           "answer": "Danube",
-          "wrongAnswers": ["Thames", "Rhine", "Volga"]
+          "wrongAnswers": ["Thames", "Rhine", "Volga"],
+          "whyRight": "The Danube starts in Germany and flows through Vienna, Bratislava, Budapest and Belgrade on its way to the Black Sea. No other river passes through so many capital cities.",
+          "whyNot": "The Thames flows through one capital, London, to the North Sea. The Rhine flows north to the North Sea. The Volga is in Russia and flows into the Caspian Sea."
         },
         {
           "ask": "This river flows east through London into the North Sea. Which?",
@@ -1428,7 +1636,9 @@
             }
           },
           "answer": "Thames",
-          "wrongAnswers": ["Severn", "Danube", "Seine"]
+          "wrongAnswers": ["Severn", "Danube", "Seine"],
+          "whyRight": "The Thames rises in the Cotswold hills and flows east through Oxford and London to the North Sea. It is the longest river entirely in England.",
+          "whyNot": "The Severn flows through Wales and western England to the Bristol Channel. The Danube flows across Europe to the Black Sea. The Seine flows through Paris to the English Channel."
         },
         {
           "ask": "Europe's longest river flows south into the Caspian Sea. Which is it?",
@@ -1439,7 +1649,9 @@
             }
           },
           "answer": "Volga",
-          "wrongAnswers": ["Danube", "Rhine", "Thames"]
+          "wrongAnswers": ["Danube", "Rhine", "Thames"],
+          "whyRight": "The Volga is about 3,500 kilometres long and flows through western Russia. It ends in the Caspian Sea, which is really the largest lake in the world.",
+          "whyNot": "The Danube is the second longest in Europe, but it flows east to the Black Sea. The Rhine and the Thames are both much shorter, and flow into the North Sea."
         },
         {
           "ask": "This river flows north through Germany into the North Sea. Which?",
@@ -1450,7 +1662,9 @@
             }
           },
           "answer": "Rhine",
-          "wrongAnswers": ["Danube", "Thames", "Volga"]
+          "wrongAnswers": ["Danube", "Thames", "Volga"],
+          "whyRight": "The Rhine starts in the Swiss Alps and flows north through Germany and the Netherlands to the North Sea. The pin is at Cologne, and large barges carry goods along this river.",
+          "whyNot": "The Danube starts in Germany too, but it flows east to the Black Sea. The Thames is in England. The Volga is in Russia and flows south to the Caspian Sea."
         },
         {
           "ask": "Which continent does the river at the pin flow through?",
@@ -1461,7 +1675,9 @@
             }
           },
           "answer": "Africa",
-          "wrongAnswers": ["Asia", "Europe", "South America"]
+          "wrongAnswers": ["Asia", "Europe", "South America"],
+          "whyRight": "The pin is on the River Nile in Egypt, which is in the north-east of Africa. The Nile is usually named as the longest river in the world.",
+          "whyNot": "Asia is close by, on the other side of the Red Sea, but the Nile does not enter it. Europe is across the Mediterranean Sea. South America is where the Amazon flows."
         },
         {
           "ask": "This river carries more water than any other. Which ocean does it reach?",
@@ -1472,7 +1688,9 @@
             }
           },
           "answer": "Atlantic Ocean",
-          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Arctic Ocean"]
+          "wrongAnswers": ["Pacific Ocean", "Indian Ocean", "Arctic Ocean"],
+          "whyRight": "This is the Amazon. It starts in the Andes, near the Pacific side of South America, but it flows east right across the continent to the Atlantic Ocean.",
+          "whyNot": "The Pacific Ocean is close to where the river begins, but the Andes block the way west. The Indian Ocean is on the far side of Africa. The Arctic Ocean is around the North Pole."
         },
         {
           "ask": "This is Australia's longest river. Which is it?",
@@ -1483,7 +1701,9 @@
             }
           },
           "answer": "Murray",
-          "wrongAnswers": ["Nile", "Amazon", "Mississippi"]
+          "wrongAnswers": ["Nile", "Amazon", "Mississippi"],
+          "whyRight": "The Murray is about 2,500 kilometres long. It starts in the mountains of south-east Australia and flows west to the Southern Ocean near Adelaide.",
+          "whyNot": "The Nile is in Africa, the Amazon is in South America and the Mississippi is in North America. All three are longer than the Murray, but none of them is in Australia."
         }
       ]
     },
@@ -1501,7 +1721,9 @@
             "part": "epicentre"
           },
           "answer": "Epicentre",
-          "wrongAnswers": ["Focus", "Fault line", "Seismic waves"]
+          "wrongAnswers": ["Focus", "Fault line", "Seismic waves"],
+          "whyRight": "The epicentre is the point on the Earth's surface directly above where the earthquake starts. The shaking is usually strongest near it.",
+          "whyNot": "The focus is where the earthquake starts, but it is underground, straight below. The fault line is the crack in the rock. Seismic waves are the vibrations that spread out."
         },
         {
           "ask": "Which part of the earthquake is glowing?",
@@ -1509,7 +1731,9 @@
             "part": "focus"
           },
           "answer": "Focus",
-          "wrongAnswers": ["Epicentre", "Fault line", "Tectonic plates"]
+          "wrongAnswers": ["Epicentre", "Fault line", "Tectonic plates"],
+          "whyRight": "The focus is the point underground where the rocks first slip and the earthquake begins. Energy spreads out from it in every direction.",
+          "whyNot": "The epicentre is directly above it, on the surface. The fault line is the whole crack in the rock, not just one point. Tectonic plates are the giant slabs of rock on each side."
         },
         {
           "ask": "Which part of the earthquake is glowing?",
@@ -1517,7 +1741,9 @@
             "part": "fault-line"
           },
           "answer": "Fault line",
-          "wrongAnswers": ["Epicentre", "Focus", "Seismic waves"]
+          "wrongAnswers": ["Epicentre", "Focus", "Seismic waves"],
+          "whyRight": "A fault line is a long crack in the Earth's crust where blocks of rock can slide past each other. Earthquakes happen when the rocks along it slip.",
+          "whyNot": "The epicentre is a single point on the surface. The focus is a single point underground, somewhere on the fault. Seismic waves are vibrations that travel through the rock, not a crack in it."
         },
         {
           "ask": "Which part of the earthquake is glowing?",
@@ -1525,7 +1751,9 @@
             "part": "seismic-waves"
           },
           "answer": "Seismic waves",
-          "wrongAnswers": ["Fault line", "Tectonic plates", "Focus"]
+          "wrongAnswers": ["Fault line", "Tectonic plates", "Focus"],
+          "whyRight": "Seismic waves are vibrations that spread out from the focus, a little like ripples from a stone dropped in a pond. They carry the earthquake's energy through the rock.",
+          "whyNot": "The fault line is the crack where the rocks slip. Tectonic plates are the giant slabs of rock that move. The focus is the point where the waves begin."
         },
         {
           "ask": "Which part of the earthquake is glowing?",
@@ -1533,7 +1761,9 @@
             "part": "tectonic-plates"
           },
           "answer": "Tectonic plates",
-          "wrongAnswers": ["Seismic waves", "Epicentre", "Fault line"]
+          "wrongAnswers": ["Seismic waves", "Epicentre", "Fault line"],
+          "whyRight": "Tectonic plates are the giant slabs of rock that make up the Earth's outer shell. They fit together like a jigsaw and move just a few centimetres a year.",
+          "whyNot": "Seismic waves are the vibrations sent out by an earthquake. The epicentre is a point on the surface. The fault line is the crack between blocks of rock."
         },
         {
           "ask": "The glowing point on the surface is straight above which part?",
@@ -1541,7 +1771,9 @@
             "part": "epicentre"
           },
           "answer": "Focus",
-          "wrongAnswers": ["Outer core", "Inner core", "Magma chamber"]
+          "wrongAnswers": ["Outer core", "Inner core", "Magma chamber"],
+          "whyRight": "The glowing point is the epicentre. The focus is where the earthquake starts, deep in the rock, and the epicentre marks the spot directly above it on the surface.",
+          "whyNot": "The outer core and the inner core are at the centre of the Earth, far below where any earthquake starts. A magma chamber is a store of melted rock under a volcano."
         },
         {
           "ask": "The quake starts at this glowing point. What happens here?",
@@ -1549,7 +1781,9 @@
             "part": "focus"
           },
           "answer": "Rocks suddenly slip",
-          "wrongAnswers": ["Lava erupts", "Rain soaks in", "Ice melts"]
+          "wrongAnswers": ["Lava erupts", "Rain soaks in", "Ice melts"],
+          "whyRight": "Rocks on each side of a fault push together but get stuck. The strain builds up for years until the rocks suddenly slip, and the stored energy is let out as an earthquake.",
+          "whyNot": "Lava erupts from volcanoes, not from the focus of an earthquake. Rain soaking in and ice melting both happen at the surface, and neither one releases that much energy."
         },
         {
           "ask": "What do these glowing waves do when they reach the surface?",
@@ -1557,7 +1791,9 @@
             "part": "seismic-waves"
           },
           "answer": "Make the ground shake",
-          "wrongAnswers": ["Make rain fall", "Melt the rocks", "Freeze rivers"]
+          "wrongAnswers": ["Make rain fall", "Melt the rocks", "Freeze rivers"],
+          "whyRight": "Seismic waves are vibrations carrying energy from the focus. When they reach the surface, the ground moves up, down and from side to side, which can damage buildings.",
+          "whyNot": "Rain comes from clouds, not from inside the Earth. The waves shake rock rather than melting it, because they do not carry enough heat. They cannot freeze a river either."
         },
         {
           "ask": "Which instrument records these glowing waves?",
@@ -1565,7 +1801,9 @@
             "part": "seismic-waves"
           },
           "answer": "Seismometer",
-          "wrongAnswers": ["Thermometer", "Barometer", "Rain gauge"]
+          "wrongAnswers": ["Thermometer", "Barometer", "Rain gauge"],
+          "whyRight": "The glowing waves are seismic waves. A seismometer picks up movements of the ground and records them as a wiggly line. Bigger wiggles mean stronger shaking.",
+          "whyNot": "A thermometer measures temperature. A barometer measures air pressure, which helps to forecast the weather. A rain gauge measures how much rain has fallen."
         },
         {
           "ask": "Where do most earthquakes happen?",
@@ -1577,7 +1815,9 @@
             "Middle of plates",
             "Only near the poles",
             "Only in deserts"
-          ]
+          ],
+          "whyRight": "Plates push together, pull apart and slide past each other where they meet. That builds up strain in the rock, so most earthquakes happen near those edges.",
+          "whyNot": "Earthquakes can happen in the middle of a plate, but they are much rarer there. Being near the poles or in a desert is about climate, and climate does not make plates move."
         },
         {
           "ask": "These huge slabs of crust move on top of which layer?",
@@ -1585,7 +1825,9 @@
             "part": "tectonic-plates"
           },
           "answer": "Mantle",
-          "wrongAnswers": ["Inner core", "Outer core", "Atmosphere"]
+          "wrongAnswers": ["Inner core", "Outer core", "Atmosphere"],
+          "whyRight": "The mantle is the thick layer of hot rock just below the crust. It can flow very slowly, and that carries the plates along by a few centimetres each year.",
+          "whyNot": "The outer core and the inner core are much deeper, below the mantle, so the plates do not touch them. The atmosphere is the layer of air above the ground, not below it."
         },
         {
           "ask": "Which scale measures how strong an earthquake is?",
@@ -1593,7 +1835,9 @@
             "part": "fault-line"
           },
           "answer": "Richter scale",
-          "wrongAnswers": ["Beaufort scale", "Celsius scale", "Mohs scale"]
+          "wrongAnswers": ["Beaufort scale", "Celsius scale", "Mohs scale"],
+          "whyRight": "The Richter scale was created in 1935 to compare the size of earthquakes. Each whole number up means about 32 times more energy. Scientists now often use a newer version based on the same idea.",
+          "whyNot": "The Beaufort scale measures how strong the wind is. The Celsius scale measures temperature. The Mohs scale measures how hard a mineral is."
         },
         {
           "ask": "What is the ring of quakes and volcanoes around the Pacific called?",
@@ -1601,7 +1845,9 @@
             "part": "tectonic-plates"
           },
           "answer": "Ring of Fire",
-          "wrongAnswers": ["Belt of Ice", "Circle of Rock", "Arc of Sand"]
+          "wrongAnswers": ["Belt of Ice", "Circle of Rock", "Arc of Sand"],
+          "whyRight": "The Ring of Fire is a horseshoe shape around the edges of the Pacific. Several plates meet there, and it has most of the world's earthquakes and active volcanoes.",
+          "whyNot": "Belt of Ice, Circle of Rock and Arc of Sand are not real names for places. The word fire is the clue, because this ring is famous for its volcanoes."
         }
       ]
     },
@@ -1621,7 +1867,9 @@
             "The Lake District",
             "The Swiss Alps",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "The Amazon is close to the Equator, so the Sun is strong all year. It also gets heavy rain in most months, which is why a rainforest grows there.",
+          "whyNot": "The Lake District is wet, but it is mild and has cool winters. The Swiss Alps have cold, snowy winters. The three regions are at different distances from the Equator, so their climates are not the same."
         },
         {
           "ask": "Which region has the highest mountains?",
@@ -1631,7 +1879,9 @@
             "The Lake District",
             "The Amazon",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "Many peaks in the Swiss Alps are more than 4,000 metres high. The highest one in Switzerland is over 4,600 metres.",
+          "whyNot": "The highest mountain in the Lake District is Scafell Pike, at 978 metres. Most of the Amazon is low, flat land around the river. The three regions are very different in height."
         },
         {
           "ask": "Which region is in South America?",
@@ -1641,7 +1891,9 @@
             "The Lake District",
             "The Swiss Alps",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "The Amazon Rainforest covers a huge part of South America. More than half of it is in Brazil, and it also spreads into countries such as Peru and Colombia.",
+          "whyNot": "The Lake District is in England and the Swiss Alps are in Switzerland. Both of those are in Europe, so the three regions are not all on the same continent."
         },
         {
           "ask": "Which region is in the United Kingdom?",
@@ -1651,7 +1903,9 @@
             "The Swiss Alps",
             "The Amazon",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "The Lake District is in Cumbria, in the north-west of England, and England is part of the United Kingdom.",
+          "whyNot": "The Swiss Alps are in Switzerland, in the middle of Europe. The Amazon is in South America. So the three regions are not all in one country."
         },
         {
           "ask": "Which region is famous for skiing holidays?",
@@ -1661,7 +1915,9 @@
             "The Lake District",
             "The Amazon",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "The Swiss Alps are high and cold, so thick snow lies on their long, steep slopes all winter. Skiing holidays bring many visitors and jobs to the region.",
+          "whyNot": "The Lake District gets some snow on its hilltops, but not enough for big ski resorts. The Amazon is hot all year, so snow never falls there. The three regions do not offer the same holidays."
         },
         {
           "ask": "Which region still has big glaciers today?",
@@ -1671,7 +1927,9 @@
             "The Lake District",
             "The Amazon",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "A glacier is a slow river of ice. The highest parts of the Swiss Alps are cold enough to keep theirs all year, although they are shrinking as the climate warms.",
+          "whyNot": "Glaciers carved the valleys of the Lake District long ago, but they melted about 11,000 years ago. The Amazon Rainforest is far too hot for ice, so the three regions are not the same."
         },
         {
           "ask": "In which region do many people travel by boat along rivers, not roads?",
@@ -1681,7 +1939,9 @@
             "The Lake District",
             "The Swiss Alps",
             "All three are the same"
-          ]
+          ],
+          "whyRight": "The Amazon forest is so thick, and floods so often, that roads are hard to build. Rivers reach many of the villages, so boats do the job of cars and buses.",
+          "whyNot": "The Lake District has boats, but people mostly use them for fun and travel by road. The Swiss Alps have roads, tunnels and trains through the mountains. The three regions do not travel the same way."
         },
         {
           "ask": "Which two regions get snow on high ground in winter?",
@@ -1691,7 +1951,9 @@
             "Amazon and Alps",
             "Amazon and Lake District",
             "Only the Amazon"
-          ]
+          ],
+          "whyRight": "It gets colder as you climb higher. In winter the tops of the Lake District fells and the Swiss Alps are cold enough for rain to fall as snow.",
+          "whyNot": "The Amazon Rainforest is low and close to the Equator, so it is hot all year and never gets snow. Any choice with the Amazon in it cannot be right."
         },
         {
           "ask": "This region has the highest mountain in England. What is it?",
@@ -1699,7 +1961,9 @@
             "region": "lake-district"
           },
           "answer": "Scafell Pike",
-          "wrongAnswers": ["Ben Nevis", "Snowdon", "The Matterhorn"]
+          "wrongAnswers": ["Ben Nevis", "Snowdon", "The Matterhorn"],
+          "whyRight": "Scafell Pike is in the Lake District and is 978 metres high. That makes it the highest mountain in England.",
+          "whyNot": "Ben Nevis is in Scotland and is the highest in the whole UK. Snowdon, or Yr Wyddfa, is the highest in Wales. The Matterhorn is a much higher peak in the Alps."
         },
         {
           "ask": "This region has England's largest natural lake. What is it called?",
@@ -1707,7 +1971,9 @@
             "region": "lake-district"
           },
           "answer": "Windermere",
-          "wrongAnswers": ["Loch Ness", "Lake Geneva", "Lough Neagh"]
+          "wrongAnswers": ["Loch Ness", "Lake Geneva", "Lough Neagh"],
+          "whyRight": "Windermere is about 17 kilometres long, which makes it the largest natural lake in England. A glacier carved out its long, thin shape.",
+          "whyNot": "Loch Ness is in Scotland, because loch is the Scottish word for a lake. Lake Geneva is shared by Switzerland and France. Lough Neagh is in Northern Ireland and is the largest lake in the UK."
         },
         {
           "ask": "Compared with most of England, what is the weather like here?",
@@ -1715,7 +1981,9 @@
             "region": "lake-district"
           },
           "answer": "Wetter",
-          "wrongAnswers": ["Drier", "Much hotter", "Snowy all year"]
+          "wrongAnswers": ["Drier", "Much hotter", "Snowy all year"],
+          "whyRight": "Damp air blows in from the Atlantic Ocean and has to rise over the fells. As it rises it cools and drops its rain, so the Lake District is one of the wettest parts of England.",
+          "whyNot": "Drier describes the east of England, which is sheltered by the hills. The Lake District is not much hotter, because it is in the north and is quite high. Snow falls there only in winter, not all year."
         },
         {
           "ask": "Which famous writer lived and farmed in this region?",
@@ -1723,7 +1991,9 @@
             "region": "lake-district"
           },
           "answer": "Beatrix Potter",
-          "wrongAnswers": ["Roald Dahl", "Enid Blyton", "Charles Dickens"]
+          "wrongAnswers": ["Roald Dahl", "Enid Blyton", "Charles Dickens"],
+          "whyRight": "Beatrix Potter wrote and drew the Peter Rabbit stories. She lived at Hill Top farm in the Lake District and left her land to the National Trust to keep it safe.",
+          "whyNot": "Roald Dahl wrote Matilda and lived in Buckinghamshire. Enid Blyton wrote The Famous Five and lived in the south of England. Charles Dickens wrote about life in London."
         },
         {
           "ask": "Which famous pointed peak stands in the Swiss Alps?",
@@ -1731,7 +2001,9 @@
             "region": "swiss-alps"
           },
           "answer": "The Matterhorn",
-          "wrongAnswers": ["Scafell Pike", "Mount Everest", "Ben Nevis"]
+          "wrongAnswers": ["Scafell Pike", "Mount Everest", "Ben Nevis"],
+          "whyRight": "The Matterhorn is 4,478 metres high and stands on the border of Switzerland and Italy. Glaciers wore away its sides and left the sharp pyramid shape.",
+          "whyNot": "Scafell Pike is the highest mountain in England. Mount Everest is in the Himalayas, in Asia. Ben Nevis is in Scotland, and it has a rounded top rather than a sharp point."
         },
         {
           "ask": "Which money do people use in Switzerland?",
@@ -1739,7 +2011,9 @@
             "region": "swiss-alps"
           },
           "answer": "Swiss franc",
-          "wrongAnswers": ["Euro", "Pound", "Brazilian real"]
+          "wrongAnswers": ["Euro", "Pound", "Brazilian real"],
+          "whyRight": "Switzerland has its own money, called the Swiss franc. It is not a member of the European Union, and it has never swapped to the euro.",
+          "whyNot": "The euro is used in the countries next door, such as France, Germany and Italy. The pound is used in the UK. The Brazilian real is used in Brazil."
         },
         {
           "ask": "Switzerland has four official languages. Which is one of them?",
@@ -1747,7 +2021,9 @@
             "region": "swiss-alps"
           },
           "answer": "German",
-          "wrongAnswers": ["Portuguese", "Spanish", "Dutch"]
+          "wrongAnswers": ["Portuguese", "Spanish", "Dutch"],
+          "whyRight": "Switzerland's official languages are German, French, Italian and Romansh. German is the most widely spoken, because much of the country is near Germany and Austria.",
+          "whyNot": "Portuguese is an official language in Portugal and Brazil. Spanish is official in Spain and much of South America. Dutch is official in the Netherlands and Belgium."
         },
         {
           "ask": "What happens to the temperature as you climb higher up the Alps?",
@@ -1759,7 +2035,9 @@
             "It gets hotter",
             "It stays the same",
             "It turns tropical"
-          ]
+          ],
+          "whyRight": "The air gets thinner as you go up, and it holds less heat. The temperature drops by about 6 °C for every 1,000 metres, which is why the peaks stay snowy.",
+          "whyNot": "You are slightly closer to the Sun, but that makes no real difference, so it does not get hotter. It does not stay the same either. Tropical weather is only found near the Equator, on low land."
         },
         {
           "ask": "Most of the Amazon is in Brazil. Which language do most Brazilians speak?",
@@ -1767,7 +2045,9 @@
             "region": "amazon-rainforest"
           },
           "answer": "Portuguese",
-          "wrongAnswers": ["Spanish", "English", "French"]
+          "wrongAnswers": ["Spanish", "English", "French"],
+          "whyRight": "Portugal ruled Brazil for about 300 years, and its language stayed after Brazil became independent in 1822. Brazil now has far more Portuguese speakers than Portugal does.",
+          "whyNot": "Spanish is spoken in most of the countries around Brazil, because Spain ruled them. English is an official language in Guyana. French is spoken in French Guiana."
         },
         {
           "ask": "Which big cat hunts in the Amazon rainforest?",
@@ -1775,7 +2055,9 @@
             "region": "amazon-rainforest"
           },
           "answer": "Jaguar",
-          "wrongAnswers": ["Lion", "Snow leopard", "Tiger"]
+          "wrongAnswers": ["Lion", "Snow leopard", "Tiger"],
+          "whyRight": "The jaguar is the largest cat in the Americas. Its spotted coat hides it among the leaves, and it is a strong swimmer that can hunt in rivers.",
+          "whyNot": "Lions live mainly in the grasslands of Africa. Snow leopards live in the high, cold mountains of Asia. Tigers live in the forests of Asia."
         },
         {
           "ask": "Why are large areas of this rainforest being cut down?",
@@ -1787,7 +2069,9 @@
             "For ski slopes",
             "To build glaciers",
             "For sheep fells"
-          ]
+          ],
+          "whyRight": "Farmers clear the trees to make space for cattle to graze and for crops such as soya beans. This destroys the homes of many animals and plants.",
+          "whyNot": "Ski slopes need snow, and the Amazon is hot all year. Glaciers form naturally from packed snow, so nobody builds them. Sheep fells are hill farms in places like the Lake District."
         }
       ]
     }

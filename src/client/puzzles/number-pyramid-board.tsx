@@ -13,12 +13,24 @@ import {
   type KnownValues,
   type NumberPyramidBrick,
 } from "./number-pyramid.js";
+import {
+  explainBrick,
+  explainBrickMisses,
+} from "./number-pyramid-explanations.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "none" }
   | { kind: "right"; shown: string; left: number }
   | { kind: "wrong"; shown: string }
+  | { kind: "shown"; shown: string }
   | { kind: "hint"; working: string; isMoved: boolean }
   | { kind: "given" }
   | { kind: "no-entry" };
@@ -33,6 +45,8 @@ const describeFeedback = (feedback: Feedback): string => {
         : `Yes, ${feedback.shown}! The brick holds steady. ${String(feedback.left)} ${feedback.left === 1 ? "brick" : "bricks"} to go.`;
     case "wrong":
       return `${feedback.shown} wobbles off! Add the two bricks underneath, or take a neighbour away from the brick above.`;
+    case "shown":
+      return `The ringmaster set ${feedback.shown} in place for you. Read why, then try the next brick.`;
     case "hint":
       return feedback.isMoved
         ? `Ringmaster's hint: try this brick first. ${feedback.working}`
@@ -252,6 +266,10 @@ export const NumberPyramidBoard = ({
   const [wrongCounts, setWrongCounts] = useState<readonly number[]>(() =>
     bricks.map(() => 0),
   );
+  const [triedNumbers, setTriedNumbers] = useState<
+    readonly (readonly number[])[]
+  >(() => bricks.map(() => []));
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [wrongShake, setWrongShake] = useState<{
     index: number;
     odd: boolean;
@@ -295,6 +313,49 @@ export const NumberPyramidBoard = ({
     setDraft(draft.slice(0, -1));
   };
 
+  const settleBrick = (
+    wrongTotal: number,
+    tried: readonly number[],
+    isShown: boolean,
+  ) => {
+    const { value } = bricks[selected];
+    const working = findWorking(rows, values, selected);
+    const whyRight = explainBrick(yearGroup, value, working, unitsPerWhole);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            show(value),
+            {
+              whyRight,
+              whyNot: explainBrickMisses(tried, value, working, unitsPerWhole),
+            },
+            tried.map(show),
+          )
+        : settleRight(show(value), whyRight),
+    ]);
+    const nowValues = values.map((known, index) =>
+      index === selected ? value : known,
+    );
+    setValues(nowValues);
+    setLastPlaced(selected);
+    setHinted(undefined);
+    setWrongShake(undefined);
+    const stillToFill = listBlanks(nowValues).length;
+    setFeedback(
+      isShown && stillToFill > 0
+        ? { kind: "shown", shown: show(value) }
+        : { kind: "right", shown: show(value), left: stillToFill },
+    );
+    onStepAnswered(wrongTotal);
+    if (stillToFill === 0) {
+      onSolved();
+      return;
+    }
+    setSelected(
+      findEasiestBlank(rows, nowValues)?.index ?? nowValues.indexOf(undefined),
+    );
+  };
+
   const checkEntry = () => {
     if (!isSelectedBlank || isSolved) {
       return;
@@ -305,31 +366,26 @@ export const NumberPyramidBoard = ({
       return;
     }
     setDraft("");
-    if (answer !== bricks[selected].value) {
-      setWrongCounts((counts) =>
-        counts.map((count, index) => (index === selected ? count + 1 : count)),
-      );
-      setWrongShake({ index: selected, odd: !(wrongShake?.odd ?? false) });
-      setFeedback({ kind: "wrong", shown: show(answer) });
+    const tried = triedNumbers[selected];
+    if (answer === bricks[selected].value) {
+      settleBrick(wrongCounts[selected], tried, false);
       return;
     }
-    const nowValues = values.map((value, index) =>
-      index === selected ? answer : value,
-    );
-    setValues(nowValues);
-    setLastPlaced(selected);
-    setHinted(undefined);
-    setWrongShake(undefined);
-    const stillToFill = listBlanks(nowValues).length;
-    setFeedback({ kind: "right", shown: show(answer), left: stillToFill });
-    onStepAnswered(wrongCounts[selected]);
-    if (stillToFill === 0) {
-      onSolved();
+    const nowTried = [...tried, answer];
+    if (isOutOfTries(nowTried.length)) {
+      settleBrick(wrongCounts[selected] + 1, nowTried, true);
       return;
     }
-    setSelected(
-      findEasiestBlank(rows, nowValues)?.index ?? nowValues.indexOf(undefined),
+    setTriedNumbers(
+      triedNumbers.map((numbers, index) =>
+        index === selected ? nowTried : numbers,
+      ),
     );
+    setWrongCounts((counts) =>
+      counts.map((count, index) => (index === selected ? count + 1 : count)),
+    );
+    setWrongShake({ index: selected, odd: !(wrongShake?.odd ?? false) });
+    setFeedback({ kind: "wrong", shown: show(answer) });
   };
 
   const showHint = () => {
@@ -577,6 +633,7 @@ export const NumberPyramidBoard = ({
             Hint
           </button>
         </div>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-tip">
           You can type on a keyboard too: numbers, Backspace and Enter, with the
           arrow keys to move between bricks.

@@ -1,3 +1,4 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import type { Subject } from "./skills.js";
 
 export const checkGameTypes = [
@@ -51,7 +52,7 @@ export const checkAnswerShapes = [
 
 export type CheckAnswerShape = (typeof checkAnswerShapes)[number];
 
-export interface CheckQuestion {
+export interface CheckQuestion extends AnswerExplanation {
   key: string;
   skillId: string;
   questionType: string;

@@ -62,14 +62,14 @@ const browserStorage = [
     name: readAloudVoiceStorageKey,
     kind: "Local storage",
     purpose:
-      "The reading voice chosen in Settings, such as Cori or John, that Read it to me reads questions and messages out loud in.",
+      "The reading voice chosen in Settings, such as Helen or John, that Read it to me reads questions and messages out loud in.",
     lasts: "Until you clear this site's data",
   },
   {
     name: "wizzaroo.popup-positions",
     kind: "Local storage",
     purpose:
-      "Where you've dragged each box on the game screens, such as the voyage banner, the help box, the cards from signs and the Your World Map panel, so they open there next time.",
+      "Where you've dragged each box on the game screens, such as the voyage banner, the help box, the cards from signs and the Your World Map panel, and where you've dragged the face that talks, so they open there next time.",
     lasts: "Until you clear this site's data",
   },
   {
@@ -110,14 +110,14 @@ const browserStorage = [
 
 export const CookiePolicy = () => (
   <>
-    <p className="policy-updated">Last updated: November 2026</p>
+    <p className="policy-updated">Last updated: December 2026</p>
 
     <h3>Strictly necessary only</h3>
     <p>
       Wizzaroo sets three cookies, which sign adults in and let a Family Device
       play. It also keeps what a Family Device needs to play with no network,
       the colour theme and reading voice you choose, where you&apos;ve moved the
-      boxes on the game screens, and which groups of buttons you&apos;ve
+      boxes and the talking face, and which groups of buttons you&apos;ve
       minimised, in browser storage. All of them are needed for Wizzaroo to work
       or to remember a choice you made, so none needs your consent. Nothing is
       used for analytics, tracking or advertising, and no other site sets

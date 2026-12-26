@@ -11,6 +11,10 @@ import {
   type PointerEvent as ReactPointerEvent,
   type ReactNode,
 } from "react";
+import {
+  AnswerExplanationPanel,
+  type ExplanationTone,
+} from "../answer-explanation.js";
 import { MovablePopup } from "../movable-popup.js";
 import {
   loadMinimisedGroups,
@@ -237,10 +241,19 @@ interface Exploring {
   startAt?: MapPoint;
 }
 
-type Feedback =
-  | { kind: "none" }
-  | { kind: "right"; fact: string | undefined }
-  | { kind: "wrong"; hint: string };
+type Feedback = { kind: "none" } | { kind: "wrong"; hint: string };
+
+/**
+ * A question that is over, still on show with why its answer is right,
+ * until the Child presses the button to carry on.
+ */
+interface SettledQuestion {
+  tone: ExplanationTone;
+  wrongChoices: string[];
+  chosenIndex: number;
+  progress: MissionProgress;
+  isActivityFinished: boolean;
+}
 
 interface PlayingView {
   kind: "playing";
@@ -249,6 +262,7 @@ interface PlayingView {
   rewardsAtStart: ChildRewards;
   progress: MissionProgress;
   feedback: Feedback;
+  settled?: SettledQuestion;
   companionMood: CompanionMood;
   poppedChoiceIndex: number | undefined;
   popCount: number;
@@ -414,6 +428,30 @@ const punctuationNames: Partial<Record<string, string>> = {
 
 const describeChoiceAloud = (choice: string): string =>
   punctuationNames[choice] ?? choice;
+
+/** A choice in words, for a picture or a symbol that has none of its own. */
+const describeChoiceInWords = (
+  choice: string,
+  gameType: QuestionGameType,
+  question: MissionQuestion,
+): string => {
+  if (isMusicGameType(gameType)) {
+    return findMusicGame(gameType).describeChoice(choice);
+  }
+  if (question.prompt.kind === "fraction") {
+    return `the shape with ${describeFractionPicture(choice)}`;
+  }
+  if (question.prompt.kind === "height-extreme") {
+    return `the coral ${choice} blocks tall`;
+  }
+  if (isPolygonName(choice)) {
+    return `the ${describePolygon(choice)}`;
+  }
+  const punctuationName = punctuationNames[choice];
+  return punctuationName === undefined
+    ? choice
+    : `${punctuationName} ( ${choice} )`;
+};
 
 const plaqueGameTypes: readonly GameType[] = [
   "history-quest",
@@ -2614,12 +2652,7 @@ const MissionHud = ({
   onListenAgain,
 }: MissionHudProps) => {
   const { mission, progress, feedback } = view;
-  const feedbackText =
-    feedback.kind === "right"
-      ? `Well done! ${feedback.fact ?? `That's ${String(view.popCount)} right.`}`
-      : feedback.kind === "wrong"
-        ? feedback.hint
-        : undefined;
+  const feedbackText = feedback.kind === "wrong" ? feedback.hint : undefined;
   const activityCount = mission.activities.length;
   const questionCount =
     mission.activities[progress.activityIndex].questions.length;
@@ -3593,7 +3626,8 @@ const MissionScreen = ({
   const chooseAnswer = (choice: string, index: number) => {
     const outcome = answerQuestion(mission, progress, choice, readTime());
     const choiceSound = musicGame?.findChoiceSound(choice);
-    playSoundEffect(outcome.kind === "wrong" ? "wrong" : "right", child.limits);
+    const isRight = outcome.kind === "right";
+    playSoundEffect(isRight ? "right" : "wrong", child.limits);
     if (outcome.kind === "wrong") {
       const choiceCues: MusicCue[] =
         choiceSound === undefined
@@ -3637,7 +3671,38 @@ const MissionScreen = ({
         place,
       );
     }
-    if (outcome.progress.isFinished) {
+    if (question.prompt.kind === "music") {
+      // The right answer's own sound, whether or not the Child found it.
+      const answerSound =
+        question.prompt.music.reward ??
+        musicGame?.findChoiceSound(question.answer);
+      cueMusic(
+        answerSound === undefined
+          ? []
+          : [{ kind: "music", clips: [answerSound] }],
+      );
+    } else if (isRight) {
+      void playVoiceOver(findWellDoneKey(mission.gameType, level));
+    }
+    setView({
+      ...view,
+      feedback: { kind: "none" },
+      settled: {
+        tone: outcome.kind,
+        wrongChoices: outcome.wrongChoices,
+        chosenIndex: index,
+        progress: outcome.progress,
+        isActivityFinished: outcome.finishedActivity !== undefined,
+      },
+      companionMood: isRight ? "cheering" : "thinking",
+      ...(isRight
+        ? { poppedChoiceIndex: index, popCount: view.popCount + 1 }
+        : {}),
+    });
+  };
+
+  const carryOn = (settled: SettledQuestion) => {
+    if (settled.progress.isFinished) {
       cueMusic([{ kind: "voice", key: "mission.finished" }]);
       setView({
         kind: "celebrating",
@@ -3649,45 +3714,40 @@ const MissionScreen = ({
       });
       return;
     }
-    const next = getCurrentQuestion(mission, outcome.progress);
+    const next = getCurrentQuestion(mission, settled.progress);
+    const instructionKey = findInstructionKey(mission, level);
     if (next.question.prompt.kind === "music") {
-      const celebration =
-        question.prompt.kind === "music"
-          ? (question.prompt.music.reward ?? choiceSound)
-          : undefined;
-      const celebrationCues: MusicCue[] =
-        celebration === undefined
-          ? []
-          : [{ kind: "music", clips: [celebration] }];
-      const instructionCues: MusicCue[] =
-        outcome.finishedActivity === undefined
-          ? []
-          : [{ kind: "voice", key: findInstructionKey(mission, level) }];
+      const instructionCues: MusicCue[] = settled.isActivityFinished
+        ? [{ kind: "voice", key: instructionKey }]
+        : [];
       cueMusic([
-        ...celebrationCues,
-        { kind: "pause", seconds: 0.5 },
         ...instructionCues,
         { kind: "music", clips: next.question.prompt.music.clips },
       ]);
-    } else if (!playQuestionPrompt(next.question)) {
-      void playVoiceOver(
-        outcome.finishedActivity === undefined
-          ? findWellDoneKey(mission.gameType, level)
-          : findInstructionKey(mission, level),
-      );
+    } else if (
+      !playQuestionPrompt(next.question) &&
+      settled.isActivityFinished
+    ) {
+      void playVoiceOver(instructionKey);
     }
     setView({
       ...view,
-      progress: outcome.progress,
-      feedback: {
-        kind: "right",
-        fact:
-          question.prompt.kind === "history" ? question.prompt.fact : undefined,
-      },
-      companionMood: "cheering",
-      poppedChoiceIndex: index,
-      popCount: view.popCount + 1,
+      settled: undefined,
+      progress: settled.progress,
+      companionMood: "waiting",
     });
+  };
+
+  const { settled } = view;
+  const isChoiceHidden = (choice: string, index: number): boolean => {
+    if (settled === undefined) {
+      return !remainingChoices.includes(choice);
+    }
+    const isPopped =
+      mission.gameType === "popping-bubbles" &&
+      settled.tone === "right" &&
+      index === settled.chosenIndex;
+    return isPopped || settled.wrongChoices.includes(choice);
   };
 
   return (
@@ -3702,7 +3762,7 @@ const MissionScreen = ({
         prompt: question.prompt,
         choices: question.choices,
         hiddenChoiceIndexes: question.choices.flatMap((choice, index) =>
-          remainingChoices.includes(choice) ? [] : [index],
+          isChoiceHidden(choice, index) ? [index] : [],
         ),
         companionMood: view.companionMood,
         poppedChoiceIndex: view.poppedChoiceIndex,
@@ -3716,14 +3776,40 @@ const MissionScreen = ({
         onListenAgain={listenAgain}
       />
       {leaveButton}
-      <ChoiceLayer
-        key={`${String(progress.activityIndex)}-${String(progress.questionIndex)}`}
-        question={question}
-        remainingChoices={remainingChoices}
-        gameType={mission.gameType}
-        isShaking={view.feedback.kind === "wrong"}
-        onChosen={chooseAnswer}
-      />
+      {settled === undefined ? (
+        <ChoiceLayer
+          key={`${String(progress.activityIndex)}-${String(progress.questionIndex)}`}
+          question={question}
+          remainingChoices={remainingChoices}
+          gameType={mission.gameType}
+          isShaking={view.feedback.kind === "wrong"}
+          onChosen={chooseAnswer}
+        />
+      ) : (
+        <AnswerExplanationPanel
+          tone={settled.tone}
+          answer={describeChoiceInWords(
+            question.answer,
+            mission.gameType,
+            question,
+          )}
+          {...question.explanation}
+          wrongAnswers={settled.wrongChoices.map((choice) =>
+            describeChoiceInWords(choice, mission.gameType, question),
+          )}
+          fact={
+            question.prompt.kind === "history"
+              ? question.prompt.fact
+              : undefined
+          }
+          continueLabel={
+            settled.progress.isFinished ? "Finish the Mission" : "Next question"
+          }
+          onContinue={() => {
+            carryOn(settled);
+          }}
+        />
+      )}
     </main>
   );
 };

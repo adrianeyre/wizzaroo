@@ -1,3 +1,4 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
 import { InvalidCurriculumFileError } from "./curriculum-file.js";
 import type { YearGroup } from "./skills.js";
 
@@ -52,7 +53,7 @@ export interface StoryPassage {
   paragraphs: string[];
 }
 
-export interface EnglishQuestion {
+export interface EnglishQuestion extends AnswerExplanation {
   prompt: EnglishPrompt;
   answer: string;
   slips: string[];
@@ -74,6 +75,7 @@ export const buildSentenceGapQuestion = (
   sentence: string,
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => {
   const parts = sentence.split(gapMark);
   if (parts.length !== 2) {
@@ -92,6 +94,7 @@ export const buildSentenceGapQuestion = (
     },
     answer: fitToGap(answer),
     slips: slips.map(fitToGap),
+    ...explanation,
   };
 };
 
@@ -99,20 +102,24 @@ export const buildClueQuestion = (
   clue: string,
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "clue", clue },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const buildWordSumQuestion = (
   parts: readonly string[],
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "word-sum", parts: [...parts] },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const buildWordLinkQuestion = (
@@ -120,10 +127,12 @@ export const buildWordLinkQuestion = (
   link: WordLink,
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "word-link", word, link },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const buildWordClassQuestion = (
@@ -131,20 +140,24 @@ export const buildWordClassQuestion = (
   wordClass: WordClass,
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "word-class", sentence, wordClass },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const buildSequenceQuestion = (
   items: readonly string[],
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "sequence", items: [...items] },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const buildPassageQuestion = (
@@ -152,10 +165,12 @@ export const buildPassageQuestion = (
   question: string,
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "passage", title, paragraphs: [...paragraphs], question },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const buildStoryPlanQuestion = (
@@ -163,10 +178,12 @@ export const buildStoryPlanQuestion = (
   steps: readonly string[],
   answer: string,
   slips: readonly string[],
+  explanation: AnswerExplanation,
 ): EnglishQuestion => ({
   prompt: { kind: "story-plan", task, steps: [...steps] },
   answer,
   slips: [...slips],
+  ...explanation,
 });
 
 export const describeSentenceGap = ({

@@ -43,6 +43,15 @@ import {
   traditionalTunes,
   transposeNotes,
 } from "./music-tunes.js";
+import {
+  defineLessons,
+  explainByLesson,
+  explainEach,
+  explainOrder,
+  explainQuestion,
+  explainRhythmCard,
+  joinWords,
+} from "./music-year-1.js";
 
 const buildTraditionalNotes = (
   largestBeats: number,
@@ -122,6 +131,22 @@ const buildAnswerRhythm = (
   );
 };
 
+const syllableMeanings = new Map(
+  Object.entries({
+    ta: "Ta is one sound on the beat.",
+    "ti-ti": "Ti-ti is two quick sounds that share a beat.",
+    sh: "Sh is a rest, which means a silent beat.",
+  }),
+);
+
+const explainSyllables = (syllables: readonly string[]): string =>
+  [
+    `The music went ${syllables.join(", ")}.`,
+    ...[...syllableMeanings].flatMap(([syllable, meaning]) =>
+      syllables.includes(syllable) ? [meaning] : [],
+    ),
+  ].join(" ");
+
 export const taAndTiTi = defineMusicGame({
   gameType: "ta-and-ti-ti",
   title: "Ta and ti-ti",
@@ -145,24 +170,28 @@ export const taAndTiTi = defineMusicGame({
         difficulty !== 1 || countDifferences(answer, candidate) > 1,
       2,
     );
-    return {
-      prompt: {
-        ask: "Which rhythm?",
-        clips: [
-          buildRhythmClip(
-            answer,
-            pickOne<Instrument>(
-              ["woodblock", "hand-drum", "snare-drum"],
-              random,
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which rhythm?",
+          clips: [
+            buildRhythmClip(
+              answer,
+              pickOne<Instrument>(
+                ["woodblock", "hand-drum", "snare-drum"],
+                random,
+              ),
+              rhythmTempos[difficulty],
             ),
-            rhythmTempos[difficulty],
-          ),
-        ],
-        stage: { kind: "gramophone" },
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: shuffleValues([answer, ...distractors], random),
+        answer,
       },
-      choices: shuffleValues([answer, ...distractors], random),
-      answer,
-    };
+      explainSyllables(answerSyllables),
+      explainEach(explainRhythmCard(answer)),
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -209,6 +238,27 @@ const buildSwell = (
   return { from: middle, to: middle };
 };
 
+const volumeLessons = defineLessons({
+  "getting louder": {
+    whyRight:
+      "The music started soft and grew bigger and bigger. When the sound grows like that, it is getting louder.",
+    whenWrong: "Getting louder means the sound starts soft and grows.",
+    thisTime: "This music grew bigger all the way through.",
+  },
+  "getting quieter": {
+    whyRight:
+      "The music started strong and faded softer and softer. When the sound shrinks like that, it is getting quieter.",
+    whenWrong: "Getting quieter means the sound starts strong and fades.",
+    thisTime: "This music faded all the way through.",
+  },
+  "staying the same": {
+    whyRight:
+      "The start, the middle and the end were all just as loud as each other. The sound did not grow or fade.",
+    whenWrong: "Staying the same means the sound does not grow or fade.",
+    thisTime: "This music kept one level all the way through.",
+  },
+});
+
 export const volumeRollercoaster = defineMusicGame({
   gameType: "volume-rollercoaster",
   title: "Volume rollercoaster",
@@ -225,27 +275,32 @@ export const volumeRollercoaster = defineMusicGame({
       ["piano", "xylophone", "trumpet", "violin", "flute", "marimba"],
       random,
     );
-    return {
-      prompt: {
-        ask:
-          difficulty === 1 ? "Louder or quieter?" : "Louder, quieter or same?",
-        clips: [
-          buildClip(
-            {
-              tempo: pickWholeNumber(108, 128, random),
-              swell: buildSwell(
-                findVolumeChange(answer),
-                swellLimits[difficulty],
-              ),
-            },
-            [buildVoice(instrument, buildTraditionalNotes(10, random))],
-          ),
-        ],
-        stage: { kind: "gramophone" },
+    return explainByLesson(
+      {
+        prompt: {
+          ask:
+            difficulty === 1
+              ? "Louder or quieter?"
+              : "Louder, quieter or same?",
+          clips: [
+            buildClip(
+              {
+                tempo: pickWholeNumber(108, 128, random),
+                swell: buildSwell(
+                  findVolumeChange(answer),
+                  swellLimits[difficulty],
+                ),
+              },
+              [buildVoice(instrument, buildTraditionalNotes(10, random))],
+            ),
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: [...choices],
+        answer,
       },
-      choices: [...choices],
-      answer,
-    };
+      volumeLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -304,6 +359,28 @@ const findTempoJourney = (
 const buildDrumBeats = (count: number, loudness: number): MusicNote[] =>
   Array.from({ length: count }, () => buildNote([], 1, { loudness }));
 
+const tempoChangeLessons = defineLessons({
+  "getting faster": {
+    whyRight:
+      "The drum beats began far apart and then came closer and closer together. That means the music sped up, like a train leaving a station.",
+    whenWrong: "Getting faster means the beats move closer together.",
+    thisTime: "These beats came quicker and quicker.",
+  },
+  "getting slower": {
+    whyRight:
+      "The drum beats began close together and then spread further apart. That means the music slowed down, like a train coming to a stop.",
+    whenWrong: "Getting slower means the beats spread further apart.",
+    thisTime: "These beats came slower and slower.",
+  },
+  "staying steady": {
+    whyRight:
+      "The gap between the drum beats was the same every time. A beat that never speeds up or slows down is called steady.",
+    whenWrong:
+      "Staying steady means the beats are evenly spaced, like a ticking clock.",
+    thisTime: "These beats were evenly spaced, like a ticking clock.",
+  },
+});
+
 export const musicTrain = defineMusicGame({
   gameType: "music-train",
   title: "The music train",
@@ -321,31 +398,36 @@ export const musicTrain = defineMusicGame({
       tempoLimits[difficulty],
       random,
     );
-    return {
-      prompt: {
-        ask:
-          difficulty === 1 ? "Faster or slower?" : "Faster, slower or steady?",
-        clips: [
-          buildClip(journey, [
-            buildVoice(
-              pickOne<Instrument>(
-                ["piano", "xylophone", "flute", "marimba"],
-                random,
+    return explainByLesson(
+      {
+        prompt: {
+          ask:
+            difficulty === 1
+              ? "Faster or slower?"
+              : "Faster, slower or steady?",
+          clips: [
+            buildClip(journey, [
+              buildVoice(
+                pickOne<Instrument>(
+                  ["piano", "xylophone", "flute", "marimba"],
+                  random,
+                ),
+                buildTraditionalNotes(trainBeatCount, random),
               ),
-              buildTraditionalNotes(trainBeatCount, random),
-            ),
-            buildVoice(
-              "hand-drum",
-              buildDrumBeats(trainBeatCount, loudnessLevels.forte),
-              { loudness: 0.7 },
-            ),
-          ]),
-        ],
-        stage: { kind: "gramophone" },
+              buildVoice(
+                "hand-drum",
+                buildDrumBeats(trainBeatCount, loudnessLevels.forte),
+                { loudness: 0.7 },
+              ),
+            ]),
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: [...choices],
+        answer,
       },
-      choices: [...choices],
-      answer,
-    };
+      tempoChangeLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -427,6 +509,27 @@ const buildFrogPitches = (
   return offsets.map((offset) => scale[start + offset]);
 };
 
+const frogLessons = defineLessons({
+  step: {
+    whyRight:
+      "The tune moved to the note right next door. A small move like that is called a step.",
+    whenWrong: "A step is a small move to the note next door.",
+    thisTime: "This tune only made small moves.",
+  },
+  leap: {
+    whyRight:
+      "The tune made a big jump and missed out the notes in between. A big jump like that is called a leap.",
+    whenWrong: "A leap is a big jump that misses out some notes.",
+    thisTime: "This tune made a big jump.",
+  },
+  same: {
+    whyRight:
+      "Every note was as high as the one before. The frog stayed on the same lily pad.",
+    whenWrong: "Same means the note does not move at all.",
+    thisTime: "This tune stayed on one note.",
+  },
+});
+
 export const frogStepsAndLeaps = defineMusicGame({
   gameType: "frog-steps-and-leaps",
   title: "Frog steps and leaps",
@@ -443,25 +546,28 @@ export const frogStepsAndLeaps = defineMusicGame({
       buildFrogMoves(answer, difficulty, random),
       random,
     );
-    return {
-      prompt: {
-        ask: difficulty === 1 ? "Step or leap?" : "Step, leap or same?",
-        clips: [
-          buildClip({ tempo: 84 }, [
-            buildVoice(
-              pickOne<Instrument>(
-                ["piano", "marimba", "xylophone", "recorder"],
-                random,
+    return explainByLesson(
+      {
+        prompt: {
+          ask: difficulty === 1 ? "Step or leap?" : "Step, leap or same?",
+          clips: [
+            buildClip({ tempo: 84 }, [
+              buildVoice(
+                pickOne<Instrument>(
+                  ["piano", "marimba", "xylophone", "recorder"],
+                  random,
+                ),
+                buildMelody(pitches),
               ),
-              buildMelody(pitches),
-            ),
-          ]),
-        ],
-        stage: { kind: "lily-pads" },
+            ]),
+          ],
+          stage: { kind: "lily-pads" },
+        },
+        choices: [...choices],
+        answer,
       },
-      choices: [...choices],
-      answer,
-    };
+      frogLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -505,6 +611,16 @@ const buildBarClip = (choice: string): MusicClip =>
     buildVoice("glockenspiel", [buildNote([findBar(choice).pitch], 2)]),
   ]);
 
+const notesUpFromC = ["C", "D", "E", "F", "G", "A", "B", "high C"];
+
+const explainMysteryBar = (answer: string): string => {
+  if (answer === "C") {
+    return "The two notes sounded just the same. The first note was C, so the mystery note is C too.";
+  }
+  const climb = notesUpFromC.slice(0, notesUpFromC.indexOf(answer) + 1);
+  return `The mystery note was higher than C. Sing up from C until you match it: ${climb.join(", ")}. The last note you reach is ${answer}.`;
+};
+
 export const glockenspielEcho = defineMusicGame({
   gameType: "glockenspiel-echo",
   title: "Glockenspiel echo",
@@ -520,15 +636,20 @@ export const glockenspielEcho = defineMusicGame({
       difficulty === 3 ? pool.filter((bar) => bar !== "C") : pool,
       random,
     );
-    return {
-      prompt: {
-        ask: "Which note?",
-        clips: [buildBarClip("C"), buildBarClip(answer)],
-        stage: { kind: "gramophone" },
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which note?",
+          clips: [buildBarClip("C"), buildBarClip(answer)],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(answer, pool, random),
+        answer,
       },
-      choices: pickChoices(answer, pool, random),
-      answer,
-    };
+      explainMysteryBar(answer),
+      (others) =>
+        `${explainOrder(others, (choice) => findBar(choice).pitch < findBar(answer).pitch, "lower than the mystery note.", "higher than the mystery note.")} Long bars make low notes and short bars make high notes.`,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "bar",
@@ -561,32 +682,40 @@ export const findTheRest = defineMusicGame({
     const answer = pickOne(beatNumbers, random);
     const silentBeat = Number(answer) - 1;
     const barCount = restBarCounts[difficulty];
-    return {
-      prompt: {
-        ask: "Which beat is silent?",
-        clips: [
-          buildClip({ tempo: restTempos[difficulty] }, [
-            buildVoice(
-              "tick",
-              buildDrumBeats(beatNumbers.length * barCount, 1),
-              { loudness: 0.25 },
-            ),
-            buildVoice(
-              pickOne<Instrument>(
-                ["hand-drum", "snare-drum", "bass-drum", "woodblock"],
-                random,
+    const drummedBeats = joinWords(
+      beatNumbers.filter((beat) => beat !== answer),
+    );
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which beat is silent?",
+          clips: [
+            buildClip({ tempo: restTempos[difficulty] }, [
+              buildVoice(
+                "tick",
+                buildDrumBeats(beatNumbers.length * barCount, 1),
+                { loudness: 0.25 },
               ),
-              Array.from({ length: barCount }, () =>
-                buildRestBar(silentBeat),
-              ).flat(),
-            ),
-          ]),
-        ],
-        stage: { kind: "drum", beatLamps: beatNumbers.length },
+              buildVoice(
+                pickOne<Instrument>(
+                  ["hand-drum", "snare-drum", "bass-drum", "woodblock"],
+                  random,
+                ),
+                Array.from({ length: barCount }, () =>
+                  buildRestBar(silentBeat),
+                ).flat(),
+              ),
+            ]),
+          ],
+          stage: { kind: "drum", beatLamps: beatNumbers.length },
+        },
+        choices: [...beatNumbers],
+        answer,
       },
-      choices: [...beatNumbers],
-      answer,
-    };
+      `The drum played on beats ${drummedBeats}. There was no drum on beat ${answer}. A silent beat is called a rest.`,
+      () =>
+        `Beats ${drummedBeats} each had a drum sound, so they were not silent. The soft tick played on every beat to help you count.`,
+    );
   },
   describeChoice: (choice) => `Beat ${choice}`,
 });
@@ -678,6 +807,48 @@ const buildInstrumentPhrase = (
   ]);
 };
 
+const tunedInstrumentLessons = defineLessons({
+  piano: {
+    whyRight:
+      "Each note starts with a clear tap and then fades away. Little hammers inside the piano hit its strings.",
+    whenWrong: "A piano note starts with a tap and then fades.",
+    thisTime: "These notes were tapped by the hammers in a piano.",
+  },
+  violin: {
+    whyRight:
+      "The notes are smooth and stringy, and they join together. The player slides a bow across the violin's strings.",
+    whenWrong:
+      "A violin sounds smooth and stringy, because it is played with a bow.",
+    thisTime: "These notes were smooth and stringy.",
+  },
+  trumpet: {
+    whyRight:
+      "The notes are bright and bold. A trumpet player buzzes their lips to send air through the metal tube.",
+    whenWrong:
+      "A trumpet sounds bright and bold, because the player buzzes their lips.",
+    thisTime: "These notes were bright and brassy.",
+  },
+  flute: {
+    whyRight:
+      "The notes are high, soft and airy. A flute player blows across a hole, a bit like blowing over a bottle.",
+    whenWrong: "A flute sounds soft and airy, because it is blown.",
+    thisTime: "These notes were soft and airy.",
+  },
+  guitar: {
+    whyRight:
+      "Each note twangs and then fades away. A guitar player plucks the strings with their fingers.",
+    whenWrong: "A guitar note twangs, because the string is plucked.",
+    thisTime: "These notes were plucked and twangy.",
+  },
+  xylophone: {
+    whyRight:
+      "The notes are short and knocky. A xylophone player hits wooden bars with beaters.",
+    whenWrong:
+      "A xylophone sounds short and knocky, because its wooden bars are hit.",
+    thisTime: "These notes were short and knocky.",
+  },
+});
+
 export const tunedInstrumentDetective = defineMusicGame({
   gameType: "tuned-instrument-detective",
   title: "Instrument detective",
@@ -689,20 +860,23 @@ export const tunedInstrumentDetective = defineMusicGame({
   buildQuestion: (difficulty, random) => {
     const pool = tunedInstrumentPools[difficulty];
     const answer = pickOne(pool, random);
-    return {
-      prompt: {
-        ask: "Which instrument?",
-        clips: [buildInstrumentPhrase(answer, pickOne(phraseShapes, random))],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Which instrument?",
+          clips: [buildInstrumentPhrase(answer, pickOne(phraseShapes, random))],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          pool,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        pool,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      tunedInstrumentLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "model",
@@ -1005,6 +1179,33 @@ const buildMoodClip = (
   );
 };
 
+const moodLessons = defineLessons({
+  happy: {
+    whyRight:
+      "The music is quick and its notes bounce along. Bright, bouncy music often feels happy.",
+    whenWrong: "Happy music is quick, bright and bouncy.",
+    thisTime: "This music skipped along brightly.",
+  },
+  sad: {
+    whyRight:
+      "The music is slow and the notes droop downwards. Slow, heavy music often feels sad.",
+    whenWrong: "Sad music is slow and drooping.",
+    thisTime: "This music was slow and gloomy.",
+  },
+  scary: {
+    whyRight:
+      "The music is dark and shaky, and its notes clash. Sounds like that make us feel something bad is coming.",
+    whenWrong: "Scary music is dark, shaky and full of clashing notes.",
+    thisTime: "This music was dark and creepy.",
+  },
+  sleepy: {
+    whyRight:
+      "The music is soft and gentle, like a song at bedtime. Calm sounds like that help you feel sleepy.",
+    whenWrong: "Sleepy music is soft and gentle, like a bedtime song.",
+    thisTime: "This music was soft and rocked gently.",
+  },
+});
+
 export const feelingsTheatre = defineMusicGame({
   gameType: "feelings-theatre",
   title: "Feelings theatre",
@@ -1015,20 +1216,23 @@ export const feelingsTheatre = defineMusicGame({
   labelStyle: "caption",
   buildQuestion: (difficulty, random) => {
     const answer = pickOne(moods, random);
-    return {
-      prompt: {
-        ask: "How does it feel?",
-        clips: [buildMoodClip(pickOne(moodPieces[answer], random), random)],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "How does it feel?",
+          clips: [buildMoodClip(pickOne(moodPieces[answer], random), random)],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          moods,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        moods,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      moodLessons,
+    );
   },
   findChoiceArt: (choice) => ({ kind: "mask", mood: findMood(choice) }),
   findChoiceSound: (choice) =>
@@ -1070,6 +1274,32 @@ const buildSolfaClip = (
   ]);
 };
 
+const writeSolfa = (names: readonly Solfa[]): string =>
+  names.map((name) => (name === "so" ? '"so"' : name)).join(", ");
+
+const explainSolfaDots = (names: readonly Solfa[]): string => {
+  const tune = `The tune went ${writeSolfa(names)}.`;
+  if (new Set(names).size === 1) {
+    return `${tune} Every note was the same, so the dots sit in a straight line.`;
+  }
+  return names.includes("la")
+    ? `${tune} Higher notes have higher dots. Mi is the lowest, "so" is in the middle and la is the highest.`
+    : `${tune} Higher notes have higher dots, and "so" is higher than mi.`;
+};
+
+const explainSolfaCard =
+  (answerNames: readonly Solfa[]) =>
+  (choice: string): string => {
+    const shown = readSolfa(choice);
+    const position = shown.findIndex(
+      (name, index) => name !== answerNames[index],
+    );
+    const isTooHigh =
+      solfaNames.indexOf(shown[position]) >
+      solfaNames.indexOf(answerNames[position]);
+    return `The card ${writeSolfa(shown)} has dot ${String(position + 1)} too ${isTooHigh ? "high" : "low"}.`;
+  };
+
 export const dotToDotTunes = defineMusicGame({
   gameType: "dot-to-dot-tunes",
   title: "Dot-to-dot tunes",
@@ -1093,24 +1323,28 @@ export const dotToDotTunes = defineMusicGame({
       () => true,
       2,
     );
-    return {
-      prompt: {
-        ask: "Which dots?",
-        clips: [
-          buildSolfaClip(
-            answer,
-            pickOne<Instrument>(
-              ["voice", "recorder", "xylophone", "piano"],
-              random,
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which dots?",
+          clips: [
+            buildSolfaClip(
+              answer,
+              pickOne<Instrument>(
+                ["voice", "recorder", "xylophone", "piano"],
+                random,
+              ),
+              pickOne([67, 72, 74], random),
             ),
-            pickOne([67, 72, 74], random),
-          ),
-        ],
-        stage: { kind: "gramophone" },
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: shuffleValues([answer, ...distractors], random),
+        answer,
       },
-      choices: shuffleValues([answer, ...distractors], random),
-      answer,
-    };
+      explainSolfaDots(readSolfa(answer)),
+      explainEach(explainSolfaCard(readSolfa(answer))),
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -1179,6 +1413,23 @@ const buildHomeClip = (
   ]);
 };
 
+const homeLessons = defineLessons({
+  finished: {
+    whyRight:
+      "The tune landed on its home note at the end. The home note feels restful, so the tune can stop there.",
+    whenWrong: "A finished tune lands on its home note and feels restful.",
+    thisTime: "This tune came to rest on its home note.",
+  },
+  "not finished": {
+    whyRight:
+      "The tune stopped before it got back to its home note. It feels like a story with the last word missing.",
+    whenWrong:
+      "A tune that is not finished leaves you waiting for one more note.",
+    thisTime:
+      "This tune stopped away from its home note, so it left you waiting.",
+  },
+});
+
 export const isItHome = defineMusicGame({
   gameType: "is-it-home",
   title: "Is it home?",
@@ -1191,29 +1442,32 @@ export const isItHome = defineMusicGame({
   buildQuestion: (difficulty, random) => {
     const answer = pickOne(homeEndings, random);
     const isFinished = answer === "finished";
-    return {
-      prompt: {
-        ask: "Finished or not?",
-        clips: [
-          buildHomeClip(
-            pickOne(homeOpenings, random),
-            isFinished,
-            isFinished
-              ? homeDegree
-              : pickOne(unfinishedEndings[difficulty], random),
-            pickOne([60, 65, 67], random),
-            homeTempos[difficulty],
-            pickOne<Instrument>(
-              ["piano", "recorder", "violin", "flute"],
-              random,
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Finished or not?",
+          clips: [
+            buildHomeClip(
+              pickOne(homeOpenings, random),
+              isFinished,
+              isFinished
+                ? homeDegree
+                : pickOne(unfinishedEndings[difficulty], random),
+              pickOne([60, 65, 67], random),
+              homeTempos[difficulty],
+              pickOne<Instrument>(
+                ["piano", "recorder", "violin", "flute"],
+                random,
+              ),
             ),
-          ),
-        ],
-        stage: { kind: "gramophone" },
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: [...homeEndings],
+        answer,
       },
-      choices: [...homeEndings],
-      answer,
-    };
+      homeLessons,
+    );
   },
   findChoiceArt: (choice): ChoiceArt => ({
     kind: "card",

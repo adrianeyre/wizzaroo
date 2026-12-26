@@ -73,12 +73,24 @@ const listFinishedRecords = () =>
     .map(([record]) => record)
     .filter((record) => record.kind === "activity-finished");
 
+const finishPuzzle = () => {
+  const finish = [...document.querySelectorAll("button")].find(
+    ({ textContent }) => textContent === "Finish",
+  );
+  if (finish === undefined) {
+    throw new Error("no Finish button");
+  }
+  expect(onSolved).not.toHaveBeenCalled();
+  click(finish);
+};
+
 const expectSolvedOnce = (
   gameType: PuzzleGameType,
   yearGroup: YearGroup,
   stepCount: number,
 ) => {
   const skillId = findPuzzleSkillId(gameType, yearGroup);
+  finishPuzzle();
   expect(onSolved).toHaveBeenCalledTimes(1);
   expect(listQuestionRecords()).toHaveLength(stepCount);
   expect(
@@ -240,7 +252,10 @@ describe("SudokuBoard", () => {
             break;
           }
           click(key);
-          if (!cell.classList.contains("solved")) {
+          if (
+            !cell.classList.contains("solved") ||
+            document.querySelector(".answer-explanation.answer-shown") !== null
+          ) {
             wrongTries++;
           }
         }
@@ -282,7 +297,7 @@ describe("MineSweeperBoard", () => {
       let minesDug = 0;
 
       for (const cell of listButtons(".mine-cell")) {
-        if (onSolved.mock.calls.length > 0) {
+        if (listFinishedRecords().length > 0) {
           break;
         }
         if (!cell.classList.contains("open")) {

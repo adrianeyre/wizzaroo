@@ -24,6 +24,8 @@ const validProblem = {
   prompt: "Share 96 sweets between 8 children. How many each?",
   answerShape: "number",
   answers: ["12"],
+  whyRight: "It is the only one that fits.",
+  whyNot: "The others do not fit here.",
 };
 
 describe("the Reasoning paper", () => {

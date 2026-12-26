@@ -16,57 +16,77 @@
         {
           "ask": "Has fins and scales, and breathes underwater with gills",
           "answer": "Fish",
-          "distractors": ["Amphibians", "Reptiles", "Mammals"]
+          "distractors": ["Amphibians", "Reptiles", "Mammals"],
+          "whyRight": "Fins help fish swim. Gills let them breathe in water.",
+          "whyNot": "Amphibians have damp skin. Reptiles and mammals breathe air. None of them have fins, scales and gills all together."
         },
         {
           "ask": "Has feathers, a beak and two wings",
           "answer": "Birds",
-          "distractors": ["Mammals", "Reptiles", "Fish"]
+          "distractors": ["Mammals", "Reptiles", "Fish"],
+          "whyRight": "Only birds have feathers. All birds have a beak and two wings.",
+          "whyNot": "Mammals have hair or fur. Reptiles and fish have scales. None of them have feathers."
         },
         {
           "ask": "Has hair or fur and feeds its babies milk",
           "answer": "Mammals",
-          "distractors": ["Birds", "Reptiles", "Amphibians"]
+          "distractors": ["Birds", "Reptiles", "Amphibians"],
+          "whyRight": "Mammals have hair or fur. Mammal mums make milk for their babies.",
+          "whyNot": "Birds have feathers. Reptiles have scales. Amphibians have damp skin. None of them feed babies milk."
         },
         {
           "ask": "Has dry, scaly skin and lays eggs on land",
           "answer": "Reptiles",
-          "distractors": ["Amphibians", "Fish", "Birds"]
+          "distractors": ["Amphibians", "Fish", "Birds"],
+          "whyRight": "Reptiles have dry skin with scales. Most of them lay eggs on land.",
+          "whyNot": "Amphibians have damp skin. Fish live in water. Birds have feathers on their bodies."
         },
         {
           "ask": "Has smooth, damp skin and starts life in water as a tadpole",
           "answer": "Amphibians",
-          "distractors": ["Fish", "Reptiles", "Mammals"]
+          "distractors": ["Fish", "Reptiles", "Mammals"],
+          "whyRight": "Amphibians start life in water. A tadpole grows up to be a frog or a toad.",
+          "whyNot": "Fish have scales. Reptiles have dry skin. Mammals have hair or fur. None of them start as a tadpole."
         },
         {
           "ask": "A pet goldfish: fins, scales and gills",
           "answer": "Fish",
           "distractors": ["Amphibians", "Mammals", "Reptiles"],
-          "model": "goldfish"
+          "model": "goldfish",
+          "whyRight": "A goldfish has fins to swim and gills to breathe in water. That makes it a fish.",
+          "whyNot": "Amphibians have damp skin. Mammals have fur. Reptiles have dry skin. A goldfish has none of these."
         },
         {
           "ask": "A pet rabbit: soft fur, four legs and long ears",
           "answer": "Mammals",
           "distractors": ["Birds", "Reptiles", "Amphibians"],
-          "model": "rabbit"
+          "model": "rabbit",
+          "whyRight": "A rabbit has soft fur. Mum rabbits feed milk to their babies. So a rabbit is a mammal.",
+          "whyNot": "Birds have feathers. Reptiles have scales. Amphibians have damp skin. A rabbit has fur."
         },
         {
           "ask": "A pet budgie: feathers, a beak and two legs",
           "answer": "Birds",
           "distractors": ["Mammals", "Reptiles", "Fish"],
-          "model": "budgie"
+          "model": "budgie",
+          "whyRight": "A budgie has feathers and a beak. Only birds have feathers.",
+          "whyNot": "Mammals have fur. Reptiles and fish have scales on their skin. A budgie has feathers."
         },
         {
           "ask": "A pet tortoise: dry, scaly skin and a hard shell",
           "answer": "Reptiles",
           "distractors": ["Amphibians", "Fish", "Mammals"],
-          "model": "tortoise"
+          "model": "tortoise",
+          "whyRight": "A tortoise has dry, scaly skin. It breathes air. That makes it a reptile.",
+          "whyNot": "Amphibians have damp skin. Fish have fins and gills. Mammals have fur. A tortoise has dry scales."
         },
         {
           "ask": "A frog: smooth, damp skin and long back legs for jumping",
           "answer": "Amphibians",
           "distractors": ["Reptiles", "Mammals", "Fish"],
-          "model": "frog"
+          "model": "frog",
+          "whyRight": "A frog has damp skin. It began life in water as a tadpole. So it is an amphibian.",
+          "whyNot": "Reptiles have dry skin. Mammals have fur. Fish have fins all their lives. A frog has damp skin and legs."
         }
       ]
     }

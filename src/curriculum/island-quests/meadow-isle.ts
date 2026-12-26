@@ -603,6 +603,10 @@ export const meadowIsleQuest: IslandQuest = {
           "Both hands point to 6",
         ],
         answer: 0,
+        whyRight:
+          "At 9 o'clock the short hour hand points to 9. The long hand points up to 12, and that means o'clock.",
+        whyNot:
+          "With the hands swapped, the short hand is at 12, so it is not 9 o'clock. When both hands point down at 6, the short hand is not at 9.",
         curriculumLink:
           "Year 1 Maths: tell the time to the hour and draw the hands on a clock face to show these times",
       },
@@ -646,6 +650,10 @@ export const meadowIsleQuest: IslandQuest = {
           "The lamp post is made of metal. Which of these things is made of metal?",
         choices: ["A spoon", "A woolly jumper", "A paper bag"],
         answer: 0,
+        whyRight:
+          "Metal is hard, strong and shiny. Lots of spoons are made of metal.",
+        whyNot:
+          "A woolly jumper is made of wool, so it is soft. A paper bag is made of paper, so it tears easily.",
         curriculumLink:
           "Year 1 Science: distinguish between an object and the material from which it is made, and identify wood, plastic, glass, metal, water and rock",
       },
@@ -689,6 +697,10 @@ export const meadowIsleQuest: IslandQuest = {
           "Which part of a plant grows under the ground and drinks up water?",
         choices: ["The roots", "The petals", "The flowers"],
         answer: 0,
+        whyRight:
+          "Roots grow down into the soil. They drink up water and hold the plant still.",
+        whyNot:
+          "Petals are the bright parts of a flower. Flowers grow up in the air, not under the ground.",
         curriculumLink:
           "Year 1 Science: identify and describe the basic structure of a variety of common flowering plants, including trees",
       },
@@ -732,6 +744,10 @@ export const meadowIsleQuest: IslandQuest = {
           "You cut the loaf into 2 equal parts. What do we call each part?",
         choices: ["A half", "A quarter", "A whole"],
         answer: 0,
+        whyRight:
+          "When you cut something into 2 equal parts, each part is a half. Two halves make one whole.",
+        whyNot:
+          "A quarter is one of 4 equal parts, not 2. A whole is the loaf before you cut it.",
         curriculumLink:
           "Year 1 Maths: recognise, find and name a half as one of two equal parts of an object, shape or quantity",
       },
@@ -774,6 +790,10 @@ export const meadowIsleQuest: IslandQuest = {
         prompt: "On most maps, which way is the top of the map?",
         choices: ["North", "South", "West"],
         answer: 0,
+        whyRight:
+          "Most maps are drawn with north at the top. An arrow with an N often shows you.",
+        whyNot:
+          "South is at the bottom of most maps. West is on the left side.",
         curriculumLink:
           "Year 1 Geography: use simple compass directions (North, South, East and West) to describe the location of features on a map",
       },
@@ -816,6 +836,9 @@ export const meadowIsleQuest: IslandQuest = {
         prompt: "Which part of your body do you use to hear a bell ring?",
         choices: ["Your ears", "Your nose", "Your tongue"],
         answer: 0,
+        whyRight:
+          "Sound goes into your ears. That is how you hear a bell go ding.",
+        whyNot: "Your nose is for smelling. Your tongue is for tasting.",
         curriculumLink:
           "Year 1 Science: identify, name, draw and label the basic parts of the human body and say which part of the body is associated with each sense",
       },
@@ -858,6 +881,10 @@ export const meadowIsleQuest: IslandQuest = {
         prompt: "The fair starts on Monday. Which day comes after Monday?",
         choices: ["Tuesday", "Sunday", "Friday"],
         answer: 0,
+        whyRight:
+          "The days go in order: Sunday, Monday, Tuesday. So Tuesday is next after Monday.",
+        whyNot:
+          "Sunday is the day before Monday. Friday comes later, after Thursday.",
         curriculumLink:
           "Year 1 English: spell the days of the week; Year 1 Maths: sequence events in chronological order using days of the week",
       },
@@ -900,6 +927,10 @@ export const meadowIsleQuest: IslandQuest = {
         prompt: "Which of these is a sea around the United Kingdom?",
         choices: ["The North Sea", "The Sahara", "The Amazon"],
         answer: 0,
+        whyRight:
+          "The North Sea is a big area of salty water. It is on the east side of the United Kingdom.",
+        whyNot:
+          "The Sahara is a hot, sandy desert in Africa. The Amazon is a long river in South America.",
         curriculumLink:
           "Key Stage 1 Geography: name, locate and identify characteristics of the four countries and capital cities of the United Kingdom and its surrounding seas",
       },
@@ -942,6 +973,10 @@ export const meadowIsleQuest: IslandQuest = {
         prompt: "Which of these animals is a bird?",
         choices: ["A robin", "A frog", "A cat"],
         answer: 0,
+        whyRight:
+          "A robin has feathers, wings and a beak. All birds have feathers.",
+        whyNot:
+          "A frog has smooth, damp skin and no feathers. A cat has fur and four legs.",
         curriculumLink:
           "Year 1 Science: identify and name a variety of common animals including fish, amphibians, reptiles, birds and mammals",
       },
@@ -984,6 +1019,9 @@ export const meadowIsleQuest: IslandQuest = {
         prompt: "What is 4 + 3?",
         choices: ["7", "6", "8"],
         answer: 0,
+        whyRight: "Start at 4 and count on 3 more: 5, 6, 7. So 4 and 3 make 7.",
+        whyNot:
+          "6 is one too few, as you only counted on 2. 8 is one too many, as you counted on 4.",
         curriculumLink:
           "Year 1 Maths: add and subtract one-digit and two-digit numbers to 20, including zero",
       },

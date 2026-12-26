@@ -17,48 +17,64 @@
           "ask": "A sketchbook is a place to try out ideas.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "A sketchbook is a safe place to experiment, which means to try things and see what happens. Artists test shapes, colours and materials there before making a finished piece.",
+          "whyNot": "It is not false, because a sketchbook is not only for neat, finished work. Trying out ideas is its main job."
         },
         {
           "ask": "Every page of a sketchbook must be a perfect, finished picture.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "Sketchbooks are for practising, so pages can be messy, half finished or full of tests. Even famous artists filled theirs with rough drawings.",
+          "whyNot": "It is not true, because waiting for perfect pictures would stop you trying new things. Rough pages show how your ideas grew."
         },
         {
           "ask": "You can stick photos and cuttings in a sketchbook.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "Photos, tickets and scraps of fabric can all give you ideas. Sticking them in keeps them next to your drawings, ready to use later.",
+          "whyNot": "It is not false, because a sketchbook is not only for drawing. Anything flat that gives you ideas can go in."
         },
         {
           "ask": "Artists use sketchbooks to record what they see.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "Artists draw things as they see them so that they do not forget the details. This is called recording. They can use the drawings later in bigger pieces.",
+          "whyNot": "It is not false, because recording is one of the main jobs of a sketchbook. Memory alone can lose small details."
         },
         {
           "ask": "You should rip out any page with a mistake on it.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "A mistake shows you what to change next time. If you keep the page, you can look back and see how much you have improved.",
+          "whyNot": "It is not true, because ripping a page out throws away something you could learn from. It can also loosen the other pages."
         },
         {
           "ask": "Notes and labels can go next to your drawings.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Notes can record things a drawing cannot show, such as the weather, a smell or which pencil you used. Artists call this annotating.",
+          "whyNot": "It is not false, because sketchbooks are not only for pictures. Words and drawings work well side by side."
         },
         {
           "ask": "Looking back through a sketchbook can give you new ideas.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "When you turn back the pages, you may spot a shape or colour you had forgotten. You can then use it in a new way.",
+          "whyNot": "It is not false, because old pages are still useful. Artists often go back to an early sketch to begin something new."
         },
         {
           "ask": "Only pencil is allowed in a sketchbook.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "sketchbook"
+          "model": "sketchbook",
+          "whyRight": "You can use paint, pastel, ink, charcoal or collage in a sketchbook. Trying different materials helps you find out what each one can do.",
+          "whyNot": "It is not true, because the word only leaves out too much. Pencil is useful, but it is just one of many materials."
         }
       ]
     },
@@ -76,12 +92,16 @@
         {
           "ask": "Drawing what you can see in front of you is drawing from...?",
           "answer": "Observation",
-          "distractors": ["Imagination", "Memory", "Tracing"]
+          "distractors": ["Imagination", "Memory", "Tracing"],
+          "whyRight": "Observation means looking very carefully. When the real object is in front of you, you can check its shape and shadows as you draw.",
+          "whyNot": "Imagination means making a picture up in your head. Memory means drawing something you saw before. Tracing means copying lines through thin paper."
         },
         {
           "ask": "What is a quick, rough drawing called?",
           "answer": "Sketch",
-          "distractors": ["Sculpture", "Mosaic", "Print"]
+          "distractors": ["Sculpture", "Mosaic", "Print"],
+          "whyRight": "A sketch catches the main shapes in a short time. Artists make them to plan a picture or to record something before it moves.",
+          "whyNot": "A sculpture is a solid 3D artwork. A mosaic is made from lots of small tiles. A print is made by pressing an inked shape onto paper."
         },
         {
           "ask": "Why do artists add notes next to their sketches?",
@@ -90,32 +110,44 @@
             "To fill the page",
             "To hide mistakes",
             "To make it heavy"
-          ]
+          ],
+          "whyRight": "A note such as 'the sky was pink' can help you later, when you have left the place. It keeps details the sketch does not show.",
+          "whyNot": "Notes are not there just to fill the page or hide mistakes, because they need to be useful. A few words do not make a book heavy either."
         },
         {
           "ask": "What card frame helps you choose what to draw?",
           "answer": "Viewfinder",
-          "distractors": ["Palette", "Easel", "Kiln"]
+          "distractors": ["Palette", "Easel", "Kiln"],
+          "whyRight": "A viewfinder is a piece of card with a window cut in it. You look through the window to pick the part of the view you want to draw.",
+          "whyNot": "A palette is for mixing paint. An easel holds up your picture. A kiln is a very hot oven for baking clay."
         },
         {
           "ask": "What can you paint in a sketchbook to remember a colour?",
           "answer": "Colour swatch",
-          "distractors": ["Clay coil", "Pencil grade", "Mosaic tile"]
+          "distractors": ["Clay coil", "Pencil grade", "Mosaic tile"],
+          "whyRight": "A swatch is a small patch of colour. You can paint one, write how you mixed it, and make the same colour again later.",
+          "whyNot": "A clay coil is a roll of clay for making pots. A pencil grade tells you how hard or soft a pencil is. A mosaic tile is a small piece used in a mosaic."
         },
         {
           "ask": "Drawing an object while not looking at the paper is called?",
           "answer": "Blind drawing",
-          "distractors": ["Tracing", "Printing", "Collage"]
+          "distractors": ["Tracing", "Printing", "Collage"],
+          "whyRight": "In blind drawing your eyes stay on the object while your hand moves. The picture may look wobbly, but it trains you to look closely.",
+          "whyNot": "Tracing means following lines through thin paper, so you must look at the page. Printing means pressing an inked shape down. Collage means sticking pieces on."
         },
         {
           "ask": "What do artists often make before a big painting?",
           "answer": "Practice sketches",
-          "distractors": ["Clay pots", "Weavings", "Nothing at all"]
+          "distractors": ["Clay pots", "Weavings", "Nothing at all"],
+          "whyRight": "Practice sketches let artists test where things will go and fix problems early. Changing a small sketch is much easier than changing a big painting.",
+          "whyNot": "Clay pots and weavings are different crafts, so they do not help to plan a painting. Making nothing at all means that problems turn up late."
         },
         {
           "ask": "What should you mostly look at when drawing from observation?",
           "answer": "The object",
-          "distractors": ["The clock", "Your friend", "The ceiling"]
+          "distractors": ["The clock", "Your friend", "The ceiling"],
+          "whyRight": "Observation means looking carefully. If you keep looking at the object, you draw what is really there and not what you think is there.",
+          "whyNot": "The clock, your friend and the ceiling cannot show you the shape and shadows of the object. Looking away means you have to guess."
         }
       ]
     },
@@ -133,45 +165,61 @@
         {
           "ask": "Which pencil makes the darkest line?",
           "answer": "6B",
-          "distractors": ["HB", "2H", "4H"]
+          "distractors": ["HB", "2H", "4H"],
+          "whyRight": "The B stands for black, and a bigger number means a softer, darker pencil. So 6B leaves a lot of dark graphite on the paper.",
+          "whyNot": "HB is the middle pencil, so its line is medium grey. 2H and 4H are hard pencils, and hard pencils leave pale lines."
         },
         {
           "ask": "Which pencil makes the lightest line?",
           "answer": "4H",
-          "distractors": ["6B", "2B", "HB"]
+          "distractors": ["6B", "2B", "HB"],
+          "whyRight": "The H stands for hard, and a bigger number means harder. A hard pencil leaves only a little graphite, so a 4H line is very pale.",
+          "whyNot": "6B and 2B are soft pencils that make dark lines. HB is in the middle, so it is darker than 4H."
         },
         {
           "ask": "What does the B on a pencil stand for?",
           "answer": "Black",
           "distractors": ["Bold", "Bright", "Big"],
-          "model": "pencil"
+          "model": "pencil",
+          "whyRight": "B pencils are soft, so they leave lots of graphite and make dark lines. That is why B stands for black.",
+          "whyNot": "Bold, bright and big all begin with B, but they are not the pencil word. The letter tells you about darkness, not size or colour."
         },
         {
           "ask": "What does the H on a pencil stand for?",
           "answer": "Hard",
           "distractors": ["Heavy", "Happy", "Huge"],
-          "model": "pencil"
+          "model": "pencil",
+          "whyRight": "H pencils have a hard core that wears away slowly. They leave thin, pale lines, which are good for neat plans.",
+          "whyNot": "Heavy, happy and huge all begin with H, but the letter does not tell you about weight, feelings or size. It is about how hard the core is."
         },
         {
           "ask": "Which is the middle, everyday pencil?",
           "answer": "HB",
-          "distractors": ["6B", "4H", "8B"]
+          "distractors": ["6B", "4H", "8B"],
+          "whyRight": "HB stands for hard and black, so it sits between the two groups. It is not too pale and not too smudgy, which makes it good for writing.",
+          "whyNot": "6B and 8B are very soft and dark, so they smudge easily. 4H is very hard and pale. None of them are in the middle."
         },
         {
           "ask": "What is the inside of a pencil really made of?",
           "answer": "Graphite",
           "distractors": ["Lead metal", "Coal", "Chalk"],
-          "model": "pencil"
+          "model": "pencil",
+          "whyRight": "Graphite is a soft, dark grey mineral dug from the ground. It is mixed with clay and baked to make the thin stick in a pencil.",
+          "whyNot": "People still say pencil lead, but there is no lead metal inside. Coal is a black rock that we burn. Chalk is a soft white rock."
         },
         {
           "ask": "Which pencil is the softest and darkest?",
           "answer": "6B",
-          "distractors": ["2B", "HB", "2H"]
+          "distractors": ["2B", "HB", "2H"],
+          "whyRight": "Softness goes up with the number in front of B. Out of these pencils, 6B has the highest B number, so it is the softest and darkest.",
+          "whyNot": "2B is soft, but not as soft as 6B. HB is in the middle. 2H is a hard pencil, so it is paler than all the others."
         },
         {
           "ask": "To shade very lightly, how should you press?",
           "answer": "Gently",
-          "distractors": ["Very hard", "With both hands", "Not at all"]
+          "distractors": ["Very hard", "With both hands", "Not at all"],
+          "whyRight": "A gentle touch leaves only a little graphite on the paper. This is called light pressure, and it gives a pale grey.",
+          "whyNot": "Pressing very hard makes dark marks and can dent the paper. Using both hands does not make shading paler. Not pressing at all leaves no mark."
         }
       ]
     },
@@ -189,42 +237,58 @@
         {
           "ask": "Lots of parallel lines close together is called?",
           "answer": "Hatching",
-          "distractors": ["Stippling", "Blending", "Cross-hatching"]
+          "distractors": ["Stippling", "Blending", "Cross-hatching"],
+          "whyRight": "Parallel lines run side by side and never meet. When you draw lots of them close together, they look like a grey shadow, and this is hatching.",
+          "whyNot": "Stippling uses dots. Blending means rubbing the shading until it is smooth. Cross-hatching has a second set of lines going over the first."
         },
         {
           "ask": "Sets of lines crossing over each other is called?",
           "answer": "Cross-hatching",
-          "distractors": ["Hatching", "Stippling", "Smudging"]
+          "distractors": ["Hatching", "Stippling", "Smudging"],
+          "whyRight": "Cross-hatching starts with hatching, and then more lines cross over the top. The crossing fills in more of the white paper, so it looks darker.",
+          "whyNot": "Hatching has lines going only one way. Stippling uses dots. Smudging means rubbing the marks so that they blur."
         },
         {
           "ask": "Shading with lots of tiny dots is called?",
           "answer": "Stippling",
-          "distractors": ["Hatching", "Blending", "Cross-hatching"]
+          "distractors": ["Hatching", "Blending", "Cross-hatching"],
+          "whyRight": "Stippling builds up a shadow from dots. Dots packed close together look dark, and dots spread out look light.",
+          "whyNot": "Hatching uses lines side by side. Cross-hatching uses lines that cross. Blending means rubbing until the shading is smooth."
         },
         {
           "ask": "Smoothly rubbing shading so no lines show is called?",
           "answer": "Blending",
-          "distractors": ["Stippling", "Hatching", "Cross-hatching"]
+          "distractors": ["Stippling", "Hatching", "Cross-hatching"],
+          "whyRight": "Blending mixes the marks together with a finger, tissue or paper stump. The grey changes smoothly from dark to light with no lines left.",
+          "whyNot": "Stippling leaves dots that you can see. Hatching and cross-hatching leave lines that you can see. Blending is the one that hides them."
         },
         {
           "ask": "To make hatching look darker, put the lines...?",
           "answer": "Closer together",
-          "distractors": ["Further apart", "In one corner", "Off the paper"]
+          "distractors": ["Further apart", "In one corner", "Off the paper"],
+          "whyRight": "When lines are close, less white paper shows between them. Your eyes mix the lines and the paper, so the patch looks darker.",
+          "whyNot": "Lines further apart let more white show, so they look lighter. Putting them in one corner only changes where the shading is. Lines off the paper do not show."
         },
         {
           "ask": "The brightest part of an object, where light hits it, is the?",
           "answer": "Highlight",
-          "distractors": ["Shadow", "Outline", "Background"]
+          "distractors": ["Shadow", "Outline", "Background"],
+          "whyRight": "The highlight is the spot where the most light bounces back to your eyes. Artists often leave it as white paper.",
+          "whyNot": "A shadow is dark because light is blocked. An outline is the line round the edge of a shape. The background is what is behind the object."
         },
         {
           "ask": "The dark side of an object, away from the light, is in?",
           "answer": "Shadow",
-          "distractors": ["Highlight", "Tint", "Horizon"]
+          "distractors": ["Highlight", "Tint", "Horizon"],
+          "whyRight": "Light cannot reach the side that faces away from it, so that side looks dark. Shading it makes a flat drawing look solid.",
+          "whyNot": "A highlight is the brightest part. A tint is a colour with white added. The horizon is the line where the land or sea seems to meet the sky."
         },
         {
           "ask": "A row of boxes shaded from light to dark is a...?",
           "answer": "Tonal scale",
-          "distractors": ["Colour wheel", "Viewfinder", "Palette"]
+          "distractors": ["Colour wheel", "Viewfinder", "Palette"],
+          "whyRight": "Tone means how light or dark something is. A tonal scale puts the tones in order, so you can practise pressing harder a little at a time.",
+          "whyNot": "A colour wheel shows colours in a circle. A viewfinder is a card window that helps you choose a view. A palette is for mixing paint."
         }
       ]
     },
@@ -242,42 +306,58 @@
         {
           "ask": "Which colour is opposite red on the colour wheel?",
           "answer": "Green",
-          "distractors": ["Orange", "Purple", "Blue"]
+          "distractors": ["Orange", "Purple", "Blue"],
+          "whyRight": "Green is made from blue and yellow, the two primary colours that are not red. That puts it straight across the wheel from red.",
+          "whyNot": "Orange and purple both have red in them, so they sit close to red. Blue is a primary colour, and orange is the colour opposite it."
         },
         {
           "ask": "Which colour is opposite blue on the colour wheel?",
           "answer": "Orange",
-          "distractors": ["Green", "Purple", "Red"]
+          "distractors": ["Green", "Purple", "Red"],
+          "whyRight": "Orange is made from red and yellow, the two primary colours that are not blue. That puts it straight across the wheel from blue.",
+          "whyNot": "Green and purple both have blue in them, so they sit close to blue. Red is opposite green."
         },
         {
           "ask": "Which colour is opposite yellow on the colour wheel?",
           "answer": "Purple",
-          "distractors": ["Green", "Orange", "Blue"]
+          "distractors": ["Green", "Orange", "Blue"],
+          "whyRight": "Purple is made from red and blue, the two primary colours that are not yellow. That puts it straight across the wheel from yellow.",
+          "whyNot": "Green and orange both have yellow in them, so they sit close to yellow. Blue is opposite orange."
         },
         {
           "ask": "Colours opposite each other on the wheel are called?",
           "answer": "Complementary",
-          "distractors": ["Primary", "Tertiary", "Neutral"]
+          "distractors": ["Primary", "Tertiary", "Neutral"],
+          "whyRight": "Complementary colours, such as red and green, look extra bright side by side. Artists use them to make part of a picture stand out.",
+          "whyNot": "Primary colours are red, yellow and blue. Tertiary colours mix a primary with a secondary next to it. Neutral colours are quiet ones such as grey and brown."
         },
         {
           "ask": "Mixing a primary with a secondary next to it makes a...?",
           "answer": "Tertiary colour",
-          "distractors": ["Primary colour", "Tint", "Neutral colour"]
+          "distractors": ["Primary colour", "Tint", "Neutral colour"],
+          "whyRight": "Tertiary means third. Primary colours come first, secondary colours come second, and mixing the two gives a third group, such as red-orange.",
+          "whyNot": "Primary colours cannot be mixed from other paints. A tint is a colour with white added. Neutral colours are quiet ones such as grey and brown."
         },
         {
           "ask": "Which of these is a tertiary colour?",
           "answer": "Blue-green",
-          "distractors": ["Blue", "Green", "Orange"]
+          "distractors": ["Blue", "Green", "Orange"],
+          "whyRight": "Blue-green is made from blue, a primary colour, and green, the secondary colour next to it. The name with two colours is a good clue.",
+          "whyNot": "Blue is a primary colour. Green and orange are secondary colours, because each one is made from two primaries."
         },
         {
           "ask": "What do yellow and orange make when mixed?",
           "answer": "Yellow-orange",
-          "distractors": ["Blue-green", "Red-purple", "Brown"]
+          "distractors": ["Blue-green", "Red-purple", "Brown"],
+          "whyRight": "Yellow and orange sit side by side on the colour wheel. Mixing them gives the colour in between, called yellow-orange.",
+          "whyNot": "Blue-green is blue mixed with green. Red-purple is red mixed with purple. Brown usually needs all three primary colours, and there is no blue here."
         },
         {
           "ask": "Colours that sit next to each other on the wheel look...?",
           "answer": "Harmonious",
-          "distractors": ["Complementary", "Opposite", "Invisible"]
+          "distractors": ["Complementary", "Opposite", "Invisible"],
+          "whyRight": "Neighbours on the wheel share a colour, so they look calm and matching. This is called harmony. Blue, blue-green and green are an example.",
+          "whyNot": "Complementary colours are the ones opposite each other, and they stand out strongly. Colours side by side are not opposite, and you can certainly see them."
         }
       ]
     },
@@ -296,42 +376,62 @@
           "ask": "What is drawing charcoal made from?",
           "answer": "Burnt wood",
           "distractors": ["Black clay", "Coal dust", "Pencil lead"],
-          "model": "charcoal-stick"
+          "model": "charcoal-stick",
+          "whyRight": "Thin sticks, often willow, are heated with very little air. They turn black and crumbly but do not burn away, and that is charcoal.",
+          "whyNot": "Clay is a soft earth used for pots. Coal dust comes from a rock dug from the ground. Pencil lead is really graphite mixed with clay."
         },
         {
           "ask": "Which drawing material smudges most easily?",
           "answer": "Charcoal",
-          "distractors": ["Biro", "Felt-tip pen", "Coloured pencil"]
+          "distractors": ["Biro", "Felt-tip pen", "Coloured pencil"],
+          "whyRight": "Charcoal is soft and powdery, so its tiny bits sit loosely on top of the paper. One rub with a finger moves them.",
+          "whyNot": "Biro and felt-tip use ink, which soaks into the paper and dries. Coloured pencil has wax or oil in it, which holds the colour in place."
         },
         {
           "ask": "What can lift charcoal off paper to make highlights?",
           "answer": "Putty rubber",
-          "distractors": ["Ruler", "Paintbrush", "Glue stick"]
+          "distractors": ["Ruler", "Paintbrush", "Glue stick"],
+          "whyRight": "A putty rubber is soft and squashy. You press it on the drawing and it picks up the charcoal, which leaves a bright patch.",
+          "whyNot": "A ruler only measures and helps with straight lines. A paintbrush would smear the charcoal about. A glue stick would make the paper sticky."
         },
         {
           "ask": "What spray stops a charcoal drawing smudging?",
           "answer": "Fixative",
-          "distractors": ["Water", "Glue", "Paint"]
+          "distractors": ["Water", "Glue", "Paint"],
+          "whyRight": "Fixative is a thin spray that dries as a clear coat. It holds the loose charcoal on the paper. A grown-up should spray it where there is fresh air.",
+          "whyNot": "Water and paint would make the charcoal run or cover it up. Glue is thick and sticky, so it would smear the drawing."
         },
         {
           "ask": "Which is best for drawing on black paper?",
           "answer": "White chalk",
-          "distractors": ["Black charcoal", "Graphite pencil", "Black felt-tip"]
+          "distractors": [
+            "Black charcoal",
+            "Graphite pencil",
+            "Black felt-tip"
+          ],
+          "whyRight": "White is very different from black, so chalk marks stand out clearly. A big difference between light and dark is called contrast.",
+          "whyNot": "Black charcoal and black felt-tip almost vanish on black paper. Graphite pencil is dark grey, so it is very hard to see too."
         },
         {
           "ask": "Smudging soft charcoal with your finger is called?",
           "answer": "Blending",
-          "distractors": ["Hatching", "Printing", "Weaving"]
+          "distractors": ["Hatching", "Printing", "Weaving"],
+          "whyRight": "Blending means mixing marks together until they look smooth. Your finger spreads the loose charcoal into soft greys.",
+          "whyNot": "Hatching means drawing lines side by side. Printing means pressing an inked shape onto paper. Weaving means passing threads over and under."
         },
         {
           "ask": "Which drawing tool cannot be rubbed out?",
           "answer": "Felt-tip pen",
-          "distractors": ["Pencil", "Charcoal", "Chalk"]
+          "distractors": ["Pencil", "Charcoal", "Chalk"],
+          "whyRight": "Felt-tip ink is a liquid that soaks into the paper and stains it. A rubber only works on the top, so it cannot lift the ink out.",
+          "whyNot": "Pencil, charcoal and chalk are dry and sit mostly on top of the paper. A rubber can lift most of each one away."
         },
         {
           "ask": "Which is best for big, bold, dark drawings made quickly?",
           "answer": "Charcoal",
-          "distractors": ["4H pencil", "Fine pen", "White crayon"]
+          "distractors": ["4H pencil", "Fine pen", "White crayon"],
+          "whyRight": "Charcoal is soft and very black, so one wide stroke covers a lot of paper. That is great for large, quick drawings.",
+          "whyNot": "A 4H pencil is hard and makes thin, pale lines. A fine pen is slow for filling big spaces. A white crayon is not dark at all."
         }
       ]
     },
@@ -349,42 +449,58 @@
         {
           "ask": "Pinch pot: roll a ball of clay, then...?",
           "answer": "Push thumb in middle",
-          "distractors": ["Fire it in a kiln", "Add glaze", "Roll it flat"]
+          "distractors": ["Fire it in a kiln", "Add glaze", "Roll it flat"],
+          "whyRight": "Pushing your thumb into the middle makes the hollow inside the pot. You stop before the bottom so that you do not poke a hole through.",
+          "whyNot": "The kiln and the glaze come at the end, when the pot is shaped and dry. Rolling the clay flat makes a slab, which is used for a slab pot."
         },
         {
           "ask": "Pinch pot: push your thumb in, then...?",
           "answer": "Pinch and turn",
-          "distractors": ["Add glaze", "Roll a coil", "Fire it in a kiln"]
+          "distractors": ["Add glaze", "Roll a coil", "Fire it in a kiln"],
+          "whyRight": "You pinch the clay between your thumb and fingers and turn it a little each time. This makes the walls thin and even all the way round.",
+          "whyNot": "Glaze and the kiln come later, when the pot has its shape and has dried. Rolling a coil is a step for making a coil pot."
         },
         {
           "ask": "Coil pot: make a flat base, then...?",
           "answer": "Add coils on top",
-          "distractors": ["Fire it in a kiln", "Add glaze", "Push thumb in"]
+          "distractors": ["Fire it in a kiln", "Add glaze", "Push thumb in"],
+          "whyRight": "A coil is a long roll of clay. You lay coils round the edge of the base, one on top of another, and the wall grows taller.",
+          "whyNot": "The kiln and the glaze come after the pot has been built. Pushing your thumb in is the way to begin a pinch pot."
         },
         {
           "ask": "Coil pot: stack the coils up, then...?",
           "answer": "Smooth the joins",
-          "distractors": ["Roll a ball", "Cut out a base", "Push thumb in"]
+          "distractors": ["Roll a ball", "Cut out a base", "Push thumb in"],
+          "whyRight": "Smoothing pushes clay from one coil into the next. This joins them into one strong wall, so the pot does not split as it dries.",
+          "whyNot": "Rolling a ball and pushing your thumb in are steps for a pinch pot. The base was made at the start, before the coils went on."
         },
         {
           "ask": "Joining clay: scratch both surfaces, then...?",
           "answer": "Add slip",
-          "distractors": ["Fire it", "Paint it", "Pull them apart"]
+          "distractors": ["Fire it", "Paint it", "Pull them apart"],
+          "whyRight": "Slip is runny clay mixed with water, and it works like glue. It fills the scratches so the two pieces hold together.",
+          "whyNot": "Firing comes much later, after the clay has dried. Paint does not join clay. Pulling the pieces apart is the opposite of joining them."
         },
         {
           "ask": "Joining clay: add slip, then...?",
           "answer": "Press together",
-          "distractors": ["Scratch again", "Wash it off", "Leave them apart"]
+          "distractors": ["Scratch again", "Wash it off", "Leave them apart"],
+          "whyRight": "Pressing pushes the slip into the scratches on both sides. It also squeezes out air, so the join is strong when it dries.",
+          "whyNot": "Scratching comes before the slip. Washing the slip off takes away the glue. Leaving the pieces apart means they never join."
         },
         {
           "ask": "Slab pot: roll the clay flat, then...?",
           "answer": "Cut out the sides",
-          "distractors": ["Fire it in a kiln", "Add glaze", "Pinch and turn"]
+          "distractors": ["Fire it in a kiln", "Add glaze", "Pinch and turn"],
+          "whyRight": "A slab is a flat sheet of clay. You cut out flat sides, a bit like pieces of a card box, and then join them to make the pot.",
+          "whyNot": "The kiln and the glaze come at the end, after the pot has been built and dried. Pinching and turning is a step for a pinch pot."
         },
         {
           "ask": "Finished pot: let it dry, then...?",
           "answer": "Fire it in a kiln",
-          "distractors": ["Roll it flat", "Add slip", "Push thumb in"]
+          "distractors": ["Roll it flat", "Add slip", "Push thumb in"],
+          "whyRight": "A kiln is a very hot oven that turns dry clay hard for good. The clay must be dry first, because trapped water turns to steam and can crack the pot.",
+          "whyNot": "Rolling flat, adding slip and pushing your thumb in are all done with soft, wet clay while you are building. Dry clay would only crumble."
         }
       ]
     },
@@ -402,45 +518,61 @@
         {
           "ask": "The Lascaux cave paintings are in which country?",
           "answer": "France",
-          "distractors": ["Egypt", "Italy", "Greece"]
+          "distractors": ["Egypt", "Italy", "Greece"],
+          "whyRight": "Lascaux is a cave in the south-west of France. Four teenagers and, the story goes, a dog found it in 1940. The paintings inside are about 17,000 years old or more.",
+          "whyNot": "Egypt is famous for pyramids and painted tombs. Italy is known for Roman art and mosaics. Greece is known for temples and painted pots."
         },
         {
           "ask": "What did Stone Age cave painters mostly paint?",
           "answer": "Animals",
-          "distractors": ["Castles", "Ships", "Cars"]
+          "distractors": ["Castles", "Ships", "Cars"],
+          "whyRight": "Stone Age people lived close to horses, bulls and deer and hunted some animals for food. Those are the creatures we see most on cave walls.",
+          "whyNot": "Castles and cars had not been invented, so no one could paint them. Big ships came much later too."
         },
         {
           "ask": "Red and yellow cave paint was made from...?",
           "answer": "Coloured earth",
-          "distractors": ["Paint tubes", "Felt-tip ink", "Plastic"]
+          "distractors": ["Paint tubes", "Felt-tip ink", "Plastic"],
+          "whyRight": "Some earth has iron in it, which makes it red or yellow. This earth is called ochre. People ground it up and mixed it with water or fat to make paint.",
+          "whyNot": "Paint tubes, felt-tip ink and plastic are all modern inventions. Stone Age people had to use what they found in nature."
         },
         {
           "ask": "Black cave paint was often made from...?",
           "answer": "Charcoal",
-          "distractors": ["Chalk", "Milk", "Sand"]
+          "distractors": ["Chalk", "Milk", "Sand"],
+          "whyRight": "Charcoal is burnt wood, and people had plenty of it from their fires. It makes strong black marks on stone.",
+          "whyNot": "Chalk and milk are white, so neither can make black. Sand is usually yellow or brown, and its grains do not stick well to a wall."
         },
         {
           "ask": "What are the small tiles in a Roman mosaic called?",
           "answer": "Tesserae",
           "distractors": ["Coils", "Slabs", "Pixels"],
-          "model": "mosaic"
+          "model": "mosaic",
+          "whyRight": "Tesserae are small pieces of stone, glass or tile. Romans pressed thousands of them into wet cement to make pictures on floors.",
+          "whyNot": "Coils and slabs are both ways of shaping clay. Pixels are the tiny dots that make a picture on a screen, so they are modern."
         },
         {
           "ask": "Ancient Egyptian art usually showed faces...?",
           "answer": "From the side",
-          "distractors": ["From above", "Upside down", "From behind"]
+          "distractors": ["From above", "Upside down", "From behind"],
+          "whyRight": "A side view is called a profile, and it shows the nose and chin clearly. Egyptian artists still drew the eye as if you were looking at it from the front.",
+          "whyNot": "From above you would see mostly hair. From behind there is no face to see. People were usually shown standing or sitting upright, not upside down."
         },
         {
           "ask": "The pyramids at Giza were built as tombs for...?",
           "answer": "Pharaohs",
           "distractors": ["Romans", "Vikings", "Knights"],
-          "model": "pyramid"
+          "model": "pyramid",
+          "whyRight": "Pharaohs were the kings of ancient Egypt. They were buried in huge tombs with things they thought they would need in the next life.",
+          "whyNot": "The Romans, the Vikings and the knights all lived long after the Giza pyramids were built, which was about 4,500 years ago."
         },
         {
           "ask": "The Parthenon is a temple in which city?",
           "answer": "Athens",
           "distractors": ["Rome", "Cairo", "Paris"],
-          "model": "parthenon"
+          "model": "parthenon",
+          "whyRight": "Athens is the capital of Greece. The Parthenon stands on a hill there, and it was built for the goddess Athena, who shares her name with the city.",
+          "whyNot": "Rome has the Colosseum. Cairo is in Egypt, close to the pyramids. Paris has the Eiffel Tower."
         }
       ]
     },
@@ -458,12 +590,16 @@
         {
           "ask": "I painted 'The Starry Night' in 1889. Who am I?",
           "answer": "Vincent van Gogh",
-          "distractors": ["Claude Monet", "L.S. Lowry", "Henry Moore"]
+          "distractors": ["Claude Monet", "L.S. Lowry", "Henry Moore"],
+          "whyRight": "Vincent van Gogh painted the night sky with thick, swirling brush marks. He was staying in a hospital in France, and the view from his window gave him the idea.",
+          "whyNot": "Claude Monet painted water lilies and soft light. L.S. Lowry painted busy mill towns. Henry Moore was a sculptor."
         },
         {
           "ask": "My painting 'Impression, Sunrise' gave a whole art movement its name. Who am I?",
           "answer": "Claude Monet",
-          "distractors": ["Vincent van Gogh", "Georgia O'Keeffe", "L.S. Lowry"]
+          "distractors": ["Vincent van Gogh", "Georgia O'Keeffe", "L.S. Lowry"],
+          "whyRight": "Claude Monet's painting shows a hazy sunrise over a harbour. Its title gave Impressionism its name, a style that catches light and quick moments.",
+          "whyNot": "Van Gogh is known for swirling skies and sunflowers. O'Keeffe painted giant flowers in America. Lowry painted mill towns in England."
         },
         {
           "ask": "I am a Yorkshire sculptor famous for big reclining figures. Who am I?",
@@ -472,32 +608,48 @@
             "Barbara Hepworth",
             "Andy Goldsworthy",
             "Claude Monet"
-          ]
+          ],
+          "whyRight": "Henry Moore was born in Castleford in Yorkshire. Reclining means lying back, and he made many large, smooth figures resting that way.",
+          "whyNot": "Barbara Hepworth was a Yorkshire sculptor too, but she is best known for shapes with holes. Goldsworthy uses leaves and ice. Monet was a French painter."
         },
         {
           "ask": "I carved shapes with holes in. A gallery in my home town, Wakefield, has my name. Who am I?",
           "answer": "Barbara Hepworth",
-          "distractors": ["Henry Moore", "Yayoi Kusama", "Georgia O'Keeffe"]
+          "distractors": ["Henry Moore", "Yayoi Kusama", "Georgia O'Keeffe"],
+          "whyRight": "Barbara Hepworth was born in Wakefield in Yorkshire. The gallery there is called The Hepworth Wakefield. Her carved holes let you see right through the shape.",
+          "whyNot": "Henry Moore used holes too, but he was born in Castleford. Yayoi Kusama is a Japanese artist who loves dots. O'Keeffe was an American painter."
         },
         {
           "ask": "I painted giant flowers and the deserts of New Mexico. Who am I?",
           "answer": "Georgia O'Keeffe",
-          "distractors": ["Barbara Hepworth", "Yayoi Kusama", "Claude Monet"]
+          "distractors": ["Barbara Hepworth", "Yayoi Kusama", "Claude Monet"],
+          "whyRight": "Georgia O'Keeffe painted flowers so large that they fill the canvas. She later lived in New Mexico, a dry part of the USA, and painted its hills and bones.",
+          "whyNot": "Barbara Hepworth was an English sculptor. Yayoi Kusama is a Japanese artist known for dots. Monet painted his garden in France."
         },
         {
           "ask": "I am a Japanese artist famous for spotty pumpkins. Who am I?",
           "answer": "Yayoi Kusama",
-          "distractors": ["Georgia O'Keeffe", "Henry Moore", "L.S. Lowry"]
+          "distractors": ["Georgia O'Keeffe", "Henry Moore", "L.S. Lowry"],
+          "whyRight": "Yayoi Kusama was born in Japan and has used dots since she was a child. Her giant pumpkins are covered in rows of them.",
+          "whyNot": "O'Keeffe was an American who painted giant flowers. Moore made large reclining figures. Lowry painted towns full of tiny people."
         },
         {
           "ask": "I painted mill towns around Salford full of crowds. Who am I?",
           "answer": "L.S. Lowry",
-          "distractors": ["Henry Moore", "Vincent van Gogh", "Andy Goldsworthy"]
+          "distractors": [
+            "Henry Moore",
+            "Vincent van Gogh",
+            "Andy Goldsworthy"
+          ],
+          "whyRight": "L.S. Lowry lived and worked around Salford, near Manchester. He painted smoking chimneys and crowds of thin people walking to and from the mills.",
+          "whyNot": "Henry Moore made sculptures. Van Gogh painted sunflowers and starry skies. Goldsworthy makes art outdoors from leaves and stones."
         },
         {
           "ask": "My sculptures of ice, leaves and stones melt or blow away. Who am I?",
           "answer": "Andy Goldsworthy",
-          "distractors": ["Henry Moore", "Barbara Hepworth", "Yayoi Kusama"]
+          "distractors": ["Henry Moore", "Barbara Hepworth", "Yayoi Kusama"],
+          "whyRight": "Andy Goldsworthy makes art outdoors from things he finds in nature. The sun, wind and rain slowly change it, so he takes photos to remember it.",
+          "whyNot": "Moore and Hepworth made sculptures from stone, wood and bronze, which last a long time. Kusama is known for dots and pumpkins."
         }
       ]
     },
@@ -515,47 +667,65 @@
         {
           "ask": "Hokusai: which country group?",
           "answer": "Japan",
-          "distractors": ["China", "Mexico", "France"]
+          "distractors": ["China", "Mexico", "France"],
+          "whyRight": "Katsushika Hokusai lived in Japan about 200 years ago. His print 'The Great Wave' shows Mount Fuji, Japan's highest mountain, behind the wave.",
+          "whyNot": "China also has a long history of printing, so it is an easy mix-up. Frida Kahlo was from Mexico. Monet was from France."
         },
         {
           "ask": "Frida Kahlo: which country group?",
           "answer": "Mexico",
-          "distractors": ["Spain", "Italy", "Japan"]
+          "distractors": ["Spain", "Italy", "Japan"],
+          "whyRight": "Frida Kahlo was born near Mexico City. She painted herself in bright Mexican clothes, often with the plants and animals of her country.",
+          "whyNot": "People speak Spanish in Mexico, but Spain is a different country, where Picasso was born. Michelangelo was from Italy. Hokusai was from Japan."
         },
         {
           "ask": "Vincent van Gogh: which country group?",
           "answer": "The Netherlands",
-          "distractors": ["France", "Germany", "Spain"]
+          "distractors": ["France", "Germany", "Spain"],
+          "whyRight": "Van Gogh was born in a village in the Netherlands. The word van is common in Dutch names, and that is a handy clue.",
+          "whyNot": "He painted many famous pictures in France, but he was not born there. Germany is next door to the Netherlands. Picasso was the one born in Spain."
         },
         {
           "ask": "Claude Monet: which country group?",
           "answer": "France",
-          "distractors": ["Italy", "England", "The Netherlands"]
+          "distractors": ["Italy", "England", "The Netherlands"],
+          "whyRight": "Claude Monet was born in Paris, the capital of France. He painted the water lilies in his own garden at Giverny, which is in France too.",
+          "whyNot": "Monet did visit and paint in Italy, England and the Netherlands, but he was not from any of them. His home was in France."
         },
         {
           "ask": "Pablo Picasso: which country group?",
           "answer": "Spain",
-          "distractors": ["Mexico", "France", "Italy"]
+          "distractors": ["Mexico", "France", "Italy"],
+          "whyRight": "Pablo Picasso was born in Malaga, a city by the sea in the south of Spain. He was drawing and painting there as a small boy.",
+          "whyNot": "Picasso lived in France for much of his life, but he was not born there. Frida Kahlo was from Mexico. Michelangelo was from Italy."
         },
         {
           "ask": "Andy Warhol: which country group?",
           "answer": "The USA",
-          "distractors": ["England", "Japan", "Russia"]
+          "distractors": ["England", "Japan", "Russia"],
+          "whyRight": "Andy Warhol was born in Pittsburgh and worked in New York. Both cities are in the USA. His art shows American things, such as soup cans and film stars.",
+          "whyNot": "His parents came from a village in Europe, but not from England or Russia. Japan was the home of Hokusai. Warhol himself was American."
         },
         {
           "ask": "Henry Moore: which country group?",
           "answer": "England",
-          "distractors": ["The USA", "France", "Spain"]
+          "distractors": ["The USA", "France", "Spain"],
+          "whyRight": "Henry Moore was born in Castleford, a town in Yorkshire, in the north of England. You can see lots of his sculptures at the Yorkshire Sculpture Park.",
+          "whyNot": "His sculptures stand in many countries, including the USA, but that is not where he was from. Monet was from France. Picasso was from Spain."
         },
         {
           "ask": "Michelangelo: which country group?",
           "answer": "Italy",
-          "distractors": ["Spain", "Greece", "France"]
+          "distractors": ["Spain", "Greece", "France"],
+          "whyRight": "Michelangelo was born near Florence in Italy about 550 years ago. He painted the ceiling of the Sistine Chapel in Rome.",
+          "whyNot": "Spain was the home of Picasso, and France was the home of Monet. Michelangelo loved the statues of ancient Greece, but he was not Greek."
         },
         {
           "ask": "Wassily Kandinsky: which country group?",
           "answer": "Russia",
-          "distractors": ["Italy", "Japan", "The USA"]
+          "distractors": ["Italy", "Japan", "The USA"],
+          "whyRight": "Kandinsky was born in Moscow, the capital of Russia. He later lived in Germany and France, and he painted shapes and colours that felt like music.",
+          "whyNot": "Michelangelo was from Italy. Hokusai was from Japan. Andy Warhol was from the USA."
         }
       ]
     }

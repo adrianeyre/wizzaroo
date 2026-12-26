@@ -16,40 +16,54 @@
         {
           "ask": "You are composing a lullaby. Which tempo suits it?",
           "answer": "Slow",
-          "distractors": ["Fast", "Very fast", "Getting faster"]
+          "distractors": ["Fast", "Very fast", "Getting faster"],
+          "whyRight": "Tempo is the speed of the music. A lullaby helps a baby fall asleep, so a slow, steady tempo feels calm, like gentle rocking.",
+          "whyNot": "Fast and very fast music feels full of energy, which would keep a baby awake. Getting faster builds excitement, and a lullaby needs to do the opposite."
         },
         {
           "ask": "Music for an exciting chase scene needs which tempo?",
           "answer": "Fast",
-          "distractors": ["Slow", "Very slow", "Getting slower"]
+          "distractors": ["Slow", "Very slow", "Getting slower"],
+          "whyRight": "A fast tempo makes the listener feel hurried and excited. It matches quick footsteps and a racing heart, so it suits a chase.",
+          "whyNot": "Slow and very slow music feels calm or sad, so there would be no sense of rushing. Getting slower would sound as if the chase was ending."
         },
         {
           "ask": "Which dynamic suits a lullaby best?",
           "answer": "Piano (quiet)",
-          "distractors": ["Forte (loud)", "Fortissimo", "Loud crashes"]
+          "distractors": ["Forte (loud)", "Fortissimo", "Loud crashes"],
+          "whyRight": "Dynamics are how loud or quiet the music is. 'Piano' is the Italian word for quiet, and quiet music is soothing enough for sleep.",
+          "whyNot": "Forte means loud and fortissimo means very loud, so both would wake the baby. Loud crashes would be a sudden shock."
         },
         {
           "ask": "Music for a giant's footsteps should use which pitch?",
           "answer": "Low",
-          "distractors": ["High", "Very high", "Squeaky high"]
+          "distractors": ["High", "Very high", "Squeaky high"],
+          "whyRight": "Pitch is how high or low a sound is. Low notes sound big and heavy, so they make us imagine huge feet thudding on the ground.",
+          "whyNot": "High and very high notes sound small and light, more like a bird or a fairy. Squeaky high sounds would suit a mouse much better than a giant."
         },
         {
           "ask": "Music for twinkling stars suits which pitch?",
           "answer": "High",
           "distractors": ["Low", "Very low", "Rumbling low"],
-          "model": "star"
+          "model": "star",
+          "whyRight": "High notes sound light, bright and delicate. On an instrument such as a glockenspiel, they make a tinkling sound like tiny points of light.",
+          "whyNot": "Low and very low notes sound heavy and dark. A low rumble would make people think of thunder or a giant, not a twinkle."
         },
         {
           "ask": "To show a monster creeping nearer, which would you use?",
           "answer": "Crescendo",
           "distractors": ["Diminuendo", "A long rest", "Silence"],
-          "model": "monster"
+          "model": "monster",
+          "whyRight": "Crescendo means gradually getting louder. Things sound louder as they come closer, so the music makes us feel the monster creeping nearer.",
+          "whyNot": "Diminuendo means gradually getting quieter, as if the monster was leaving. A long rest and silence have no sound at all, so nothing seems to move closer."
         },
         {
           "ask": "To show a train slowing down to stop, which would you use?",
           "answer": "Rallentando",
           "distractors": ["Accelerando", "Crescendo", "Staccato"],
-          "model": "train"
+          "model": "train",
+          "whyRight": "Rallentando means gradually slowing down. It copies the way the train's wheels turn more and more slowly until they stop.",
+          "whyNot": "Accelerando means getting faster, like a train setting off. Crescendo means getting louder, which is about volume, not speed. Staccato means playing short, separate notes."
         },
         {
           "ask": "Which choice sounds happiest for a party song?",
@@ -58,7 +72,9 @@
             "Slow, in a minor key",
             "Very slow and quiet",
             "Low and gloomy"
-          ]
+          ],
+          "whyRight": "Major keys usually sound bright and cheerful, and a fast tempo gives people energy to dance. Together they make a happy party mood.",
+          "whyNot": "A slow piece in a minor key often sounds sad. Very slow and quiet music suits resting. Low and gloomy sounds would make the party feel spooky."
         },
         {
           "ask": "Which choice suits music for a spooky cave?",
@@ -68,12 +84,16 @@
             "Loud and jolly",
             "Fast and bouncy"
           ],
-          "model": "cave"
+          "model": "cave",
+          "whyRight": "Minor keys often sound dark or mysterious, and quiet music makes people listen nervously. Together they create a spooky mood.",
+          "whyNot": "Bright music in a major key usually sounds cheerful. Loud and jolly or fast and bouncy music would suit a party, so the cave would not feel scary."
         },
         {
           "ask": "What is a short pattern repeated under your piece called?",
           "answer": "Ostinato",
-          "distractors": ["Crescendo", "Tempo", "Dynamics"]
+          "distractors": ["Crescendo", "Tempo", "Dynamics"],
+          "whyRight": "An ostinato is a short pattern that repeats again and again. It gives a piece a steady base, and a tune can be played over the top.",
+          "whyNot": "Crescendo means getting gradually louder. Tempo is the speed of the music. Dynamics are how loud or quiet it is. None of these is a repeated pattern."
         }
       ]
     },
@@ -91,52 +111,72 @@
         {
           "ask": "Bronze gongs and metallophones played together in Indonesia. What am I?",
           "answer": "Gamelan",
-          "distractors": ["Samba", "Reggae", "Blues"]
+          "distractors": ["Samba", "Reggae", "Blues"],
+          "whyRight": "A gamelan is a group of Indonesian instruments, mostly bronze gongs and metallophones. A metallophone has metal bars that you strike with a mallet.",
+          "whyNot": "Samba is carnival music from Brazil. Reggae comes from Jamaica and uses guitar, bass and drums. Blues began in the American South, with singing and guitar."
         },
         {
           "ask": "Loud carnival street music from Brazil with big surdo drums. What am I?",
           "answer": "Samba",
-          "distractors": ["Gamelan", "Blues", "Bhangra"]
+          "distractors": ["Gamelan", "Blues", "Bhangra"],
+          "whyRight": "Samba is the sound of carnival in Brazil. A large group plays drums and shakers together, and the big surdo drums keep the deep, steady beat.",
+          "whyNot": "Gamelan is gong music from Indonesia. Blues is from the American South. Bhangra is lively dance music from Punjab, in India and Pakistan, and its big drum is the dhol."
         },
         {
           "ask": "Off-beat guitar chops from Jamaica, made famous by Bob Marley. What am I?",
           "answer": "Reggae",
-          "distractors": ["Samba", "Jazz", "Flamenco"]
+          "distractors": ["Samba", "Jazz", "Flamenco"],
+          "whyRight": "Reggae grew up in Jamaica in the 1960s. Its guitar plays short chords between the main beats, called the off-beat, which gives it a relaxed bounce.",
+          "whyNot": "Samba is drumming music from Brazil. Jazz began in New Orleans in the USA. Flamenco comes from Spain, with fast guitar, clapping and dancing."
         },
         {
           "ask": "Songs of hard times from the American South, often 12 bars long. What am I?",
           "answer": "Blues",
-          "distractors": ["Reggae", "Gamelan", "Samba"]
+          "distractors": ["Reggae", "Gamelan", "Samba"],
+          "whyRight": "Blues was created by African American people in the South of the USA, who sang about hard lives and sad feelings. Many blues songs use a chord pattern that lasts 12 bars.",
+          "whyNot": "Reggae comes from Jamaica. Gamelan is played on gongs and metallophones in Indonesia. Samba is lively carnival music from Brazil. None of these began in the American South."
         },
         {
           "ask": "Born in New Orleans, my players often make up solos on the spot. What am I?",
           "answer": "Jazz",
-          "distractors": ["Gamelan", "Reggae", "Samba"]
+          "distractors": ["Gamelan", "Reggae", "Samba"],
+          "whyRight": "Jazz began in New Orleans in the USA. Making up music on the spot is called improvising, and it is an important part of jazz.",
+          "whyNot": "Gamelan comes from Indonesia and reggae from Jamaica. Samba comes from Brazil and is built on drumming patterns that a large group plays together."
         },
         {
           "ask": "Songs from Hindi films made in Mumbai, often with big dances. What am I?",
           "answer": "Bollywood music",
-          "distractors": ["Samba", "Blues", "Reggae"]
+          "distractors": ["Samba", "Blues", "Reggae"],
+          "whyRight": "Bollywood is a name for the Hindi film industry in Mumbai, India. Its films are famous for colourful scenes full of song and dance.",
+          "whyNot": "Samba is carnival music from Brazil. Blues comes from the American South. Reggae comes from Jamaica. They were not created for Hindi films."
         },
         {
           "ask": "A goblet-shaped West African drum played with bare hands. What am I?",
           "answer": "Djembe",
-          "distractors": ["Tabla", "Steel pan", "Surdo"]
+          "distractors": ["Tabla", "Steel pan", "Surdo"],
+          "whyRight": "The djembe is a West African drum shaped like a goblet, or large cup. Players use bare hands, hitting the middle for low sounds and the edge for higher ones.",
+          "whyNot": "The tabla is a pair of small hand drums from India. A steel pan comes from Trinidad and is played with sticks. A surdo is a big Brazilian drum played with a beater."
         },
         {
           "ask": "A New Orleans jazz trumpeter and singer nicknamed Satchmo. Who am I?",
           "answer": "Louis Armstrong",
-          "distractors": ["Bob Marley", "Ravi Shankar", "Elvis Presley"]
+          "distractors": ["Bob Marley", "Ravi Shankar", "Elvis Presley"],
+          "whyRight": "Louis Armstrong grew up in New Orleans and became one of the most famous jazz musicians ever. He was known for his bright trumpet playing and his deep, gravelly voice.",
+          "whyNot": "Bob Marley was a reggae singer from Jamaica. Ravi Shankar played the sitar and came from India. Elvis Presley was an American rock and roll singer."
         },
         {
           "ask": "An Indian sitar player who taught George Harrison of The Beatles. Who am I?",
           "answer": "Ravi Shankar",
-          "distractors": ["Louis Armstrong", "Bob Marley", "Ella Fitzgerald"]
+          "distractors": ["Louis Armstrong", "Bob Marley", "Ella Fitzgerald"],
+          "whyRight": "Ravi Shankar was a master of the sitar, an Indian instrument with a long neck and many strings. George Harrison had lessons with him in the 1960s.",
+          "whyNot": "Louis Armstrong was an American jazz trumpeter. Bob Marley sang reggae in Jamaica. Ella Fitzgerald was an American jazz singer. None of them was a sitar player."
         },
         {
           "ask": "A Jamaican reggae singer who sang \"Three Little Birds\". Who am I?",
           "answer": "Bob Marley",
-          "distractors": ["Ravi Shankar", "Louis Armstrong", "B.B. King"]
+          "distractors": ["Ravi Shankar", "Louis Armstrong", "B.B. King"],
+          "whyRight": "Bob Marley was born in Jamaica and helped to make reggae famous around the world. 'Three Little Birds' tells listeners not to worry.",
+          "whyNot": "Ravi Shankar was an Indian sitar player. Louis Armstrong was a jazz trumpeter from New Orleans. B.B. King was an American blues guitarist and singer."
         }
       ]
     }

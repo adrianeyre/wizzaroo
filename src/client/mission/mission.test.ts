@@ -240,26 +240,65 @@ describe("answerQuestion", () => {
     expect(retry.remainingChoices).toContain(question.answer);
   });
 
-  it("always leads to the right answer, however many wrong answers come first, and records how many there were", () => {
-    let progress = startMission(0);
-    const { question } = getCurrentQuestion(mission, progress);
-    for (const choice of question.choices.filter(
+  it("shows the answer once every wrong answer has been tried, and records how many there were", () => {
+    const start = startMission(0);
+    const { question } = getCurrentQuestion(mission, start);
+    const wrongChoices = question.choices.filter(
       (candidate) => candidate !== question.answer,
-    )) {
-      progress = answerQuestion(mission, progress, choice, 0).progress;
+    );
+    const outcomes = [];
+    let progress = start;
+    for (const choice of wrongChoices) {
+      const outcome = answerQuestion(mission, progress, choice, 0);
+      outcomes.push(outcome);
+      progress = outcome.progress;
     }
 
-    expect(getCurrentQuestion(mission, progress).remainingChoices).toEqual([
-      question.answer,
+    expect(outcomes.map(({ kind }) => kind)).toEqual([
+      ...Array<string>(wrongChoices.length - 1).fill("wrong"),
+      "answer-shown",
     ]);
-    const outcome = answerQuestion(mission, progress, question.answer, 0);
-    expect(outcome.kind === "right" && outcome.answeredQuestion).toEqual({
-      activityId: "activity-1",
-      skillId: "maths.number-bonds-10",
-      isRightFirstTime: false,
-      wrongAnswerCount: choicesPerQuestion - 1,
+    expect(outcomes.at(-1)).toMatchObject({
+      wrongChoices,
+      answeredQuestion: {
+        activityId: "activity-1",
+        skillId: "maths.number-bonds-10",
+        isRightFirstTime: false,
+        wrongAnswerCount: choicesPerQuestion - 1,
+      },
     });
-    expect(outcome.progress.questionIndex).toBe(1);
+    expect(progress.questionIndex).toBe(1);
+    expect(progress.wrongChoices).toEqual([]);
+  });
+
+  it("counts a right answer after a wrong one as not right first time", () => {
+    const start = startMission(0);
+    const { question } = getCurrentQuestion(mission, start);
+    const [wrongChoice] = question.choices.filter(
+      (candidate) => candidate !== question.answer,
+    );
+    const { progress } = answerQuestion(mission, start, wrongChoice, 0);
+
+    expect(answerQuestion(mission, progress, question.answer, 0)).toMatchObject(
+      {
+        kind: "right",
+        wrongChoices: [wrongChoice],
+        answeredQuestion: { isRightFirstTime: false, wrongAnswerCount: 1 },
+      },
+    );
+  });
+
+  it("takes the same wrong bubble twice as one try", () => {
+    const start = startMission(0);
+    const { question } = getCurrentQuestion(mission, start);
+    const [wrongChoice] = question.choices.filter(
+      (candidate) => candidate !== question.answer,
+    );
+    const { progress } = answerQuestion(mission, start, wrongChoice, 0);
+    const again = answerQuestion(mission, progress, wrongChoice, 0);
+
+    expect(again.kind).toBe("wrong");
+    expect(again.progress.wrongChoices).toEqual([wrongChoice]);
   });
 
   it("counts a right answer first time as right first time", () => {
@@ -900,11 +939,15 @@ describe("buildLabMission", () => {
     }
     const withoutModels = {
       ...game,
-      questions: game.questions.map(({ ask, answer, distractors }) => ({
-        ask,
-        answer,
-        distractors,
-      })),
+      questions: game.questions.map(
+        ({ ask, answer, distractors, whyRight, whyNot }) => ({
+          ask,
+          answer,
+          distractors,
+          whyRight,
+          whyNot,
+        }),
+      ),
     };
 
     const shown = listQuestions(

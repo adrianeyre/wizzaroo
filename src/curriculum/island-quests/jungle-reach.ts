@@ -612,6 +612,10 @@ export const jungleReachQuest: IslandQuest = {
           "From the canopy you can see rainforest for miles. Most tropical rainforests grow near which imaginary line around the middle of the Earth?",
         choices: ["The Equator", "The Arctic Circle", "The Prime Meridian"],
         answer: 0,
+        whyRight:
+          "The Equator is an imaginary line around the middle of the Earth. Places near it are hot and wet all year, which is just what tropical rainforests need.",
+        whyNot:
+          "The Arctic Circle is far to the north, where it is much too cold for rainforest. The Prime Meridian runs from the North Pole to the South Pole through London, not around the middle.",
         curriculumLink:
           "Year 4 Geography: describe and understand key aspects of physical geography, including climate zones, biomes and vegetation belts, and identify the position of the Equator",
       },
@@ -659,6 +663,10 @@ export const jungleReachQuest: IslandQuest = {
           "It changes colour",
         ],
         answer: 0,
+        whyRight:
+          "Electricity needs a complete loop to flow around. Opening the switch makes a gap in the circuit, so no current reaches the bulb and it goes out.",
+        whyNot:
+          "A bulb would shine more brightly if you added another battery, not if you made a gap. A switch turns the flow of electricity on and off, but it does not change the colour of the light.",
         curriculumLink:
           "Year 4 Science: recognise that a switch opens and closes a circuit and associate this with whether or not a lamp lights in a simple series circuit",
       },
@@ -706,6 +714,10 @@ export const jungleReachQuest: IslandQuest = {
           "It stops making any sound",
         ],
         answer: 0,
+        whyRight:
+          "Sounds are made by vibrations. A harder hit makes the drum skin vibrate with bigger movements, and bigger vibrations make a louder sound.",
+        whyNot:
+          "A quieter sound comes from a gentle tap, which makes small vibrations. The drum would only be silent if its skin was not vibrating at all.",
         curriculumLink:
           "Year 4 Science: find patterns between the volume of a sound and the strength of the vibrations that produced it",
       },
@@ -753,6 +765,10 @@ export const jungleReachQuest: IslandQuest = {
           "Wooden longships",
         ],
         answer: 0,
+        whyRight:
+          "The Maya built tall stone pyramids with steps up the sides and temples on top. You can still visit some, such as those at Chichén Itzá in Mexico.",
+        whyNot:
+          "Castles with moats and drawbridges were built in Europe in the Middle Ages. Wooden longships were the fast boats of the Vikings.",
         curriculumLink:
           "Year 4 History: a non-European society that provides contrasts with British history, such as the Mayan civilisation c. AD 900",
       },
@@ -796,6 +812,10 @@ export const jungleReachQuest: IslandQuest = {
           "The jaguar's long, pointed teeth grip and tear food. You have four of them too. What are they called?",
         choices: ["Canines", "Molars", "Incisors"],
         answer: 0,
+        whyRight:
+          "Canines are the pointed teeth near the front of your mouth. Their sharp shape is good for gripping and tearing food, and most people have four.",
+        whyNot:
+          "Molars are the wide, flat teeth at the back that grind food. Incisors are the thin-edged teeth at the very front that cut and slice it.",
         curriculumLink:
           "Year 4 Science: identify the different types of teeth in humans and their simple functions",
       },
@@ -839,6 +859,10 @@ export const jungleReachQuest: IslandQuest = {
           "Here is a rainforest food chain: fig tree → toucan → boa snake. Which is the producer?",
         choices: ["The fig tree", "The toucan", "The boa snake"],
         answer: 0,
+        whyRight:
+          "A producer makes its own food. The fig tree is a plant that uses sunlight to do this, so it starts the food chain.",
+        whyNot:
+          "The toucan is a consumer because it eats the figs. The boa snake is a consumer too, and it is a predator because it hunts the toucan.",
         curriculumLink:
           "Year 4 Science: construct and interpret a variety of food chains, identifying producers, predators and prey",
       },
@@ -882,6 +906,10 @@ export const jungleReachQuest: IslandQuest = {
           "The raft has floated seven tenths of a kilometre. How do you write seven tenths as a decimal?",
         choices: ["0.7", "7.0", "0.07"],
         answer: 0,
+        whyRight:
+          "The first digit after the decimal point shows tenths. Seven tenths means 7 in the tenths column and no whole ones, so it is written 0.7.",
+        whyNot:
+          "7.0 has the 7 in the ones column, so it means seven whole kilometres. 0.07 has the 7 in the hundredths column, so it means seven hundredths.",
         curriculumLink:
           "Year 4 Maths: recognise and write decimal equivalents of any number of tenths or hundredths",
       },
@@ -925,6 +953,10 @@ export const jungleReachQuest: IslandQuest = {
           "You fill 7 trays with 8 cacao beans on each. How many beans is that altogether?",
         choices: ["56", "54", "63"],
         answer: 0,
+        whyRight:
+          "There are 7 trays with 8 beans on each, so work out 7 × 8. You know 7 × 7 is 49, and one more 7 makes 56.",
+        whyNot:
+          "54 is 9 × 6, a nearby times table fact that is easy to mix up. 63 is 7 × 9, which would mean 9 beans on each tray.",
         curriculumLink:
           "Year 4 Maths: recall multiplication and division facts for multiplication tables up to 12 × 12",
       },
@@ -968,6 +1000,10 @@ export const jungleReachQuest: IslandQuest = {
           "The hive belongs to lots of bees. Which of these is written correctly?",
         choices: ["the bees' hive", "the bee's hive", "the bees hive"],
         answer: 0,
+        whyRight:
+          "The hive belongs to more than one bee. The plural is bees, and because it already ends in s, you put the apostrophe after the s: bees'.",
+        whyNot:
+          "The bee's hive, with the apostrophe before the s, means the hive of just one bee. The bees hive has no apostrophe, so nothing shows that the hive belongs to them.",
         curriculumLink:
           "Year 4 English: place the possessive apostrophe accurately in words with regular plurals (for example, girls', boys') and in words with irregular plurals (for example, children's)",
       },
@@ -1010,6 +1046,10 @@ export const jungleReachQuest: IslandQuest = {
         prompt: "The letter says the code is XL. What number is XL?",
         choices: ["40", "60", "14"],
         answer: 0,
+        whyRight:
+          "In Roman numerals X is 10 and L is 50. When a smaller numeral comes before a larger one you subtract it, so XL is 50 − 10 = 40.",
+        whyNot:
+          "60 is written LX, with the X after the L so that you add it. 14 is written XIV, which is 10 and then 4.",
         curriculumLink:
           "Year 4 Maths: read Roman numerals to 100 (I to C) and know that over time, the numeral system changed to include the concept of zero and place value",
       },

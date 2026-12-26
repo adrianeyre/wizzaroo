@@ -1364,11 +1364,24 @@ describe("FamilyDevicePage", () => {
       return String(10 - Number(left === "?" ? right : left));
     };
 
+    /** Past the panel saying why the answer is right. */
+    const pressCarryOn = () => {
+      const button = document.querySelector<HTMLButtonElement>(
+        "button.answer-explanation-continue",
+      );
+      if (button === null) {
+        throw new Error("the page shows no explanation to carry on from");
+      }
+      button.click();
+    };
+
     const answerRight = async () => {
       const progressBefore = readText(".mission-progress");
       findButton(
         `Pop ${findNumberBondAnswer(readText(".number-sentence"))}`,
       ).click();
+      await waitForText("Why it's right");
+      pressCarryOn();
       await vi.waitFor(() => {
         expect(
           readText(".mission-progress") !== progressBefore ||
@@ -1469,6 +1482,11 @@ describe("FamilyDevicePage", () => {
 
       findButton(`Pop ${answer}`).click();
 
+      await waitForText("Why it's right");
+      expect(getPageText()).not.toContain("What wasn't right");
+      expect(getPageText()).toContain("Activity 1 of 3, question 1 of 5");
+      expect(document.querySelectorAll("button.choice")).toHaveLength(0);
+      findButton("Next question").click();
       await waitForText("Activity 1 of 3, question 2 of 5");
       await vi.waitFor(() => {
         expect(findPractice(findUploadedPlayEvents(sparkle.id))).toHaveLength(
@@ -1565,6 +1583,54 @@ describe("FamilyDevicePage", () => {
       );
     });
 
+    it("shows the answer once every wrong bubble has been popped, with what is right and what isn't, then moves on", async () => {
+      const { findUploadedPlayEvents } = startFakeServer(
+        answerWithPlayableChildren([sparkle]),
+      );
+      openPage(renderMission());
+      await playAsSparkleOnTheWorldMap();
+      findButtonTitled("Pop the bubbles").click();
+      await waitForText("Activity 1 of 3, question 1 of 5");
+      const answer = findNumberBondAnswer(readText(".number-sentence"));
+      const wrongAnswers = Array.from(
+        document.querySelectorAll<HTMLButtonElement>("button.choice"),
+      )
+        .map(({ textContent }) => textContent)
+        .filter((text) => text !== answer);
+
+      for (const [index, wrongAnswer] of wrongAnswers.entries()) {
+        findButton(`Pop ${wrongAnswer}`).click();
+        await waitForText(
+          index === wrongAnswers.length - 1
+            ? "What wasn't right"
+            : "Nearly! Count on from",
+        );
+      }
+
+      expect(getPageText()).toContain("Why it's right");
+      expect(readText(".answer-explanation-answer")).toBe(
+        `The answer is ${answer}.`,
+      );
+      expect(
+        Array.from(
+          document.querySelectorAll(".answer-explanation-tried li"),
+        ).map(({ textContent }) => textContent),
+      ).toEqual(wrongAnswers);
+      await vi.waitFor(() => {
+        expect(findPractice(findUploadedPlayEvents(sparkle.id))).toHaveLength(
+          1,
+        );
+      });
+      expect(
+        findPractice(findUploadedPlayEvents(sparkle.id))[0].payload,
+      ).toMatchObject({
+        isRightFirstTime: false,
+        wrongAnswerCount: wrongAnswers.length,
+      });
+      findButton("Next question").click();
+      await waitForText("Activity 1 of 3, question 2 of 5");
+    });
+
     it("offers listen-and-pick once the Child's sounds are recorded, playing the sounds in their Phonics Programme's order", async () => {
       startFakeServer(answerWithPlayableChildren([sparkle]));
       openPage(renderMission(everyLittleWandleStartingSound));
@@ -1580,6 +1646,8 @@ describe("FamilyDevicePage", () => {
       expect(playPhoneme).toHaveBeenLastCalledWith("s");
 
       findButton("Pick s").click();
+      await waitForText("Why it's right");
+      findButton("Next question").click();
       await waitForText("Activity 1 of 3, question 2 of 5");
       expect(playPhoneme).toHaveBeenLastCalledWith("s");
     });
@@ -1720,7 +1788,7 @@ describe("FamilyDevicePage", () => {
       await waitForText("How would you like to play?");
       findButtonTitled("Timed check").click();
       await waitForText("Warm-up 1 of 3");
-      const answerShownQuestion = async () => {
+      const answerShownQuestion = async (isWarmingUp: boolean) => {
         const prompt = readText(".check-prompt");
         const [first, second] = prompt
           .replace("=", "")
@@ -1736,17 +1804,21 @@ describe("FamilyDevicePage", () => {
         )?.set?.call(input, String(first * second));
         input.dispatchEvent(new Event("input", { bubbles: true }));
         input.form?.requestSubmit();
+        if (isWarmingUp) {
+          await waitForText("Why it's right");
+          pressCarryOn();
+        }
         await vi.waitFor(() => {
           expect(readText(".check-prompt")).not.toBe(prompt);
         });
       };
       for (let warmUp = 0; warmUp < 3; warmUp += 1) {
-        await answerShownQuestion();
+        await answerShownQuestion(true);
       }
       findButton("Start the check").click();
       await waitForText("Question 1 of 25");
       for (let question = 0; question < 25; question += 1) {
-        await answerShownQuestion();
+        await answerShownQuestion(false);
       }
       await waitForText("You scored 25 out of 25");
 
@@ -2117,6 +2189,8 @@ describe("FamilyDevicePage", () => {
       await waitForText("Not quite. Say each sound slowly");
 
       findButton(`Pick ${answer}`).click();
+      await waitForText("Why it's right");
+      findButton("Next question").click();
       await waitForText("question 2 of 5");
     });
 
@@ -3536,6 +3610,8 @@ describe("FamilyDevicePage", () => {
       findButton(
         "The short hand points to 9 and the long hand points to 12",
       ).click();
+      await waitForText("Why it's right");
+      findButton("Carry on").click();
 
       await waitForText("Welcome to the fair!");
       expect(readQuestProgress()).toBe("Quest puzzles solved: 3 of 30");

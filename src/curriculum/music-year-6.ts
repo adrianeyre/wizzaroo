@@ -48,6 +48,16 @@ import {
   traditionalTuneNames,
   traditionalTunes,
 } from "./music-tunes.js";
+import {
+  defineLessons,
+  explainByLesson,
+  explainEach,
+  explainQuestion,
+  explainRhythmCard,
+  findFirstDifference,
+  joinWords,
+  placeWords,
+} from "./music-year-1.js";
 
 const semitonesPerOctave = 12;
 
@@ -476,6 +486,38 @@ const baroquePeriod: MusicPeriod = {
 const findPeriod = (choice: string): MusicPeriod =>
   musicPeriods.get(choice) ?? baroquePeriod;
 
+const periodLessons = defineLessons({
+  Baroque: {
+    whyRight:
+      "The clue is the harpsichord, a keyboard whose strings are plucked, playing busy, decorated patterns over a constantly moving bass. That style belongs to the Baroque period, the time of Bach, Handel and Vivaldi.",
+    whenWrong: "Baroque music is busy and decorated, often with a harpsichord.",
+    thisTime:
+      "This piece had a plucked harpsichord and patterns that hardly paused for breath.",
+  },
+  Classical: {
+    whyRight:
+      "A clear, balanced piano tune sits above a gentle broken-chord pattern in the left hand. Neat phrases with a light accompaniment are typical of the Classical period, the time of Haydn and Mozart.",
+    whenWrong:
+      "Classical music has neat, balanced tunes over a light accompaniment.",
+    thisTime: "This piece had a tidy piano tune over simple broken chords.",
+  },
+  Romantic: {
+    whyRight:
+      "Warm strings swell from quiet to loud, the chords are rich and the ending slows down expressively. Romantic composers such as Tchaikovsky and Brahms wanted music to pour out strong feelings.",
+    whenWrong:
+      "Romantic music is rich and emotional, with swelling strings and flexible speed.",
+    thisTime: "This piece swelled in volume and slowed down to show feeling.",
+  },
+  Modern: {
+    whyRight:
+      "A short marimba pattern repeats over a steady pulse and changes only a little at a time. This is minimalism, a style developed in the 1960s by composers such as Steve Reich and Philip Glass.",
+    whenWrong:
+      "Modern minimalist music repeats a short pattern that slowly changes.",
+    thisTime:
+      "This piece was built from one short pattern, repeated with tiny changes.",
+  },
+});
+
 export const musicTimeMachine = defineMusicGame({
   gameType: "music-time-machine",
   title: "Music time machine",
@@ -487,20 +529,23 @@ export const musicTimeMachine = defineMusicGame({
   hasFixedChoiceOrder: true,
   buildQuestion: (difficulty, random) => {
     const answer = pickOne(periodNames, random);
-    return {
-      prompt: {
-        ask: "When was this written?",
-        clips: [findPeriod(answer).buildPastiche(random)],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "When was this written?",
+          clips: [findPeriod(answer).buildPastiche(random)],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          periodNames,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        periodNames,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      periodLessons,
+    );
   },
   findChoiceArt: (choice) => buildWordCard([choice, findPeriod(choice).dates]),
   describeChoice: (choice) => `${choice}, ${findPeriod(choice).spokenDates}`,
@@ -562,6 +607,35 @@ const buildComposerClip = (
     }),
   ]);
 
+const romanticComposerLessons = defineLessons({
+  Grieg: {
+    whyRight:
+      "This is In the Hall of the Mountain King, by the Norwegian composer Grieg. The short, creeping tune climbs up and slinks back down, like someone tiptoeing past sleeping trolls.",
+    whenWrong: "Grieg's Mountain King creeps along in quick, tiptoeing notes.",
+    thisTime: "This creeping, tiptoeing tune is Grieg's Mountain King.",
+  },
+  Brahms: {
+    whyRight:
+      "This is the famous Lullaby by the German composer Brahms. It has three beats in a bar, which makes it rock gently like a cradle, and it begins with two short repeated notes.",
+    whenWrong: "Brahms's Lullaby rocks gently, with three beats in a bar.",
+    thisTime: "This gently rocking bedtime tune is Brahms's Lullaby.",
+  },
+  Dvořák: {
+    whyRight:
+      "This is the slow movement of the New World Symphony, by the Czech composer Dvořák. He wrote it while living in America, and its calm, spacious tune is often said to sound homesick.",
+    whenWrong: "Dvořák's New World tune is very slow, calm and spacious.",
+    thisTime:
+      "This slow, spacious tune comes from Dvořák's New World Symphony.",
+  },
+  Tchaikovsky: {
+    whyRight:
+      "This is from Swan Lake, a ballet by the Russian composer Tchaikovsky. One long, sad note is followed by a run that climbs back up to it, and the minor key adds to the mystery of the enchanted swans.",
+    whenWrong:
+      "Tchaikovsky's Swan Lake begins with a long, sad note and then a climbing run.",
+    thisTime: "This sad, graceful tune comes from Tchaikovsky's Swan Lake.",
+  },
+});
+
 export const romanticComposerGallery = defineMusicGame({
   gameType: "romantic-composer-gallery",
   title: "Romantic composer gallery",
@@ -575,20 +649,23 @@ export const romanticComposerGallery = defineMusicGame({
     const composer = findRomanticComposer(answer);
     const melodyInstrument =
       difficulty === 3 ? "piano" : composer.theme.instrument;
-    return {
-      prompt: {
-        ask: "Who wrote this?",
-        clips: [buildComposerClip(composer, melodyInstrument)],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Who wrote this?",
+          clips: [buildComposerClip(composer, melodyInstrument)],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          romanticComposerNames,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        romanticComposerNames,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      romanticComposerLessons,
+    );
   },
   findChoiceArt: (choice) =>
     buildWordCard([choice, findRomanticComposer(choice).shortPiece]),
@@ -625,6 +702,57 @@ const buildBassNoteClip = (note: string): MusicClip =>
     buildVoice("cello", buildMelodyOf([note], 2, { length: legatoLength })),
   ]);
 
+const lineRule =
+  "The five lines of the bass clef are G, B, D, F and A, counting up from the bottom.";
+const spaceRule =
+  "The four spaces of the bass clef are A, C, E and G, counting up from the bottom.";
+
+const bassNoteReasons = new Map(
+  Object.entries({
+    E2: "This note is on the short ledger line below the stave. The bottom line is G, so step down from there: F, then E.",
+    F2: "This note hangs just below the bottom line. The bottom line is G, and one step down from G is F.",
+    G2: `This note is on the bottom line. ${lineRule}`,
+    A2: `This note is in the bottom space. ${spaceRule}`,
+    B2: `This note is on the second line. ${lineRule}`,
+    C3: `This note is in the second space. ${spaceRule}`,
+    D3: `This note is on the middle line. ${lineRule}`,
+    E3: `This note is in the third space. ${spaceRule}`,
+    F3: `This note is on the fourth line, the one between the two dots of the bass clef. ${lineRule}`,
+    G3: `This note is in the top space. ${spaceRule}`,
+    A3: `This note is on the top line. ${lineRule}`,
+    C4: "This note is middle C, on the short ledger line above the stave. The top line is A, so step up from there: B, then C.",
+  }),
+);
+
+const bassLetterPlaces = new Map(
+  Object.entries({
+    A: "in the bottom space or on the top line",
+    B: "on the second line",
+    C: "in the second space or on the ledger line above the stave",
+    D: "on the middle line",
+    E: "in the third space or on the ledger line below the stave",
+    F: "on the fourth line or just below the stave",
+    G: "on the bottom line or in the top space",
+  }),
+);
+
+const trebleLetterOffset = 5;
+
+const findTrebleLetter = (bassLetter: string): string | undefined =>
+  alphabeticalLetters[
+    (alphabeticalLetters.indexOf(bassLetter) + trebleLetterOffset) %
+      alphabeticalLetters.length
+  ];
+
+const explainOtherBassNote =
+  (answer: string) =>
+  (choice: string): string => {
+    const place = `${choice} is found ${bassLetterPlaces.get(choice) ?? "elsewhere"}`;
+    return choice === findTrebleLetter(answer)
+      ? `${place}, though it is what this position would be in the treble clef.`
+      : `${place}.`;
+  };
+
 export const bassClefBasement = defineMusicGame({
   gameType: "bass-clef-basement",
   title: "Bass clef basement",
@@ -637,24 +765,28 @@ export const bassClefBasement = defineMusicGame({
   buildQuestion: (difficulty, random) => {
     const note = pickOne(bassClefNotes[difficulty], random);
     const answer = note.charAt(0);
-    return {
-      prompt: {
-        ask: "Which note is this?",
-        clips: [],
-        stage: {
-          kind: "music-stand",
-          face: {
-            kind: "staff",
-            clef: "bass",
-            chords: [{ notes: [note], beats: 4 }],
-            keySignature: 0,
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which note is this?",
+          clips: [],
+          stage: {
+            kind: "music-stand",
+            face: {
+              kind: "staff",
+              clef: "bass",
+              chords: [{ notes: [note], beats: 4 }],
+              keySignature: 0,
+            },
           },
+          reward: buildBassNoteClip(note),
         },
-        reward: buildBassNoteClip(note),
+        choices: pickChoices(answer, alphabeticalLetters, random),
+        answer,
       },
-      choices: pickChoices(answer, alphabeticalLetters, random),
-      answer,
-    };
+      bassNoteReasons.get(note) ?? `${lineRule} ${spaceRule}`,
+      explainEach(explainOtherBassNote(answer)),
+    );
   },
   describeChoice: (choice) => `The note ${choice}`,
   findChoiceSound: (choice) => {
@@ -731,6 +863,29 @@ const buildArticulationClip = (
     buildVoice(instrument, articulateNotes(notes, articulation, accentEvery)),
   ]);
 
+const articulationLessons = defineLessons({
+  legato: {
+    whyRight:
+      "Each note flowed straight into the next with no gap, as if the tune were sung in one breath. Legato is Italian for tied together, and a curved line called a slur often shows it.",
+    whenWrong: "Legato notes are smooth and joined, with no gaps.",
+    thisTime: "This tune flowed along with no gaps and no sudden jabs.",
+  },
+  staccato: {
+    whyRight:
+      "Each note was cut short, leaving a tiny silence before the next one. Staccato is Italian for detached, and it is written as a dot above or below the note.",
+    whenWrong: "Staccato notes are short, with little gaps between them.",
+    thisTime:
+      "This tune was made of short, separate notes, all about as loud as each other.",
+  },
+  accent: {
+    whyRight:
+      "Some notes jumped out much louder than the ones around them. An accent tells the player to attack a note with extra force, and it is written like a small arrowhead, >.",
+    whenWrong: "Accented notes are hit harder, so they jump out from the rest.",
+    thisTime:
+      "This tune had some notes punched out loudly and others kept quiet.",
+  },
+});
+
 export const smoothOrSpiky = defineMusicGame({
   gameType: "smooth-or-spiky",
   title: "Smooth or spiky?",
@@ -743,23 +898,26 @@ export const smoothOrSpiky = defineMusicGame({
   buildQuestion: (difficulty, random) => {
     const pool = articulationPools[difficulty];
     const answer = pickOne(pool, random);
-    return {
-      prompt: {
-        ask: "Legato, staccato or accent?",
-        clips: [
-          buildArticulationClip(
-            buildPhraseNotes(random),
-            answer,
-            pickOne(articulationInstruments[difficulty], random),
-            difficulty === 3 ? 126 : 104,
-            difficulty === 3 ? 3 : 2,
-          ),
-        ],
-        stage: { kind: "gramophone" },
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Legato, staccato or accent?",
+          clips: [
+            buildArticulationClip(
+              buildPhraseNotes(random),
+              answer,
+              pickOne(articulationInstruments[difficulty], random),
+              difficulty === 3 ? 126 : 104,
+              difficulty === 3 ? 3 : 2,
+            ),
+          ],
+          stage: { kind: "gramophone" },
+        },
+        choices: [...pool],
+        answer,
       },
-      choices: [...pool],
-      answer,
-    };
+      articulationLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -848,6 +1006,31 @@ const buildTriadChoices = (
   );
 };
 
+const nameSpokenNote = (note: string): string =>
+  note
+    .replaceAll(/\d/g, "")
+    .replace("#", " sharp")
+    .replace(/(?<=[A-G])b/, " flat");
+
+const listSpokenNotes = (notes: readonly string[]): string =>
+  joinWords(notes.map(nameSpokenNote));
+
+const explainTriad = (answer: string, notes: readonly string[]): string => {
+  const [root, third] = notes.map(nameSpokenNote);
+  const quality = readChordName(answer)[1];
+  return `From the bottom, the notes are ${listSpokenNotes(notes)}. The bottom note, ${root}, is the root and names the triad. From ${root} up to ${third} is ${quality === "major" ? "four" : "three"} semitones, which makes it ${quality}.`;
+};
+
+const explainOtherTriad =
+  (answer: string) =>
+  (choice: string): string => {
+    const [root, quality] = readChordName(choice);
+    const spokenName = describeAccidentals(choice);
+    return root === readChordName(answer)[0]
+      ? `${spokenName} has the same root, but its middle note would be a semitone ${quality === "major" ? "higher" : "lower"}.`
+      : `${spokenName} is built from ${listSpokenNotes(findTriadNotes(choice))}.`;
+  };
+
 export const triadTower = defineMusicGame({
   gameType: "triad-tower",
   title: "Triad tower",
@@ -859,28 +1042,33 @@ export const triadTower = defineMusicGame({
   buildQuestion: (difficulty, random) => {
     const answer = pickOne(triadPools[difficulty], random);
     const notes = findTriadNotes(answer);
-    return {
-      prompt: {
-        ask: "Which triad is this?",
-        clips: [],
-        stage: {
-          kind: "music-stand",
-          face: {
-            kind: "staff",
-            clef: "treble",
-            chords: [{ notes, beats: 4 }],
-            keySignature: 0,
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which triad is this?",
+          clips: [],
+          stage: {
+            kind: "music-stand",
+            face: {
+              kind: "staff",
+              clef: "treble",
+              chords: [{ notes, beats: 4 }],
+              keySignature: 0,
+            },
           },
-        },
-        reward: buildClip({ tempo: 60 }, [
-          buildVoice("piano", [
-            buildNote(notes.map(findPitchOf), 3, { length: legatoLength }),
+          reward: buildClip({ tempo: 60 }, [
+            buildVoice("piano", [
+              buildNote(notes.map(findPitchOf), 3, { length: legatoLength }),
+            ]),
           ]),
-        ]),
+        },
+        choices: buildTriadChoices(answer, difficulty, random),
+        answer,
       },
-      choices: buildTriadChoices(answer, difficulty, random),
-      answer,
-    };
+      explainTriad(answer, notes),
+      (others) =>
+        `${explainEach(explainOtherTriad(answer))(others)} This triad has ${listSpokenNotes(notes)}.`,
+    );
   },
   findChoiceArt: (choice) => buildWordCard(readChordName(choice)),
   describeChoice: describeAccidentals,
@@ -924,6 +1112,36 @@ const buildMajorScaleClip = ({ tonic }: MajorKey): MusicClip =>
     ),
   ]);
 
+const keySignatureReasons = new Map(
+  Object.entries({
+    "E♭ major":
+      "There are three flats: B flat, E flat and A flat. In flat keys with two or more flats, the second-to-last flat names the major key. Here that is E flat.",
+    "B♭ major":
+      "There are two flats: B flat and E flat. In flat keys with two or more flats, the second-to-last flat names the major key. Here that is B flat.",
+    "F major":
+      "There is just one flat, B flat. The scale of F major needs it: F, G, A, B flat, C, D, E, F. Without the flat, the pattern of tones and semitones would be wrong.",
+    "C major":
+      "There are no sharps and no flats at all. The scale of C major uses only the white keys on a piano, so its key signature is empty.",
+    "G major":
+      "There is one sharp, F sharp. In sharp keys, the major key is one semitone above the last sharp, and one semitone above F sharp is G.",
+    "D major":
+      "There are two sharps, F sharp and C sharp. In sharp keys, the major key is one semitone above the last sharp, and one semitone above C sharp is D.",
+    "A major":
+      "There are three sharps: F sharp, C sharp and G sharp. In sharp keys, the major key is one semitone above the last sharp, and one semitone above G sharp is A.",
+  }),
+);
+
+const describeKeySignature = (keySignature: number): string => {
+  if (keySignature === 0) {
+    return "no sharps or flats";
+  }
+  const count = Math.abs(keySignature);
+  return `${String(count)} ${keySignature > 0 ? "sharp" : "flat"}${count === 1 ? "" : "s"}`;
+};
+
+const describeKey = (name: string): string =>
+  `${describeAccidentals(name)} has ${describeKeySignature(findMajorKey(name).keySignature)}.`;
+
 export const keySignatureCodebreaker = defineMusicGame({
   gameType: "key-signature-codebreaker",
   title: "Key signature codebreaker",
@@ -939,27 +1157,32 @@ export const keySignatureCodebreaker = defineMusicGame({
     const key = findMajorKey(answer);
     const chords: StaffChord[] =
       difficulty === 1 ? [{ notes: [key.tonic], beats: 4 }] : [];
-    return {
-      prompt: {
-        ask: "Which major key?",
-        clips: [],
-        stage: {
-          kind: "music-stand",
-          face: {
-            kind: "staff",
-            clef:
-              difficulty === 3
-                ? pickOne<Clef>(["treble", "bass"], random)
-                : "treble",
-            chords,
-            keySignature: key.keySignature,
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which major key?",
+          clips: [],
+          stage: {
+            kind: "music-stand",
+            face: {
+              kind: "staff",
+              clef:
+                difficulty === 3
+                  ? pickOne<Clef>(["treble", "bass"], random)
+                  : "treble",
+              chords,
+              keySignature: key.keySignature,
+            },
           },
+          reward: buildMajorScaleClip(key),
         },
-        reward: buildMajorScaleClip(key),
+        choices: pickChoices(answer, pool, random),
+        answer,
       },
-      choices: pickChoices(answer, pool, random),
-      answer,
-    };
+      keySignatureReasons.get(answer) ?? describeKey(answer),
+      (others) =>
+        `${explainEach(describeKey)(others)} This key signature has ${describeKeySignature(key.keySignature)}.`,
+    );
   },
   findChoiceArt: (choice) => buildWordCard(readChordName(choice)),
   describeChoice: describeAccidentals,
@@ -1197,6 +1420,35 @@ const chaseCue: FilmCue = { icon: "chase", buildCue: buildChaseCue };
 const findFilmCue = (choice: string): FilmCue =>
   filmCues.get(choice) ?? chaseCue;
 
+const filmCueLessons = defineLessons({
+  chase: {
+    whyRight:
+      "The tempo is fast, the drums never let up and the strings repeat short, urgent notes. Film composers use a driving pulse like this to make our hearts race along with the characters.",
+    whenWrong: "Chase music is fast and driving, with drums that never let up.",
+    thisTime: "This cue raced along with urgent strings and pounding drums.",
+  },
+  sneaking: {
+    whyRight:
+      "The notes are quiet, low and short, with silences between them, like careful footsteps. Those gaps create tension, because we are left waiting for the next step.",
+    whenWrong:
+      "Sneaking music is quiet and creeping, with short notes and long gaps.",
+    thisTime: "This cue tiptoed along with quiet, separate notes.",
+  },
+  triumph: {
+    whyRight:
+      "A loud trumpet fanfare in a major key rings out over drums. Fanfares were used to announce royalty and victories, so they still make us think of heroes winning.",
+    whenWrong: "Triumph music is loud and proud, with a brass fanfare.",
+    thisTime: "This cue was a bold trumpet fanfare.",
+  },
+  spooky: {
+    whyRight:
+      "The strings shiver on quick repeated notes, called tremolo, over one long, low note. The clashing chords never settle, so we feel that something is wrong.",
+    whenWrong:
+      "Spooky music shivers and clashes, with chords that never settle.",
+    thisTime: "This cue had shivering strings and uneasy chords.",
+  },
+});
+
 export const movieScoreStudio = defineMusicGame({
   gameType: "movie-score-studio",
   title: "Movie score studio",
@@ -1207,20 +1459,23 @@ export const movieScoreStudio = defineMusicGame({
   labelStyle: "caption",
   buildQuestion: (difficulty, random) => {
     const answer = pickOne(filmCueNames, random);
-    return {
-      prompt: {
-        ask: "Which scene fits?",
-        clips: [findFilmCue(answer).buildCue(random)],
-        stage: { kind: "gramophone" },
-      },
-      choices: pickChoices(
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Which scene fits?",
+          clips: [findFilmCue(answer).buildCue(random)],
+          stage: { kind: "gramophone" },
+        },
+        choices: pickChoices(
+          answer,
+          filmCueNames,
+          random,
+          findChoiceCountFor(difficulty),
+        ),
         answer,
-        filmCueNames,
-        random,
-        findChoiceCountFor(difficulty),
-      ),
-      answer,
-    };
+      },
+      filmCueLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -1340,6 +1595,25 @@ const buildTrailClip = (rhythm: string, instrument: Instrument): MusicClip =>
     ),
   ]);
 
+const trailCellMeanings = new Map(
+  Object.entries({
+    "tri-o-la":
+      "Tri-o-la is a triplet, which fits three equal notes into the time of one beat.",
+    "syn-co-pa":
+      "Syn-co-pa is syncopated: its long middle note starts halfway through a beat, so the weight falls off the beat.",
+  }),
+);
+
+const explainTrailRhythm = (rhythm: string): string => {
+  const cells = rhythm.split(" ");
+  return [
+    `The rhythm goes ${cells.join(", ")}.`,
+    ...[...trailCellMeanings].flatMap(([cell, meaning]) =>
+      cells.includes(cell) ? [meaning] : [],
+    ),
+  ].join(" ");
+};
+
 export const tripletTrail = defineMusicGame({
   gameType: "triplet-trail",
   title: "Triplet trail",
@@ -1353,20 +1627,24 @@ export const tripletTrail = defineMusicGame({
       difficulty,
       random,
     );
-    return {
-      prompt: {
-        ask: "Which rhythm did you hear?",
-        clips: [
-          buildTrailClip(
-            answer,
-            pickOne<Instrument>(["woodblock", "hand-drum", "clap"], random),
-          ),
-        ],
-        stage: { kind: "drum", beatLamps: trailBeats },
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which rhythm did you hear?",
+          clips: [
+            buildTrailClip(
+              answer,
+              pickOne<Instrument>(["woodblock", "hand-drum", "clap"], random),
+            ),
+          ],
+          stage: { kind: "drum", beatLamps: trailBeats },
+        },
+        choices: shuffleValues([answer, ...distractors], random),
+        answer,
       },
-      choices: shuffleValues([answer, ...distractors], random),
-      answer,
-    };
+      explainTrailRhythm(answer),
+      explainEach(explainRhythmCard(answer)),
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",
@@ -1483,6 +1761,31 @@ const buildDictationClip = (choice: string): MusicClip =>
     buildVoice("piano", buildMelodyOf(readMelodyNotes(choice))),
   ]);
 
+const moveNames = ["", "a step", "a 3rd", "a 4th", "a 5th", "a 6th"];
+
+const nameMelodyMoves = (indexes: readonly number[]): string =>
+  indexes
+    .slice(1)
+    .map((index, position) => {
+      const move = index - indexes[position];
+      return `${move > 0 ? "up" : "down"} ${moveNames[Math.abs(move)]}`;
+    })
+    .join(", then ");
+
+const nameLetters = (notes: readonly string[]): string =>
+  notes.map((note) => note.charAt(0)).join(", ");
+
+const explainOtherStave =
+  (answer: string) =>
+  (choice: string): string => {
+    const heard = readMelodyNotes(answer);
+    const shown = readMelodyNotes(choice);
+    const position = findFirstDifference(heard, shown);
+    const isTooHigh =
+      findPitchOf(shown[position]) > findPitchOf(heard[position]);
+    return `The stave showing ${nameLetters(shown)} is too ${isTooHigh ? "high" : "low"} at the ${placeWords[position]} note: it has ${shown[position].charAt(0)}, but the melody played ${heard[position].charAt(0)}.`;
+  };
+
 export const melodyDictation = defineMusicGame({
   gameType: "melody-dictation",
   title: "Melody dictation",
@@ -1508,15 +1811,19 @@ export const melodyDictation = defineMusicGame({
         distractors.add(candidate);
       }
     }
-    return {
-      prompt: {
-        ask: "Which stave matches?",
-        clips: [buildDictationClip(answer)],
-        stage: { kind: "gramophone" },
+    return explainQuestion(
+      {
+        prompt: {
+          ask: "Which stave matches?",
+          clips: [buildDictationClip(answer)],
+          stage: { kind: "gramophone" },
+        },
+        choices: shuffleValues([answer, ...distractors], random),
+        answer,
       },
-      choices: shuffleValues([answer, ...distractors], random),
-      answer,
-    };
+      `The melody goes ${nameLetters(readMelodyNotes(answer))}. After the first note it moves ${nameMelodyMoves(indexes)}, and the notes on this stave rise and fall in exactly the same way.`,
+      explainEach(explainOtherStave(answer)),
+    );
   },
   findChoiceArt: (choice) => {
     const notes = readMelodyNotes(choice);
@@ -1712,6 +2019,36 @@ const buildConductorClip = (metre: Metre, random: () => number): MusicClip => {
   ]);
 };
 
+const metreLessons = defineLessons({
+  "2/4": {
+    whyRight:
+      "The strong beat returns after every two beats, so you count ONE, two, ONE, two, like marching feet. The top number gives the beats in a bar, and the 4 below means they are crotchets.",
+    whenWrong: "2/4 has two beats in a bar, like a march.",
+    thisTime: "This music had one strong beat followed by just one light one.",
+  },
+  "3/4": {
+    whyRight:
+      "The strong beat returns after every three beats, so you count ONE, two, three, like a waltz. The top number gives the beats in a bar, and the 4 below means they are crotchets.",
+    whenWrong: "3/4 has three beats in a bar, like a waltz.",
+    thisTime: "This music had one strong beat followed by two light ones.",
+  },
+  "4/4": {
+    whyRight:
+      "The strongest beat returns after every four beats, with a smaller lift on beat three. You count ONE, two, three, four. The top number gives the beats in a bar, and the 4 below means they are crotchets.",
+    whenWrong:
+      "4/4 has four beats in a bar, the most common pattern in pop music.",
+    thisTime:
+      "This music had four beats from one strong beat to the next, with a smaller lift halfway.",
+  },
+  "6/8": {
+    whyRight:
+      "Each bar has six quick quavers in two groups of three, so you count ONE, two, three, four, five, six, with a smaller lift on four. The 8 at the bottom means the notes being counted are quavers.",
+    whenWrong:
+      "6/8 has six quick quavers in a bar, in two swaying groups of three.",
+    thisTime: "This music swayed in two groups of three quick quavers.",
+  },
+});
+
 export const conductorsChallenge = defineMusicGame({
   gameType: "conductors-challenge",
   title: "Conductor's challenge",
@@ -1725,15 +2062,18 @@ export const conductorsChallenge = defineMusicGame({
     const pool = metrePools[difficulty];
     const answer = pickOne(pool, random);
     const metre = findMetre(answer);
-    return {
-      prompt: {
-        ask: "Which time signature?",
-        clips: [buildConductorClip(metre, random)],
-        stage: { kind: "conductor", beatsPerBar: metre.signature.top },
+    return explainByLesson(
+      {
+        prompt: {
+          ask: "Which time signature?",
+          clips: [buildConductorClip(metre, random)],
+          stage: { kind: "conductor", beatsPerBar: metre.signature.top },
+        },
+        choices: [...pool],
+        answer,
       },
-      choices: [...pool],
-      answer,
-    };
+      metreLessons,
+    );
   },
   findChoiceArt: (choice) => ({
     kind: "card",

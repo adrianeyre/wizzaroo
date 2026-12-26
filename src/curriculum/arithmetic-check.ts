@@ -1,3 +1,28 @@
+import type { AnswerExplanation } from "./answer-explanations.js";
+import {
+  explainAddThenMultiply,
+  explainBracketedDifference,
+  explainBracketedSum,
+  explainColumnAddition,
+  explainColumnSubtraction,
+  explainCube,
+  explainDecimalAddition,
+  explainDecimalSubtraction,
+  explainDivideThenAdd,
+  explainFractionDivision,
+  explainFractionOfWhole,
+  explainFractionProduct,
+  explainFractionSum,
+  explainLongDivision,
+  explainLongMultiplication,
+  explainPercentage,
+  explainPowerOfTen,
+  explainShortDivision,
+  explainShortMultiplication,
+  explainSquare,
+  explainSquarePlusCube,
+  explainSubtractProduct,
+} from "./arithmetic-explanations.js";
 import { buildCheckQuestion } from "./check-questions.js";
 import { checkFormats, type CheckPaper, type CheckQuestion } from "./checks.js";
 import { pickOne, pickWholeNumber, shuffleValues } from "./music-game.js";
@@ -65,7 +90,7 @@ export const arithmeticSkillIds: Record<ArithmeticQuestionType, string> = {
   "squares-and-cubes": "maths.squares-cubes-and-powers-of-ten",
 };
 
-export interface ArithmeticSum {
+export interface ArithmeticSum extends AnswerExplanation {
   expression: string;
   answers: string[];
 }
@@ -194,6 +219,7 @@ const buildColumnAddition = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatOperand(first)} + ${formatOperand(second)}`,
     answers: [String(first + second)],
+    ...explainColumnAddition(first, second),
   };
 };
 
@@ -203,6 +229,7 @@ const buildColumnSubtraction = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatOperand(first)} − ${formatOperand(second)}`,
     answers: [String(first - second)],
+    ...explainColumnSubtraction(first, second),
   };
 };
 
@@ -212,6 +239,7 @@ const buildShortMultiplication = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatOperand(first)} × ${String(second)}`,
     answers: [String(first * second)],
+    ...explainShortMultiplication(first, second),
   };
 };
 
@@ -223,6 +251,7 @@ const buildLongMultiplication = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatOperand(first)} × ${String(second)}`,
     answers: [String(first * second)],
+    ...explainLongMultiplication(first, second),
   };
 };
 
@@ -232,6 +261,7 @@ const buildShortDivision = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatOperand(divisor * quotient)} ÷ ${String(divisor)}`,
     answers: [String(quotient)],
+    ...explainShortDivision(divisor, quotient),
   };
 };
 
@@ -241,14 +271,17 @@ const buildLongDivision = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatOperand(divisor * quotient)} ÷ ${String(divisor)}`,
     answers: [String(quotient)],
+    ...explainLongDivision(divisor, quotient),
   };
 };
 
 const buildAddingFractions = (random: () => number): ArithmeticSum => {
   const [first, second] = pickFractionPair(random);
+  const total = addFractions(first, second);
   return {
     expression: `${formatFraction(first)} + ${formatFraction(second)}`,
-    answers: listFractionAnswers(addFractions(first, second)),
+    answers: listFractionAnswers(total),
+    ...explainFractionSum(first, second, "+", formatFraction(total)),
   };
 };
 
@@ -258,18 +291,22 @@ const buildSubtractingFractions = (random: () => number): ArithmeticSum => {
     findFractionValue(first) > findFractionValue(second)
       ? [first, second]
       : [addWholes(second, 1), first];
+  const difference = subtractFractions(larger, smaller);
   return {
     expression: `${formatFraction(larger)} − ${formatFraction(smaller)}`,
-    answers: listFractionAnswers(subtractFractions(larger, smaller)),
+    answers: listFractionAnswers(difference),
+    ...explainFractionSum(larger, smaller, "−", formatFraction(difference)),
   };
 };
 
 const buildMultiplyingFractions = (random: () => number): ArithmeticSum => {
   const [first, second] = pickTwoProperFractions(random);
   if (random() < 0.5) {
+    const product = multiplyFractions(first, second);
     return {
       expression: `${formatFraction(first)} × ${formatFraction(second)}`,
-      answers: listFractionAnswers(multiplyFractions(first, second)),
+      answers: listFractionAnswers(product),
+      ...explainFractionProduct(first, second, formatFraction(product)),
     };
   }
   const whole = first.denominator * pickWholeNumber(2, 9, random);
@@ -278,17 +315,21 @@ const buildMultiplyingFractions = (random: () => number): ArithmeticSum => {
     answers: listFractionAnswers(
       multiplyFractions(first, { numerator: whole, denominator: 1 }),
     ),
+    ...explainFractionOfWhole(first, whole),
   };
 };
 
 const buildDividingFractions = (random: () => number): ArithmeticSum => {
   const fraction = pickProperFraction(random);
   const divisor = pickWholeNumber(2, 6, random);
+  const share = multiplyFractions(fraction, {
+    numerator: 1,
+    denominator: divisor,
+  });
   return {
     expression: `${formatFraction(fraction)} ÷ ${String(divisor)}`,
-    answers: listFractionAnswers(
-      multiplyFractions(fraction, { numerator: 1, denominator: divisor }),
-    ),
+    answers: listFractionAnswers(share),
+    ...explainFractionDivision(fraction, divisor, formatFraction(share)),
   };
 };
 
@@ -298,6 +339,7 @@ const buildDecimalAddition = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatScaledNumber(first, 2)} + ${formatScaledNumber(second, 2)}`,
     answers: [formatScaledNumber(first + second, 2).replaceAll(",", "")],
+    ...explainDecimalAddition(first, second),
   };
 };
 
@@ -310,6 +352,7 @@ const buildDecimalSubtraction = (random: () => number): ArithmeticSum => {
   return {
     expression: `${formatScaledNumber(first, 2)} − ${formatScaledNumber(second, 2)}`,
     answers: [formatScaledNumber(first - second, 2).replaceAll(",", "")],
+    ...explainDecimalSubtraction(first, second),
   };
 };
 
@@ -331,21 +374,30 @@ const buildMultiplyingByPowersOfTen = (random: () => number): ArithmeticSum => {
     const resultPlaces = Math.max(decimalPlaces - powerPlaces, 0);
     const resultScaled =
       significant * 10 ** Math.max(powerPlaces - decimalPlaces, 0);
+    const product = formatScaledNumber(resultScaled, resultPlaces);
     return {
       expression: `${shown} × ${formatOperand(power)}`,
-      answers: [
-        formatScaledNumber(resultScaled, resultPlaces).replaceAll(",", ""),
-      ],
+      answers: [product.replaceAll(",", "")],
+      ...explainPowerOfTen({
+        shown,
+        answer: product,
+        power,
+        powerPlaces,
+        isMultiplying,
+      }),
     };
   }
+  const quotient = formatScaledNumber(significant, decimalPlaces + powerPlaces);
   return {
     expression: `${shown} ÷ ${formatOperand(power)}`,
-    answers: [
-      formatScaledNumber(significant, decimalPlaces + powerPlaces).replaceAll(
-        ",",
-        "",
-      ),
-    ],
+    answers: [quotient.replaceAll(",", "")],
+    ...explainPowerOfTen({
+      shown,
+      answer: quotient,
+      power,
+      powerPlaces,
+      isMultiplying,
+    }),
   };
 };
 
@@ -358,6 +410,7 @@ const buildPercentageOfAmount = (random: () => number): ArithmeticSum => {
   return {
     expression: `${String(percentage)}% of ${formatOperand(amount)}`,
     answers: [String((percentage * amount) / 100)],
+    ...explainPercentage(percentage, amount),
   };
 };
 
@@ -371,6 +424,7 @@ const orderOfOperationsBuilders: readonly ((
     return {
       expression: `${String(first)} + ${String(second)} × ${String(third)}`,
       answers: [String(first + second * third)],
+      ...explainAddThenMultiply(first, second, third),
     };
   },
   (random) => {
@@ -380,6 +434,7 @@ const orderOfOperationsBuilders: readonly ((
     return {
       expression: `${String(first)} − ${String(second)} × ${String(third)}`,
       answers: [String(first - second * third)],
+      ...explainSubtractProduct(first, second, third),
     };
   },
   (random) => {
@@ -389,6 +444,7 @@ const orderOfOperationsBuilders: readonly ((
     return {
       expression: `(${String(first)} + ${String(second)}) × ${String(third)}`,
       answers: [String((first + second) * third)],
+      ...explainBracketedSum(first, second, third),
     };
   },
   (random) => {
@@ -398,6 +454,7 @@ const orderOfOperationsBuilders: readonly ((
     return {
       expression: `${String(divisor * quotient)} ÷ ${String(divisor)} + ${String(added)}`,
       answers: [String(quotient + added)],
+      ...explainDivideThenAdd(divisor, quotient, added),
     };
   },
   (random) => {
@@ -407,6 +464,7 @@ const orderOfOperationsBuilders: readonly ((
     return {
       expression: `${String(first)} × (${String(from)} − ${String(taken)})`,
       answers: [String(first * (from - taken))],
+      ...explainBracketedDifference(first, from, taken),
     };
   },
 ];
@@ -418,17 +476,26 @@ const buildSquaresAndCubes = (random: () => number): ArithmeticSum => {
   const shape = pickWholeNumber(0, 2, random);
   if (shape === 0) {
     const base = pickWholeNumber(4, 15, random);
-    return { expression: `${String(base)}²`, answers: [String(base ** 2)] };
+    return {
+      expression: `${String(base)}²`,
+      answers: [String(base ** 2)],
+      ...explainSquare(base),
+    };
   }
   if (shape === 1) {
     const base = pickWholeNumber(2, 6, random);
-    return { expression: `${String(base)}³`, answers: [String(base ** 3)] };
+    return {
+      expression: `${String(base)}³`,
+      answers: [String(base ** 3)],
+      ...explainCube(base),
+    };
   }
   const squared = pickWholeNumber(2, 12, random);
   const cubed = pickWholeNumber(2, 5, random);
   return {
     expression: `${String(squared)}² + ${String(cubed)}³`,
     answers: [String(squared ** 2 + cubed ** 3)],
+    ...explainSquarePlusCube(squared, cubed),
   };
 };
 
@@ -498,7 +565,10 @@ export const buildArithmeticQuestion = (
   questionType: ArithmeticQuestionType,
   random: () => number,
 ): CheckQuestion => {
-  const { expression, answers } = buildArithmeticSum(questionType, random);
+  const { expression, answers, whyRight, whyNot } = buildArithmeticSum(
+    questionType,
+    random,
+  );
   return buildCheckQuestion({
     key: `${questionType}:${expression}`,
     skillId: arithmeticSkillIds[questionType],
@@ -506,6 +576,8 @@ export const buildArithmeticQuestion = (
     prompt: `${expression} =`,
     answerShape: "number",
     acceptedAnswers: answers,
+    whyRight,
+    whyNot,
   });
 };
 

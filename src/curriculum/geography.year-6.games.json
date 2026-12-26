@@ -19,7 +19,9 @@
             "sunLongitude": 0
           },
           "answer": "9 pm",
-          "wrongAnswers": ["3 am", "9 am", "3 pm"]
+          "wrongAnswers": ["3 am", "9 am", "3 pm"],
+          "whyRight": "Places to the east meet the Sun first, so their clocks are ahead. Add 9 hours to noon. 12:00 plus 9 hours is 21:00, which is 9 pm.",
+          "whyNot": "3 am comes from taking 9 hours away, as if Tokyo were behind. 9 am has the right number but the wrong half of the day, because the time has already passed noon. 3 pm adds only 3 hours."
         },
         {
           "ask": "It is noon GMT. Honolulu is 10 hours behind. What time is it there?",
@@ -31,7 +33,9 @@
             "sunLongitude": 0
           },
           "answer": "2 am",
-          "wrongAnswers": ["10 pm", "10 am", "2 pm"]
+          "wrongAnswers": ["10 pm", "10 am", "2 pm"],
+          "whyRight": "Honolulu is far to the west, so the Sun reaches it later and its clocks are behind. Take 10 hours from noon. 12:00 minus 10 hours is 02:00, which is 2 am.",
+          "whyNot": "10 pm comes from adding 10 hours instead of taking them away. 10 am uses the time difference as if it were the time. 2 pm has the right number but the wrong half of the day."
         },
         {
           "ask": "It is noon in London in January. Dubai is GMT+4. What time is it there?",
@@ -43,7 +47,9 @@
             "sunLongitude": 0
           },
           "answer": "4 pm",
-          "wrongAnswers": ["8 am", "4 am", "2 pm"]
+          "wrongAnswers": ["8 am", "4 am", "2 pm"],
+          "whyRight": "In January London uses GMT, and GMT+4 means 4 hours ahead of that. 12:00 plus 4 hours is 16:00, which is 4 pm.",
+          "whyNot": "8 am comes from taking 4 hours away, but the plus sign means Dubai is ahead. 4 am has the right number but the wrong half of the day. 2 pm adds only 2 hours."
         },
         {
           "ask": "It is 9 am in London in January. Bangkok is 7 hours ahead. Time there?",
@@ -55,7 +61,9 @@
             "sunLongitude": 45
           },
           "answer": "4 pm",
-          "wrongAnswers": ["2 am", "4 am", "2 pm"]
+          "wrongAnswers": ["2 am", "4 am", "2 pm"],
+          "whyRight": "Bangkok is east of London, so its clocks are ahead. 9 am plus 3 hours is noon, and the other 4 hours make it 4 pm.",
+          "whyNot": "2 am comes from taking 7 hours away. 4 am has the right number but the wrong half of the day, because the count goes past noon. 2 pm adds only 5 hours."
         },
         {
           "ask": "The Sun is right over this line. What time is it at Greenwich?",
@@ -64,7 +72,9 @@
             "sunLongitude": 0
           },
           "answer": "12 noon",
-          "wrongAnswers": ["Midnight", "6 am", "6 pm"]
+          "wrongAnswers": ["Midnight", "6 am", "6 pm"],
+          "whyRight": "The glowing line is the Prime Meridian, which passes through Greenwich. When the Sun is highest over a line of longitude, it is the middle of the day there, so it is 12 noon.",
+          "whyNot": "At midnight the Sun is over the opposite side of the Earth. At about 6 am the line is turning into the sunlight, and at about 6 pm it is turning out of it, so the Sun is low in the sky at both times."
         },
         {
           "ask": "The Sun is over the far side of the Earth. What time is it at Greenwich?",
@@ -73,7 +83,9 @@
             "sunLongitude": 180
           },
           "answer": "Midnight",
-          "wrongAnswers": ["12 noon", "6 am", "6 pm"]
+          "wrongAnswers": ["12 noon", "6 am", "6 pm"],
+          "whyRight": "The Sun is over longitude 180°, exactly opposite the Prime Meridian. Greenwich is in the middle of the Earth's shadow, halfway through the night, so it is midnight.",
+          "whyNot": "At 12 noon the Sun would be over the Prime Meridian itself. At about 6 am and 6 pm Greenwich would be on the edge between light and dark, with the Sun a quarter of a turn away."
         },
         {
           "ask": "How many degrees of longitude does the Earth turn each hour?",
@@ -82,7 +94,9 @@
             "sunLongitude": 0
           },
           "answer": "15°",
-          "wrongAnswers": ["1°", "24°", "60°"]
+          "wrongAnswers": ["1°", "24°", "60°"],
+          "whyRight": "The Earth turns through a full circle of 360° in 24 hours. 360 divided by 24 is 15, so it turns 15° each hour. That is why each hour of time difference is about 15° of longitude.",
+          "whyNot": "1° takes only 4 minutes. 24 is the number of hours in a day, not the number of degrees. 60 is the number of minutes in an hour, and turning 60° takes 4 hours."
         },
         {
           "ask": "It is noon GMT in January. New York is GMT−5. What time is it there?",
@@ -94,7 +108,9 @@
             "sunLongitude": 0
           },
           "answer": "7 am",
-          "wrongAnswers": ["5 pm", "5 am", "7 pm"]
+          "wrongAnswers": ["5 pm", "5 am", "7 pm"],
+          "whyRight": "New York is west of London, so its clocks are behind, and GMT−5 means 5 hours behind. 12:00 minus 5 hours is 07:00, which is 7 am.",
+          "whyNot": "5 pm comes from adding 5 hours, but the minus sign means take away. 5 am uses the time difference as if it were the time. 7 pm has the right number but the wrong half of the day."
         },
         {
           "ask": "It is noon GMT. Beijing is 8 hours ahead. What time is it there?",
@@ -106,7 +122,9 @@
             "sunLongitude": 0
           },
           "answer": "8 pm",
-          "wrongAnswers": ["4 am", "8 am", "4 pm"]
+          "wrongAnswers": ["4 am", "8 am", "4 pm"],
+          "whyRight": "China is east of Greenwich, so Beijing's clocks are ahead. 12:00 plus 8 hours is 20:00, which is 8 pm.",
+          "whyNot": "4 am comes from taking 8 hours away, as if Beijing were behind. 8 am has the right number but the wrong half of the day. 4 pm adds only 4 hours."
         },
         {
           "ask": "Reykjavik uses GMT all year. In January, London says 15:00. What does Reykjavik say?",
@@ -118,7 +136,9 @@
             "sunLongitude": -45
           },
           "answer": "3 pm",
-          "wrongAnswers": ["2 pm", "4 pm", "3 am"]
+          "wrongAnswers": ["2 pm", "4 pm", "3 am"],
+          "whyRight": "In January the UK uses GMT too, so London and Reykjavik show the same time. 15:00 on a 24-hour clock is 15 minus 12, which is 3 pm.",
+          "whyNot": "2 pm would be right only if Iceland were an hour behind, and 4 pm only if it were an hour ahead. 3 am would be written 03:00, because 15:00 is in the afternoon."
         },
         {
           "ask": "It is noon GMT. Lagos is 1 hour ahead. What time is it there?",
@@ -130,7 +150,9 @@
             "sunLongitude": 0
           },
           "answer": "1 pm",
-          "wrongAnswers": ["11 am", "1 am", "12 noon"]
+          "wrongAnswers": ["11 am", "1 am", "12 noon"],
+          "whyRight": "One hour ahead means adding 1 hour. 12 noon plus 1 hour is 1 pm. Lagos, in Nigeria, is close to the Prime Meridian, so the difference is small.",
+          "whyNot": "11 am comes from taking an hour away, as if Lagos were behind. 1 am has the right number but the wrong half of the day. 12 noon would mean there was no time difference at all."
         },
         {
           "ask": "It is 6 pm GMT. Nairobi is 3 hours ahead. What time is it there?",
@@ -142,7 +164,9 @@
             "sunLongitude": -90
           },
           "answer": "9 pm",
-          "wrongAnswers": ["3 pm", "9 am", "3 am"]
+          "wrongAnswers": ["3 pm", "9 am", "3 am"],
+          "whyRight": "Nairobi is in East Africa, east of Greenwich, so its clocks are ahead. 6 pm plus 3 hours is 9 pm.",
+          "whyNot": "3 pm comes from taking 3 hours away. 9 am has the right number but the wrong half of the day. 3 am would be 9 hours ahead, not 3."
         },
         {
           "ask": "Why is it night over this ocean right now?",
@@ -155,7 +179,9 @@
             "Covered by thick cloud",
             "The Moon blocks the Sun",
             "It is winter there"
-          ]
+          ],
+          "whyRight": "The Earth spins once every 24 hours, and the Sun can only light one half at a time. Here the Sun is over the Prime Meridian, so the Pacific, on the far side, is in the Earth's shadow.",
+          "whyNot": "Thick cloud makes a day duller, but it does not turn it into night. The Moon can block the Sun in an eclipse, but only for a few minutes over a small area. Winter makes nights longer, but it does not cause them."
         }
       ]
     },
@@ -176,7 +202,9 @@
             }
           },
           "answer": "Canberra",
-          "wrongAnswers": ["Sydney", "Melbourne", "Perth"]
+          "wrongAnswers": ["Sydney", "Melbourne", "Perth"],
+          "whyRight": "Canberra was built specially to be the capital, between the rival cities of Sydney and Melbourne. Australia's Parliament meets there.",
+          "whyNot": "Sydney is Australia's most famous city, with its Opera House, but it is not the capital. Melbourne is a large city in the south-east. Perth is on the west coast, thousands of kilometres from the pin."
         },
         {
           "ask": "The pin marks the capital of Canada. Which city is it?",
@@ -187,7 +215,9 @@
             }
           },
           "answer": "Ottawa",
-          "wrongAnswers": ["Toronto", "Vancouver", "Montreal"]
+          "wrongAnswers": ["Toronto", "Vancouver", "Montreal"],
+          "whyRight": "Ottawa is in the east of Canada, on the border between the provinces of Ontario and Quebec. Canada's Parliament meets there.",
+          "whyNot": "Toronto is the largest city in Canada, but it is not the capital. Montreal is a large, mostly French-speaking city in Quebec. Vancouver is far away on the west coast."
         },
         {
           "ask": "The pin marks the capital of Brazil. Which city is it?",
@@ -198,7 +228,9 @@
             }
           },
           "answer": "Brasília",
-          "wrongAnswers": ["Rio de Janeiro", "São Paulo", "Salvador"]
+          "wrongAnswers": ["Rio de Janeiro", "São Paulo", "Salvador"],
+          "whyRight": "Brasília was built inland and became the capital in 1960. The government wanted to encourage people to move away from the crowded coast.",
+          "whyNot": "Rio de Janeiro was the capital before Brasília, so it is an easy one to mix up. São Paulo is the largest city in Brazil. Salvador is a city on the coast, and was the first capital of all."
         },
         {
           "ask": "The pin marks the capital of Egypt. Which city is it?",
@@ -209,7 +241,9 @@
             }
           },
           "answer": "Cairo",
-          "wrongAnswers": ["Alexandria", "Luxor", "Aswan"]
+          "wrongAnswers": ["Alexandria", "Luxor", "Aswan"],
+          "whyRight": "Cairo is in the north of Egypt, beside the River Nile and close to the pyramids at Giza. It is one of the largest cities in Africa.",
+          "whyNot": "Alexandria is a port on the Mediterranean coast. Luxor and Aswan are both much further south along the Nile, and are famous for their ancient temples."
         },
         {
           "ask": "The pin marks the capital of Kenya. Which city is it?",
@@ -220,7 +254,9 @@
             }
           },
           "answer": "Nairobi",
-          "wrongAnswers": ["Mombasa", "Kisumu", "Nakuru"]
+          "wrongAnswers": ["Mombasa", "Kisumu", "Nakuru"],
+          "whyRight": "Nairobi is in the south of Kenya, on high ground where the air is cooler. It is the largest city in the country and has a national park on its edge.",
+          "whyNot": "Mombasa is Kenya's main port, on the coast of the Indian Ocean. Kisumu is in the west, beside Lake Victoria. Nakuru is north-west of Nairobi, in the Great Rift Valley."
         },
         {
           "ask": "The pin marks the capital of Japan. Which city is it?",
@@ -231,7 +267,9 @@
             }
           },
           "answer": "Tokyo",
-          "wrongAnswers": ["Osaka", "Kyoto", "Hiroshima"]
+          "wrongAnswers": ["Osaka", "Kyoto", "Hiroshima"],
+          "whyRight": "Tokyo is on Honshu, Japan's largest island. The emperor lives there, and the government meets there too.",
+          "whyNot": "Kyoto was the capital for over a thousand years, so it is an easy one to mix up. Osaka is a large city near Kyoto. Hiroshima is further west and is known for its peace memorial."
         },
         {
           "ask": "The pin marks the capital of India. Which city is it?",
@@ -242,7 +280,9 @@
             }
           },
           "answer": "New Delhi",
-          "wrongAnswers": ["Mumbai", "Kolkata", "Chennai"]
+          "wrongAnswers": ["Mumbai", "Kolkata", "Chennai"],
+          "whyRight": "New Delhi is in the north of India, and is part of the huge city area of Delhi. India's Parliament meets there.",
+          "whyNot": "Mumbai is India's centre for money and films, on the west coast. Kolkata is in the east and was the capital until 1911. Chennai is on the south-east coast."
         },
         {
           "ask": "The pin marks the capital of Argentina. Which city is it?",
@@ -253,7 +293,9 @@
             }
           },
           "answer": "Buenos Aires",
-          "wrongAnswers": ["Córdoba", "Rosario", "Mendoza"]
+          "wrongAnswers": ["Córdoba", "Rosario", "Mendoza"],
+          "whyRight": "Buenos Aires is on the east coast of Argentina, beside the wide mouth of the Río de la Plata. It is the country's largest city and main port.",
+          "whyNot": "Córdoba and Rosario are large cities further inland. Mendoza is in the far west, close to the Andes. None of them is on the coast, where the pin is."
         },
         {
           "ask": "The pin marks the capital of the USA. Which city is it?",
@@ -264,7 +306,9 @@
             }
           },
           "answer": "Washington, D.C.",
-          "wrongAnswers": ["New York", "Los Angeles", "Chicago"]
+          "wrongAnswers": ["New York", "Los Angeles", "Chicago"],
+          "whyRight": "Washington, D.C. is on the east coast of the USA and is named after George Washington, the first president. The president lives there, in the White House.",
+          "whyNot": "New York is the largest city in the USA, but it is not the capital. Los Angeles is on the west coast. Chicago is further inland, beside Lake Michigan."
         },
         {
           "ask": "The pin marks the capital of China. Which city is it?",
@@ -275,7 +319,9 @@
             }
           },
           "answer": "Beijing",
-          "wrongAnswers": ["Shanghai", "Hong Kong", "Guangzhou"]
+          "wrongAnswers": ["Shanghai", "Hong Kong", "Guangzhou"],
+          "whyRight": "Beijing is in the north of China. Its name means northern capital, and China's emperors ruled from the Forbidden City there.",
+          "whyNot": "Shanghai has more people than Beijing, but it is on the east coast and is not the capital. Hong Kong and Guangzhou are both in the far south."
         },
         {
           "ask": "The pin marks the capital of Nigeria. Which city is it?",
@@ -286,7 +332,9 @@
             }
           },
           "answer": "Abuja",
-          "wrongAnswers": ["Lagos", "Kano", "Ibadan"]
+          "wrongAnswers": ["Lagos", "Kano", "Ibadan"],
+          "whyRight": "Abuja is in the middle of Nigeria. It replaced Lagos as the capital in 1991, partly because its central position is fairer to all parts of the country.",
+          "whyNot": "Lagos was the old capital and is still the largest city, so it is an easy one to mix up. Kano is in the north of Nigeria. Ibadan is in the south-west, near Lagos."
         },
         {
           "ask": "The pin marks the capital of Russia. Which city is it?",
@@ -297,7 +345,9 @@
             }
           },
           "answer": "Moscow",
-          "wrongAnswers": ["St Petersburg", "Novosibirsk", "Volgograd"]
+          "wrongAnswers": ["St Petersburg", "Novosibirsk", "Volgograd"],
+          "whyRight": "Moscow is in the west of Russia, in the part that lies in Europe. The government is based in the Kremlin, a fortress in the centre of the city.",
+          "whyNot": "St Petersburg was once the capital, and is on the Baltic Sea. Novosibirsk is far to the east, in Siberia. Volgograd is further south, on the River Volga."
         },
         {
           "ask": "The pin marks a capital city. Which country is it the capital of?",
@@ -308,7 +358,9 @@
             }
           },
           "answer": "France",
-          "wrongAnswers": ["Spain", "Italy", "Germany"]
+          "wrongAnswers": ["Spain", "Italy", "Germany"],
+          "whyRight": "The pin is on Paris, the capital of France. It is in the north of the country, on the River Seine.",
+          "whyNot": "The capital of Spain is Madrid, the capital of Italy is Rome and the capital of Germany is Berlin. Madrid and Rome are much further south, and Berlin is further east."
         }
       ]
     },
@@ -326,7 +378,9 @@
             "resource": "coal"
           },
           "answer": "Coal",
-          "wrongAnswers": ["Oil", "Uranium", "Natural gas"]
+          "wrongAnswers": ["Oil", "Uranium", "Natural gas"],
+          "whyRight": "Coal is a hard, black rock that burns. It formed from swamp plants that were buried and squashed over about 300 million years.",
+          "whyNot": "Oil is a thick, dark liquid, so it is stored in barrels. Uranium is a heavy metal used as nuclear fuel. Natural gas is invisible and travels through pipes."
         },
         {
           "ask": "What kind of energy source is this?",
@@ -334,7 +388,9 @@
             "resource": "coal"
           },
           "answer": "Fossil fuel",
-          "wrongAnswers": ["Renewable energy", "Nuclear fuel", "Metal ore"]
+          "wrongAnswers": ["Renewable energy", "Nuclear fuel", "Metal ore"],
+          "whyRight": "This is coal. It formed over millions of years from the remains of dead plants, and fossil fuels are fuels made from ancient living things. Once it is burned, it cannot be replaced in our lifetimes.",
+          "whyNot": "Renewable energy, such as wind, does not run out. Nuclear fuel is uranium, which gives heat by splitting atoms instead of burning. A metal ore is a rock from which metal is taken."
         },
         {
           "ask": "What kind of energy source is this?",
@@ -342,7 +398,9 @@
             "resource": "oil"
           },
           "answer": "Fossil fuel",
-          "wrongAnswers": ["Renewable energy", "Nuclear fuel", "Metal ore"]
+          "wrongAnswers": ["Renewable energy", "Nuclear fuel", "Metal ore"],
+          "whyRight": "This is oil. It formed over millions of years from the remains of tiny sea creatures and plants, which makes it a fossil fuel. We are using it far faster than it can form.",
+          "whyNot": "Renewable energy, such as sunlight, does not run out, but oil will. Nuclear fuel is uranium, which is not burned. A metal ore is a solid rock from which metal is taken."
         },
         {
           "ask": "Which energy source is in this crate?",
@@ -350,7 +408,9 @@
             "resource": "natural-gas"
           },
           "answer": "Natural gas",
-          "wrongAnswers": ["Coal", "Uranium", "Wind"]
+          "wrongAnswers": ["Coal", "Uranium", "Wind"],
+          "whyRight": "Natural gas is found underground, often close to oil. It is piped into many homes for cooking and heating, and burned in power stations to make electricity.",
+          "whyNot": "Coal is a solid black rock. Uranium is a heavy metal. Wind is moving air, which turns turbines and is not burned as a fuel."
         },
         {
           "ask": "What kind of energy source is this?",
@@ -358,7 +418,9 @@
             "resource": "uranium"
           },
           "answer": "Nuclear fuel",
-          "wrongAnswers": ["Fossil fuel", "Renewable energy", "Metal ore"]
+          "wrongAnswers": ["Fossil fuel", "Renewable energy", "Metal ore"],
+          "whyRight": "This is uranium. Its atoms are split apart inside a reactor, and this gives out a huge amount of heat, which is used to make electricity. Energy from splitting atoms is called nuclear.",
+          "whyNot": "Fossil fuels are burned, but uranium is not. It is not renewable either, because the supply in the ground is limited. Uranium does come from an ore, but metal ore is not a kind of energy source."
         },
         {
           "ask": "What kind of energy source is this?",
@@ -366,7 +428,9 @@
             "resource": "wind"
           },
           "answer": "Renewable energy",
-          "wrongAnswers": ["Fossil fuel", "Nuclear fuel", "Metal ore"]
+          "wrongAnswers": ["Fossil fuel", "Nuclear fuel", "Metal ore"],
+          "whyRight": "This is wind. Air keeps moving because the Sun heats the Earth unevenly, so using the wind does not use it up. Energy that naturally replaces itself is called renewable.",
+          "whyNot": "Fossil fuels and nuclear fuel both come from limited supplies in the ground. A metal ore is a rock from which metal is taken, so it is not an energy source at all."
         },
         {
           "ask": "What turns this energy into electricity?",
@@ -374,7 +438,9 @@
             "resource": "solar"
           },
           "answer": "Solar panels",
-          "wrongAnswers": ["Wind turbines", "Hydro dams", "Oil rigs"]
+          "wrongAnswers": ["Wind turbines", "Hydro dams", "Oil rigs"],
+          "whyRight": "This is solar energy, which comes from sunlight. Solar panels contain cells that turn light directly into electricity, without any moving parts.",
+          "whyNot": "Wind turbines use moving air. Hydro dams use falling water. Oil rigs collect oil from below the ground or the seabed, and do not make electricity from sunlight."
         },
         {
           "ask": "What turns this energy into electricity?",
@@ -382,7 +448,9 @@
             "resource": "wind"
           },
           "answer": "Wind turbines",
-          "wrongAnswers": ["Solar panels", "Hydro dams", "Oil rigs"]
+          "wrongAnswers": ["Solar panels", "Hydro dams", "Oil rigs"],
+          "whyRight": "This is wind energy. The moving air pushes the blades round, and the spinning blades drive a generator that makes electricity.",
+          "whyNot": "Solar panels need light, not wind. Hydro dams use falling water. Oil rigs drill for oil under the ground or the seabed."
         },
         {
           "ask": "Where does this energy come from?",
@@ -394,7 +462,9 @@
             "Burning coal",
             "Hot rocks underground",
             "Splitting atoms"
-          ]
+          ],
+          "whyRight": "This is hydroelectric power. A dam holds back a river, and water rushing down through it spins turbines to make electricity. Hydro comes from the Greek word for water.",
+          "whyNot": "Burning coal is how a coal power station works. Hot rocks underground give geothermal energy. Splitting atoms is how a nuclear power station works."
         },
         {
           "ask": "Where does this energy come from?",
@@ -402,7 +472,9 @@
             "resource": "geothermal"
           },
           "answer": "Heat from inside Earth",
-          "wrongAnswers": ["Flowing water", "Burning oil", "Sunlight"]
+          "wrongAnswers": ["Flowing water", "Burning oil", "Sunlight"],
+          "whyRight": "This is geothermal energy. Geo means Earth and thermal means heat. Hot rocks underground heat water into steam, which can turn turbines or warm buildings.",
+          "whyNot": "Flowing water gives hydroelectric power. Burning oil releases energy from a fossil fuel. Sunlight gives solar energy."
         },
         {
           "ask": "Which country gets lots of its power and heat from this?",
@@ -410,7 +482,9 @@
             "resource": "geothermal"
           },
           "answer": "Iceland",
-          "wrongAnswers": ["Netherlands", "Egypt", "Bangladesh"]
+          "wrongAnswers": ["Netherlands", "Egypt", "Bangladesh"],
+          "whyRight": "This is geothermal energy. Iceland lies where two tectonic plates are pulling apart, so there is very hot rock close to the surface. Hot water from underground heats most of its homes.",
+          "whyNot": "The Netherlands and Bangladesh are both flat, low lands far from plate edges like Iceland's. Egypt gets most of its electricity by burning natural gas."
         },
         {
           "ask": "How did this fuel form over millions of years?",
@@ -422,7 +496,9 @@
             "From volcanic lava",
             "From melted ice",
             "From sea salt"
-          ]
+          ],
+          "whyRight": "This is oil. Tiny sea plants and animals died and sank to the seabed, where they were buried under mud and sand. Heat and pressure slowly turned their remains into oil.",
+          "whyNot": "Volcanic lava cools into rock. Melted ice is only water, which does not burn. Sea salt is a mineral left behind when seawater dries up. None of them came from living things."
         },
         {
           "ask": "Burning this releases which gas that warms the climate?",
@@ -430,7 +506,9 @@
             "resource": "coal"
           },
           "answer": "Carbon dioxide",
-          "wrongAnswers": ["Oxygen", "Helium", "Nitrogen"]
+          "wrongAnswers": ["Oxygen", "Helium", "Nitrogen"],
+          "whyRight": "Coal is mostly carbon. When it burns, the carbon joins with oxygen in the air to make carbon dioxide, a greenhouse gas that traps heat around the Earth.",
+          "whyNot": "Oxygen is used up when things burn, not released. Helium is a very light gas used in balloons. Nitrogen makes up most of the air already, and it does not trap heat."
         }
       ]
     },
@@ -448,7 +526,9 @@
             "tile": "central-business-district"
           },
           "answer": "City centre (CBD)",
-          "wrongAnswers": ["Inner city", "Suburbs", "Rural-urban fringe"]
+          "wrongAnswers": ["Inner city", "Suburbs", "Rural-urban fringe"],
+          "whyRight": "CBD stands for central business district. It is the middle of the city, with the tallest buildings, offices and big shops, where many roads and railways meet.",
+          "whyNot": "The inner city is the ring of older housing just outside the centre. The suburbs are quieter areas of homes further out. The rural-urban fringe is the edge, where the city meets the countryside."
         },
         {
           "ask": "Which zone of the city is glowing?",
@@ -456,7 +536,13 @@
             "tile": "inner-city"
           },
           "answer": "Inner city",
-          "wrongAnswers": ["City centre (CBD)", "Suburbs", "Rural-urban fringe"]
+          "wrongAnswers": [
+            "City centre (CBD)",
+            "Suburbs",
+            "Rural-urban fringe"
+          ],
+          "whyRight": "The inner city is the ring just around the centre. It has rows of older houses and former factories built close together, although many parts have now been redeveloped.",
+          "whyNot": "The CBD is the middle, with its tall offices and shops. The suburbs are further out and have more space and gardens. The rural-urban fringe is the outer edge, beside the countryside."
         },
         {
           "ask": "Which zone of the city is glowing?",
@@ -468,7 +554,9 @@
             "City centre (CBD)",
             "Inner city",
             "Rural-urban fringe"
-          ]
+          ],
+          "whyRight": "The suburbs are the areas of housing further out from the centre. Homes there usually have gardens, because land costs less and there is more space.",
+          "whyNot": "The CBD is the middle, full of offices and shops. The inner city is closer to the centre, with older homes packed tightly together. The rural-urban fringe is further out still, where fields begin."
         },
         {
           "ask": "Which zone of the city is glowing?",
@@ -476,7 +564,9 @@
             "tile": "rural-urban-fringe"
           },
           "answer": "Rural-urban fringe",
-          "wrongAnswers": ["City centre (CBD)", "Inner city", "Suburbs"]
+          "wrongAnswers": ["City centre (CBD)", "Inner city", "Suburbs"],
+          "whyRight": "The rural-urban fringe is the outer edge of a city. Rural means countryside and urban means built-up, so it is where fields and buildings mix.",
+          "whyNot": "The CBD is in the middle of the city. The inner city is the ring just outside it. The suburbs are mainly housing, and lie between the inner city and the fringe."
         },
         {
           "ask": "Which zone is where the city meets the countryside?",
@@ -484,7 +574,9 @@
             "tile": "rural-urban-fringe"
           },
           "answer": "Rural-urban fringe",
-          "wrongAnswers": ["City centre (CBD)", "Inner city", "Suburbs"]
+          "wrongAnswers": ["City centre (CBD)", "Inner city", "Suburbs"],
+          "whyRight": "The clue is in the name. Rural means belonging to the countryside, urban means belonging to a town or city, and a fringe is an edge.",
+          "whyNot": "The CBD is in the middle, as far from the countryside as you can get. The inner city surrounds the centre. The suburbs are further out, but they are still built-up areas of housing."
         },
         {
           "ask": "What would you mostly find in this zone?",
@@ -496,7 +588,9 @@
             "Farms and fields",
             "Leafy cul-de-sacs",
             "Golf courses"
-          ]
+          ],
+          "whyRight": "This is the CBD. Roads and railways meet there, so it is easy for lots of workers and shoppers to reach, and businesses pay high prices to be in the middle of it all.",
+          "whyNot": "Farms and fields need far more space than a city centre has. Leafy cul-de-sacs, which are quiet dead-end streets, are found in the suburbs. Golf courses are usually on the edge of the city."
         },
         {
           "ask": "Why are the buildings in this zone so tall?",
@@ -508,7 +602,9 @@
             "Land is very cheap",
             "It rarely rains here",
             "Planes need them"
-          ]
+          ],
+          "whyRight": "This is the CBD, where many businesses want to be but there is little space. That makes land very expensive, so it is worth building upwards to fit more floors on each plot.",
+          "whyNot": "Cheap land is found on the edge of the city, where buildings can spread out. The amount of rain does not decide how tall buildings are. Planes do not need them, and tall buildings carry warning lights to keep planes safe."
         },
         {
           "ask": "What kind of houses are typical in this zone?",
@@ -516,7 +612,9 @@
             "tile": "inner-city"
           },
           "answer": "Terraced houses",
-          "wrongAnswers": ["Detached houses", "Farmhouses", "Country cottages"]
+          "wrongAnswers": ["Detached houses", "Farmhouses", "Country cottages"],
+          "whyRight": "This is the inner city. Terraced houses are joined together in long rows. They were a cheap way to fit many workers' families close to the factories in the 1800s.",
+          "whyNot": "Detached houses stand alone and need more land, so they are more common in the suburbs. Farmhouses and country cottages belong to the countryside, not to a crowded part of the city."
         },
         {
           "ask": "Homes in this zone were first built for people working in…?",
@@ -524,7 +622,9 @@
             "tile": "inner-city"
           },
           "answer": "Factories",
-          "wrongAnswers": ["Castles", "Airports", "Shopping malls"]
+          "wrongAnswers": ["Castles", "Airports", "Shopping malls"],
+          "whyRight": "This is the inner city. During the Industrial Revolution, factories opened near city centres. Workers had no cars, so rows of homes were built within walking distance.",
+          "whyNot": "Castles were mostly built hundreds of years before these homes. Airports did not exist until the 1900s and are usually on the edge of cities. Shopping malls are more recent still."
         },
         {
           "ask": "What kind of houses are typical in this zone?",
@@ -536,7 +636,9 @@
             "Back-to-back terraces",
             "Isolated farmhouses",
             "Tents and huts"
-          ]
+          ],
+          "whyRight": "These are the suburbs. A semi-detached house is joined to just one neighbour, which leaves space for a garden and a drive. Many were built from the 1920s as buses, trains and cars let people live further out.",
+          "whyNot": "Back-to-back terraces were packed into the inner city. Isolated farmhouses are out in the countryside. Tents and huts are not permanent homes in a UK city."
         },
         {
           "ask": "How do many people travel from this zone to work in the centre?",
@@ -544,7 +646,9 @@
             "tile": "suburbs"
           },
           "answer": "By car, bus or train",
-          "wrongAnswers": ["By ski lift", "By camel", "By rowing boat"]
+          "wrongAnswers": ["By ski lift", "By camel", "By rowing boat"],
+          "whyRight": "These are the suburbs, which are often several kilometres from the centre. Going back and forth to work like this is called commuting, and roads and railways link the two areas.",
+          "whyNot": "Ski lifts are for carrying people up snowy mountains. Camels are used for travel in some deserts. A rowing boat would be far too slow, and most suburbs are not joined to the centre by a river."
         },
         {
           "ask": "What might be built in this zone?",
@@ -556,7 +660,9 @@
             "Skyscraper offices",
             "Old terraced streets",
             "Town hall"
-          ]
+          ],
+          "whyRight": "This is the rural-urban fringe. Land here is cheaper and there is lots of it, so there is space for large shops and car parks, and main roads make it easy to reach.",
+          "whyNot": "Skyscraper offices belong in the CBD, where land is expensive. Old terraced streets are in the inner city. A town hall is usually in the centre, where everyone can reach it."
         },
         {
           "ask": "Why might people object to building in this zone?",
@@ -568,7 +674,9 @@
             "Too many skyscrapers",
             "It blocks the sea view",
             "It floods the CBD"
-          ]
+          ],
+          "whyRight": "This is the rural-urban fringe. Building here turns countryside into streets, which destroys wildlife habitats and farmland. Some of this land is protected as green belt.",
+          "whyNot": "Skyscrapers are found in the city centre, not on the edge. Many cities are far from the coast, so there is no sea view to block. Building on the edge would not flood the CBD, which is in the middle."
         }
       ]
     },
@@ -605,7 +713,9 @@
             ]
           },
           "answer": "England",
-          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"]
+          "wrongAnswers": ["Scotland", "Wales", "Northern Ireland"],
+          "whyRight": "England's tower reaches 57 million, far above the others. More than 8 in every 10 people in the UK live there.",
+          "whyNot": "Scotland has 5 million people, Wales has 3 million and Northern Ireland has 2 million. Even added together they make only 10 million."
         },
         {
           "ask": "Which nation has the fewest people?",
@@ -632,7 +742,9 @@
             ]
           },
           "answer": "Northern Ireland",
-          "wrongAnswers": ["England", "Scotland", "Wales"]
+          "wrongAnswers": ["England", "Scotland", "Wales"],
+          "whyRight": "The smallest population has the shortest tower. Northern Ireland has about 2 million people.",
+          "whyNot": "Wales is close, with 3 million, so it is worth checking the scale. Scotland has 5 million. England has 57 million, which makes it the largest, not the smallest."
         },
         {
           "ask": "How many more people live in Scotland than in Wales?",
@@ -659,7 +771,9 @@
             ]
           },
           "answer": "2 million",
-          "wrongAnswers": ["3 million", "1 million", "8 million"]
+          "wrongAnswers": ["3 million", "1 million", "8 million"],
+          "whyRight": "How many more means find the difference. Scotland has 5 million and Wales has 3 million, and 5 million minus 3 million is 2 million.",
+          "whyNot": "3 million is just the population of Wales. 1 million is the difference between Wales and Northern Ireland. 8 million comes from adding Scotland and Wales instead of subtracting."
         },
         {
           "ask": "Add the towers together. About how many people live in the UK?",
@@ -686,7 +800,9 @@
             ]
           },
           "answer": "67 million",
-          "wrongAnswers": ["57 million", "76 million", "60 million"]
+          "wrongAnswers": ["57 million", "76 million", "60 million"],
+          "whyRight": "Add all four nations. 57 plus 5 is 62, plus 3 is 65, plus 2 is 67, so the total is about 67 million.",
+          "whyNot": "57 million is England alone. 76 million has the digits of the correct total the wrong way round. 60 million is the total of England and Wales only, without the other two nations."
         },
         {
           "ask": "Which continent has the most people?",
@@ -721,7 +837,9 @@
             ]
           },
           "answer": "Asia",
-          "wrongAnswers": ["Africa", "Europe", "Oceania"]
+          "wrongAnswers": ["Africa", "Europe", "Oceania"],
+          "whyRight": "Asia's tower reaches 4,750 million, which is 4.75 billion. That is more than all the other continents put together, and it includes India and China, the two countries with the most people.",
+          "whyNot": "Africa has 1,460 million people, Europe has 740 million and Oceania has 45 million. Africa is second, but Asia has more than three times as many."
         },
         {
           "ask": "Which continent has the fewest people?",
@@ -756,7 +874,9 @@
             ]
           },
           "answer": "Oceania",
-          "wrongAnswers": ["South America", "Europe", "Asia"]
+          "wrongAnswers": ["South America", "Europe", "Asia"],
+          "whyRight": "Oceania's tower is the shortest, at 45 million. Its largest country, Australia, is mostly desert, and many of its other countries are small islands.",
+          "whyNot": "South America has 440 million people, which is nearly ten times as many. Europe has 740 million. Asia has 4,750 million, which is the largest population of all."
         },
         {
           "ask": "Which continent has the second-largest population?",
@@ -791,7 +911,9 @@
             ]
           },
           "answer": "Africa",
-          "wrongAnswers": ["Europe", "North America", "Oceania"]
+          "wrongAnswers": ["Europe", "North America", "Oceania"],
+          "whyRight": "Put the towers in order from tallest to shortest. Asia is first with 4,750 million, and Africa is second with 1,460 million.",
+          "whyNot": "Europe is third with 740 million, about half of Africa's total. North America is fourth with 600 million. Oceania is last, with only 45 million."
         },
         {
           "ask": "Which city area has the most people?",
@@ -818,7 +940,9 @@
             ]
           },
           "answer": "Tokyo",
-          "wrongAnswers": ["Delhi", "Shanghai", "London"]
+          "wrongAnswers": ["Delhi", "Shanghai", "London"],
+          "whyRight": "Tokyo's tower is the tallest on this chart, at 37 million. The figure is for the whole city area, which includes the cities that have grown into Tokyo.",
+          "whyNot": "Delhi has 33 million, so it is close behind. Shanghai has 29 million. London has only 9 million, which is less than a quarter of Tokyo's total."
         },
         {
           "ask": "How many more million people live in the Tokyo area than London's?",
@@ -845,7 +969,9 @@
             ]
           },
           "answer": "28 million",
-          "wrongAnswers": ["37 million", "46 million", "18 million"]
+          "wrongAnswers": ["37 million", "46 million", "18 million"],
+          "whyRight": "Find the difference between the two towers. Tokyo has 37 million and London has 9 million, and 37 minus 9 is 28, so the answer is 28 million.",
+          "whyNot": "37 million is Tokyo's population on its own. 46 million comes from adding the two numbers instead of subtracting. 18 million is a slip of ten in the subtraction."
         },
         {
           "ask": "By how much did the UK population grow from 1951 to 2021?",
@@ -872,7 +998,9 @@
             ]
           },
           "answer": "17 million",
-          "wrongAnswers": ["29 million", "8 million", "67 million"]
+          "wrongAnswers": ["29 million", "8 million", "67 million"],
+          "whyRight": "Use the towers for 1951 and 2021. The population was 50 million and then 67 million, and 67 minus 50 is 17, so it grew by 17 million.",
+          "whyNot": "29 million is the growth from 1901, which starts too early. 8 million is the growth from 2001, which starts too late. 67 million is the whole population in 2021, not the growth."
         },
         {
           "ask": "In which year on the chart was the UK population smallest?",
@@ -899,7 +1027,9 @@
             ]
           },
           "answer": "1901",
-          "wrongAnswers": ["1951", "2001", "2021"]
+          "wrongAnswers": ["1951", "2001", "2021"],
+          "whyRight": "The smallest population has the shortest tower. In 1901 the UK had 38 million people, fewer than in any other year on the chart.",
+          "whyNot": "There were 50 million people in 1951 and 59 million in 2001. In 2021 there were 67 million, which is the largest number on the chart."
         },
         {
           "ask": "What does this chart show about the UK population?",
@@ -930,7 +1060,9 @@
             "It keeps going down",
             "It stays the same",
             "It rises, then falls"
-          ]
+          ],
+          "whyRight": "Read the towers in order of time. They go 38, 50, 59 and then 67 million, so each one is taller than the one before. People living longer and moving to the UK have both added to the total.",
+          "whyNot": "If the population were going down, the towers would get shorter from left to right. If it stayed the same, they would all be level. If it rose and then fell, the last tower would be shorter than the one before it."
         }
       ]
     },
@@ -952,7 +1084,9 @@
             "Points of equal rainfall",
             "Footpaths",
             "Field edges"
-          ]
+          ],
+          "whyRight": "These are contour lines. Every point along one line is the same height above sea level, so the lines let a flat map show the shape of hills and valleys.",
+          "whyNot": "Points of equal rainfall are joined by lines called isohyets, on weather maps. Footpaths are shown on this map as green dashes. Field edges are thin black lines on the most detailed maps."
         },
         {
           "ask": "When these lines are drawn close together, what do they show?",
@@ -960,7 +1094,9 @@
             "symbol": "contour-lines"
           },
           "answer": "A steep slope",
-          "wrongAnswers": ["Flat ground", "A lake", "A forest"]
+          "wrongAnswers": ["Flat ground", "A lake", "A forest"],
+          "whyRight": "Each contour line is a step up or down in height. If the lines are close together, the height changes a lot over a short distance, so the slope is steep.",
+          "whyNot": "On flat ground the lines are far apart, or there are none at all. A lake is shown in blue. A forest is shown in green, with tree symbols."
         },
         {
           "ask": "What does the number by this dot tell you?",
@@ -972,7 +1108,9 @@
             "Distance to town",
             "Number of houses",
             "Road number"
-          ]
+          ],
+          "whyRight": "This is a spot height. The dot marks an exact place, and the number beside it is that place's height above sea level in metres.",
+          "whyNot": "Distances to towns are given on road signs, and you work them out on a map by using the scale. Maps do not list the number of houses. Road numbers have a letter in front, such as A6 or M1."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -980,7 +1118,9 @@
             "symbol": "trig-point"
           },
           "answer": "Trig point",
-          "wrongAnswers": ["Spot height", "Viewpoint", "Campsite"]
+          "wrongAnswers": ["Spot height", "Viewpoint", "Campsite"],
+          "whyRight": "Trig is short for triangulation. The blue triangle with a dot marks a concrete or stone pillar, usually on a hill, and the number is its height in metres.",
+          "whyNot": "A spot height is only a black dot with a number, with no triangle. A viewpoint is a fan of blue lines. A campsite is a white tent on a blue square."
         },
         {
           "ask": "What is this pillar on a hilltop used for?",
@@ -988,7 +1128,9 @@
             "symbol": "trig-point"
           },
           "answer": "Surveying and mapping",
-          "wrongAnswers": ["Parking cars", "Camping", "Phoning for help"]
+          "wrongAnswers": ["Parking cars", "Camping", "Phoning for help"],
+          "whyRight": "Surveyors put measuring instruments on top of trig pillars. By measuring the angles between three pillars they could work out exact positions, and that is how accurate maps of Britain were made.",
+          "whyNot": "Parking is marked with a P, and most hilltops have no road. Camping is marked with a tent. A place to phone for help would have a telephone symbol, not a pillar."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -996,7 +1138,9 @@
             "symbol": "coniferous-wood"
           },
           "answer": "Coniferous wood",
-          "wrongAnswers": ["Deciduous wood", "Golf course", "Campsite"]
+          "wrongAnswers": ["Deciduous wood", "Golf course", "Campsite"],
+          "whyRight": "The symbols are pointed trees. Coniferous trees, such as pine and spruce, have needles and cones, and most stay green all year.",
+          "whyNot": "A deciduous wood is shown with round-topped trees. A golf course is shown with a flag on a blue square. A campsite is shown with a white tent."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1004,7 +1148,9 @@
             "symbol": "deciduous-wood"
           },
           "answer": "Deciduous wood",
-          "wrongAnswers": ["Coniferous wood", "Golf course", "Picnic site"]
+          "wrongAnswers": ["Coniferous wood", "Golf course", "Picnic site"],
+          "whyRight": "The symbols are round-topped trees. Deciduous trees, such as oak and beech, have broad leaves that fall in autumn.",
+          "whyNot": "A coniferous wood is shown with pointed trees. A golf course is shown with a flag on a blue square. A picnic site is shown with a table."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1012,7 +1158,9 @@
             "symbol": "motorway"
           },
           "answer": "Motorway",
-          "wrongAnswers": ["Railway line", "Footpath", "River"]
+          "wrongAnswers": ["Railway line", "Footpath", "River"],
+          "whyRight": "A motorway is shown as a thick blue line with a darker line along the middle. The middle line stands for the barrier between traffic going each way.",
+          "whyNot": "A railway line is black. A footpath is a line of short dashes. A river is blue too, but it is a paler colour and winds about, with no line down the middle."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1020,7 +1168,9 @@
             "symbol": "footpath"
           },
           "answer": "Footpath",
-          "wrongAnswers": ["Motorway", "Railway line", "Contour line"]
+          "wrongAnswers": ["Motorway", "Railway line", "Contour line"],
+          "whyRight": "The short green dashes mark a footpath, which people can walk along. On OS Explorer maps, green is used for public rights of way.",
+          "whyNot": "A motorway is a thick blue line. A railway line is black. A contour line is thin, brown and unbroken, and it shows height rather than a route."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1028,7 +1178,9 @@
             "symbol": "railway-line"
           },
           "answer": "Railway line",
-          "wrongAnswers": ["Motorway", "Footpath", "River"]
+          "wrongAnswers": ["Motorway", "Footpath", "River"],
+          "whyRight": "The black line is the track, and the short marks across it look like the sleepers beneath the rails.",
+          "whyNot": "A motorway is a thick blue line. A footpath is a line of green dashes. A river is a winding blue line."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1036,7 +1188,9 @@
             "symbol": "church-with-tower"
           },
           "answer": "Church with a tower",
-          "wrongAnswers": ["Church with a spire", "Windmill", "Lighthouse"]
+          "wrongAnswers": ["Church with a spire", "Windmill", "Lighthouse"],
+          "whyRight": "The cross shows that it is a church, or another place of worship. The black square stands for the tower, because most church towers are square when seen from above.",
+          "whyNot": "A church with a spire has a black circle instead of a square. A windmill has four sails around a circle. A lighthouse has rays of light spreading out from it."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1044,7 +1198,9 @@
             "symbol": "church-with-spire"
           },
           "answer": "Church with a spire",
-          "wrongAnswers": ["Church with a tower", "Windmill", "Lighthouse"]
+          "wrongAnswers": ["Church with a tower", "Windmill", "Lighthouse"],
+          "whyRight": "The cross shows that it is a church, or another place of worship. The black circle stands for a spire, minaret or dome, so its shape is different from the square used for a tower.",
+          "whyNot": "A church with a tower has a black square instead of a circle. A windmill has four sails around a circle. A lighthouse has rays of light spreading out from it."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1052,7 +1208,9 @@
             "symbol": "golf-course"
           },
           "answer": "Golf course",
-          "wrongAnswers": ["Campsite", "Picnic site", "Viewpoint"]
+          "wrongAnswers": ["Campsite", "Picnic site", "Viewpoint"],
+          "whyRight": "The white flag on a blue square is like the flag that marks each hole on a golf course. Blue symbols on OS maps are for tourist and leisure places.",
+          "whyNot": "A campsite is shown with a tent. A picnic site is shown with a table. A viewpoint is a fan of blue lines with no square behind it."
         },
         {
           "ask": "Which Ordnance Survey map symbol is this?",
@@ -1060,7 +1218,9 @@
             "symbol": "viewpoint"
           },
           "answer": "Viewpoint",
-          "wrongAnswers": ["Campsite", "Information centre", "Trig point"]
+          "wrongAnswers": ["Campsite", "Information centre", "Trig point"],
+          "whyRight": "The blue lines spread out like a fan, showing the directions in which you can see. The symbol marks a high place with a wide view of the land.",
+          "whyNot": "A campsite is a white tent on a blue square. An information centre has the letter i. A trig point is a blue triangle with a dot inside, and it often shares a hilltop with a viewpoint."
         }
       ]
     },
@@ -1082,7 +1242,9 @@
             "Hard rock erodes faster",
             "Lava cools in layers",
             "Ice freezes the river"
-          ]
+          ],
+          "whyRight": "A waterfall forms where a river crosses hard rock and then soft rock. The soft rock wears away faster, which undercuts the hard rock above until it breaks off and leaves a steep drop.",
+          "whyNot": "Hard rock resists erosion, so it wears away more slowly, not faster. Cooling lava makes new rock, but it is flowing water that cuts the step. Ice can shape valleys, but freezing a river does not carve a drop."
         },
         {
           "ask": "In which course of the river is this feature usually found?",
@@ -1090,7 +1252,9 @@
             "marker": "waterfall"
           },
           "answer": "Upper course",
-          "wrongAnswers": ["Middle course", "Lower course", "Out at sea"]
+          "wrongAnswers": ["Middle course", "Lower course", "Out at sea"],
+          "whyRight": "This is a waterfall. The upper course is near the source, where the land is steep and the river cuts down into bands of hard and soft rock.",
+          "whyNot": "In the middle course the slope is gentler and the river starts to swing from side to side. In the lower course the land is almost flat, so there is little for the water to fall from. Out at sea the river has ended."
         },
         {
           "ask": "In which course of the river is this feature usually found?",
@@ -1098,7 +1262,9 @@
             "marker": "source"
           },
           "answer": "Upper course",
-          "wrongAnswers": ["Middle course", "Lower course", "Out at sea"]
+          "wrongAnswers": ["Middle course", "Lower course", "Out at sea"],
+          "whyRight": "This is the source, where the river begins. It is on high ground, so it belongs to the upper course, which is the first and steepest part of the journey.",
+          "whyNot": "The middle course comes next, once other streams have joined and the river is wider. The lower course is the flat part near the end. Out at sea the river has already finished."
         },
         {
           "ask": "Near here the river cuts down steeply. What valley shape forms?",
@@ -1106,7 +1272,9 @@
             "marker": "source"
           },
           "answer": "V-shaped valley",
-          "wrongAnswers": ["U-shaped valley", "Flat floodplain", "Wide delta"]
+          "wrongAnswers": ["U-shaped valley", "Flat floodplain", "Wide delta"],
+          "whyRight": "In the steep upper course, the river cuts downwards more than sideways. Rain and frost loosen the sides, which slide down, so the valley becomes narrow with sloping sides, like a letter V.",
+          "whyNot": "A U-shaped valley is carved by a glacier, which is much wider than a stream. A flat floodplain forms further down, where the river spreads out. A wide delta forms where a river meets the sea."
         },
         {
           "ask": "On this bend, where does the river flow fastest?",
@@ -1118,7 +1286,9 @@
             "Inside of the bend",
             "Same speed everywhere",
             "Only at the surface"
-          ]
+          ],
+          "whyRight": "This is a meander. Water on the outside of the bend is deeper and rubs less against the river bed, so it flows fastest there. That fast water erodes the bank into a steep river cliff.",
+          "whyNot": "On the inside of the bend the water is shallow and slow, so it drops sand and stones there. The speed is not the same everywhere, because depth and friction change across the river. The surface of the slow side is slow too."
         },
         {
           "ask": "In which course of the river is this feature usually found?",
@@ -1126,7 +1296,9 @@
             "marker": "meander"
           },
           "answer": "Middle and lower",
-          "wrongAnswers": ["Upper course only", "At the source", "Out at sea"]
+          "wrongAnswers": ["Upper course only", "At the source", "Out at sea"],
+          "whyRight": "This is a meander. In the middle and lower courses the land is flatter, so the river cuts sideways instead of downwards and swings into wide bends.",
+          "whyNot": "In the upper course, including the source, the slope is steep, so the river mostly cuts down. Out at sea there are no river banks to bend. That is why wide meanders need flatter land."
         },
         {
           "ask": "How does this lake form?",
@@ -1138,7 +1310,9 @@
             "A glacier melts",
             "A dam is built",
             "A volcano erupts"
-          ]
+          ],
+          "whyRight": "This is an ox-bow lake. A meander's neck gets narrower as its banks erode, until a flood breaks straight through. Mud and sand then block the ends of the old bend and leave a curved lake.",
+          "whyNot": "Melting glaciers can leave lakes too, but in hollows carved by ice. A dam makes a reservoir by holding back a river. An old volcano may have a round lake in its crater."
         },
         {
           "ask": "Why is this flat land so good for farming?",
@@ -1150,7 +1324,9 @@
             "Farmers add sand",
             "Rocks fall from cliffs",
             "Snow melts on it"
-          ]
+          ],
+          "whyRight": "This is a floodplain. When the river floods, water spreads out and slows down, so it drops the fine mud it was carrying. This mud, called silt, is full of minerals that help crops to grow.",
+          "whyNot": "Sand drains quickly and holds few minerals, so adding it would not make the land rich. Cliffs do not stand over most floodplains, and lumps of rock make farming harder. Melting snow adds only water."
         },
         {
           "ask": "In which course of the river is this feature usually found?",
@@ -1158,7 +1334,9 @@
             "marker": "floodplain"
           },
           "answer": "Middle and lower",
-          "wrongAnswers": ["Upper course only", "At the source", "Out at sea"]
+          "wrongAnswers": ["Upper course only", "At the source", "Out at sea"],
+          "whyRight": "This is a floodplain. In the middle and lower courses, meanders cut sideways and floods drop layers of silt. Over a long time this makes a wide, flat valley floor.",
+          "whyNot": "In the upper course, including the source, the valley is narrow and steep, so floodwater has no flat land to spread over. Out at sea there is no river valley at all."
         },
         {
           "ask": "How does this feature form?",
@@ -1170,7 +1348,9 @@
             "Waves cut a cave",
             "Ice carves a valley",
             "A meander is cut off"
-          ]
+          ],
+          "whyRight": "This is a delta. As the river enters the sea or a lake, it slows down and cannot carry its load, so silt sinks and builds up into new land. The river then splits into channels to cross it.",
+          "whyNot": "Waves cutting a cave is erosion of a cliff on the coast. Ice carving a valley is the work of a glacier. When a meander is cut off, it makes an ox-bow lake."
         },
         {
           "ask": "Where does fresh river water mix with salty sea water?",
@@ -1178,7 +1358,9 @@
             "marker": "estuary"
           },
           "answer": "Estuary",
-          "wrongAnswers": ["Source", "Waterfall", "Confluence"]
+          "wrongAnswers": ["Source", "Waterfall", "Confluence"],
+          "whyRight": "An estuary is the wide mouth of a river where the tide comes in and out. Fresh water from the river mixes there with salty seawater, making brackish water.",
+          "whyNot": "The source is the start of the river, far from the sea. A waterfall is a steep drop, usually in the upper course. A confluence is where two rivers meet, and both of them carry fresh water."
         },
         {
           "ask": "What is this place where two rivers meet called?",
@@ -1186,7 +1368,9 @@
             "marker": "confluence"
           },
           "answer": "Confluence",
-          "wrongAnswers": ["Tributary", "Source", "Delta"]
+          "wrongAnswers": ["Tributary", "Source", "Delta"],
+          "whyRight": "A confluence is the point where two rivers join and carry on as one. The first part of the word, con, means together, and fluence comes from a Latin word for flow.",
+          "whyNot": "A tributary is the smaller river that joins, not the meeting place itself. The source is where a river begins. A delta is where a river divides into channels, so it is almost the opposite."
         },
         {
           "ask": "What is a smaller river that joins a bigger one called?",
@@ -1194,7 +1378,9 @@
             "marker": "tributary"
           },
           "answer": "Tributary",
-          "wrongAnswers": ["Confluence", "Estuary", "Meander"]
+          "wrongAnswers": ["Confluence", "Estuary", "Meander"],
+          "whyRight": "A tributary is a river or stream that flows into a larger one, adding its water to it. The word is linked to tribute, which means something given.",
+          "whyNot": "A confluence is the point where the two rivers meet, not the river that joins. An estuary is the wide, tidal mouth of a river. A meander is a bend."
         },
         {
           "ask": "In which course of the river is this feature usually found?",
@@ -1202,7 +1388,9 @@
             "marker": "mouth"
           },
           "answer": "Lower course",
-          "wrongAnswers": ["Upper course", "Middle course", "In the mountains"]
+          "wrongAnswers": ["Upper course", "Middle course", "In the mountains"],
+          "whyRight": "This is the mouth, where the river flows into the sea. The lower course is the last part of the journey, when the river is at its widest and the land is at its flattest.",
+          "whyNot": "The upper course is the beginning, near the source, and it is often in the mountains. The middle course comes in between. Neither of them reaches the sea."
         }
       ]
     },
@@ -1222,7 +1410,9 @@
             "y": 43
           },
           "answer": "2243",
-          "wrongAnswers": ["4322", "2342", "2244"]
+          "wrongAnswers": ["4322", "2342", "2244"],
+          "whyRight": "A four-figure reference uses the lines at the left and bottom edges of the square. The pin is between eastings 22 and 23 and between northings 43 and 44, so it is 2243.",
+          "whyNot": "4322 puts the northing first. 2342 is one square too far east and one too far south. 2244 uses the line along the top of the square instead of the one at the bottom."
         },
         {
           "ask": "What is the six-figure grid reference of the red pin?",
@@ -1232,7 +1422,9 @@
             "y": 52.3
           },
           "answer": "146523",
-          "wrongAnswers": ["523146", "156523", "146533"]
+          "wrongAnswers": ["523146", "156523", "146533"],
+          "whyRight": "The pin is 6 tenths of the way past easting 14, which gives 146. It is 3 tenths above northing 52, which gives 523. Eastings first makes 146523.",
+          "whyNot": "523146 has the northing first. 156523 starts from line 15, one whole square too far east. 146533 starts from line 53, one whole square too far north."
         },
         {
           "ask": "Eastings first: which four-figure reference is the pin's square?",
@@ -1242,7 +1434,9 @@
             "y": 17
           },
           "answer": "0517",
-          "wrongAnswers": ["1705", "0617", "0516"]
+          "wrongAnswers": ["1705", "0617", "0516"],
+          "whyRight": "The left edge of the square is easting 05 and the bottom edge is northing 17. The zero has to stay, because each half needs two digits, so the reference is 0517.",
+          "whyNot": "1705 has the northing first. 0617 uses the line on the right of the square, one too far east. 0516 is the square below, one too far south."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -1252,7 +1446,9 @@
             "y": 7.9
           },
           "answer": "672079",
-          "wrongAnswers": ["079672", "672790", "682079"]
+          "wrongAnswers": ["079672", "672790", "682079"],
+          "whyRight": "The pin is 2 tenths of the way past easting 67, which gives 672. It is 9 tenths above northing 07, which gives 079. The zero comes first because the line is 07, so the reference is 672079.",
+          "whyNot": "079672 has the northing first. 672790 puts the zero at the end, which would mean northing 79 instead of 07. 682079 starts from line 68, one whole square too far east."
         },
         {
           "ask": "What is the four-figure grid reference of the pin's square?",
@@ -1262,7 +1458,9 @@
             "y": 61
           },
           "answer": "3861",
-          "wrongAnswers": ["6138", "3961", "3862"]
+          "wrongAnswers": ["6138", "3961", "3862"],
+          "whyRight": "The left edge of the square is easting 38 and the bottom edge is northing 61. Eastings go first, so the reference is 3861.",
+          "whyNot": "6138 has the northing first. 3961 uses the line on the right of the square, one too far east. 3862 uses the line along the top of the square, one too far north."
         },
         {
           "ask": "What is the six-figure grid reference of the red pin?",
@@ -1272,7 +1470,9 @@
             "y": 88.1
           },
           "answer": "298881",
-          "wrongAnswers": ["881298", "289881", "298891"]
+          "wrongAnswers": ["881298", "289881", "298891"],
+          "whyRight": "The pin is 8 tenths of the way past easting 29, which gives 298. It is 1 tenth above northing 88, which gives 881. Together they make 298881.",
+          "whyNot": "881298 has the northing first. 289881 has two digits of the easting swapped, which would mean line 28 and 9 tenths. 298891 starts from line 89, one whole square too far north."
         },
         {
           "ask": "Eastings first: which four-figure reference is the pin's square?",
@@ -1282,7 +1482,9 @@
             "y": 29
           },
           "answer": "7429",
-          "wrongAnswers": ["2974", "7529", "7430"]
+          "wrongAnswers": ["2974", "7529", "7430"],
+          "whyRight": "The left edge of the square is easting 74 and the bottom edge is northing 29. Along the corridor, then up the stairs, gives 7429.",
+          "whyNot": "2974 has the northing first. 7529 uses the line on the right of the square, one too far east. 7430 uses the line along the top of the square, one too far north."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -1292,7 +1494,9 @@
             "y": 34.5
           },
           "answer": "435345",
-          "wrongAnswers": ["345435", "445345", "435355"]
+          "wrongAnswers": ["345435", "445345", "435355"],
+          "whyRight": "The pin is 5 tenths, or halfway, past easting 43, which gives 435. It is also 5 tenths above northing 34, which gives 345. Together they make 435345.",
+          "whyNot": "345435 has the northing first. 445345 starts from line 44, one whole square too far east. 435355 starts from line 35, one whole square too far north."
         },
         {
           "ask": "What is the four-figure grid reference of the pin's square?",
@@ -1302,7 +1506,9 @@
             "y": 8
           },
           "answer": "5108",
-          "wrongAnswers": ["0851", "5208", "5107"]
+          "wrongAnswers": ["0851", "5208", "5107"],
+          "whyRight": "The left edge of the square is easting 51 and the bottom edge is northing 08. The zero has to stay, because each half needs two digits, so the reference is 5108.",
+          "whyNot": "0851 has the northing first. 5208 uses the line on the right of the square, one too far east. 5107 is the square below, one too far south."
         },
         {
           "ask": "What is the six-figure grid reference of the red pin?",
@@ -1312,7 +1518,9 @@
             "y": 66.7
           },
           "answer": "083667",
-          "wrongAnswers": ["667083", "83667", "093667"]
+          "wrongAnswers": ["667083", "83667", "093667"],
+          "whyRight": "The pin is 3 tenths of the way past easting 08, which gives 083. It is 7 tenths above northing 66, which gives 667. The zero has to stay to keep six figures, so the reference is 083667.",
+          "whyNot": "667083 has the northing first. 83667 has lost its zero, so it has only five figures and nobody could tell where to split it. 093667 starts from line 09, one whole square too far east."
         },
         {
           "ask": "Eastings first: which four-figure reference is the pin's square?",
@@ -1322,7 +1530,9 @@
             "y": 94
           },
           "answer": "9094",
-          "wrongAnswers": ["9490", "9194", "9095"]
+          "wrongAnswers": ["9490", "9194", "9095"],
+          "whyRight": "The left edge of the square is easting 90 and the bottom edge is northing 94. Eastings go first, so the reference is 9094.",
+          "whyNot": "9490 has the northing first, which is easy to miss when both numbers begin with 9. 9194 uses the line on the right of the square, one too far east. 9095 uses the line along the top, one too far north."
         },
         {
           "ask": "Which six-figure grid reference pinpoints the red pin?",
@@ -1332,7 +1542,9 @@
             "y": 19.4
           },
           "answer": "711194",
-          "wrongAnswers": ["194711", "721194", "711184"]
+          "wrongAnswers": ["194711", "721194", "711184"],
+          "whyRight": "The pin is 1 tenth of the way past easting 71, which gives 711. It is 4 tenths above northing 19, which gives 194. Together they make 711194.",
+          "whyNot": "194711 has the northing first. 721194 starts from line 72, one whole square too far east. 711184 starts from line 18, one whole square too far south."
         }
       ]
     },
@@ -1350,7 +1562,9 @@
             "biome": "desert"
           },
           "answer": "Hot desert",
-          "wrongAnswers": ["Polar region", "Tundra", "Rainforest"]
+          "wrongAnswers": ["Polar region", "Tundra", "Rainforest"],
+          "whyRight": "Sand, bare rock and cacti all point to a hot desert. Very little rain falls there, so only plants and animals that can save water survive.",
+          "whyNot": "A polar region is covered in ice. Tundra is cold, with low plants and frozen soil. A rainforest gets heavy rain and is packed with tall trees."
         },
         {
           "ask": "How does a cactus survive here?",
@@ -1362,7 +1576,9 @@
             "Grows big thin leaves",
             "Lives under the snow",
             "Drinks from the sea"
-          ]
+          ],
+          "whyRight": "A cactus has a thick, fleshy stem that swells with water after rain and feeds the plant through the long dry months. Its spines lose far less water than leaves would.",
+          "whyNot": "Big thin leaves would lose water quickly and dry out in the heat. Living under the snow suits some tundra plants, not desert ones. Seawater is too salty for a cactus, and most deserts have no sea nearby."
         },
         {
           "ask": "How is a camel adapted to live here?",
@@ -1374,7 +1590,9 @@
             "Has thick blubber",
             "Hibernates all winter",
             "Swims to find food"
-          ]
+          ],
+          "whyRight": "A camel's hump is a store of fat, which its body can use when there is little food. Keeping the fat in one place also helps the rest of the body to stay cool.",
+          "whyNot": "Thick blubber all over the body keeps polar animals warm, and would make a camel overheat. Hibernating is for places with cold winters and little food. Swimming for food suits seals and penguins, not animals of the dry desert."
         },
         {
           "ask": "Which is the largest hot desert on Earth?",
@@ -1382,7 +1600,9 @@
             "biome": "desert"
           },
           "answer": "Sahara",
-          "wrongAnswers": ["Gobi", "Kalahari", "Atacama"]
+          "wrongAnswers": ["Gobi", "Kalahari", "Atacama"],
+          "whyRight": "The Sahara stretches across the north of Africa and covers about 9 million square kilometres, which is nearly the size of the USA. Only the icy deserts of Antarctica and the Arctic are larger.",
+          "whyNot": "The Gobi is a cold desert in Asia with freezing winters. The Kalahari is in southern Africa and is much smaller. The Atacama is a narrow, very dry desert on the west coast of South America."
         },
         {
           "ask": "Why are nights here so cold?",
@@ -1394,7 +1614,9 @@
             "Snow falls each evening",
             "Sea breezes blow in",
             "The Sun shines at night"
-          ]
+          ],
+          "whyRight": "Clouds act like a blanket and hold in warmth. Desert skies are usually clear and the air is dry, so the heat that built up in the day escapes quickly into space after sunset.",
+          "whyNot": "Snow is rare in hot deserts, and it does not fall each evening. Most of the desert is too far inland for sea breezes to reach. The Sun is on the other side of the Earth at night, so it cannot shine there."
         },
         {
           "ask": "Which extreme environment is inside this dome?",
@@ -1402,7 +1624,9 @@
             "biome": "polar"
           },
           "answer": "Polar region",
-          "wrongAnswers": ["Hot desert", "Tundra", "Rainforest"]
+          "wrongAnswers": ["Hot desert", "Tundra", "Rainforest"],
+          "whyRight": "Thick ice and snow with penguins show a polar region. It is found around the North and South Poles, where the Sun stays low and gives little heat.",
+          "whyNot": "A hot desert has sand, rock and cacti. Tundra is cold too, but its snow melts in summer and small plants grow. A rainforest is hot, wet and full of trees."
         },
         {
           "ask": "How does a penguin keep warm?",
@@ -1414,7 +1638,9 @@
             "Big ears to lose heat",
             "Sweating a lot",
             "Living in trees"
-          ]
+          ],
+          "whyRight": "A penguin has tightly packed, waterproof feathers that trap warm air. Under its skin is a thick layer of fat, called blubber, which stops heat from escaping.",
+          "whyNot": "Big ears that lose heat help desert animals, such as the fennec fox, to stay cool. Sweating cools a body down as well. No trees grow in Antarctica, so a penguin cannot shelter in them."
         },
         {
           "ask": "Which continent is almost all covered by this ice?",
@@ -1422,7 +1648,9 @@
             "biome": "polar"
           },
           "answer": "Antarctica",
-          "wrongAnswers": ["Africa", "Europe", "South America"]
+          "wrongAnswers": ["Africa", "Europe", "South America"],
+          "whyRight": "An ice sheet covers about 98% of Antarctica, and in places it is more than 4 kilometres thick. It holds most of the fresh water on Earth.",
+          "whyNot": "Africa is mainly hot, with ice only on a few of its highest peaks. Europe and South America have glaciers in their mountains, but these cover only a small part of each continent."
         },
         {
           "ask": "Which extreme environment is inside this dome?",
@@ -1430,7 +1658,9 @@
             "biome": "tundra"
           },
           "answer": "Tundra",
-          "wrongAnswers": ["Hot desert", "Polar region", "Rainforest"]
+          "wrongAnswers": ["Hot desert", "Polar region", "Rainforest"],
+          "whyRight": "Tundra is cold, treeless land close to the Arctic. Low plants, such as mosses and small shrubs, grow in patches when the snow melts in summer.",
+          "whyNot": "A hot desert is dry, sandy and warm. A polar region has thick ice all year, with almost no plants. A rainforest is hot and wet and has very tall trees."
         },
         {
           "ask": "Why do only small plants grow here?",
@@ -1438,7 +1668,13 @@
             "biome": "tundra"
           },
           "answer": "Permafrost underground",
-          "wrongAnswers": ["Too much rain", "Too much shade", "Sand blows away"]
+          "wrongAnswers": [
+            "Too much rain",
+            "Too much shade",
+            "Sand blows away"
+          ],
+          "whyRight": "This is tundra. Permafrost is ground that stays frozen all year. Only a thin layer on top thaws in summer, so deep tree roots cannot grow, and the plants stay small.",
+          "whyNot": "Tundra gets very little rain or snow, so too much rain is not the reason. There are no tall trees to make shade. Blowing sand is a problem in deserts, not in the frozen north."
         },
         {
           "ask": "Which layer of this forest gets the most sunlight?",
@@ -1446,7 +1682,9 @@
             "biome": "rainforest"
           },
           "answer": "Emergent layer",
-          "wrongAnswers": ["Forest floor", "Understorey", "Shrub layer"]
+          "wrongAnswers": ["Forest floor", "Understorey", "Shrub layer"],
+          "whyRight": "Emergent trees are the giants that rise above all the others, up to about 60 metres high. Nothing is above them to block the Sun, so their leaves get full light.",
+          "whyNot": "The forest floor is the darkest layer, and only about 2% of the light reaches it. The understorey and the shrub layer are both shaded by the thick canopy above them."
         },
         {
           "ask": "Why do many leaves here have pointed drip tips?",
@@ -1458,7 +1696,9 @@
             "To catch snow",
             "To store water",
             "To scare animals"
-          ]
+          ],
+          "whyRight": "This is a rainforest, where heavy rain falls on most days. Water runs off the pointed tip, so the leaf dries quickly, and mould and algae are less likely to grow on it.",
+          "whyNot": "Snow never falls in a hot, low rainforest. Storing water is useful in a desert, but here there is plenty. Drip tips are soft and thin, so they would not scare animals. Plants use spines or poison for that."
         },
         {
           "ask": "Why does it get colder as you climb higher?",
@@ -1470,7 +1710,9 @@
             "The Sun is further away",
             "Rocks are made of ice",
             "Rivers cool the air"
-          ]
+          ],
+          "whyRight": "High up there is less air pressing down, so the air is thinner and holds less heat. The temperature falls by about 6 °C for every 1,000 metres you climb.",
+          "whyNot": "The top of a mountain is a tiny bit nearer to the Sun, not further away, and the difference is far too small to matter. Mountains are made of rock, with ice only on the surface. Rivers do not cool the air enough to explain it."
         }
       ]
     },
@@ -1491,7 +1733,9 @@
             }
           },
           "answer": "Cornwall",
-          "wrongAnswers": ["Kent", "Cumbria", "Norfolk"]
+          "wrongAnswers": ["Kent", "Cumbria", "Norfolk"],
+          "whyRight": "Cornwall is the long piece of land at the south-west tip of England, with sea on both sides. It is famous for its beaches and its old tin mines.",
+          "whyNot": "Kent is in the far south-east of England. Cumbria is in the north-west and contains the Lake District. Norfolk is in the east, beside the North Sea."
         },
         {
           "ask": "The pin is in the south-east county called the Garden of England. Which?",
@@ -1502,7 +1746,9 @@
             }
           },
           "answer": "Kent",
-          "wrongAnswers": ["Cornwall", "Devon", "Lancashire"]
+          "wrongAnswers": ["Cornwall", "Devon", "Lancashire"],
+          "whyRight": "Kent is in the south-east corner of England, close to France. It is called the Garden of England because of its many orchards, hop fields and fruit farms.",
+          "whyNot": "Cornwall and Devon are both at the other end of southern England, in the south-west. Lancashire is in the north-west."
         },
         {
           "ask": "The pin is in England's largest historic county. Which is it?",
@@ -1513,7 +1759,9 @@
             }
           },
           "answer": "Yorkshire",
-          "wrongAnswers": ["Cornwall", "Kent", "Essex"]
+          "wrongAnswers": ["Cornwall", "Kent", "Essex"],
+          "whyRight": "Yorkshire is in the north of England. It is so large that it was divided into three parts called ridings, and today it is split into several smaller counties.",
+          "whyNot": "Cornwall is in the far south-west, and Kent and Essex are in the south-east. Each of them is much smaller than Yorkshire."
         },
         {
           "ask": "The pin is in Scotland's mountainous north. What is this region called?",
@@ -1524,7 +1772,9 @@
             }
           },
           "answer": "The Highlands",
-          "wrongAnswers": ["The Lowlands", "The Fens", "The Cotswolds"]
+          "wrongAnswers": ["The Lowlands", "The Fens", "The Cotswolds"],
+          "whyRight": "The Highlands cover the north and west of Scotland. The land is high and rugged, with deep valleys called glens, and Ben Nevis and Loch Ness are both there.",
+          "whyNot": "The Lowlands are the lower, flatter part of Scotland further south, where most Scottish people live. The Fens are flat farmland in the east of England. The Cotswolds are gentle hills in the south-west of England."
         },
         {
           "ask": "This National Park in Cumbria has England's highest peak. Which is it?",
@@ -1535,7 +1785,9 @@
             }
           },
           "answer": "Lake District",
-          "wrongAnswers": ["Peak District", "New Forest", "Dartmoor"]
+          "wrongAnswers": ["Peak District", "New Forest", "Dartmoor"],
+          "whyRight": "The Lake District is in Cumbria, in north-west England. Glaciers carved its valleys and lakes, and Scafell Pike rises to 978 metres there.",
+          "whyNot": "The Peak District has peak in its name, but its highest hill, Kinder Scout, is only 636 metres. The New Forest is low land in the south of England. Dartmoor is moorland in Devon."
         },
         {
           "ask": "The pin is in a mountainous National Park in north Wales. Which is it?",
@@ -1546,7 +1798,9 @@
             }
           },
           "answer": "Eryri (Snowdonia)",
-          "wrongAnswers": ["Dartmoor", "Lake District", "Cairngorms"]
+          "wrongAnswers": ["Dartmoor", "Lake District", "Cairngorms"],
+          "whyRight": "Eryri is the Welsh name for Snowdonia, in the north-west of Wales. It has the highest mountain in Wales, Yr Wyddfa, which is also called Snowdon.",
+          "whyNot": "Dartmoor is in Devon, in the south-west of England. The Lake District is in the north-west of England. The Cairngorms are in the Scottish Highlands."
         },
         {
           "ask": "This was the UK's first National Park, near Sheffield. Which is it?",
@@ -1557,7 +1811,9 @@
             }
           },
           "answer": "Peak District",
-          "wrongAnswers": ["Lake District", "Cairngorms", "Exmoor"]
+          "wrongAnswers": ["Lake District", "Cairngorms", "Exmoor"],
+          "whyRight": "The Peak District became a National Park in 1951. It lies between Sheffield and Manchester, so people from the crowded cities could enjoy the open countryside.",
+          "whyNot": "The Lake District became a National Park a few weeks later, in the same year. Exmoor followed in 1954. The Cairngorms, in Scotland, did not become one until 2003."
         },
         {
           "ask": "The pin is in a flat region famous for growing wheat. Which region?",
@@ -1568,7 +1824,9 @@
             }
           },
           "answer": "East Anglia",
-          "wrongAnswers": ["The Highlands", "Lake District", "Peak District"]
+          "wrongAnswers": ["The Highlands", "Lake District", "Peak District"],
+          "whyRight": "East Anglia is the part of eastern England that includes Norfolk and Suffolk. It is flat, sunny and one of the driest parts of the UK, which suits wheat and large farm machines.",
+          "whyNot": "The Highlands, the Lake District and the Peak District are all hilly or mountainous. They are wetter and have thin soil, so they are used more for grazing sheep than for growing wheat."
         },
         {
           "ask": "The pin is on limestone hills famous for honey-coloured villages. Where?",
@@ -1579,7 +1837,9 @@
             }
           },
           "answer": "The Cotswolds",
-          "wrongAnswers": ["The Fens", "The Highlands", "The Broads"]
+          "wrongAnswers": ["The Fens", "The Highlands", "The Broads"],
+          "whyRight": "The Cotswolds are hills in the south-west and middle of England. The local limestone is a warm yellow colour, and it was used to build the villages' houses, churches and walls.",
+          "whyNot": "The Fens are very flat farmland in the east of England. The Highlands are mountains in the north of Scotland. The Broads are low wetlands with rivers and lakes in Norfolk and Suffolk."
         },
         {
           "ask": "What is the capital city of the glowing nation?",
@@ -1587,7 +1847,9 @@
             "highlight": "wales"
           },
           "answer": "Cardiff",
-          "wrongAnswers": ["Swansea", "Belfast", "Newport"]
+          "wrongAnswers": ["Swansea", "Belfast", "Newport"],
+          "whyRight": "The glowing nation is Wales. Cardiff has been its capital since 1955, and the Welsh Parliament, called the Senedd, meets there.",
+          "whyNot": "Swansea and Newport are both Welsh cities on the south coast, but neither is the capital. Belfast is the capital of Northern Ireland."
         },
         {
           "ask": "What is the capital city of the glowing nation?",
@@ -1595,7 +1857,9 @@
             "highlight": "northern-ireland"
           },
           "answer": "Belfast",
-          "wrongAnswers": ["Dublin", "Cardiff", "Derry"]
+          "wrongAnswers": ["Dublin", "Cardiff", "Derry"],
+          "whyRight": "The glowing nation is Northern Ireland. Belfast is its largest city and the place where the Northern Ireland Assembly meets, at Stormont.",
+          "whyNot": "Dublin is the capital of the Republic of Ireland, which is a separate country on the same island. Cardiff is the capital of Wales. Derry, also called Londonderry, is Northern Ireland's second largest city."
         },
         {
           "ask": "What is the capital city of the glowing nation?",
@@ -1603,7 +1867,9 @@
             "highlight": "scotland"
           },
           "answer": "Edinburgh",
-          "wrongAnswers": ["Glasgow", "Aberdeen", "Cardiff"]
+          "wrongAnswers": ["Glasgow", "Aberdeen", "Cardiff"],
+          "whyRight": "The glowing nation is Scotland. Edinburgh is its capital, and the Scottish Parliament meets there, not far from the castle.",
+          "whyNot": "Glasgow has more people than Edinburgh, but it is not the capital. Aberdeen is a port on the north-east coast of Scotland. Cardiff is the capital of Wales."
         },
         {
           "ask": "Which sea is glowing between Great Britain and Ireland?",
@@ -1611,7 +1877,9 @@
             "highlight": "irish-sea"
           },
           "answer": "Irish Sea",
-          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"]
+          "wrongAnswers": ["North Sea", "English Channel", "Atlantic Ocean"],
+          "whyRight": "The Irish Sea separates Great Britain, the larger island, from the island of Ireland. Ferries cross it between places such as Holyhead and Dublin.",
+          "whyNot": "The North Sea is on the east side of Great Britain. The English Channel lies between England and France. The Atlantic Ocean is to the west of Ireland."
         }
       ]
     }

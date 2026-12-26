@@ -22,62 +22,86 @@
         {
           "ask": "A wooden spinning top",
           "answer": "Long ago",
-          "fact": "Children have spun tops for thousands of years, even in Ancient Egypt."
+          "fact": "Children have spun tops for thousands of years, even in Ancient Egypt.",
+          "whyRight": "It is made of wood. You spin it with your fingers. It needs no plug and no battery.",
+          "whyNot": "Toys from now often have screens or batteries. A wooden top was made long before those things."
         },
         {
           "ask": "A rocking horse",
           "answer": "Long ago",
-          "fact": "Wooden rocking horses were a favourite toy for Victorian children who had money to spare."
+          "fact": "Wooden rocking horses were a favourite toy for Victorian children who had money to spare.",
+          "whyRight": "It is made of wood and you rock it yourself. Children played like this before there were toys with motors.",
+          "whyNot": "You may still see one now. But this kind of toy began long ago, before screens and batteries."
         },
         {
           "ask": "A tin soldier",
           "answer": "Long ago",
-          "fact": "Toy soldiers were made of tin or lead and painted by hand."
+          "fact": "Toy soldiers were made of tin or lead and painted by hand.",
+          "whyRight": "Long ago there was no plastic. Toy makers used metal, like tin.",
+          "whyNot": "Most toy soldiers now are plastic. Tin tells us this one is from long ago."
         },
         {
           "ask": "A peg doll",
           "answer": "Long ago",
-          "fact": "Peg dolls were made from wooden clothes pegs, with painted faces and scraps of cloth."
+          "fact": "Peg dolls were made from wooden clothes pegs, with painted faces and scraps of cloth.",
+          "whyRight": "Long ago, many families made toys from things at home. A peg was easy to turn into a doll.",
+          "whyNot": "Most dolls now are plastic and come from a shop. A doll made from a peg is an old kind of toy."
         },
         {
           "ask": "A hoop and a stick",
           "answer": "Long ago",
-          "fact": "Children raced along the street, tapping a big hoop with a stick to keep it rolling."
+          "fact": "Children raced along the street, tapping a big hoop with a stick to keep it rolling.",
+          "whyRight": "This game needs only two simple things. Long ago, streets had no cars, so children could run there.",
+          "whyNot": "Now our streets are busy with cars. Children do not often play with a hoop and stick."
         },
         {
           "ask": "A wooden cup and ball",
           "answer": "Long ago",
-          "fact": "You swing the ball on its string and try to catch it in the cup. It is tricky!"
+          "fact": "You swing the ball on its string and try to catch it in the cup. It is tricky!",
+          "whyRight": "It is just wood and string. Your own hands make it work. Lots of toys were like that long ago.",
+          "whyNot": "Toys from now often light up or make sounds. This one is much simpler, so it is from long ago."
         },
         {
           "ask": "A tablet with games on it",
           "answer": "Now",
-          "fact": "Tablet computers only became common in homes about 15 years ago."
+          "fact": "Tablet computers only became common in homes about 15 years ago.",
+          "whyRight": "A tablet has a screen and a battery. Those are clues that it is a new toy.",
+          "whyNot": "Long ago there were no tablets at all. Even your grandma did not have one when she was little."
         },
         {
           "ask": "A remote-control drone",
           "answer": "Now",
-          "fact": "Toy drones have spinning blades and fly using a battery and a radio controller."
+          "fact": "Toy drones have spinning blades and fly using a battery and a radio controller.",
+          "whyRight": "A drone has motors and a battery. It is a clever new machine.",
+          "whyNot": "Long ago children flew kites on a string. They had no toys that flew by remote control."
         },
         {
           "ask": "A video game console",
           "answer": "Now",
-          "fact": "Video games plug into a TV, so they could not exist before televisions and computers."
+          "fact": "Video games plug into a TV, so they could not exist before televisions and computers.",
+          "whyRight": "A console is a kind of computer. It needs electricity to work.",
+          "whyNot": "Long ago homes had no computers and no TVs. Children played with tops, hoops and dolls."
         },
         {
           "ask": "A robot pet that talks",
           "answer": "Now",
-          "fact": "Talking robot toys use tiny computer chips to listen and answer you."
+          "fact": "Talking robot toys use tiny computer chips to listen and answer you.",
+          "whyRight": "This toy has a tiny computer inside. That tells us it is new.",
+          "whyNot": "Long ago toy animals were made of wood or cloth. They could not talk to you."
         },
         {
           "ask": "A toy you charge with a cable",
           "answer": "Now",
-          "fact": "Toys with batteries you can charge are new. Most old toys needed no power at all."
+          "fact": "Toys with batteries you can charge are new. Most old toys needed no power at all.",
+          "whyRight": "The cable fills the battery with electricity. Toys like that are from our time.",
+          "whyNot": "Long ago most homes had no electricity. There was nowhere to plug in a toy."
         },
         {
           "ask": "A virtual reality headset",
           "answer": "Now",
-          "fact": "A VR headset shows a screen to each eye, so it feels like you are inside a game."
+          "fact": "A VR headset shows a screen to each eye, so it feels like you are inside a game.",
+          "whyRight": "It has little screens and a computer. Those were invented not very long ago.",
+          "whyNot": "Long ago children used their own minds to pretend. There were no headsets with screens."
         }
       ]
     },
@@ -103,73 +127,97 @@
           "ask": "What did people scrub clothes on long ago?",
           "answer": "A washboard",
           "wrong": ["A breadboard", "A blackboard", "A skateboard"],
-          "fact": "They rubbed wet, soapy clothes up and down its bumpy ridges to get them clean."
+          "fact": "They rubbed wet, soapy clothes up and down its bumpy ridges to get them clean.",
+          "whyRight": "There were no washing machines. People had to rub the dirt out by hand on a bumpy board.",
+          "whyNot": "A breadboard is for cutting bread. A blackboard is for chalk. You ride on a skateboard."
         },
         {
           "ask": "What did people use to squeeze wet clothes?",
           "answer": "A mangle",
           "wrong": ["A kettle", "A toaster", "A bucket"],
-          "fact": "You turned a big handle, and the clothes were squashed between two rollers."
+          "fact": "You turned a big handle, and the clothes were squashed between two rollers.",
+          "whyRight": "Wet clothes are full of water. The mangle pressed the water out, so they dried faster.",
+          "whyNot": "A kettle boils water. A toaster makes toast. A bucket holds water but cannot squeeze."
         },
         {
           "ask": "Where was food kept cool before fridges?",
           "answer": "A larder",
           "wrong": ["An oven", "An attic", "A bath"],
-          "fact": "A larder was a cool cupboard or small room, often with a cold stone shelf."
+          "fact": "A larder was a cool cupboard or small room, often with a cold stone shelf.",
+          "whyRight": "Food stays fresh for longer when it is cold. The larder was the coldest place for food.",
+          "whyNot": "An oven is hot. An attic is up in the roof and can get warm. A bath is for washing."
         },
         {
           "ask": "What kept a home warm long ago?",
           "answer": "A coal fire",
           "wrong": ["A hairdryer", "A fridge", "A computer"],
-          "fact": "Someone had to carry in coal and sweep out the ashes every day."
+          "fact": "Someone had to carry in coal and sweep out the ashes every day.",
+          "whyRight": "Coal burns for a long time and gets very hot. The fire warmed the room.",
+          "whyNot": "A hairdryer dries hair. A fridge is cold inside. Computers had not been invented."
         },
         {
           "ask": "What gave light before electric lights?",
           "answer": "An oil lamp",
           "wrong": ["A television", "A tablet", "A laser"],
-          "fact": "Oil lamps had a wick that soaked up oil and burned with a small flame."
+          "fact": "Oil lamps had a wick that soaked up oil and burned with a small flame.",
+          "whyRight": "Burning oil makes a bright flame. People could see in the dark and carry the lamp about.",
+          "whyNot": "Televisions, tablets and lasers all need electricity. They came much later than oil lamps."
         },
         {
           "ask": "What did people hit a dusty rug with?",
           "answer": "A carpet beater",
           "wrong": ["A robot vacuum", "A leaf blower", "A hairdryer"],
-          "fact": "They hung the rug on a washing line outside and whacked the dust out of it."
+          "fact": "They hung the rug on a washing line outside and whacked the dust out of it.",
+          "whyRight": "The beater was like a big flat bat. Each hit made dust fly out of the rug.",
+          "whyNot": "Robot vacuums, leaf blowers and hairdryers all need power. Long ago people used their arms."
         },
         {
           "ask": "What did many families have a bath in?",
           "answer": "A tin bath",
           "wrong": ["A hot tub", "A pond", "A paddling pool"],
-          "fact": "It was often put in front of the fire, and the family took turns in the same water."
+          "fact": "It was often put in front of the fire, and the family took turns in the same water.",
+          "whyRight": "Many homes had no bathroom and no taps upstairs. A tin bath could be moved and filled by hand.",
+          "whyNot": "Hot tubs are new. A pond is for ducks and fish. A paddling pool is for playing in."
         },
         {
           "ask": "What did people heat up to iron clothes?",
           "answer": "A flat iron",
           "wrong": ["A frying pan", "A rolling pin", "A teapot"],
-          "fact": "It was warmed on the stove, so people used two and swapped them as one cooled."
+          "fact": "It was warmed on the stove, so people used two and swapped them as one cooled.",
+          "whyRight": "Heat helps to make creases flat. The iron was heavy and hot, so it pressed clothes smooth.",
+          "whyNot": "A frying pan cooks food. A rolling pin rolls dough. A teapot is for tea."
         },
         {
           "ask": "What big black stove did people cook on?",
           "answer": "A range",
           "wrong": ["A microwave", "A fridge", "A kettle"],
-          "fact": "A range had a fire, an oven and a hot plate all in one, and it warmed the kitchen."
+          "fact": "A range had a fire, an oven and a hot plate all in one, and it warmed the kitchen.",
+          "whyRight": "There were no electric cookers then. A real fire inside the range made it hot for cooking.",
+          "whyNot": "A microwave needs electricity. A fridge keeps food cold. A kettle only boils water."
         },
         {
           "ask": "Where was the toilet in many old homes?",
           "answer": "Outside",
           "wrong": ["Upstairs", "In the kitchen", "In the loft"],
-          "fact": "Many homes had a toilet in the back yard. It was very chilly on winter nights!"
+          "fact": "Many homes had a toilet in the back yard. It was very chilly on winter nights!",
+          "whyRight": "Old homes often had no pipes for a toilet inside. So it was in a little hut in the yard.",
+          "whyNot": "Now a toilet can be upstairs. Long ago it was not there, or in the kitchen, or up in the loft."
         },
         {
           "ask": "Who brought milk to the door each day?",
           "answer": "The milkman",
           "wrong": ["The postman", "The doctor", "The teacher"],
-          "fact": "Milk came in glass bottles, and the milkman took the empty ones back to use again."
+          "fact": "Milk came in glass bottles, and the milkman took the empty ones back to use again.",
+          "whyRight": "Milk goes sour fast when it is warm. Most homes had no fridge, so they needed new milk each day.",
+          "whyNot": "A postman brings letters. A doctor helps sick people. A teacher helps you learn."
         },
         {
           "ask": "What do we use now instead of a mangle?",
           "answer": "A washing machine",
           "wrong": ["A dishwasher", "A microwave", "A toaster"],
-          "fact": "Washing machines did not become common in British homes until about 60 years ago."
+          "fact": "Washing machines did not become common in British homes until about 60 years ago.",
+          "whyRight": "It washes the clothes, then spins them very fast. The spin pushes the water out, like a mangle did.",
+          "whyNot": "A dishwasher cleans plates. A microwave heats food. A toaster makes toast."
         }
       ]
     },
@@ -195,62 +243,86 @@
         {
           "ask": "Writing on a slate",
           "answer": "Long ago",
-          "fact": "A slate was a small board of grey stone. You could wipe it clean and use it again."
+          "fact": "A slate was a small board of grey stone. You could wipe it clean and use it again.",
+          "whyRight": "Paper cost a lot of money long ago. A slate could be used again and again.",
+          "whyNot": "Today we write in paper books or on screens. We do not need slates for our lessons."
         },
         {
           "ask": "Dipping a pen in an ink well",
           "answer": "Long ago",
-          "fact": "Ink wells sat in a hole in the desk. Children had to be careful not to make blots!"
+          "fact": "Ink wells sat in a hole in the desk. Children had to be careful not to make blots!",
+          "whyRight": "Old pens had no ink inside. Children had to dip them again and again to keep writing.",
+          "whyNot": "Today our pens have ink inside, so they need no dipping. Many children use pencils too."
         },
         {
           "ask": "Wearing a dunce's cap",
           "answer": "Long ago",
-          "fact": "A child could be made to wear a tall paper cap. Today we know that was unkind."
+          "fact": "A child could be made to wear a tall paper cap. Today we know that was unkind.",
+          "whyRight": "Long ago some teachers tried to make children feel bad for getting things wrong.",
+          "whyNot": "Today no teacher would do this. We know that getting things wrong helps us to learn."
         },
         {
           "ask": "Boys and girls using separate doors",
           "answer": "Long ago",
-          "fact": "Some old schools still have the words Boys and Girls carved over two doors."
+          "fact": "Some old schools still have the words Boys and Girls carved over two doors.",
+          "whyRight": "Long ago people thought boys and girls should be kept apart at school.",
+          "whyNot": "Today all the children can use the same door. Boys and girls learn side by side."
         },
         {
           "ask": "Standing up to answer the teacher",
           "answer": "Long ago",
-          "fact": "Children stood up straight and called the teacher Sir or Ma'am."
+          "fact": "Children stood up straight and called the teacher Sir or Ma'am.",
+          "whyRight": "Schools were very strict long ago. Standing up was a way to show respect.",
+          "whyNot": "Today you mostly put your hand up and stay in your seat."
         },
         {
           "ask": "A class of 60 children",
           "answer": "Long ago",
-          "fact": "Victorian classes were huge, and older pupils often helped to teach the younger ones."
+          "fact": "Victorian classes were huge, and older pupils often helped to teach the younger ones.",
+          "whyRight": "There were not enough teachers long ago. So lots of children were put in one room.",
+          "whyNot": "Today a class has about 30 children. That is only half of 60."
         },
         {
           "ask": "Learning on a tablet",
           "answer": "Today",
-          "fact": "Tablets can show videos, games and books all on one screen."
+          "fact": "Tablets can show videos, games and books all on one screen.",
+          "whyRight": "Tablets are new machines. Children only began to use them at school a short time ago.",
+          "whyNot": "Long ago there were no computers. Children wrote on slates or with pen and ink."
         },
         {
           "ask": "A whiteboard you can touch",
           "answer": "Today",
-          "fact": "An interactive whiteboard is a big computer screen the whole class can see."
+          "fact": "An interactive whiteboard is a big computer screen the whole class can see.",
+          "whyRight": "It is a big screen that needs electricity. It knows where your finger is.",
+          "whyNot": "Long ago teachers wrote with chalk on a blackboard. Touching it did nothing but smudge the chalk."
         },
         {
           "ask": "Boys and girls playing together",
           "answer": "Today",
-          "fact": "Today boys and girls learn and play together in the same class."
+          "fact": "Today boys and girls learn and play together in the same class.",
+          "whyRight": "Today we know boys and girls can enjoy the same games and lessons.",
+          "whyNot": "Long ago many schools had one yard for boys and one for girls. They were kept apart."
         },
         {
           "ask": "The register on a computer",
           "answer": "Today",
-          "fact": "Long ago the teacher wrote the register in a big book with a pen."
+          "fact": "Long ago the teacher wrote the register in a big book with a pen.",
+          "whyRight": "Today a teacher can click to show who is here. The computer keeps the list safe.",
+          "whyNot": "There were no computers in schools long ago. So the register could not be on one."
         },
         {
           "ask": "Watching a video in class",
           "answer": "Today",
-          "fact": "Videos need screens and electricity, which Victorian schools did not have."
+          "fact": "Videos need screens and electricity, which Victorian schools did not have.",
+          "whyRight": "Today most classrooms have a big screen. We can see faraway places without going there.",
+          "whyNot": "Long ago children looked at books, maps and pictures. There were no videos to watch."
         },
         {
           "ask": "Seat belts on the school coach",
           "answer": "Today",
-          "fact": "Seat belts on coaches keep you safe on school trips. Victorian children mostly walked."
+          "fact": "Seat belts on coaches keep you safe on school trips. Victorian children mostly walked.",
+          "whyRight": "Today we know that seat belts keep people safe if a coach stops fast.",
+          "whyNot": "Long ago there were no coaches with motors. So there were no coach seat belts."
         }
       ]
     },
@@ -276,73 +348,97 @@
           "ask": "How did families get to the sea long ago?",
           "answer": "By steam train",
           "wrong": ["By aeroplane", "By rocket", "By hot-air balloon"],
-          "fact": "In Victorian times, new railways made cheap day trips to the seaside possible."
+          "fact": "In Victorian times, new railways made cheap day trips to the seaside possible.",
+          "whyRight": "Families did not have cars then. A train could carry lots of people a long way.",
+          "whyNot": "There were no planes to fly in yet. Rockets go to space. A balloon goes where the wind blows."
         },
         {
           "ask": "What hut on wheels took people into the sea?",
           "answer": "A bathing machine",
           "wrong": ["A sandcastle", "A deckchair", "A beach hut"],
-          "fact": "Horses pulled it into the water so people could get changed and step into the sea."
+          "fact": "Horses pulled it into the water so people could get changed and step into the sea.",
+          "whyRight": "People were shy about being seen in swimsuits. The hut hid them all the way to the water.",
+          "whyNot": "A sandcastle is made of sand. A deckchair is a seat. A beach hut stays on the beach."
         },
         {
           "ask": "Which puppet show was on the beach?",
           "answer": "Punch and Judy",
           "wrong": ["Peppa Pig", "The Gruffalo", "Paddington"],
-          "fact": "Punch and Judy shows have been on British beaches for well over 100 years."
+          "fact": "Punch and Judy shows have been on British beaches for well over 100 years.",
+          "whyRight": "Mr Punch is a puppet in a stripy tent. Crowds stood on the sand to laugh at him.",
+          "whyNot": "Peppa Pig is on TV. The Gruffalo and Paddington come from story books. They are all much newer."
         },
         {
           "ask": "Which animal could you ride on the sand?",
           "answer": "A donkey",
           "wrong": ["A camel", "A zebra", "An elephant"],
-          "fact": "Donkey rides are still on some British beaches today."
+          "fact": "Donkey rides are still on some British beaches today.",
+          "whyRight": "Donkeys are small and calm. That makes them good for children to ride.",
+          "whyNot": "Camels live in hot deserts. Zebras are wild. An elephant is far too big for this."
         },
         {
           "ask": "What is a long walkway out over the sea?",
           "answer": "A pier",
           "wrong": ["A tunnel", "A tower", "A slide"],
-          "fact": "Southend Pier is over 2 kilometres long, the longest pleasure pier in the world."
+          "fact": "Southend Pier is over 2 kilometres long, the longest pleasure pier in the world.",
+          "whyRight": "A pier stands on strong legs in the water. You can walk over the waves and stay dry.",
+          "whyNot": "A tunnel goes under things. A tower goes up high. A slide is for sliding down."
         },
         {
           "ask": "What did people sit on to rest on the sand?",
           "answer": "A deckchair",
           "wrong": ["A sofa", "A throne", "A bunk bed"],
-          "fact": "Deckchairs fold flat, and people paid a few pennies to hire one for the day."
+          "fact": "Deckchairs fold flat, and people paid a few pennies to hire one for the day.",
+          "whyRight": "It has a cloth seat and a light frame. It was easy to carry on to the sand.",
+          "whyNot": "A sofa is too heavy to carry. A throne is for a king or queen. A bunk bed is for sleeping."
         },
         {
           "ask": "What were old swimsuits made of?",
           "answer": "Wool",
           "wrong": ["Paper", "Metal", "Glass"],
-          "fact": "Woolly swimsuits covered arms and legs, and got heavy and saggy when wet!"
+          "fact": "Woolly swimsuits covered arms and legs, and got heavy and saggy when wet!",
+          "whyRight": "Stretchy swimsuit cloth had not been invented. Wool was easy to get, because it comes from sheep.",
+          "whyNot": "Paper falls apart in water. Metal is hard and heavy. Glass can break and cut you."
         },
         {
           "ask": "What took seaside snaps long ago?",
           "answer": "A film camera",
           "wrong": ["A phone", "A tablet", "A drone"],
-          "fact": "You had to wait days for the photos to be printed before you could see them."
+          "fact": "You had to wait days for the photos to be printed before you could see them.",
+          "whyRight": "Old cameras kept the picture on a strip called film. There was no screen to look at.",
+          "whyNot": "Phones, tablets and drones can take photos now. None of them were around long ago."
         },
         {
           "ask": "How do lots of families get to the sea now?",
           "answer": "By car",
           "wrong": ["By horse", "By rocket", "By submarine"],
-          "fact": "Today many families also fly to beaches in other countries, which was rare long ago."
+          "fact": "Today many families also fly to beaches in other countries, which was rare long ago.",
+          "whyRight": "Lots of families have a car now. They can go when they like and take all their bags.",
+          "whyNot": "Horses are slow for long trips. Rockets go to space. Submarines go under the sea."
         },
         {
           "ask": "Which sweet has words all the way through?",
           "answer": "Rock",
           "wrong": ["Toffee", "Fudge", "Jelly"],
-          "fact": "Seaside rock with letters running through it has been made since Victorian times."
+          "fact": "Seaside rock with letters running through it has been made since Victorian times.",
+          "whyRight": "Rock is made as a fat roll with the letters inside. It is pulled long and thin, so the word goes all the way.",
+          "whyNot": "Toffee is sticky. Fudge is soft and crumbly. Jelly wobbles. None of them has words inside."
         },
         {
           "ask": "What new days off began in 1871?",
           "answer": "Bank holidays",
           "wrong": ["Birthdays", "Snow days", "Sports days"],
-          "fact": "Bank holidays gave workers a free day, so many went on a trip to the seaside."
+          "fact": "Bank holidays gave workers a free day, so many went on a trip to the seaside.",
+          "whyRight": "Banks shut on these days. Then other work stopped too, so people could rest.",
+          "whyNot": "Everyone has always had a birthday. Snow days depend on the snow. Sports days are at school."
         },
         {
           "ask": "What do we put on now to stop sunburn?",
           "answer": "Sun cream",
           "wrong": ["Butter", "Jam", "Glue"],
-          "fact": "Long ago, people kept out of the sun with big hats and parasols instead."
+          "fact": "Long ago, people kept out of the sun with big hats and parasols instead.",
+          "whyRight": "Strong sun can burn your skin. Sun cream helps to block the rays that burn.",
+          "whyNot": "Butter and jam are for eating. Glue is for sticking. None of them can stop sunburn."
         }
       ]
     },
@@ -528,73 +624,97 @@
           "ask": "Where did Grace Darling live?",
           "answer": "A lighthouse",
           "wrong": ["A castle", "A windmill", "A farm"],
-          "fact": "Grace lived in the Longstone Lighthouse, on a rocky island out at sea."
+          "fact": "Grace lived in the Longstone Lighthouse, on a rocky island out at sea.",
+          "whyRight": "A lighthouse is a tall tower with a bright lamp. A keeper and his family lived there too.",
+          "whyNot": "A castle is for lords. A windmill grinds corn. A farm has animals. Grace did not live in those."
         },
         {
           "ask": "What was her dad's job?",
           "answer": "Lighthouse keeper",
           "wrong": ["Baker", "Farmer", "Teacher"],
-          "fact": "William Darling kept the lamp burning so ships could see the rocks at night."
+          "fact": "William Darling kept the lamp burning so ships could see the rocks at night.",
+          "whyRight": "Somebody had to look after the big lamp every night. That was his job.",
+          "whyNot": "A baker makes bread. A farmer grows food. A teacher helps children learn."
         },
         {
           "ask": "What hit the rocks in the storm?",
           "answer": "A ship",
           "wrong": ["A plane", "A whale", "A train"],
-          "fact": "The steamship Forfarshire hit a rock called Big Harcar and broke in two."
+          "fact": "The steamship Forfarshire hit a rock called Big Harcar and broke in two.",
+          "whyRight": "Big waves and wind pushed the ship the wrong way. It could not miss the rocks.",
+          "whyNot": "Planes had not been invented. A whale lives in the sea. A train runs on land."
         },
         {
           "ask": "In what year was the rescue?",
           "answer": "1838",
           "wrong": ["1066", "1666", "1969"],
-          "fact": "The rescue was early in the morning on 7 September 1838."
+          "fact": "The rescue was early in the morning on 7 September 1838.",
+          "whyRight": "Trains and steamships were new then. It was about the time Victoria became queen.",
+          "whyNot": "1066 was the Battle of Hastings. 1666 was the Great Fire of London. 1969 was the first Moon walk."
         },
         {
           "ask": "How did Grace get to the people?",
           "answer": "She rowed a boat",
           "wrong": ["She swam", "She flew", "She walked"],
-          "fact": "The rowing boat was called a coble, and the waves were very big."
+          "fact": "The rowing boat was called a coble, and the waves were very big.",
+          "whyRight": "There was deep water all around. A boat was the only way to bring people back.",
+          "whyNot": "The sea was too rough to swim. People cannot fly. No one can walk on the sea."
         },
         {
           "ask": "Who rowed with Grace?",
           "answer": "Her dad",
           "wrong": ["Her mum", "The Queen", "A pirate"],
-          "fact": "Grace kept the boat steady while her dad helped people off the rock."
+          "fact": "Grace kept the boat steady while her dad helped people off the rock.",
+          "whyRight": "The boat was heavy and the sea was rough. It needed two strong people to row it.",
+          "whyNot": "Her mum was at the lighthouse. The Queen lived far away. There was no pirate in this true story."
         },
         {
           "ask": "How many people did they save?",
           "answer": "Nine",
           "wrong": ["Two", "Fifty", "One hundred"],
-          "fact": "They took some people back to the lighthouse, and her dad went back for the rest."
+          "fact": "They took some people back to the lighthouse, and her dad went back for the rest.",
+          "whyRight": "Nine people were alive on the rock. Two trips in the boat brought them all to safety.",
+          "whyNot": "Two is too few. Fifty or one hundred people would never fit in a small rowing boat."
         },
         {
           "ask": "What was the weather like?",
           "answer": "Stormy",
           "wrong": ["Sunny", "Calm", "Hot"],
-          "fact": "Strong winds and huge waves made the rescue very dangerous."
+          "fact": "Strong winds and huge waves made the rescue very dangerous.",
+          "whyRight": "A storm is wild wind and rain. That is why the ship hit the rocks.",
+          "whyNot": "On a sunny, calm or hot day the sea is not so wild. The ship may have been safe."
         },
         {
           "ask": "How old was Grace?",
           "answer": "22",
           "wrong": ["6", "60", "100"],
-          "fact": "Grace was 22, and soon people all over Britain knew her name."
+          "fact": "Grace was 22, and soon people all over Britain knew her name.",
+          "whyRight": "Grace was a young grown-up. She was strong enough to row in big waves.",
+          "whyNot": "A child of 6 could not row that boat. At 60 or 100 she would be an old lady."
         },
         {
           "ask": "Which islands is her lighthouse on?",
           "answer": "The Farne Islands",
           "wrong": ["Isle of Wight", "Orkney", "Jersey"],
-          "fact": "The Farne Islands are off the coast of Northumberland, and puffins and seals live there."
+          "fact": "The Farne Islands are off the coast of Northumberland, and puffins and seals live there.",
+          "whyRight": "These islands have lots of sharp rocks. Ships needed a bright light there to stay safe.",
+          "whyNot": "The Isle of Wight and Jersey are far to the south. Orkney is far north, in Scotland."
         },
         {
           "ask": "Who sent Grace a gift of money?",
           "answer": "Queen Victoria",
           "wrong": ["Henry VIII", "Elizabeth II", "Neil Armstrong"],
-          "fact": "Queen Victoria sent her £50, and lots of people sent letters, poems and gifts."
+          "fact": "Queen Victoria sent her £50, and lots of people sent letters, poems and gifts.",
+          "whyRight": "Victoria was the queen at that time. She wanted to thank Grace for being brave.",
+          "whyNot": "Henry VIII lived long before Grace. Elizabeth II and Neil Armstrong lived long after her."
         },
         {
           "ask": "Where is the museum about Grace?",
           "answer": "Bamburgh",
           "wrong": ["London", "Paris", "New York"],
-          "fact": "The RNLI Grace Darling Museum in Bamburgh has the boat she rowed in the rescue."
+          "fact": "The RNLI Grace Darling Museum in Bamburgh has the boat she rowed in the rescue.",
+          "whyRight": "Grace was born in Bamburgh. It is by the sea, near her lighthouse.",
+          "whyNot": "London is a long way south. Paris is in France. New York is in America."
         }
       ]
     },
@@ -620,73 +740,97 @@
           "ask": "What was Florence's job?",
           "answer": "A nurse",
           "wrong": ["A teacher", "A pilot", "A queen"],
-          "fact": "In 1820, when Florence was born, nursing was not seen as a proper job for a rich girl."
+          "fact": "In 1820, when Florence was born, nursing was not seen as a proper job for a rich girl.",
+          "whyRight": "A nurse looks after people who are ill or hurt. That is what Florence loved to do.",
+          "whyNot": "A teacher helps children learn. A pilot flies planes. A queen rules a country."
         },
         {
           "ask": "What was Florence called?",
           "answer": "Lady with the Lamp",
           "wrong": ["Lady of the Lake", "Queen of Hearts", "Lady of the Sea"],
-          "fact": "A newspaper gave her this name after she checked on soldiers at night."
+          "fact": "A newspaper gave her this name after she checked on soldiers at night.",
+          "whyRight": "It was dark at night. The soldiers saw her light coming and knew help was near.",
+          "whyNot": "The Lady of the Lake is in King Arthur stories. The Queen of Hearts is in a rhyme. Lady of the Sea was not her name."
         },
         {
           "ask": "Which city was she named after?",
           "answer": "Florence",
           "wrong": ["London", "Paris", "Rome"],
-          "fact": "She was born in the city of Florence in Italy, while her English family was there."
+          "fact": "She was born in the city of Florence in Italy, while her English family was there.",
+          "whyRight": "Her name and the city are the same word. Her mum and dad picked it because she was born there.",
+          "whyNot": "London, Paris and Rome are cities too. But she was not born in them, and they are not her name."
         },
         {
           "ask": "Who did Florence help in the war?",
           "answer": "Soldiers",
           "wrong": ["Kings", "Pirates", "Farmers"],
-          "fact": "She cared for British soldiers who were hurt or ill in the Crimean War."
+          "fact": "She cared for British soldiers who were hurt or ill in the Crimean War.",
+          "whyRight": "Soldiers get hurt when there is a war. They needed nurses to help them get better.",
+          "whyNot": "Kings did not lie in this hospital. Pirates and farmers were not the ones fighting."
         },
         {
           "ask": "Which country was her hospital in?",
           "answer": "Turkey",
           "wrong": ["Wales", "Spain", "Australia"],
-          "fact": "Her hospital was at Scutari, which is now part of the city of Istanbul."
+          "fact": "Her hospital was at Scutari, which is now part of the city of Istanbul.",
+          "whyRight": "The war was near the Black Sea. Turkey was close by, so hurt soldiers were taken there by ship.",
+          "whyNot": "Wales, Spain and Australia are all too far from where the war was."
         },
         {
           "ask": "How many nurses went with her?",
           "answer": "38",
           "wrong": ["2", "500", "1,000"],
-          "fact": "She set off in 1854 with 38 nurses to the army hospital."
+          "fact": "She set off in 1854 with 38 nurses to the army hospital.",
+          "whyRight": "There were lots of ill soldiers. Florence needed a big team, but they all had to fit on the trip.",
+          "whyNot": "Two nurses would be far too few. In those days it was hard to find 500 or 1,000 nurses."
         },
         {
           "ask": "What was the hospital like when she came?",
           "answer": "Dirty",
           "wrong": ["Clean", "Brand new", "Empty"],
-          "fact": "There were rats, dirty sheets and not enough food or soap."
+          "fact": "There were rats, dirty sheets and not enough food or soap.",
+          "whyRight": "No one had cleaned it well. Dirt has germs in it, and germs make people ill.",
+          "whyNot": "It was not clean or brand new. It was not empty, because it was full of ill soldiers."
         },
         {
           "ask": "What did Florence do to help?",
           "answer": "Made it clean",
           "wrong": ["Sang songs", "Built a ship", "Baked cakes"],
-          "fact": "Her nurses scrubbed floors, washed sheets and cooked better food."
+          "fact": "Her nurses scrubbed floors, washed sheets and cooked better food.",
+          "whyRight": "Washing takes germs away. In a clean place, more soldiers could get better.",
+          "whyNot": "Songs and cakes are nice, but they do not stop germs. Ships are made by ship builders."
         },
         {
           "ask": "What did she carry on her night rounds?",
           "answer": "A lamp",
           "wrong": ["A sword", "A drum", "A flag"],
-          "fact": "Her lamp was a Turkish lantern, which folded up like a paper concertina."
+          "fact": "Her lamp was a Turkish lantern, which folded up like a paper concertina.",
+          "whyRight": "There was no electric light. She needed a lamp to see the soldiers in the dark.",
+          "whyNot": "A sword is for fighting. A drum would wake everyone. A flag does not help you see."
         },
         {
           "ask": "What did Florence draw to share her ideas?",
           "answer": "Charts",
           "wrong": ["Cartoons", "Comics", "Star maps"],
-          "fact": "Her clever charts showed that clean hospitals saved lives."
+          "fact": "Her clever charts showed that clean hospitals saved lives.",
+          "whyRight": "A chart is a picture made from numbers. It helps people see an idea quickly.",
+          "whyNot": "Cartoons and comics tell stories. Star maps show the night sky. Florence wanted to show numbers."
         },
         {
           "ask": "What did she start in London in 1860?",
           "answer": "A nursing school",
           "wrong": ["A zoo", "A circus", "A bakery"],
-          "fact": "The Nightingale School at St Thomas' Hospital trained nurses for many years."
+          "fact": "The Nightingale School at St Thomas' Hospital trained nurses for many years.",
+          "whyRight": "Florence knew that nurses need to learn how to care for people. So she made a school for them.",
+          "whyNot": "A zoo has animals. A circus has acrobats. A bakery makes bread. Those do not teach nursing."
         },
         {
           "ask": "Which day is now Nurses Day?",
           "answer": "Her birthday",
           "wrong": ["Christmas Day", "New Year's Day", "Bonfire Night"],
-          "fact": "International Nurses Day is on 12 May, the day Florence was born."
+          "fact": "International Nurses Day is on 12 May, the day Florence was born.",
+          "whyRight": "Florence made nursing much better. So we say thank you to nurses on her special day.",
+          "whyNot": "Christmas is in December. New Year's Day is in January. Bonfire Night is in November."
         }
       ]
     },
@@ -712,73 +856,97 @@
           "ask": "What is the water around a castle?",
           "answer": "A moat",
           "wrong": ["A pond", "A puddle", "A fountain"],
-          "fact": "A moat made it hard for enemies to reach the walls."
+          "fact": "A moat made it hard for enemies to reach the walls.",
+          "whyRight": "A moat is a deep ditch dug all the way round. It was often full of water.",
+          "whyNot": "A pond is for ducks. A puddle is tiny. A fountain sprays water up. They do not go round a castle."
         },
         {
           "ask": "Which bridge can be pulled up?",
           "answer": "A drawbridge",
           "wrong": ["A footbridge", "A rope bridge", "A tunnel"],
-          "fact": "Chains pulled the drawbridge up so no one could cross the moat."
+          "fact": "Chains pulled the drawbridge up so no one could cross the moat.",
+          "whyRight": "To draw can mean to pull. So a drawbridge is a bridge you can pull up.",
+          "whyNot": "A footbridge and a rope bridge stay where they are. A tunnel goes under the ground."
         },
         {
           "ask": "What is the big strong tower called?",
           "answer": "The keep",
           "wrong": ["The shed", "The barn", "The porch"],
-          "fact": "The keep was the safest place in the castle, where the lord often lived."
+          "fact": "The keep was the safest place in the castle, where the lord often lived.",
+          "whyRight": "To keep something is to hold it safe. The keep had very thick walls to keep people safe.",
+          "whyNot": "A shed holds tools. A barn holds hay. A porch is a small roof by a door."
         },
         {
           "ask": "What metal gate drops down?",
           "answer": "A portcullis",
           "wrong": ["A fence", "A trapdoor", "A door mat"],
-          "fact": "A portcullis was a heavy grid of wood and iron that slid down to block the gate."
+          "fact": "A portcullis was a heavy grid of wood and iron that slid down to block the gate.",
+          "whyRight": "It could drop down fast when enemies came. People could still see out through the holes.",
+          "whyNot": "A fence stays still. A trapdoor is in the floor. A door mat is for wiping your feet."
         },
         {
           "ask": "What are the bumpy tops of the walls?",
           "answer": "Battlements",
           "wrong": ["Basements", "Chimneys", "Gutters"],
-          "fact": "Guards could hide behind the high parts and look out through the gaps."
+          "fact": "Guards could hide behind the high parts and look out through the gaps.",
+          "whyRight": "The word has battle in it. They kept the guards safe in a battle.",
+          "whyNot": "A basement is under the ground. Smoke goes up chimneys. Gutters carry rain away."
         },
         {
           "ask": "Where did everyone eat a big feast?",
           "answer": "The great hall",
           "wrong": ["The dungeon", "The stable", "The tower top"],
-          "fact": "The great hall had long tables, a big fire and sometimes music."
+          "fact": "The great hall had long tables, a big fire and sometimes music.",
+          "whyRight": "It was the biggest room in the castle. There was space for everyone to sit together.",
+          "whyNot": "The dungeon was a dark prison. Horses lived in the stable. The tower top was for guards."
         },
         {
           "ask": "Who was in charge of the castle?",
           "answer": "The lord",
           "wrong": ["The cook", "The blacksmith", "The jester"],
-          "fact": "The lord and lady ran the castle and the land around it."
+          "fact": "The lord and lady ran the castle and the land around it.",
+          "whyRight": "The king often gave the land to the lord. So the lord told everyone what to do.",
+          "whyNot": "The cook made food. The blacksmith made things from metal. The jester told jokes."
         },
         {
           "ask": "Who wore armour and rode a horse?",
           "answer": "A knight",
           "wrong": ["A jester", "A cook", "A monk"],
-          "fact": "A knight trained for years, starting as a young page."
+          "fact": "A knight trained for years, starting as a young page.",
+          "whyRight": "A knight was a soldier on a horse. The metal armour kept him safe from swords.",
+          "whyNot": "A jester told jokes. A cook made food. A monk spent his day praying."
         },
         {
           "ask": "Who told jokes to make the lord laugh?",
           "answer": "A jester",
           "wrong": ["A knight", "A guard", "A baker"],
-          "fact": "Jesters wore bright clothes and hats with bells, and juggled and sang."
+          "fact": "Jesters wore bright clothes and hats with bells, and juggled and sang.",
+          "whyRight": "There was no TV long ago. A jester made people laugh at a feast.",
+          "whyNot": "A knight fought. A guard kept watch. A baker made bread."
         },
         {
           "ask": "What were the first Norman castles made of?",
           "answer": "Wood",
           "wrong": ["Glass", "Plastic", "Paper"],
-          "fact": "After 1066 the Normans built wooden castles quickly, then rebuilt many in stone."
+          "fact": "After 1066 the Normans built wooden castles quickly, then rebuilt many in stone.",
+          "whyRight": "Wood came from the trees nearby. It was quick to cut and build with.",
+          "whyNot": "Glass breaks and paper tears. Plastic had not been invented yet."
         },
         {
           "ask": "Who looked out of the thin window slits?",
           "answer": "Archers",
           "wrong": ["Cats", "Cooks", "Babies"],
-          "fact": "The slits were thin on the outside, so archers inside stayed safe."
+          "fact": "The slits were thin on the outside, so archers inside stayed safe.",
+          "whyRight": "An archer shoots arrows with a bow. A thin slit was wide enough for an arrow to go out.",
+          "whyNot": "Cats and babies did not guard the castle. Cooks were busy in the kitchen."
         },
         {
           "ask": "Which castle is a home for the King?",
           "answer": "Windsor Castle",
           "wrong": ["Dover Castle", "Conwy Castle", "Warwick Castle"],
-          "fact": "Windsor Castle is the oldest and largest castle in the world that people still live in."
+          "fact": "Windsor Castle is the oldest and largest castle in the world that people still live in.",
+          "whyRight": "Kings and queens have lived there for more than 900 years. The King still stays there now.",
+          "whyNot": "Dover, Conwy and Warwick are real castles you can visit. But the King does not live in them."
         }
       ]
     },
@@ -804,73 +972,97 @@
           "ask": "Which words mean long ago?",
           "answer": "The past",
           "wrong": ["The future", "Tomorrow", "Next week"],
-          "fact": "History is the story of the past, from yesterday to thousands of years ago."
+          "fact": "History is the story of the past, from yesterday to thousands of years ago.",
+          "whyRight": "Past means it has gone by. Long ago has gone by too.",
+          "whyNot": "The future, tomorrow and next week have not come yet. Long ago has already gone."
         },
         {
           "ask": "Which words mean now?",
           "answer": "The present",
           "wrong": ["The past", "Long ago", "Last year"],
-          "fact": "The present is the time we are in right now."
+          "fact": "The present is the time we are in right now.",
+          "whyRight": "Present is a word for now. You are reading in the present!",
+          "whyNot": "The past, long ago and last year have all gone by. They are not now."
         },
         {
           "ask": "Which words mean after now?",
           "answer": "The future",
           "wrong": ["The past", "Long ago", "Yesterday"],
-          "fact": "Nobody knows the future yet, but we can make plans for it."
+          "fact": "Nobody knows the future yet, but we can make plans for it.",
+          "whyRight": "The future is all the time still to come. Tomorrow is in the future.",
+          "whyNot": "The past, long ago and yesterday have all gone by. They came before now."
         },
         {
           "ask": "What day came just before today?",
           "answer": "Yesterday",
           "wrong": ["Tomorrow", "Next week", "Today"],
-          "fact": "Today will be yesterday when you wake up tomorrow!"
+          "fact": "Today will be yesterday when you wake up tomorrow!",
+          "whyRight": "Days come one after another. Yesterday is one day back from today.",
+          "whyNot": "Tomorrow comes after today. Next week is further on. Today is the day we are in now."
         },
         {
           "ask": "Where can you see very old things?",
           "answer": "A museum",
           "wrong": ["A supermarket", "A car park", "A bus stop"],
-          "fact": "Museums keep old things safe so everyone can learn from them."
+          "fact": "Museums keep old things safe so everyone can learn from them.",
+          "whyRight": "A museum is a place that shows old things to people. You can look at them and learn.",
+          "whyNot": "You buy food at a supermarket. Cars stop in a car park. You wait for a bus at a bus stop."
         },
         {
           "ask": "Who is the oldest?",
           "answer": "Great-grandma",
           "wrong": ["Grandma", "Mum", "Baby"],
-          "fact": "Great-grandma is your grandma's or grandad's mum."
+          "fact": "Great-grandma is your grandma's or grandad's mum.",
+          "whyRight": "She was born first. Then came Grandma, then Mum, then the baby.",
+          "whyNot": "Grandma is younger than her own mum. Mum is younger still. Baby is the youngest of all."
         },
         {
           "ask": "Who can tell us about the past?",
           "answer": "Older people",
           "wrong": ["Babies", "Puppies", "Robots"],
-          "fact": "Older people remember what life was like when they were young."
+          "fact": "Older people remember what life was like when they were young.",
+          "whyRight": "They have lived for a long time. They were there, so you can ask them about it.",
+          "whyNot": "Babies are too new to remember. Puppies cannot talk. Robots were not children long ago."
         },
         {
           "ask": "What shows how Grandad looked as a boy?",
           "answer": "An old photo",
           "wrong": ["A new phone", "A calendar", "A map"],
-          "fact": "Photos are clues that show us clothes, toys and homes from the past."
+          "fact": "Photos are clues that show us clothes, toys and homes from the past.",
+          "whyRight": "The photo was taken when he was a boy. So it still shows him as a boy today.",
+          "whyNot": "A new phone was not there then. A calendar shows days. A map shows places."
         },
         {
           "ask": "What colours are many very old photos?",
           "answer": "Black and white",
           "wrong": ["Pink and green", "Gold and silver", "Red and blue"],
-          "fact": "Most family photos were black and white until about 60 years ago."
+          "fact": "Most family photos were black and white until about 60 years ago.",
+          "whyRight": "The first cameras could only show light and dark. They could not show colours like red or blue.",
+          "whyNot": "Pink, green, red and blue are colours old cameras could not show. Photos were not gold and silver."
         },
         {
           "ask": "What shows events in time order?",
           "answer": "A timeline",
           "wrong": ["A shopping list", "A recipe", "A menu"],
-          "fact": "A timeline puts the oldest things at one end and the newest at the other."
+          "fact": "A timeline puts the oldest things at one end and the newest at the other.",
+          "whyRight": "It is a line with times on it. You can see what came first and what came next.",
+          "whyNot": "A shopping list says what to buy. A recipe says how to cook. A menu shows food you can pick."
         },
         {
           "ask": "What do we call 100 years?",
           "answer": "A century",
           "wrong": ["A decade", "A week", "A month"],
-          "fact": "A decade is 10 years, and a century is 100 years."
+          "fact": "A decade is 10 years, and a century is 100 years.",
+          "whyRight": "Century comes from an old word for a hundred. A cent is like that too: 100 cents make a dollar.",
+          "whyNot": "A decade is only 10 years. A week is 7 days. A month is about 30 days."
         },
         {
           "ask": "Who digs up old things from long ago?",
           "answer": "An archaeologist",
           "wrong": ["A dentist", "A plumber", "A chef"],
-          "fact": "Archaeologists use small trowels and brushes so they don't break what they find."
+          "fact": "Archaeologists use small trowels and brushes so they don't break what they find.",
+          "whyRight": "Old things get covered by soil over the years. This person digs with care to find them.",
+          "whyNot": "A dentist looks after teeth. A plumber mends pipes. A chef cooks food."
         }
       ]
     }

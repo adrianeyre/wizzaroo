@@ -16,39 +16,53 @@
         {
           "ask": "Which plant needs the least water?",
           "answer": "Cactus",
-          "distractors": ["Fern", "Water lily", "Rice plant"]
+          "distractors": ["Fern", "Water lily", "Rice plant"],
+          "whyRight": "A cactus grows in dry deserts where it hardly ever rains. It stores water in its thick stem, so it can wait a long time for more.",
+          "whyNot": "A fern needs damp soil. Water lilies grow in ponds, and rice grows in flooded fields, so they all need far more water than a cactus."
         },
         {
           "ask": "Which plant grows best in a damp, shady wood?",
           "answer": "Fern",
-          "distractors": ["Cactus", "Sunflower", "Lavender"]
+          "distractors": ["Cactus", "Sunflower", "Lavender"],
+          "whyRight": "Ferns grow well on the woodland floor. They like damp soil, and their wide leaves catch the little light that comes through the trees.",
+          "whyNot": "A cactus, a sunflower and lavender all like plenty of sunshine. A cactus and lavender also like dry soil, so a damp wood would not suit them."
         },
         {
           "ask": "Which plant grows with its roots under water in a pond?",
           "answer": "Water lily",
-          "distractors": ["Cactus", "Lavender", "Sunflower"]
+          "distractors": ["Cactus", "Lavender", "Sunflower"],
+          "whyRight": "A water lily has its roots in the mud at the bottom of a pond. Its leaves float on top, where they can reach the light.",
+          "whyNot": "Cactus and lavender like dry soil, and a sunflower grows in a garden or field. Their roots need air from the soil and would rot under water."
         },
         {
           "ask": "Which plant needs lots of bright sunshine to grow tall?",
           "answer": "Sunflower",
-          "distractors": ["Fern", "Moss", "Ivy"]
+          "distractors": ["Fern", "Moss", "Ivy"],
+          "whyRight": "A sunflower needs lots of light to make the food it uses to grow. In a bright, sunny place it can grow taller than a grown-up.",
+          "whyNot": "Fern, moss and ivy can all grow well in the shade. They don't need bright sunshine as much as a sunflower does."
         },
         {
           "ask": "A cactus has a thick, fleshy stem. What is it for?",
           "answer": "To store water",
           "distractors": ["To catch insects", "To keep cool", "To make seeds"],
-          "model": "cactus"
+          "model": "cactus",
+          "whyRight": "Rain is rare in the desert. When it does fall, the cactus soaks it up and stores the water in its thick stem to use later.",
+          "whyNot": "A cactus does not catch insects. Its seeds come from its flowers, not its stem. The stem is thick because it is full of water, not to keep cool."
         },
         {
           "ask": "Which plant can grow on a bare rock or wall with almost no soil?",
           "answer": "Moss",
-          "distractors": ["Sunflower", "Oak tree", "Potato plant"]
+          "distractors": ["Sunflower", "Oak tree", "Potato plant"],
+          "whyRight": "Moss is tiny and has no true roots. It takes in water through its leaves, so it can live on a rock with almost no soil.",
+          "whyNot": "A sunflower, an oak tree and a potato plant all have roots that grow down into soil. They need soil to hold them up and to give them water and nutrients."
         },
         {
           "ask": "A Venus flytrap grows in poor, boggy soil. Why does it catch insects?",
           "answer": "To get nutrients",
           "distractors": ["To get water", "To get light", "To keep warm"],
-          "model": "venus-flytrap"
+          "model": "venus-flytrap",
+          "whyRight": "Nutrients help plants grow well. Boggy soil has very few, so the flytrap gets extra nutrients from the insects it catches.",
+          "whyNot": "A bog is already wet, so the plant has water. It gets light from the Sun through its leaves. Plants don't eat insects to keep warm."
         },
         {
           "ask": "Where would a fern grow best?",
@@ -58,17 +72,23 @@
             "A sunny sand dune",
             "A bright windowsill"
           ],
-          "model": "fern"
+          "model": "fern",
+          "whyRight": "Ferns need damp soil and don't mind shade. A wood has both, because the trees block strong sunshine and keep the ground moist.",
+          "whyNot": "A desert and a sand dune are too dry for a fern. A bright windowsill can be too hot and sunny, and its leaves may dry out."
         },
         {
           "ask": "Which plant needs the most room to grow?",
           "answer": "Oak tree",
-          "distractors": ["Daisy", "Cress", "Moss"]
+          "distractors": ["Daisy", "Cress", "Moss"],
+          "whyRight": "An oak tree can grow taller than a house. Its branches and roots spread out a long way, so it needs lots of space, light and water.",
+          "whyNot": "Daisies, cress and moss are all small plants. Many of them can grow close together in a space where one oak tree would not fit."
         },
         {
           "ask": "Which plant has spines instead of wide leaves to save water?",
           "answer": "Cactus",
-          "distractors": ["Fern", "Water lily", "Oak tree"]
+          "distractors": ["Fern", "Water lily", "Oak tree"],
+          "whyRight": "Plants lose water through their leaves. The spines of a cactus are very thin, so they lose much less water than wide leaves would.",
+          "whyNot": "Ferns, water lilies and oak trees have wide, flat leaves. Those catch lots of light, but they lose more water, so these plants need wetter places."
         }
       ]
     },
@@ -86,56 +106,76 @@
         {
           "ask": "You should never look straight at the Sun.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "The Sun is so bright that its light can damage the inside of your eyes. The damage may not hurt at first, and it can last for ever.",
+          "whyNot": "It may feel safe because we see the Sun every day. But looking straight at it can harm your eyes, even on days when it doesn't feel too bright."
         },
         {
           "ask": "Looking at the Sun through binoculars is safe.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "binoculars"
+          "model": "binoculars",
+          "whyRight": "Binoculars gather sunlight and make it even stronger. Looking at the Sun through them could badly damage your eyes in a moment.",
+          "whyNot": "Binoculars make things look bigger, but they don't block sunlight. They send more of it into your eyes, so it is very dangerous."
         },
         {
           "ask": "Sunglasses help protect your eyes from bright sunlight.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sunglasses"
+          "model": "sunglasses",
+          "whyRight": "Good sunglasses block some of the bright light and the harmful rays you can't see, called UV. That helps to look after your eyes.",
+          "whyNot": "Sunglasses are not just for fashion. They cut down the light that gets to your eyes. You still must not look straight at the Sun in them."
         },
         {
           "ask": "Any dark sunglasses are safe for staring at the Sun.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "No sunglasses are strong enough for staring at the Sun. Too much light still gets through, and it can damage your eyes.",
+          "whyNot": "Dark glass makes the Sun look less bright, so it may seem safe. But harmful light still gets in, however dark the glasses are."
         },
         {
           "ask": "A sun hat with a wide brim can help shade your eyes.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "sun-hat"
+          "model": "sun-hat",
+          "whyRight": "A wide brim makes a shadow over your face. It blocks light coming from above, so less of it gets into your eyes.",
+          "whyNot": "Hats do more than keep your head cool. A wide brim stops some sunlight from reaching your eyes, so it really does help."
         },
         {
           "ask": "Sunlight can still harm your eyes on a cloudy day.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Some of the Sun's harmful UV rays can pass through clouds. We can't see or feel them, but they can still reach our eyes.",
+          "whyNot": "Clouds make the day look darker, so it seems safe. They block some of the light, but not all of the harmful UV rays."
         },
         {
           "ask": "It is safe to look at the Sun if you only do it for a minute.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Sunlight can damage your eyes in just a few seconds. There is no safe amount of time to look straight at the Sun.",
+          "whyNot": "A minute sounds short, but it is far too long. Harm can begin in seconds, and you might not feel it happening."
         },
         {
           "ask": "Good sunglasses block harmful UV light.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "UV is a kind of light from the Sun that we can't see. Good sunglasses have a label to show that they block it.",
+          "whyNot": "Some sunglasses are only dark and don't block UV, but good ones do. That is why it helps to check the label."
         },
         {
           "ask": "Sunlight reflecting off snow or water can hurt your eyes.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Snow and water can bounce sunlight up into your eyes, a bit like a mirror. We call this reflecting. It adds to the light from the sky.",
+          "whyNot": "Light doesn't only come from above. Snow and water reflect it up from below, so your eyes can be hurt even when you look down."
         },
         {
           "ask": "Looking at the Sun through a telescope is safe if you squint.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "telescope"
+          "model": "telescope",
+          "whyRight": "A telescope gathers a lot of sunlight into a small, very strong beam. Squinting can't stop it, and it could blind you.",
+          "whyNot": "Squinting only shuts out a little light. Strong light from the telescope would still get into your eye and harm it straight away."
         }
       ]
     }

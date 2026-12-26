@@ -19,7 +19,7 @@ export const creator: Credit = {
 export const soundCredits: readonly Credit[] = [
   {
     name: "Cori (en_GB-cori-high), by Bryce Beattie",
-    what: "The UK English voice behind the recorded voice-over, trained on LibriVox audiobooks",
+    what: "The UK English voice, called Helen in Wizzaroo, behind the recorded voice-over, trained on LibriVox audiobooks",
     licence: "Public domain",
     href: "https://brycebeattie.com/files/tts/",
   },
@@ -38,7 +38,7 @@ export const soundCredits: readonly Credit[] = [
   },
   {
     name: "Read it to me's voices, by Bryce Beattie",
-    what: "Cori, Kristin and John, three of the voices a Child can choose",
+    what: "Helen (Bryce Beattie's Cori), Kristin and John, three of the voices a Child can choose",
     licence: "Public domain",
     href: "https://brycebeattie.com/files/tts/",
   },

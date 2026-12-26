@@ -16,27 +16,37 @@
         {
           "ask": "What does \"Il fait chaud.\" mean?",
           "answer": "It is hot.",
-          "distractors": ["It is cold.", "It is sunny.", "It is windy."]
+          "distractors": ["It is cold.", "It is sunny.", "It is windy."],
+          "whyRight": "French uses il fait, from the verb faire, to describe many kinds of weather. Chaud means hot, so Il fait chaud is \"It is hot\".",
+          "whyNot": "It is cold is Il fait froid, the opposite. Sunny is Il y a du soleil, and windy is Il y a du vent, so both of those use il y a."
         },
         {
           "ask": "What does \"Il fait froid.\" mean?",
           "answer": "It is cold.",
-          "distractors": ["It is hot.", "It is snowing.", "It is foggy."]
+          "distractors": ["It is hot.", "It is snowing.", "It is foggy."],
+          "whyRight": "French uses il fait, from the verb faire, for many kinds of weather. Froid means cold, and its last letter is silent.",
+          "whyNot": "It is hot is Il fait chaud, the opposite. It is snowing is Il neige, and it is foggy is Il y a du brouillard."
         },
         {
           "ask": "What does \"Il pleut.\" mean?",
           "answer": "It is raining.",
-          "distractors": ["It is snowing.", "It is windy.", "It is foggy."]
+          "distractors": ["It is snowing.", "It is windy.", "It is foggy."],
+          "whyRight": "Il pleut comes from the verb pleuvoir, to rain. The il does not mean he here, because it works like the \"it\" in \"it is raining\".",
+          "whyNot": "It is snowing is Il neige, which is one word after il in the same way. Windy is Il y a du vent and foggy is Il y a du brouillard."
         },
         {
           "ask": "What does \"Il neige.\" mean?",
           "answer": "It is snowing.",
-          "distractors": ["It is raining.", "It is cold.", "It is cloudy."]
+          "distractors": ["It is raining.", "It is cold.", "It is cloudy."],
+          "whyRight": "Il neige comes from the verb neiger, to snow. The noun is la neige, so the two words are easy to link.",
+          "whyNot": "It is raining is Il pleut. It is cold is Il fait froid, which often goes with snow but is not the same, and cloudy is Il y a des nuages."
         },
         {
           "ask": "What does \"Il y a du vent.\" mean?",
           "answer": "It is windy.",
-          "distractors": ["It is sunny.", "It is raining.", "It is hot."]
+          "distractors": ["It is sunny.", "It is raining.", "It is hot."],
+          "whyRight": "Il y a means \"there is\", so French says \"there is some wind\". Le vent is linked to our word ventilate, which means to let air move through.",
+          "whyNot": "Sunny is Il y a du soleil, which starts in the same way but ends with the sun. Raining is Il pleut, and hot is Il fait chaud."
         },
         {
           "ask": "What does \"Il fait beau.\" mean?",
@@ -45,27 +55,37 @@
             "It is bad weather.",
             "It is raining.",
             "It is foggy."
-          ]
+          ],
+          "whyRight": "Beau means beautiful or fine. When it follows il fait, it describes pleasant weather.",
+          "whyNot": "Bad weather is Il fait mauvais, the opposite. Raining is Il pleut and foggy is Il y a du brouillard."
         },
         {
           "ask": "What does \"Il y a du soleil.\" mean?",
           "answer": "It is sunny.",
-          "distractors": ["It is snowing.", "It is windy.", "It is cold."]
+          "distractors": ["It is snowing.", "It is windy.", "It is cold."],
+          "whyRight": "Il y a means \"there is\" and le soleil is the sun, so French says \"there is some sun\". Our word solar comes from the same Latin word for sun.",
+          "whyNot": "Snowing is Il neige and windy is Il y a du vent. Cold is Il fait froid, and it can be cold even when the sun is out."
         },
         {
           "ask": "What does \"Il y a du brouillard.\" mean?",
           "answer": "It is foggy.",
-          "distractors": ["It is windy.", "It is sunny.", "It is stormy."]
+          "distractors": ["It is windy.", "It is sunny.", "It is stormy."],
+          "whyRight": "Il y a means \"there is\" and le brouillard means fog. So the French says \"there is some fog\".",
+          "whyNot": "Windy is Il y a du vent and sunny is Il y a du soleil. Stormy is Il y a de l'orage, because un orage is a thunderstorm."
         },
         {
           "ask": "What does \"Il fait mauvais.\" mean?",
           "answer": "It is bad weather.",
-          "distractors": ["It is nice weather.", "It is hot.", "It is sunny."]
+          "distractors": ["It is nice weather.", "It is hot.", "It is sunny."],
+          "whyRight": "Mauvais means bad, and after il fait it describes the weather. It is the opposite of Il fait beau.",
+          "whyNot": "Nice weather is Il fait beau. Hot is Il fait chaud and sunny is Il y a du soleil, which many people would call good weather."
         },
         {
           "ask": "Read: \"Aujourd'hui, il pleut et il fait froid.\" What should you wear?",
           "answer": "A warm raincoat",
-          "distractors": ["Sun cream", "Shorts", "Sandals"]
+          "distractors": ["Sun cream", "Shorts", "Sandals"],
+          "whyRight": "Aujourd'hui means today, il pleut means it is raining, and il fait froid means it is cold. You need something that keeps you both warm and dry.",
+          "whyNot": "Sun cream is for days when il y a du soleil. Shorts and sandals suit days when il fait chaud, and they would leave you cold and wet here."
         }
       ]
     },
@@ -83,47 +103,65 @@
         {
           "ask": "\"le chocolat\" means \"the chocolate\".",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Chocolat and chocolate are cognates, which are words that look alike and share a meaning in two languages. Le means the, so le chocolat is the chocolate.",
+          "whyNot": "Some lookalike words are false friends with different meanings, so it is sensible to be careful. This pair really does match, apart from the missing e in French."
         },
         {
           "ask": "\"la librairie\" means \"the library\".",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Une librairie is a bookshop, where you buy books. The French for a library, where you borrow them, is une bibliothèque.",
+          "whyNot": "The two words look alike and both places are full of books, so this is a famous false friend. A false friend is a word that looks like an English one but means something else."
         },
         {
           "ask": "\"un éléphant\" means \"an elephant\".",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Éléphant and elephant are cognates, words that look alike and mean the same. The French word only adds accents, and un means \"an\" for a masculine noun.",
+          "whyNot": "Some lookalike words are false friends, so a doubt is understandable. This one is safe, because the only real differences are the accents and the pronunciation."
         },
         {
           "ask": "\"la table\" means \"the table\".",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Table has the same spelling and meaning in both languages, because English borrowed it from French. Only the pronunciation is different.",
+          "whyNot": "A word spelt exactly the same can sometimes be a trap, as with car or raisin. Table is a true match, so there is no trap here."
         },
         {
           "ask": "\"le car\" in French means \"the car\".",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "In French, un car is a coach, the kind of bus used for long trips. The French for a car is une voiture.",
+          "whyNot": "The word is spelt just like English car, so it is easy to be caught out. It is a false friend, which means that it looks the same but has a different meaning."
         },
         {
           "ask": "\"une fraise\" means \"a phrase\".",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Une fraise is a strawberry, the red summer fruit. A phrase is une phrase or une expression, although une phrase usually means a whole sentence.",
+          "whyNot": "Fraise and phrase sound rather alike in English, which is why they get mixed up. Their spellings and their meanings are quite different."
         },
         {
           "ask": "\"la musique\" means \"the music\".",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Musique and music are cognates, which means they look alike and share a meaning. French often has -ique where English has -ic, as in magique and magic.",
+          "whyNot": "Not every lookalike word can be trusted, but this one can. The ending is simply spelt in the French way."
         },
         {
           "ask": "\"un raisin\" means \"a raisin\".",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Un raisin is a grape. A raisin, the dried fruit, is un raisin sec, which means \"a dry grape\".",
+          "whyNot": "The spelling is exactly the same as in English, so this false friend is very easy to fall for. The French word is for the fresh fruit, before it has been dried."
         },
         {
           "ask": "In French, \"un crayon\" usually means \"a pencil\".",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Un crayon is an ordinary pencil in French. The wax or coloured sort is often called un crayon de couleur, a colouring pencil.",
+          "whyNot": "In English a crayon is a stick of coloured wax, so it is natural to doubt this. The word looks the same but its everyday French meaning is different."
         }
       ]
     },
@@ -141,54 +179,74 @@
         {
           "ask": "In a French–English dictionary, what does \"m.\" after a noun mean?",
           "answer": "masculine noun",
-          "distractors": ["feminine noun", "verb", "adjective"]
+          "distractors": ["feminine noun", "verb", "adjective"],
+          "whyRight": "M. is short for masculine. It tells you to use le or un with the noun, as with livre (m.), which gives le livre.",
+          "whyNot": "A feminine noun is marked f. and a verb is marked v. An adjective, which describes a noun, is marked adj."
         },
         {
           "ask": "In a French–English dictionary, what does \"f.\" after a noun mean?",
           "answer": "feminine noun",
-          "distractors": ["masculine noun", "verb", "plural noun"]
+          "distractors": ["masculine noun", "verb", "plural noun"],
+          "whyRight": "F. is short for feminine. It tells you to use la or une with the noun, as with chaise (f.), which gives la chaise.",
+          "whyNot": "A masculine noun is marked m. and a verb is marked v. A plural noun is usually marked pl."
         },
         {
           "ask": "In a French–English dictionary, what does \"v.\" mean?",
           "answer": "verb",
-          "distractors": ["noun", "adjective", "vowel"]
+          "distractors": ["noun", "adjective", "vowel"],
+          "whyRight": "V. is short for verb, a word for an action or a state. Examples in French are manger, to eat, and être, to be.",
+          "whyNot": "A noun is marked n., m. or f., and an adjective is marked adj. Vowel does start with v, but dictionaries label the type of word, not its letters."
         },
         {
           "ask": "In a French–English dictionary, what does \"adj.\" mean?",
           "answer": "adjective",
-          "distractors": ["adverb", "noun", "verb"]
+          "distractors": ["adverb", "noun", "verb"],
+          "whyRight": "Adj. is short for adjective, a word that describes a noun. Examples in French are grand (big) and rouge (red).",
+          "whyNot": "An adverb also starts with ad, but it is shortened to adv. A noun is marked n., m. or f., and a verb is marked v."
         },
         {
           "ask": "The dictionary says \"chaise (f.) – chair\". How do you say \"the chair\"?",
           "answer": "la chaise",
           "distractors": ["le chaise", "les chaise", "un chaise"],
-          "model": "chair"
+          "model": "chair",
+          "whyRight": "The f. shows that chaise is feminine. The singular word for \"the\" with a feminine noun is la, so you say la chaise.",
+          "whyNot": "Le and un go with masculine nouns, and un means \"a\", not \"the\". Les is for the plural, so it would need chaises with an s."
         },
         {
           "ask": "The dictionary says \"livre (m.) – book\". How do you say \"a book\"?",
           "answer": "un livre",
           "distractors": ["une livre", "des livre", "la livre"],
-          "model": "book"
+          "model": "book",
+          "whyRight": "The m. shows that livre is masculine. The word for \"a\" with a masculine noun is un, so you say un livre.",
+          "whyNot": "Une is for feminine nouns. Des means \"some\" and needs the plural livres, and la means \"the\" for a feminine noun, so it is wrong in two ways."
         },
         {
           "ask": "The dictionary says \"manger (v.) – to eat\". What is \"manger\"?",
           "answer": "a verb",
-          "distractors": ["a noun", "an adjective", "a colour"]
+          "distractors": ["a noun", "an adjective", "a colour"],
+          "whyRight": "The v. is short for verb. The English meaning gives a clue as well, because \"to eat\" is the infinitive, the basic form of a verb.",
+          "whyNot": "A noun would have m. or f. after it, and an adjective would have adj. A colour is a kind of describing word, but manger is something you do."
         },
         {
           "ask": "The dictionary says \"grand (adj.) – big, tall\". What is \"grand\"?",
           "answer": "an adjective",
-          "distractors": ["a verb", "a noun", "a number"]
+          "distractors": ["a verb", "a noun", "a number"],
+          "whyRight": "Adj. is short for adjective, a word that describes a noun. You can use grand to describe a person or a thing, as in un grand chien, a big dog.",
+          "whyNot": "A verb would be marked v. and a noun would be marked m. or f. Big can describe a size, but it is not a number like deux or trois."
         },
         {
           "ask": "Which word comes first in a French–English dictionary?",
           "answer": "arbre",
-          "distractors": ["banane", "chat", "école"]
+          "distractors": ["banane", "chat", "école"],
+          "whyRight": "Dictionaries are in alphabetical order in French too. Arbre (tree) begins with a, the first letter, so it comes before the others.",
+          "whyNot": "Banane begins with b and chat begins with c, so they come soon after. École begins with é, which is sorted with the letter e, so it is the last of the four."
         },
         {
           "ask": "Which word comes last in a French–English dictionary?",
           "answer": "voiture",
-          "distractors": ["lapin", "fenêtre", "rouge"]
+          "distractors": ["lapin", "fenêtre", "rouge"],
+          "whyRight": "French dictionaries use the same alphabet as English ones. Voiture (car) begins with v, which is nearer the end than f, l or r.",
+          "whyNot": "Fenêtre (window) begins with f, so it comes first of the four. Next comes lapin (rabbit) with l, and then rouge (red) with r."
         }
       ]
     },
@@ -211,7 +269,9 @@
             "I hate chocolate.",
             "I eat chocolate."
           ],
-          "model": "chocolate-bar"
+          "model": "chocolate-bar",
+          "whyRight": "J'adore comes from adorer and is stronger than j'aime. It means that you really love something.",
+          "whyNot": "I like is J'aime and I hate is Je déteste. I eat is Je mange, which tells us what you do and not what you think."
         },
         {
           "ask": "What does \"Je déteste les araignées.\" mean?",
@@ -221,44 +281,60 @@
             "I like spiders.",
             "I see spiders."
           ],
-          "model": "spider"
+          "model": "spider",
+          "whyRight": "Je déteste comes from détester, which is like the English word detest. Les araignées are spiders.",
+          "whyNot": "I love is J'adore and I like is J'aime, so both are the opposite kind of opinion. I see is Je vois."
         },
         {
           "ask": "What does \"Je n'aime pas le thé.\" mean?",
           "answer": "I don't like tea.",
           "distractors": ["I like tea.", "I love tea.", "I drink tea."],
-          "model": "teacup"
+          "model": "teacup",
+          "whyRight": "J'aime means \"I like\", and n' and pas around the verb make it negative. Le thé is tea, so this means \"I don't like tea\".",
+          "whyNot": "I like tea is J'aime le thé, with no n' or pas. I love tea is J'adore le thé, and I drink tea is Je bois du thé."
         },
         {
           "ask": "Which opinion shows the strongest liking?",
           "answer": "J'adore",
-          "distractors": ["J'aime", "J'aime bien", "Je n'aime pas"]
+          "distractors": ["J'aime", "J'aime bien", "Je n'aime pas"],
+          "whyRight": "J'adore means \"I love\", so it is the strongest of these. You can picture opinions on a scale from je déteste up to j'adore.",
+          "whyNot": "J'aime means \"I like\", and j'aime bien means \"I quite like\", which is a little weaker. Je n'aime pas means \"I don't like\", so it is not a liking at all."
         },
         {
           "ask": "Which opinion shows the strongest dislike?",
           "answer": "Je déteste",
-          "distractors": ["Je n'aime pas", "J'aime bien", "J'adore"]
+          "distractors": ["Je n'aime pas", "J'aime bien", "J'adore"],
+          "whyRight": "Je déteste means \"I hate\", so it sits at the very bottom of the opinion scale. It is stronger than simply not liking something.",
+          "whyNot": "Je n'aime pas means \"I don't like\", which is a dislike but a milder one. J'aime bien means \"I quite like\" and j'adore means \"I love\", so both are positive."
         },
         {
           "ask": "Your friend says \"J'aime le tennis.\" You agree. What do you say?",
           "answer": "Moi aussi !",
           "distractors": ["Moi non plus.", "Au revoir !", "J'ai dix ans."],
-          "model": "tennis-racket"
+          "model": "tennis-racket",
+          "whyRight": "Your friend says that they like tennis. Moi aussi means \"me too\", and you use it to agree with a positive sentence.",
+          "whyNot": "Moi non plus means \"me neither\", which agrees with a negative sentence. Au revoir means goodbye, and J'ai dix ans means \"I am ten\"."
         },
         {
           "ask": "Your friend says \"Je n'aime pas les maths.\" You agree. What do you say?",
           "answer": "Moi non plus.",
-          "distractors": ["Moi aussi.", "Merci.", "Bonjour."]
+          "distractors": ["Moi aussi.", "Merci.", "Bonjour."],
+          "whyRight": "Your friend says that they don't like maths. To agree with a negative sentence, French uses moi non plus, which means \"me neither\".",
+          "whyNot": "Moi aussi means \"me too\", and it is only used to agree with a positive sentence. Merci means thank you and bonjour means hello."
         },
         {
           "ask": "What does \"Pourquoi ?\" mean?",
           "answer": "Why?",
-          "distractors": ["Where?", "When?", "Who?"]
+          "distractors": ["Where?", "When?", "Who?"],
+          "whyRight": "Pourquoi is made from pour (for) and quoi (what), so it really asks \"for what?\" You often answer it with parce que, which means because.",
+          "whyNot": "Where is où, when is quand and who is qui. They ask about a place, a time and a person, but pourquoi asks for a reason."
         },
         {
           "ask": "Finish the reason: \"J'aime le sport parce que …\"",
           "answer": "c'est amusant.",
-          "distractors": ["c'est ennuyeux.", "c'est nul.", "c'est horrible."]
+          "distractors": ["c'est ennuyeux.", "c'est nul.", "c'est horrible."],
+          "whyRight": "J'aime le sport means \"I like sport\", so the reason has to be a positive one. C'est amusant means \"it's fun\".",
+          "whyNot": "C'est ennuyeux means \"it's boring\", c'est nul means \"it's rubbish\" and c'est horrible means \"it's horrible\". Those reasons would fit after je n'aime pas."
         },
         {
           "ask": "What does \"Tu aimes les chats ?\" mean?",
@@ -268,7 +344,9 @@
             "Are you a cat?",
             "Where are the cats?"
           ],
-          "model": "cat"
+          "model": "cat",
+          "whyRight": "Tu aimes means \"you like\", and les chats are cats. In speech, French can turn a statement into a question just by making the voice go up at the end.",
+          "whyNot": "Do you have cats would be Tu as des chats ? Are you a cat would be Tu es un chat ? Where are the cats would be Où sont les chats ?"
         }
       ]
     },
@@ -287,58 +365,78 @@
           "ask": "Which sound group does \"bateau\" (boat) belong in?",
           "answer": "eau",
           "distractors": ["ou", "oi", "an/en"],
-          "model": "boat"
+          "model": "boat",
+          "whyRight": "Bateau ends in the letters eau, which together make the sound \"oh\". Gâteau and château belong in the same group.",
+          "whyNot": "The ou sound is \"oo\", as in rouge, and the oi sound is \"wa\", as in trois. The an/en sound is nasal, as in enfant, and bateau has none of these."
         },
         {
           "ask": "Which sound group does \"poisson\" (fish) belong in?",
           "answer": "oi",
           "distractors": ["ou", "eau", "an/en"],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "Poisson has oi in its first part, and French oi sounds like \"wa\". So the word is said \"pwa-sson\".",
+          "whyNot": "The ou sound is \"oo\" and eau is \"oh\", and neither is in poisson. It does have a nasal sound at the end, but that is on, not an/en."
         },
         {
           "ask": "Which sound group does \"rouge\" (red) belong in?",
           "answer": "ou",
-          "distractors": ["oi", "eau", "an/en"]
+          "distractors": ["oi", "eau", "an/en"],
+          "whyRight": "Rouge has the letters ou in the middle, and in French they sound like \"oo\". Jour and poule follow the same pattern.",
+          "whyNot": "The oi sound is \"wa\", as in noir, and eau is \"oh\", as in bateau. The an/en sound is nasal, as in maman, and rouge has no n in it."
         },
         {
           "ask": "Which sound group does \"enfant\" (child) belong in?",
           "answer": "an/en",
           "distractors": ["ou", "oi", "eau"],
-          "model": "child"
+          "model": "child",
+          "whyRight": "Enfant has the nasal an/en sound twice, spelt en at the start and an near the end. In a nasal sound, some of the air goes through your nose.",
+          "whyNot": "The ou sound is \"oo\", oi is \"wa\" and eau is \"oh\". None of those letter groups appear in enfant."
         },
         {
           "ask": "Which sound group does \"noir\" (black) belong in?",
           "answer": "oi",
-          "distractors": ["ou", "eau", "an/en"]
+          "distractors": ["ou", "eau", "an/en"],
+          "whyRight": "Noir contains oi, which sounds like \"wa\" in French, so it is said \"nwar\". Trois and soir use the same sound.",
+          "whyNot": "The ou sound is \"oo\", as in soupe, and eau is \"oh\", as in chapeau. An/en is a nasal sound, but the n in noir comes first and is said as an ordinary n."
         },
         {
           "ask": "Which sound group does \"soupe\" (soup) belong in?",
           "answer": "ou",
           "distractors": ["oi", "eau", "an/en"],
-          "model": "soup"
+          "model": "soup",
+          "whyRight": "Soupe has the letters ou, which sound like \"oo\", so it is close to the English word soup. Rouge belongs in the same group.",
+          "whyNot": "The oi sound is \"wa\", as in étoile, and eau is \"oh\", as in bateau. The an/en sound is nasal, and soupe has no n to make it."
         },
         {
           "ask": "Which sound group does \"chapeau\" (hat) belong in?",
           "answer": "eau",
           "distractors": ["ou", "oi", "an/en"],
-          "model": "hat"
+          "model": "hat",
+          "whyRight": "Chapeau ends in eau, which makes the sound \"oh\". You hear \"sha-poh\", and bateau ends in the same way.",
+          "whyNot": "The ou sound is \"oo\" and oi is \"wa\", and neither is in chapeau. The an/en sound is nasal, as in maman, and chapeau has no n in it."
         },
         {
           "ask": "Which sound group does \"maman\" (mum) belong in?",
           "answer": "an/en",
-          "distractors": ["ou", "oi", "eau"]
+          "distractors": ["ou", "oi", "eau"],
+          "whyRight": "Maman ends in an, which is a nasal sound made partly through your nose. The final n is not said as a separate letter.",
+          "whyNot": "The ou sound is \"oo\", as in hibou, and oi is \"wa\", as in noir. The eau sound is \"oh\", as in chapeau, so none of them match."
         },
         {
           "ask": "Which sound group does \"étoile\" (star) belong in?",
           "answer": "oi",
           "distractors": ["ou", "eau", "an/en"],
-          "model": "star"
+          "model": "star",
+          "whyRight": "Étoile has oi in the middle, which sounds like \"wa\". So the word is said \"ay-twal\".",
+          "whyNot": "The ou sound is \"oo\", as in soupe, and eau is \"oh\", as in bateau. An/en is a nasal sound, as in enfant, and étoile has no n in it."
         },
         {
           "ask": "Which sound group does \"hibou\" (owl) belong in?",
           "answer": "ou",
           "distractors": ["oi", "eau", "an/en"],
-          "model": "owl"
+          "model": "owl",
+          "whyRight": "Hibou ends in ou, which sounds like \"oo\". The h is silent, so the word is said \"ee-boo\", rather like an owl's call.",
+          "whyNot": "The oi sound is \"wa\", as in étoile, and eau is \"oh\", as in chapeau. An/en is a nasal sound, as in maman, and hibou has no n in it."
         }
       ]
     },
@@ -357,7 +455,9 @@
           "ask": "Which is right for \"a black skirt\"?",
           "answer": "une jupe noire",
           "distractors": ["une jupe noir", "une noire jupe", "un jupe noire"],
-          "model": "skirt"
+          "model": "skirt",
+          "whyRight": "Jupe is feminine, so it needs une, and the adjective needs an extra e: noire. Most French colours come after the noun.",
+          "whyNot": "Une jupe noir leaves off the feminine e. Une noire jupe puts the colour in the English position, before the noun, and un jupe noire uses the masculine word for \"a\"."
         },
         {
           "ask": "Which is right for \"a green T-shirt\"?",
@@ -367,7 +467,9 @@
             "un vert tee-shirt",
             "une tee-shirt vert"
           ],
-          "model": "t-shirt"
+          "model": "t-shirt",
+          "whyRight": "Tee-shirt is masculine, so it takes un and the adjective stays as vert, with no e. The colour comes after the noun.",
+          "whyNot": "Verte is the feminine form, so it does not match tee-shirt. Un vert tee-shirt copies English word order, and une tee-shirt vert uses the feminine word for \"a\"."
         },
         {
           "ask": "Which is right for \"a white shirt\"?",
@@ -377,7 +479,9 @@
             "une blanche chemise",
             "un chemise blanche"
           ],
-          "model": "shirt"
+          "model": "shirt",
+          "whyRight": "Chemise is feminine, so it needs une and a feminine adjective. Blanc is irregular, because its feminine form is blanche and not just blanc plus e.",
+          "whyNot": "Une chemise blanc uses the masculine adjective. Une blanche chemise puts the colour before the noun as English does, and un chemise blanche uses the masculine word for \"a\"."
         },
         {
           "ask": "Which is right for \"blue trousers\" (un pantalon)?",
@@ -387,7 +491,9 @@
             "un pantalon bleue",
             "un bleu pantalon"
           ],
-          "model": "trousers"
+          "model": "trousers",
+          "whyRight": "Pantalon is masculine and singular in French, although trousers is plural in English. So it takes un and bleu, with the colour after the noun.",
+          "whyNot": "Une pantalon bleue treats the word as feminine, and un pantalon bleue mixes masculine and feminine. Un bleu pantalon puts the colour before the noun, as English does."
         },
         {
           "ask": "Which is right for \"a red hat\"?",
@@ -397,13 +503,17 @@
             "une chapeau rouge",
             "un chapeau rouges"
           ],
-          "model": "hat"
+          "model": "hat",
+          "whyRight": "Chapeau is masculine and singular, so you use un. Rouge already ends in e, so it is the same for masculine and feminine nouns, and it goes after the noun.",
+          "whyNot": "Un rouge chapeau copies English word order. Une is for feminine nouns, so it does not match chapeau, and rouges has a plural s although there is only one hat."
         },
         {
           "ask": "Which is right for \"a big dress\"? \"grand\" goes before the noun.",
           "answer": "une grande robe",
           "distractors": ["une robe grande", "un grand robe", "une grand robe"],
-          "model": "dress"
+          "model": "dress",
+          "whyRight": "Robe is feminine, so it needs une and the feminine form grande. A few common adjectives, including grand, go before the noun instead of after it.",
+          "whyNot": "Une robe grande has the adjective in the wrong place. Un grand robe treats robe as masculine, and une grand robe forgets the feminine e on grande."
         },
         {
           "ask": "Which is right for \"a small hat\"? \"petit\" goes before the noun.",
@@ -413,18 +523,24 @@
             "une petite chapeau",
             "un petite chapeau"
           ],
-          "model": "hat"
+          "model": "hat",
+          "whyRight": "Chapeau is masculine, so it takes un and petit, with no extra e. Petit is one of the common adjectives that go before the noun.",
+          "whyNot": "Un chapeau petit has the adjective in the wrong place. Une petite chapeau treats the noun as feminine, and un petite chapeau mixes masculine and feminine."
         },
         {
           "ask": "Which is right for \"a pretty dress\"? \"joli\" goes before the noun.",
           "answer": "une jolie robe",
           "distractors": ["une robe jolie", "un joli robe", "une joli robe"],
-          "model": "dress"
+          "model": "dress",
+          "whyRight": "Robe is feminine, so it takes une and jolie, with an e. Joli is one of the common adjectives that usually go before the noun.",
+          "whyNot": "Une robe jolie has the adjective after the noun instead of before it. Un joli robe treats robe as masculine, and une joli robe forgets the feminine e."
         },
         {
           "ask": "In \"Il porte un pull jaune.\", what is yellow?",
           "answer": "the jumper",
-          "distractors": ["the shirt", "the hat", "the coat"]
+          "distractors": ["the shirt", "the hat", "the coat"],
+          "whyRight": "Il porte means \"he is wearing\", un pull is a jumper and jaune is yellow. The colour comes straight after the thing it describes.",
+          "whyNot": "A shirt would be une chemise and a hat would be un chapeau. A coat would be un manteau, so none of those is in the sentence."
         }
       ]
     },
@@ -442,47 +558,65 @@
         {
           "ask": "Fill the gap with avoir: \"J'… un chien.\" (I have a dog.)",
           "answer": "ai",
-          "distractors": ["as", "a", "suis"]
+          "distractors": ["as", "a", "suis"],
+          "whyRight": "Avoir means to have, and its form with je is ai. Je shortens to j' before the vowel, which gives J'ai un chien.",
+          "whyNot": "As goes with tu, and a goes with il, elle or on. Suis means am and comes from être, so it is the wrong verb."
         },
         {
           "ask": "Fill the gap with avoir: \"Tu … un frère ?\" (Do you have a brother?)",
           "answer": "as",
-          "distractors": ["ai", "a", "es"]
+          "distractors": ["ai", "a", "es"],
+          "whyRight": "Avoir means to have, and its form with tu is as. So Tu as un frère ? means \"Do you have a brother?\"",
+          "whyNot": "Ai goes with je, and a goes with il, elle or on. Es also goes with tu, but it comes from être and means are."
         },
         {
           "ask": "Fill the gap with être: \"Il … grand.\" (He is tall.)",
           "answer": "est",
-          "distractors": ["es", "a", "suis"]
+          "distractors": ["es", "a", "suis"],
+          "whyRight": "Être means to be, and its form with il is est. So Il est grand means \"He is tall\", and est sounds like \"ay\".",
+          "whyNot": "Es goes with tu, and suis goes with je. A does go with il, but it comes from avoir and means has."
         },
         {
           "ask": "Fill the gap with être: \"Nous … contents.\" (We are happy.)",
           "answer": "sommes",
-          "distractors": ["avons", "êtes", "sont"]
+          "distractors": ["avons", "êtes", "sont"],
+          "whyRight": "Être means to be, and its form with nous is sommes. So Nous sommes contents means \"We are happy\".",
+          "whyNot": "Avons goes with nous, but it means have and comes from avoir. Êtes goes with vous, and sont goes with ils or elles."
         },
         {
           "ask": "Fill the gap with avoir: \"Elles … deux chats.\" (They have two cats.)",
           "answer": "ont",
-          "distractors": ["sont", "a", "avons"]
+          "distractors": ["sont", "a", "avons"],
+          "whyRight": "Avoir means to have, and its form with elles is ont. So Elles ont deux chats means \"They have two cats\".",
+          "whyNot": "Sont looks similar and also goes with elles, but it means are and comes from être. A goes with il or elle for just one person, and avons goes with nous."
         },
         {
           "ask": "Fill the gap with être: \"Vous … français ?\" (Are you French?)",
           "answer": "êtes",
-          "distractors": ["avez", "sommes", "est"]
+          "distractors": ["avez", "sommes", "est"],
+          "whyRight": "Être means to be, and its form with vous is êtes. Vous is used for more than one person, or to be polite to one person.",
+          "whyNot": "Avez goes with vous, but it means have and comes from avoir. Sommes goes with nous, and est goes with il, elle or on."
         },
         {
           "ask": "Fill the gap with être: \"Je … anglais.\" (I am English.)",
           "answer": "suis",
-          "distractors": ["ai", "es", "est"]
+          "distractors": ["ai", "es", "est"],
+          "whyRight": "Être means to be, and its form with je is suis. So Je suis anglais means \"I am English\".",
+          "whyNot": "Ai goes with je, but it means have and comes from avoir. Es goes with tu, and est goes with il, elle or on."
         },
         {
           "ask": "Fill the gap with avoir: \"Nous … une maison.\" (We have a house.)",
           "answer": "avons",
-          "distractors": ["sommes", "avez", "ont"]
+          "distractors": ["sommes", "avez", "ont"],
+          "whyRight": "Avoir means to have, and its form with nous is avons. So Nous avons une maison means \"We have a house\".",
+          "whyNot": "Sommes goes with nous, but it means are and comes from être. Avez goes with vous, and ont goes with ils or elles."
         },
         {
           "ask": "In French, which verb do you use to say \"I am ten years old\"?",
           "answer": "avoir (to have)",
-          "distractors": ["être (to be)", "aller (to go)", "faire (to do)"]
+          "distractors": ["être (to be)", "aller (to go)", "faire (to do)"],
+          "whyRight": "French says that you have a number of years. So \"I am ten years old\" is J'ai dix ans, which means \"I have ten years\".",
+          "whyNot": "Être is the verb for \"am\" in English, so it is a very natural mix-up. Aller is used for going somewhere, and faire is used for doing things and for some weather."
         }
       ]
     },
@@ -500,47 +634,65 @@
         {
           "ask": "Use \"jouer\": \"Je … au foot.\"",
           "answer": "joue",
-          "distractors": ["joues", "jouons", "jouent"]
+          "distractors": ["joues", "jouons", "jouent"],
+          "whyRight": "To use a regular -er verb, take off the -er and add an ending. With je the ending is -e, so jouer becomes je joue.",
+          "whyNot": "Joues has the ending for tu, and jouons has the ending for nous. Jouent has the ending for ils or elles."
         },
         {
           "ask": "Use \"jouer\": \"Tu … au tennis ?\"",
           "answer": "joues",
-          "distractors": ["joue", "jouez", "jouons"]
+          "distractors": ["joue", "jouez", "jouons"],
+          "whyRight": "Take off the -er and add the ending that matches the subject. With tu the ending is -es, so jouer becomes tu joues.",
+          "whyNot": "Joue goes with je, il, elle or on. Jouez goes with vous, and jouons goes with nous."
         },
         {
           "ask": "Use \"parler\": \"Nous … français.\"",
           "answer": "parlons",
-          "distractors": ["parlez", "parle", "parlent"]
+          "distractors": ["parlez", "parle", "parlent"],
+          "whyRight": "Take off the -er from parler and add the ending for nous, which is -ons. So Nous parlons français means \"We speak French\".",
+          "whyNot": "Parlez goes with vous, and parle goes with je, il, elle or on. Parlent goes with ils or elles."
         },
         {
           "ask": "Use \"aimer\": \"Vous … les chiens ?\"",
           "answer": "aimez",
-          "distractors": ["aimons", "aime", "aiment"]
+          "distractors": ["aimons", "aime", "aiment"],
+          "whyRight": "Take off the -er from aimer and add the ending for vous, which is -ez. So Vous aimez les chiens ? means \"Do you like dogs?\"",
+          "whyNot": "Aimons goes with nous, and aime goes with je, il, elle or on. Aiment goes with ils or elles."
         },
         {
           "ask": "Use \"danser\": \"Ils … bien.\"",
           "answer": "dansent",
-          "distractors": ["danses", "dansons", "dansez"]
+          "distractors": ["danses", "dansons", "dansez"],
+          "whyRight": "Take off the -er from danser and add the ending for ils, which is -ent. The -ent is silent, so dansent sounds just like danse.",
+          "whyNot": "Danses goes with tu, dansons goes with nous and dansez goes with vous. The word ils means they, so it needs its own ending."
         },
         {
           "ask": "Use \"chanter\": \"Elle … une chanson.\"",
           "answer": "chante",
-          "distractors": ["chantes", "chantons", "chantez"]
+          "distractors": ["chantes", "chantons", "chantez"],
+          "whyRight": "Take off the -er from chanter and add the ending for elle, which is -e. So Elle chante une chanson means \"She sings a song\".",
+          "whyNot": "Chantes goes with tu. Although English adds an s for she, French does not. Chantons goes with nous and chantez goes with vous."
         },
         {
           "ask": "Use \"regarder\": \"Nous … la télé.\"",
           "answer": "regardons",
-          "distractors": ["regardez", "regarde", "regardent"]
+          "distractors": ["regardez", "regarde", "regardent"],
+          "whyRight": "Take off the -er from regarder and add the ending for nous, which is -ons. So Nous regardons la télé means \"We watch TV\".",
+          "whyNot": "Regardez goes with vous, and regarde goes with je, il, elle or on. Regardent goes with ils or elles."
         },
         {
           "ask": "Use \"habiter\": \"J'… à Londres.\"",
           "answer": "habite",
-          "distractors": ["habites", "habitons", "habitez"]
+          "distractors": ["habites", "habitons", "habitez"],
+          "whyRight": "Take off the -er from habiter and add -e, the ending for je. The h is silent, so je shortens to j' as it does before a vowel.",
+          "whyNot": "Habites goes with tu, habitons goes with nous and habitez goes with vous. The subject here is j', which is short for je."
         },
         {
           "ask": "In regular -er verbs, which ending goes with \"vous\"?",
           "answer": "-ez",
-          "distractors": ["-ons", "-ent", "-es"]
+          "distractors": ["-ons", "-ent", "-es"],
+          "whyRight": "With vous, regular -er verbs end in -ez, as in vous parlez and vous jouez. The -ez ending sounds like \"ay\".",
+          "whyNot": "The ending -ons goes with nous and -ent goes with ils or elles. The ending -es goes with tu, the other French word for you."
         }
       ]
     },
@@ -558,47 +710,65 @@
         {
           "ask": "In English, the story \"Boucle d'or et les trois ours\" is called …",
           "answer": "Goldilocks",
-          "distractors": ["Snow White", "Cinderella", "Red Riding Hood"]
+          "distractors": ["Snow White", "Cinderella", "Red Riding Hood"],
+          "whyRight": "Boucle d'or means \"curl of gold\", which describes her golden hair. Les trois ours are the three bears, so it is Goldilocks and the Three Bears.",
+          "whyNot": "Snow White is Blanche-Neige and Cinderella is Cendrillon. Red Riding Hood is Le Petit Chaperon rouge, which has a wolf in it instead of bears."
         },
         {
           "ask": "In \"Boucle d'or et les trois ours\", how many bears are there?",
           "answer": "Three",
-          "distractors": ["Two", "Four", "One"]
+          "distractors": ["Two", "Four", "One"],
+          "whyRight": "The title tells you, because trois means three. The family is Papa Ours, Maman Ours and Bébé Ours.",
+          "whyNot": "Two would be deux and four would be quatre. One would be un, and then ours would be a single bear instead of a family."
         },
         {
           "ask": "\"La soupe de Papa Ours est trop chaude.\" Daddy Bear's soup is …",
           "answer": "too hot",
-          "distractors": ["too cold", "just right", "too big"]
+          "distractors": ["too cold", "just right", "too big"],
+          "whyRight": "Trop means too, as in too much, and chaude means hot. It ends in e because la soupe is a feminine noun.",
+          "whyNot": "Too cold would be trop froide, and too big would be trop grande. Just right would be parfaite, like Baby Bear's soup."
         },
         {
           "ask": "\"La soupe de Bébé Ours est parfaite.\" Baby Bear's soup is …",
           "answer": "just right",
-          "distractors": ["too hot", "too cold", "too salty"]
+          "distractors": ["too hot", "too cold", "too salty"],
+          "whyRight": "Parfaite means perfect, so the soup is just as Goldilocks likes it. It is the feminine form of parfait, to agree with la soupe.",
+          "whyNot": "Too hot would be trop chaude, too cold would be trop froide and too salty would be trop salée. All of those need the word trop, which is not in the sentence."
         },
         {
           "ask": "\"La chaise de Bébé Ours est cassée.\" The chair is …",
           "answer": "broken",
-          "distractors": ["big", "soft", "hard"]
+          "distractors": ["big", "soft", "hard"],
+          "whyRight": "Cassée means broken and comes from the verb casser, to break. In the story, Goldilocks sits on the little chair and it breaks.",
+          "whyNot": "Big would be grande and hard would be dure. Soft could be molle or douce, but none of those words is in the sentence."
         },
         {
           "ask": "\"Le lit de Papa Ours est trop dur.\" The bed is …",
           "answer": "too hard",
-          "distractors": ["too soft", "just right", "too small"]
+          "distractors": ["too soft", "just right", "too small"],
+          "whyRight": "Trop means too, and dur means hard. It has no extra e because le lit, the bed, is a masculine noun.",
+          "whyNot": "Too soft would be trop mou, and too small would be trop petit. Just right would be parfait, with no trop in front of it."
         },
         {
           "ask": "\"Boucle d'or dort dans le petit lit.\" What is she doing?",
           "answer": "sleeping",
-          "distractors": ["eating", "running", "singing"]
+          "distractors": ["eating", "running", "singing"],
+          "whyRight": "Dort comes from the verb dormir, to sleep. Dans le petit lit means \"in the little bed\", which is another clue.",
+          "whyNot": "Eating would be mange and singing would be chante. Running would be court, which looks a little like dort but is a different verb."
         },
         {
           "ask": "\"Les trois ours rentrent à la maison.\" What do the bears do?",
           "answer": "come home",
-          "distractors": ["go to school", "eat soup", "go to sleep"]
+          "distractors": ["go to school", "eat soup", "go to sleep"],
+          "whyRight": "Rentrent comes from rentrer, to go back or come home, and à la maison means \"at home\" or \"to the house\". So the bears return home.",
+          "whyNot": "Go to school would be vont à l'école, and eat soup would be mangent de la soupe. Go to sleep would be s'endorment."
         },
         {
           "ask": "\"Boucle d'or a peur et elle part en courant.\" How does she feel?",
           "answer": "scared",
-          "distractors": ["happy", "hungry", "sleepy"]
+          "distractors": ["happy", "hungry", "sleepy"],
+          "whyRight": "A peur means \"is scared\", although word for word it says \"has fear\". She also leaves en courant, which means running, so she must be frightened.",
+          "whyNot": "Happy would be contente, and hungry would be a faim. Sleepy would be a sommeil, and a sleepy person would not run off."
         }
       ]
     },
@@ -621,7 +791,9 @@
             "Je fais au foot.",
             "Je joue du foot."
           ],
-          "model": "football"
+          "model": "football",
+          "whyRight": "For sports, French uses jouer à. Foot is masculine, and à + le joins up to make au, so it is Je joue au foot.",
+          "whyNot": "Je joue le foot leaves out the à. Je fais means \"I do\", so it does not go with au foot, and jouer du is used for musical instruments."
         },
         {
           "ask": "Which means \"I play tennis\"?",
@@ -631,12 +803,16 @@
             "Je fais au tennis.",
             "Je joue la tennis."
           ],
-          "model": "tennis-racket"
+          "model": "tennis-racket",
+          "whyRight": "For sports, French uses jouer à. Tennis is masculine, and à + le becomes au, which gives Je joue au tennis.",
+          "whyNot": "Je joue à tennis forgets the le that turns à into au. Je fais comes from the verb for do, and la is wrong because tennis is masculine and needs à first."
         },
         {
           "ask": "Which means \"I swim\"?",
           "answer": "Je nage.",
-          "distractors": ["Je nages.", "Je nageons.", "Je suis nage."]
+          "distractors": ["Je nages.", "Je nageons.", "Je suis nage."],
+          "whyRight": "Nager means to swim. With je, a regular -er verb ends in -e, so it is je nage, and it covers both \"I swim\" and \"I am swimming\".",
+          "whyNot": "Nages goes with tu, and nageons goes with nous. Je suis nage tries to copy \"I am swimming\", but French does not add the verb être here."
         },
         {
           "ask": "Which means \"I play the piano\"?",
@@ -646,12 +822,16 @@
             "Je fais le piano.",
             "Je joue piano."
           ],
-          "model": "piano"
+          "model": "piano",
+          "whyRight": "For musical instruments, French uses jouer de. Piano is masculine, and de + le joins up to make du, so it is Je joue du piano.",
+          "whyNot": "Jouer au is for sports and games, not instruments. Je fais le piano uses the verb for do, and Je joue piano leaves out du."
         },
         {
           "ask": "Which means \"I dance\"?",
           "answer": "Je danse.",
-          "distractors": ["Je danses.", "Je dansez.", "Je suis danse."]
+          "distractors": ["Je danses.", "Je dansez.", "Je suis danse."],
+          "whyRight": "Danser means to dance. With je, a regular -er verb ends in -e, so it is je danse.",
+          "whyNot": "Danses goes with tu, and dansez goes with vous. Je suis danse adds \"am\", but French uses just one verb for \"I dance\" and \"I am dancing\"."
         },
         {
           "ask": "Which means \"I read books\"?",
@@ -661,7 +841,9 @@
             "Je lire des livres.",
             "Je lit des livres."
           ],
-          "model": "book"
+          "model": "book",
+          "whyRight": "Lire means to read, and its form with je is lis. Des livres means \"books\" or \"some books\", with an s for the plural.",
+          "whyNot": "Les livre is missing the plural s, and les means \"the\". Lire is the infinitive, which means \"to read\", and lit goes with il, elle or on."
         },
         {
           "ask": "Which means \"I like singing\"?",
@@ -670,7 +852,9 @@
             "J'aime chante.",
             "J'aime chantes.",
             "Je aime chanter."
-          ]
+          ],
+          "whyRight": "After j'aime, a second verb stays in the infinitive, its basic form. So chanter keeps its -er ending, and J'aime chanter means \"I like singing\".",
+          "whyNot": "Chante and chantes have endings for je and tu, but the second verb should not change. Je aime must be shortened to j'aime, because aime starts with a vowel."
         },
         {
           "ask": "Change \"Je joue au foot.\" so it means \"We play football\".",
@@ -680,7 +864,9 @@
             "Nous joue au foot.",
             "Je joue au foot."
           ],
-          "model": "football"
+          "model": "football",
+          "whyRight": "The subject changes from je (I) to nous (we). The verb has to match it, so joue becomes jouons with the -ons ending.",
+          "whyNot": "Jouez goes with vous, and joue goes with je, il, elle or on. Je joue au foot is the first sentence unchanged, so it still means \"I play football\"."
         },
         {
           "ask": "Which means \"I go cycling\"?",
@@ -690,7 +876,9 @@
             "Je fais le vélo.",
             "Je fais de vélo."
           ],
-          "model": "bicycle"
+          "model": "bicycle",
+          "whyRight": "For cycling, French uses faire de, to do. Vélo is masculine, and de + le becomes du, which gives Je fais du vélo.",
+          "whyNot": "Jouer is for sports that you play, such as football, but you do not play a bike. Le vélo leaves out de, and de vélo leaves out the le that makes du."
         }
       ]
     }

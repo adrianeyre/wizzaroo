@@ -1,4 +1,9 @@
 import {
+  explanationFields,
+  readExplanation,
+  type AnswerExplanation,
+} from "./answer-explanations.js";
+import {
   checkAnswerShapes,
   parseCheckNumber,
   type CheckAnswerShape,
@@ -14,7 +19,7 @@ import {
 import { shuffleValues } from "./music-game.js";
 import { skills } from "./skills.js";
 
-export interface CheckQuestionDraft {
+export interface CheckQuestionDraft extends AnswerExplanation {
   key: string;
   skillId: string;
   questionType: string;
@@ -66,7 +71,7 @@ export const pickMixedItems = <Item>(
 export const isSkillId = (skillId: string): boolean =>
   skills.some(({ id }) => id === skillId);
 
-export interface AuthoredCheckQuestion {
+export interface AuthoredCheckQuestion extends AnswerExplanation {
   id: string;
   questionType: string;
   skillId: string;
@@ -84,6 +89,7 @@ const authoredQuestionFields = [
   "answerShape",
   "choices",
   "answers",
+  ...explanationFields,
 ];
 
 const fewestChoices = 2;
@@ -185,6 +191,7 @@ const parseAuthoredCheckQuestion = (
     answerShape,
     choices,
     answers,
+    ...readExplanation(fields, `"${id}"`),
   };
 };
 
@@ -220,6 +227,8 @@ export const buildAuthoredCheckQuestion = ({
   answerShape,
   choices,
   answers,
+  whyRight,
+  whyNot,
 }: AuthoredCheckQuestion): CheckQuestion =>
   buildCheckQuestion({
     key: id,
@@ -229,4 +238,6 @@ export const buildAuthoredCheckQuestion = ({
     answerShape,
     choices,
     acceptedAnswers: answers,
+    whyRight,
+    whyNot,
   });

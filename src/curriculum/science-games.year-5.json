@@ -16,48 +16,64 @@
           "ask": "A caterpillar turning into a butterfly",
           "answer": "Insect",
           "distractors": ["Amphibian", "Bird", "Mammal"],
-          "model": "caterpillar"
+          "model": "caterpillar",
+          "whyRight": "Butterflies are insects. They go through complete metamorphosis, which means the body changes completely: egg, larva (the caterpillar), pupa and then adult.",
+          "whyNot": "Amphibians also change shape, but they begin as tadpoles in water, not as caterpillars. Birds hatch from eggs already looking like birds. Most mammals are born as small versions of their parents."
         },
         {
           "ask": "A tadpole growing back legs",
           "answer": "Amphibian",
           "distractors": ["Insect", "Bird", "Mammal"],
-          "model": "tadpole"
+          "model": "tadpole",
+          "whyRight": "A tadpole is the young stage of a frog, toad or newt, which are all amphibians. It starts life in water with gills, then grows legs and lungs so that it can live on land.",
+          "whyNot": "Insects can change shape too, but their young are larvae or nymphs, not tadpoles. Birds hatch with their legs already formed. Mammals are nearly all born with the same body plan as their parents."
         },
         {
           "ask": "A chick hatching from a hard-shelled egg in a nest",
           "answer": "Bird",
           "distractors": ["Amphibian", "Insect", "Mammal"],
-          "model": "chick"
+          "model": "chick",
+          "whyRight": "Birds lay eggs with hard shells, which stop the developing chick from drying out. Most birds keep their eggs warm in a nest until they hatch.",
+          "whyNot": "Amphibians lay soft, jelly-like eggs, usually in water. Insects lay tiny eggs that hatch into larvae or nymphs, not chicks. Nearly all mammals give birth to live young."
         },
         {
           "ask": "A calf drinking its mother's milk",
           "answer": "Mammal",
           "distractors": ["Bird", "Amphibian", "Insect"],
-          "model": "calf"
+          "model": "calf",
+          "whyRight": "Only mammals feed their young on milk made in the mother's body. A calf is a young cow, and cows are mammals.",
+          "whyNot": "Parent birds may bring food to their chicks, but they do not make milk as mammals do. Most amphibians and insects lay eggs and leave their young to find their own food."
         },
         {
           "ask": "A larva becoming a pupa, then an adult beetle",
           "answer": "Insect",
           "distractors": ["Mammal", "Amphibian", "Bird"],
-          "model": "beetle"
+          "model": "beetle",
+          "whyRight": "Beetles are insects. Many insects have four stages: egg, larva, pupa and adult. Inside the pupa, the larva's body is rebuilt into the adult.",
+          "whyNot": "Mammals and birds never have a larva or a pupa stage. An amphibian does have a larva, called a tadpole, but it changes little by little without ever becoming a pupa."
         },
         {
           "ask": "Frogspawn laid in a pond in spring",
           "answer": "Amphibian",
           "distractors": ["Bird", "Insect", "Mammal"],
-          "model": "frogspawn"
+          "model": "frogspawn",
+          "whyRight": "Frogs are amphibians. They lay clumps of soft eggs, called spawn, in water. The jelly protects the eggs, and the tadpoles can swim as soon as they hatch.",
+          "whyNot": "Birds lay hard-shelled eggs on land. Some insects do lay eggs in ponds, but these are not frogspawn. Nearly all mammals give birth to live young instead of laying eggs."
         },
         {
           "ask": "Parents feeding nestlings until they can fly",
           "answer": "Bird",
           "distractors": ["Insect", "Mammal", "Amphibian"],
-          "model": "bird-nest"
+          "model": "bird-nest",
+          "whyRight": "Nestlings are young birds that are still in the nest. They cannot fly or find food yet, so their parents bring it to them until their flight feathers have grown.",
+          "whyNot": "Most insects and amphibians leave their eggs, so the young look after themselves. Mammals do care for their young, but they feed them on milk, and bats are the only mammals that fly."
         },
         {
           "ask": "A furry baby fed on milk by its mother",
           "answer": "Mammal",
-          "distractors": ["Insect", "Bird", "Amphibian"]
+          "distractors": ["Insect", "Bird", "Amphibian"],
+          "whyRight": "Having fur and feeding young on milk are both features of mammals. The milk contains all the nutrients that the newborn needs to grow.",
+          "whyNot": "Insects have a hard outer skeleton, birds have feathers and amphibians have damp, bare skin. Their young are not covered in fur, and they do not feed on milk from a mother's body."
         }
       ]
     },
@@ -75,42 +91,58 @@
         {
           "ask": "Which one is NOT attracted to a magnet?",
           "answer": "Aluminium can",
-          "distractors": ["Iron nail", "Steel paperclip", "Steel scissors"]
+          "distractors": ["Iron nail", "Steel paperclip", "Steel scissors"],
+          "whyRight": "Aluminium is a metal, but it is not magnetic. Only a few metals, including iron, nickel and cobalt, are strongly attracted to a magnet.",
+          "whyNot": "The nail is iron, which is magnetic. The paperclip and the scissors are steel, which is made mostly of iron, so they are attracted too. It is a common mix-up to think that every metal is magnetic."
         },
         {
           "ask": "Which one does NOT conduct electricity?",
           "answer": "Plastic ruler",
-          "distractors": ["Copper wire", "Steel spoon", "Aluminium foil"]
+          "distractors": ["Copper wire", "Steel spoon", "Aluminium foil"],
+          "whyRight": "Plastic is an electrical insulator, so electricity cannot flow through it easily. This is why plugs and wires are covered in plastic.",
+          "whyNot": "Copper, steel and aluminium are all metals, and metals are good electrical conductors. The wire, the spoon and the foil would each complete a circuit and let a bulb light."
         },
         {
           "ask": "Which one does NOT dissolve in water?",
           "answer": "Sand",
-          "distractors": ["Sugar", "Salt", "Instant coffee"]
+          "distractors": ["Sugar", "Salt", "Instant coffee"],
+          "whyRight": "Sand is insoluble. The grains may swirl about when you stir them, but they stay as solid grains and sink to the bottom.",
+          "whyNot": "Sugar, salt and instant coffee are all soluble. They break up into particles too small to see and spread through the water, making a solution. You can still taste them, so they have not gone."
         },
         {
           "ask": "Which one is NOT transparent?",
           "answer": "Cardboard",
-          "distractors": ["Clear glass", "Clear plastic", "Water"]
+          "distractors": ["Clear glass", "Clear plastic", "Water"],
+          "whyRight": "Transparent means that light passes straight through, so you can see clearly to the other side. Cardboard is opaque, so it blocks the light.",
+          "whyNot": "Clear glass, clear plastic and water all let light pass through them, so you can see objects on the other side. That makes all three transparent."
         },
         {
           "ask": "Which one is NOT a good thermal insulator?",
           "answer": "Copper",
-          "distractors": ["Wool", "Polystyrene", "Cork"]
+          "distractors": ["Wool", "Polystyrene", "Cork"],
+          "whyRight": "Copper is a metal, and it conducts heat very well. A thermal insulator slows heat down, so copper does the opposite job. That is why it is used for some saucepans.",
+          "whyNot": "Wool, polystyrene and cork all contain lots of tiny pockets of trapped air, and heat travels through still air slowly. That makes them good thermal insulators for keeping things warm or cold."
         },
         {
           "ask": "Which one is NOT a hard material?",
           "answer": "Sponge",
-          "distractors": ["Diamond", "Steel", "Granite"]
+          "distractors": ["Diamond", "Steel", "Granite"],
+          "whyRight": "A hard material is difficult to scratch or dent. You can squash a sponge with one finger, so it is soft.",
+          "whyNot": "Diamond is the hardest natural material and can scratch almost anything. Steel is hard enough for tools. Granite is a hard rock that is used for kerbs and worktops."
         },
         {
           "ask": "Which one is NOT a reversible change?",
           "answer": "Burning wood",
-          "distractors": ["Melting ice", "Dissolving salt", "Freezing water"]
+          "distractors": ["Melting ice", "Dissolving salt", "Freezing water"],
+          "whyRight": "Burning makes new materials, such as ash, smoke and gases. You cannot turn these back into wood, so the change is irreversible.",
+          "whyNot": "Melted ice can be frozen again, and frozen water can be melted. Dissolved salt can be recovered by evaporating the water. No new material is made in any of these changes, so all three are reversible."
         },
         {
           "ask": "Which one is NOT a way to separate a mixture?",
           "answer": "Stirring",
-          "distractors": ["Filtering", "Sieving", "Evaporating"]
+          "distractors": ["Filtering", "Sieving", "Evaporating"],
+          "whyRight": "Stirring moves the materials around and mixes them together more evenly. It does not take them apart.",
+          "whyNot": "Filtering separates an undissolved solid from a liquid. Sieving separates large pieces from small ones. Evaporating turns the liquid into a gas and leaves a dissolved solid behind. All three separate a mixture."
         }
       ]
     },
@@ -129,46 +161,62 @@
           "ask": "The Earth orbits the Sun.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "earth"
+          "model": "earth",
+          "whyRight": "The Sun is at the centre of the solar system, and its huge gravity keeps the planets in orbit. The Earth takes about 365 days, which is one year, to travel round it once.",
+          "whyNot": "From the ground, the Sun seems to be the one that moves, so people long ago believed it went round us. Careful observations of the planets showed that it is the Earth that travels around the Sun."
         },
         {
           "ask": "The Sun orbits the Earth.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "sun"
+          "model": "sun",
+          "whyRight": "It is the other way round: the Earth orbits the Sun. The Sun seems to cross our sky because the Earth is spinning, not because the Sun is circling us.",
+          "whyNot": "This is what many people believed long ago, because the Sun looks as if it moves. Astronomers such as Copernicus argued that the Sun is at the centre, and later evidence proved that the Earth moves round it."
         },
         {
           "ask": "The Moon orbits the Earth.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "moon"
+          "model": "moon",
+          "whyRight": "The Moon is the Earth's natural satellite, which means that it travels around our planet. The Earth's gravity holds it in orbit, and one trip takes about a month.",
+          "whyNot": "The Moon does travel around the Sun as well, but only because it goes along with the Earth. All the way it keeps circling our planet, so it does orbit the Earth."
         },
         {
           "ask": "The Sun, Earth and Moon are all roughly spherical.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Spherical means shaped like a ball. These objects are so big that their own gravity pulled them into a round shape. The Earth is very slightly wider at the equator, so we say roughly.",
+          "whyNot": "The Sun and the Moon can look like flat discs in the sky, and the Moon often looks like a crescent. That is only the part that we see lit up. All three are really shaped like balls."
         },
         {
           "ask": "Day and night happen because the Sun travels around the Earth.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Day and night happen because the Earth spins on its axis. The side facing the Sun has day, while the side facing away has night.",
+          "whyNot": "The Sun appears to rise, cross the sky and set, so it is easy to think that it is moving round us. In fact we are the ones turning. The Earth's spin carries us into the sunlight and out again."
         },
         {
           "ask": "The Earth spins on its axis about once every 24 hours.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "earth"
+          "model": "earth",
+          "whyRight": "The axis is an imaginary line through the North and South Poles. The Earth turns round it once in about 24 hours, and that is what we call a day.",
+          "whyNot": "It can be easy to mix this up with the Earth's orbit. Travelling round the Sun takes a year, but spinning once takes only about a day. We do not feel the spin because everything around us moves too."
         },
         {
           "ask": "The Earth is flat, like a plate.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "The Earth is roughly a sphere. Photographs from space show this, and ships sailing away disappear from the bottom up because the surface curves.",
+          "whyNot": "The ground looks flat because the Earth is so large and we see only a tiny part of it. If it were flat like a plate, its shadow on the Moon would not always be round during a lunar eclipse."
         },
         {
           "ask": "The Earth takes about one month to orbit the Sun.",
           "answer": "False",
           "distractors": ["True"],
-          "model": "earth"
+          "model": "earth",
+          "whyRight": "The Earth takes about 365 days, or one year, to orbit the Sun. A month is roughly how long the Moon takes to orbit the Earth.",
+          "whyNot": "This mixes up two different orbits. The Moon's path around the Earth is much shorter, so it takes only about a month. The Earth's path around the Sun is enormous, so it takes a whole year."
         }
       ]
     },
@@ -187,45 +235,61 @@
           "ask": "An apple falls to the ground because of the force of ___.",
           "answer": "Gravity",
           "distractors": ["Friction", "Magnetism", "Air resistance"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "Gravity is a force that pulls objects towards the centre of the Earth. Once the stalk breaks, nothing holds the apple up, so gravity makes it fall.",
+          "whyNot": "Friction acts between surfaces that rub together. Magnetism attracts magnetic materials such as iron, and an apple is not magnetic. Air resistance pushes against a falling object, so it would slow the apple down."
         },
         {
           "ask": "Gravity pulls unsupported objects down towards the ___.",
           "answer": "Earth",
-          "distractors": ["Sky", "Moon", "Clouds"]
+          "distractors": ["Sky", "Moon", "Clouds"],
+          "whyRight": "The Earth has a huge mass, so its gravity is strong. It pulls everything near it towards its centre, and that is the direction we call down.",
+          "whyNot": "The sky and the clouds are above us, but objects do not fall upwards. The Moon does have gravity, but it is far away and its pull on things here is much weaker than the Earth's."
         },
         {
           "ask": "A parachute falls slowly because of ___ resistance.",
           "answer": "Air",
           "distractors": ["Water", "Ground", "Magnet"],
-          "model": "parachute"
+          "model": "parachute",
+          "whyRight": "As the parachute falls, it has to push through the air. The air pushes back up on the wide canopy, and this air resistance slows it down.",
+          "whyNot": "Water resistance only acts on things moving through water. The ground does not slow the parachute until it lands. A parachute is made of fabric, so a magnet has no effect on it."
         },
         {
           "ask": "A fish's streamlined shape helps it reduce ___ resistance as it swims.",
           "answer": "Water",
           "distractors": ["Air", "Ground", "Magnet"],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "Water resistance is a force that slows things moving through water. A streamlined shape is smooth and pointed, so the water flows past easily and pushes back less.",
+          "whyNot": "Air resistance acts on things moving through air, such as birds and aeroplanes, but the fish is swimming in water. There is no such force as ground or magnet resistance slowing it down."
         },
         {
           "ask": "The force between two surfaces rubbing together is called ___.",
           "answer": "Friction",
-          "distractors": ["Gravity", "Magnetism", "Upthrust"]
+          "distractors": ["Gravity", "Magnetism", "Upthrust"],
+          "whyRight": "Friction acts between two surfaces that are touching and moving, or trying to move, past each other. It slows things down, and it can make them warm, like rubbing your hands together.",
+          "whyNot": "Gravity pulls objects towards the Earth. Magnetism acts between magnets and magnetic materials. Upthrust is the upward push of a liquid or gas on an object in it. None of these is caused by rubbing."
         },
         {
           "ask": "A lever lets a smaller force have a ___ effect.",
           "answer": "Greater",
           "distractors": ["Smaller", "Weaker", "Slower"],
-          "model": "lever"
+          "model": "lever",
+          "whyRight": "A lever turns around a fixed point called a pivot. If you push far from the pivot, your small force has a greater effect at the other end. That is how a screwdriver can open a tin of paint.",
+          "whyNot": "A lever used this way makes the job easier, so the effect is not smaller or weaker. The word slower describes speed, but this sentence is about how much a force can do."
         },
         {
           "ask": "A ___ uses a wheel and a rope to help lift heavy loads.",
           "answer": "Pulley",
-          "distractors": ["Lever", "Gear", "Spring"]
+          "distractors": ["Lever", "Gear", "Spring"],
+          "whyRight": "A pulley is a wheel with a groove for a rope. Pulling down on the rope lifts the load up, and using several pulleys together means that you need less force.",
+          "whyNot": "A lever is a bar that turns around a pivot. A gear is a wheel with teeth. A spring stretches or squashes and then returns to its shape. None of these uses a wheel and a rope."
         },
         {
           "ask": "___ are toothed wheels that turn each other in bikes and clocks.",
           "answer": "Gears",
-          "distractors": ["Pulleys", "Levers", "Springs"]
+          "distractors": ["Pulleys", "Levers", "Springs"],
+          "whyRight": "The teeth of one gear fit between the teeth of the next, so when one turns, it makes the other turn too. Gears can change the speed, the force or the direction of the turning.",
+          "whyNot": "Pulleys are wheels that carry a rope or belt and have a groove, not teeth. Levers are bars that turn around a pivot. Springs are coils that stretch or squash."
         }
       ]
     },
@@ -243,22 +307,30 @@
         {
           "ask": "Pollination → Fertilisation → ?",
           "answer": "Seeds form",
-          "distractors": ["Germination", "Seed dispersal", "Pollen is made"]
+          "distractors": ["Germination", "Seed dispersal", "Pollen is made"],
+          "whyRight": "In fertilisation, the male cell from the pollen joins with the female cell, called an ovule, inside the flower. The fertilised ovule then develops into a seed.",
+          "whyNot": "Pollen has to be made before pollination, so that step has been and gone. Seed dispersal and germination both need seeds, so they can only happen after the seeds have formed."
         },
         {
           "ask": "Pollination → Fertilisation → Seeds form → ?",
           "answer": "Seed dispersal",
-          "distractors": ["Germination", "Pollination", "Fertilisation"]
+          "distractors": ["Germination", "Pollination", "Fertilisation"],
+          "whyRight": "Once the seeds are ready, they need to spread away from the parent plant. This gives them more light, water and space. Wind, water and animals can all disperse them.",
+          "whyNot": "Pollination and fertilisation have already happened, because they are what made the seeds. Germination, when a seed starts to grow, usually comes after the seed has reached a new place."
         },
         {
           "ask": "Seeds form → Seed dispersal → ?",
           "answer": "Germination",
-          "distractors": ["Fertilisation", "Pollination", "Seeds form"]
+          "distractors": ["Fertilisation", "Pollination", "Seeds form"],
+          "whyRight": "Germination is when a seed begins to grow. If it lands somewhere with enough water, warmth and oxygen, a root and then a shoot push out of it.",
+          "whyNot": "Pollination and fertilisation come before seeds can form, so they are already over. The seeds have formed as well, since they have just been dispersed. The next stage is for them to start growing."
         },
         {
           "ask": "Bee carries pollen → Pollen lands on stigma → ?",
           "answer": "Fertilisation",
-          "distractors": ["Seed dispersal", "Germination", "Pollen is made"]
+          "distractors": ["Seed dispersal", "Germination", "Pollen is made"],
+          "whyRight": "The stigma is the sticky female part of the flower. A tube grows down from the pollen to the ovule, so the male and female cells can join. This joining is fertilisation.",
+          "whyNot": "The pollen was made before the bee collected it. No seeds exist until after fertilisation, so they cannot be dispersed yet, and they cannot germinate either."
         },
         {
           "ask": "Cut a stem from a geranium → Place it in water → ?",
@@ -268,7 +340,9 @@
             "Fertilisation",
             "Seeds are dispersed"
           ],
-          "model": "geranium-cutting"
+          "model": "geranium-cutting",
+          "whyRight": "This is called taking a cutting. The piece of stem grows its own roots and becomes a new plant. It is asexual reproduction, because only one parent is needed.",
+          "whyNot": "Pollination, fertilisation and dispersing seeds are all part of sexual reproduction, which needs flowers. A cutting skips those stages, because the new plant grows straight from a piece of the old one."
         },
         {
           "ask": "Plant an old potato → Shoots grow from its eyes → ?",
@@ -278,17 +352,23 @@
             "Fertilisation",
             "Seeds are dispersed"
           ],
-          "model": "potato"
+          "model": "potato",
+          "whyRight": "A potato is a tuber, which is an underground food store. The shoots grow into a new plant, which then makes more tubers under the soil. Only one parent is needed, so this is asexual reproduction.",
+          "whyNot": "Pollination, fertilisation and seed dispersal belong to reproduction with flowers and seeds. Here the new plant grew from the old potato itself, so those steps were not needed."
         },
         {
           "ask": "Mammal parents mate → Baby grows inside mother → ?",
           "answer": "Baby is born",
-          "distractors": ["Egg hatches", "Metamorphosis", "Pupa forms"]
+          "distractors": ["Egg hatches", "Metamorphosis", "Pupa forms"],
+          "whyRight": "In most mammals the young develop inside the mother, where they get food and oxygen from her body. When they are developed enough, they are born live.",
+          "whyNot": "Eggs hatch in the life cycles of birds, most reptiles, amphibians and insects. Metamorphosis is a complete change of body shape, seen in insects and amphibians. Only insects have a pupa."
         },
         {
           "ask": "Birds mate → Female lays eggs → ?",
           "answer": "Eggs kept warm",
-          "distractors": ["Chicks fly away", "Baby is born", "Tadpoles hatch"]
+          "distractors": ["Chicks fly away", "Baby is born", "Tadpoles hatch"],
+          "whyRight": "The chicks inside the eggs need warmth to develop. The parents sit on the eggs to keep them at the right temperature, which is called incubation.",
+          "whyNot": "Chicks can only fly after they have hatched and grown feathers, so that comes much later. Birds lay eggs, so they do not give birth to babies. Tadpoles hatch from the eggs of amphibians."
         }
       ]
     },
@@ -306,42 +386,58 @@
         {
           "ask": "I drink milk, cannot walk yet and need adults to do everything for me. What am I?",
           "answer": "Baby",
-          "distractors": ["Toddler", "Child", "Teenager"]
+          "distractors": ["Toddler", "Child", "Teenager"],
+          "whyRight": "A baby is in the first stage of life after birth. Its muscles and brain are still developing, so it depends on adults for food, warmth and safety.",
+          "whyNot": "A toddler is learning to walk and can feed itself a little. A child can do many things alone. A teenager is nearly an adult, so none of these needs help with everything."
         },
         {
           "ask": "I am about one to three years old and learning to walk and say words. What am I?",
           "answer": "Toddler",
-          "distractors": ["Baby", "Teenager", "Adult"]
+          "distractors": ["Baby", "Teenager", "Adult"],
+          "whyRight": "This stage gets its name because young children toddle, or walk unsteadily, as they learn. Their speech grows quickly too, from single words to short sentences.",
+          "whyNot": "A baby cannot walk yet and mostly babbles. A teenager and an adult learned to walk and talk many years ago, so they do not match these ages."
         },
         {
           "ask": "I go to primary school, lose my milk teeth and grow steadily. What am I?",
           "answer": "Child",
-          "distractors": ["Toddler", "Baby", "Older adult"]
+          "distractors": ["Toddler", "Baby", "Older adult"],
+          "whyRight": "Childhood comes between the toddler years and the teenage years. Children grow steadily, and from about the age of six their milk teeth are replaced by adult teeth.",
+          "whyNot": "Babies and toddlers are too young for primary school, and their milk teeth are still coming through or are quite new. An older adult lost their milk teeth many years ago and has stopped growing."
         },
         {
           "ask": "My body is going through puberty and I am growing quickly. What am I?",
           "answer": "Teenager",
-          "distractors": ["Baby", "Toddler", "Older adult"]
+          "distractors": ["Baby", "Toddler", "Older adult"],
+          "whyRight": "Puberty is the time when a child's body changes into an adult's. It often begins between about 8 and 14, and in the teenage years many people have a growth spurt.",
+          "whyNot": "Babies and toddlers do grow quickly, but puberty is still many years away for them. An older adult went through puberty long ago and is no longer growing taller."
         },
         {
           "ask": "I have stopped growing taller and my body is fully grown. What am I?",
           "answer": "Adult",
-          "distractors": ["Baby", "Toddler", "Child"]
+          "distractors": ["Baby", "Toddler", "Child"],
+          "whyRight": "Adulthood starts when the body has finished growing, usually by the late teens or early twenties. Adults stay at about the same height for many years.",
+          "whyNot": "Babies, toddlers and children are all still growing taller. Their bodies have many changes to go through, including puberty, before they are fully grown."
         },
         {
           "ask": "My hair may turn grey, my skin wrinkles and my bones grow weaker. What am I?",
           "answer": "Older adult",
-          "distractors": ["Teenager", "Child", "Toddler"]
+          "distractors": ["Teenager", "Child", "Toddler"],
+          "whyRight": "As people age, hair loses its colour and skin becomes less stretchy, so it wrinkles. Bones can become weaker too, although exercise and a good diet help to keep them strong.",
+          "whyNot": "A toddler, a child and a teenager are all still growing. Their bones are getting bigger and stronger, and their skin is smooth and stretchy, so these changes are a long way off."
         },
         {
           "ask": "I am the time when a child's body changes into an adult's body. What am I?",
           "answer": "Puberty",
-          "distractors": ["Gestation", "Old age", "Metamorphosis"]
+          "distractors": ["Gestation", "Old age", "Metamorphosis"],
+          "whyRight": "During puberty, chemicals called hormones make the body change. People grow taller, body hair appears and the body becomes able to have children one day.",
+          "whyNot": "Gestation is the time a baby spends growing inside its mother. Old age is the last stage of life. Metamorphosis is the complete change of shape seen in animals such as butterflies and frogs, but not in people."
         },
         {
           "ask": "I am the time a baby grows inside its mother before it is born. What am I?",
           "answer": "Gestation",
-          "distractors": ["Puberty", "Old age", "Metamorphosis"]
+          "distractors": ["Puberty", "Old age", "Metamorphosis"],
+          "whyRight": "Gestation is another word for pregnancy. In humans it lasts about nine months, but it varies between animals: about 22 months for an elephant and only about three weeks for a mouse.",
+          "whyNot": "Puberty is when a child's body changes into an adult's. Old age is the last stage of life. Metamorphosis is a complete change of body shape after hatching, as in butterflies and frogs."
         }
       ]
     },
@@ -360,12 +456,16 @@
           "ask": "What will happen if you stir sugar into warm water?",
           "answer": "It dissolves",
           "distractors": ["It melts", "It burns", "It floats on top"],
-          "model": "sugar"
+          "model": "sugar",
+          "whyRight": "Sugar is soluble. It breaks up into particles too small to see, which spread through the water to make a solution. Warm water and stirring both make this happen faster.",
+          "whyNot": "Melting needs a solid to be heated until it turns to liquid by itself, but sugar dissolves because it mixes with the water. Warm water is not hot enough to burn it. Sugar grains sink instead of floating."
         },
         {
           "ask": "What happens when you add vinegar to bicarbonate of soda?",
           "answer": "Gas bubbles form",
-          "distractors": ["Nothing happens", "It freezes", "It turns to sand"]
+          "distractors": ["Nothing happens", "It freezes", "It turns to sand"],
+          "whyRight": "Vinegar is an acid, and it reacts with bicarbonate of soda. The reaction makes a new material, a gas called carbon dioxide, and you see it as fizzing bubbles.",
+          "whyNot": "You can see and hear the fizzing, so something is clearly happening. The mixture gets a little colder but does not freeze. The reaction makes new materials, but sand is not one of them."
         },
         {
           "ask": "What will happen if you leave salty water in a warm place for a few days?",
@@ -374,7 +474,9 @@
             "Salt evaporates too",
             "Water turns to salt",
             "Nothing changes"
-          ]
+          ],
+          "whyRight": "The water evaporates, which means that it turns into a gas and goes into the air. The salt cannot do this, so it is left behind as solid crystals.",
+          "whyNot": "Only the water evaporates, because salt would need far higher temperatures to become a gas. Water cannot turn into salt, as they are different materials. The change is easy to see, because the water disappears."
         },
         {
           "ask": "What will happen if you burn a piece of paper?",
@@ -384,12 +486,16 @@
             "Nothing changes",
             "The paper dissolves"
           ],
-          "model": "paper"
+          "model": "paper",
+          "whyRight": "Burning is a chemical change. The paper reacts with oxygen in the air and makes new materials, including ash, smoke and carbon dioxide. This cannot be undone.",
+          "whyNot": "Melting would give liquid paper that could be made solid again, but that does not happen. Dissolving needs a liquid such as water. The ash looks and feels quite different from paper, so there has been a big change."
         },
         {
           "ask": "What happens when melted chocolate cools down?",
           "answer": "It goes solid again",
-          "distractors": ["It stays a liquid", "It turns to gas", "It burns"]
+          "distractors": ["It stays a liquid", "It turns to gas", "It burns"],
+          "whyRight": "Cooling turns a liquid back into a solid. Chocolate becomes solid at room temperature, so melting it is a reversible change. No new material has been made.",
+          "whyNot": "Chocolate stays liquid only while it is kept warm. Turning to gas and burning would both need lots more heat, but here the chocolate is losing heat."
         },
         {
           "ask": "What will happen if you pour sandy water through filter paper?",
@@ -398,7 +504,9 @@
             "Sand goes through",
             "Sand dissolves",
             "Water is caught"
-          ]
+          ],
+          "whyRight": "The holes in filter paper are tiny. Water passes through them, but the grains of sand are too big, so they stay in the paper.",
+          "whyNot": "Sand could go through a sieve with large holes, but not through filter paper. It is insoluble, so it does not dissolve. Water is a liquid and flows through the tiny holes, so it is not caught."
         },
         {
           "ask": "What will happen if you shake rice and flour in a sieve?",
@@ -408,13 +516,17 @@
             "Both dissolve",
             "Both stay in sieve"
           ],
-          "model": "sieve"
+          "model": "sieve",
+          "whyRight": "A sieve separates solids of different sizes. The fine flour falls through the holes, but the grains of rice are too big and stay behind.",
+          "whyNot": "The rice would only fall through if the holes were much larger. Flour is so fine that it does not stay in the sieve. Dissolving needs a liquid, and here both materials are dry."
         },
         {
           "ask": "What will happen if you leave an iron nail in damp air for weeks?",
           "answer": "It rusts",
           "distractors": ["It melts", "It dissolves", "It turns to glass"],
-          "model": "iron-nail"
+          "model": "iron-nail",
+          "whyRight": "Iron reacts with oxygen and water from the damp air. This makes a new, crumbly, orange-brown material called rust. It is an irreversible change.",
+          "whyNot": "Iron melts only at about 1,540°C, so damp air cannot melt it. Iron does not dissolve in water. Glass is made by melting sand, so a nail cannot turn into it."
         }
       ]
     },
@@ -432,42 +544,58 @@
         {
           "ask": "A liquid with a solid dissolved completely in it",
           "answer": "Solution",
-          "distractors": ["Sieve", "Insoluble", "Evaporation"]
+          "distractors": ["Sieve", "Insoluble", "Evaporation"],
+          "whyRight": "In a solution, the solid has broken up into particles too small to see, spread evenly through the liquid. Salty water is a solution, and it looks clear.",
+          "whyNot": "A sieve is a tool for separating solids. Insoluble describes a material that will not dissolve. Evaporation is when a liquid turns into a gas. None of these is a mixture of a solid and a liquid."
         },
         {
           "ask": "Describes a material that can dissolve in a liquid",
           "answer": "Soluble",
-          "distractors": ["Insoluble", "Transparent", "Magnetic"]
+          "distractors": ["Insoluble", "Transparent", "Magnetic"],
+          "whyRight": "Soluble means able to dissolve. Salt and sugar are soluble in water, so they seem to disappear when you stir them in, although they are still there.",
+          "whyNot": "Insoluble means the opposite: the material will not dissolve. Transparent means that you can see through it. Magnetic means that it is attracted to a magnet."
         },
         {
           "ask": "Describes a material that will not dissolve in a liquid",
           "answer": "Insoluble",
-          "distractors": ["Soluble", "Transparent", "Conductor"]
+          "distractors": ["Soluble", "Transparent", "Conductor"],
+          "whyRight": "The prefix in- means not, so insoluble means not able to dissolve. Sand and chalk are insoluble in water, so you can separate them from it by filtering.",
+          "whyNot": "Soluble is the opposite, because it describes a material that does dissolve. Transparent means that you can see through it. A conductor is a material that lets heat or electricity pass through easily."
         },
         {
           "ask": "Separating an undissolved solid from a liquid using paper with tiny holes",
           "answer": "Filtering",
-          "distractors": ["Sieving", "Evaporating", "Dissolving"]
+          "distractors": ["Sieving", "Evaporating", "Dissolving"],
+          "whyRight": "Filter paper has holes so tiny that a liquid can pass through but undissolved bits cannot. This is how you can separate sand from water.",
+          "whyNot": "Sieving uses a mesh with bigger holes to separate solids of different sizes. Evaporating removes a liquid by turning it into a gas. Dissolving mixes a solid into a liquid, so it does not separate anything."
         },
         {
           "ask": "Separating large solid pieces from small solid pieces using a mesh",
           "answer": "Sieving",
-          "distractors": ["Filtering", "Evaporating", "Melting"]
+          "distractors": ["Filtering", "Evaporating", "Melting"],
+          "whyRight": "A sieve has a mesh, which is a net of evenly sized holes. Small pieces fall through and larger ones are trapped, so you can separate pebbles from sand.",
+          "whyNot": "Filtering uses paper to separate a solid from a liquid. Evaporating turns a liquid into a gas. Melting changes a solid into a liquid, and it does not sort pieces by size."
         },
         {
           "ask": "Letting a liquid turn into a gas so a dissolved solid is left behind",
           "answer": "Evaporating",
-          "distractors": ["Condensing", "Melting", "Freezing"]
+          "distractors": ["Condensing", "Melting", "Freezing"],
+          "whyRight": "When a solution evaporates, only the liquid becomes a gas. The dissolved solid stays behind as crystals. This is how salt is collected from sea water in warm countries.",
+          "whyNot": "Condensing is the opposite, when a gas turns into a liquid. Melting turns a solid into a liquid. Freezing turns a liquid into a solid. None of these turns a liquid into a gas."
         },
         {
           "ask": "A change that can be undone, such as melting or dissolving",
           "answer": "Reversible",
-          "distractors": ["Irreversible", "Soluble", "Transparent"]
+          "distractors": ["Irreversible", "Soluble", "Transparent"],
+          "whyRight": "Reversible means that you can go back to the material you started with. Melted ice can be frozen again, and dissolved salt can be recovered by evaporating the water.",
+          "whyNot": "Irreversible is the opposite, because it describes a change that cannot be undone. Soluble means able to dissolve. Transparent means see-through. The last two describe materials and not changes."
         },
         {
           "ask": "A change that makes new materials and usually cannot be undone",
           "answer": "Irreversible",
-          "distractors": ["Reversible", "Dissolving", "Evaporating"]
+          "distractors": ["Reversible", "Dissolving", "Evaporating"],
+          "whyRight": "The prefix ir- means not, so irreversible means not able to be reversed. Burning, rusting and baking a cake all make new materials that cannot be changed back.",
+          "whyNot": "Reversible changes can be undone. Dissolving and evaporating are both reversible, because the materials are only mixed or have changed state. No new material is made, so you can get them back."
         }
       ]
     },
@@ -485,27 +613,37 @@
         {
           "ask": "Which planet is closest to the Sun?",
           "answer": "Mercury",
-          "distractors": ["Venus", "Earth", "Mars"]
+          "distractors": ["Venus", "Earth", "Mars"],
+          "whyRight": "Mercury is the first planet from the Sun. In order, the planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+          "whyNot": "Venus is the second planet from the Sun, Earth is the third and Mars is the fourth. Venus is the hottest planet because of its thick atmosphere, so it is easy to think that it must be the closest."
         },
         {
           "ask": "Which planet is furthest from the Sun?",
           "answer": "Neptune",
-          "distractors": ["Saturn", "Uranus", "Jupiter"]
+          "distractors": ["Saturn", "Uranus", "Jupiter"],
+          "whyRight": "Neptune is the eighth and last planet from the Sun. It is about 30 times further from the Sun than we are, so it is dark and very cold.",
+          "whyNot": "Jupiter is the fifth planet, Saturn is the sixth and Uranus is the seventh. They are all a long way out, but Neptune's orbit lies beyond all of theirs."
         },
         {
           "ask": "Which is the largest planet?",
           "answer": "Jupiter",
-          "distractors": ["Saturn", "Earth", "Neptune"]
+          "distractors": ["Saturn", "Earth", "Neptune"],
+          "whyRight": "Jupiter is a gas giant about 11 times as wide as the Earth. It is so big that all the other planets could fit inside it.",
+          "whyNot": "Saturn is the second largest planet, and its rings can make it look bigger. Neptune is about four times as wide as the Earth. The Earth is the largest of the rocky planets, but it is much smaller than the giants."
         },
         {
           "ask": "Which of these spherical bodies is the largest?",
           "answer": "Sun",
-          "distractors": ["Earth", "Moon", "Jupiter"]
+          "distractors": ["Earth", "Moon", "Jupiter"],
+          "whyRight": "The Sun is a star, and it is far bigger than any planet. It is about 109 times as wide as the Earth.",
+          "whyNot": "Jupiter is the largest planet, but the Sun is still about ten times as wide. The Earth is much smaller than Jupiter, and the Moon is smaller again. The Moon looks as big as the Sun only because it is so much nearer."
         },
         {
           "ask": "Which of these spherical bodies is the smallest?",
           "answer": "Moon",
-          "distractors": ["Earth", "Sun", "Jupiter"]
+          "distractors": ["Earth", "Sun", "Jupiter"],
+          "whyRight": "The Moon is only about a quarter as wide as the Earth. It looks large in the sky because it is our nearest neighbour in space.",
+          "whyNot": "The Earth is about four times as wide as the Moon. Jupiter is about 11 times as wide as the Earth. The Sun is the largest of them all, although it is so far away that it looks no bigger than the Moon."
         },
         {
           "ask": "Which of these takes the longest time?",
@@ -514,17 +652,23 @@
             "Moon orbits Earth",
             "Earth spins once",
             "Sun crosses the sky"
-          ]
+          ],
+          "whyRight": "The Earth has a very long way to travel around the Sun, so one orbit takes about 365 days. That is one year.",
+          "whyNot": "The Moon takes about a month to orbit the Earth. The Earth takes about 24 hours to spin once. The Sun seems to cross the sky during the daytime, which lasts only part of one day."
         },
         {
           "ask": "Which planet takes the shortest time to orbit the Sun?",
           "answer": "Mercury",
-          "distractors": ["Earth", "Mars", "Saturn"]
+          "distractors": ["Earth", "Mars", "Saturn"],
+          "whyRight": "Mercury is the closest planet to the Sun, so its orbit is the shortest path. It also moves the fastest, and it takes only about 88 days to go round once.",
+          "whyNot": "The further a planet is from the Sun, the longer its orbit takes. The Earth takes about 365 days, Mars takes almost two Earth years and Saturn takes about 29 Earth years."
         },
         {
           "ask": "Which planet takes the longest time to orbit the Sun?",
           "answer": "Neptune",
-          "distractors": ["Jupiter", "Saturn", "Mars"]
+          "distractors": ["Jupiter", "Saturn", "Mars"],
+          "whyRight": "Neptune is the furthest planet from the Sun, so it has the longest path to follow. It moves the most slowly as well, and one orbit takes about 165 Earth years.",
+          "whyNot": "Mars takes nearly two Earth years, Jupiter takes about 12 and Saturn takes about 29. They are all closer to the Sun than Neptune, so they have shorter paths and move faster."
         }
       ]
     },
@@ -543,24 +687,32 @@
           "ask": "Which would you use to measure the force needed to drag a shoe across a mat?",
           "answer": "Newton meter",
           "distractors": ["Thermometer", "Ruler", "Measuring jug"],
-          "model": "shoe"
+          "model": "shoe",
+          "whyRight": "A newton meter has a spring inside. The harder you pull, the more the spring stretches, and the scale shows the force in newtons (N).",
+          "whyNot": "A thermometer measures temperature in degrees Celsius. A ruler measures length. A measuring jug measures the volume of a liquid. None of these can tell you how hard you are pulling."
         },
         {
           "ask": "Testing parachutes: which equipment times how long each one takes to fall?",
           "answer": "Stopwatch",
           "distractors": ["Newton meter", "Thermometer", "Ruler"],
-          "model": "parachute"
+          "model": "parachute",
+          "whyRight": "A stopwatch measures time accurately in seconds and parts of a second. You start it when you let go and stop it when the parachute lands.",
+          "whyNot": "A newton meter measures force. A thermometer measures temperature. A ruler measures length, so it could help you to measure the canopy, but it cannot time the fall."
         },
         {
           "ask": "In a fair test of parachute size, which one thing should you change?",
           "answer": "Canopy size",
           "distractors": ["Drop height", "Weight of load", "Everything"],
-          "model": "parachute"
+          "model": "parachute",
+          "whyRight": "In a fair test you change only the variable that you are investigating. Here that is the size of the canopy, so any difference in the fall time must be caused by it.",
+          "whyNot": "The drop height and the weight of the load both affect the fall time, so they must be controlled, or kept the same. If you changed everything, you could not tell which change had made the difference."
         },
         {
           "ask": "In a friction test on different surfaces, what must stay the same?",
           "answer": "The shoe used",
-          "distractors": ["The surface", "Nothing", "The results"]
+          "distractors": ["The surface", "Nothing", "The results"],
+          "whyRight": "Different shoes have different soles and weights, and both affect friction. Using the same shoe every time means that only the surface can cause a difference.",
+          "whyNot": "The surface is the variable you are testing, so that has to change. If nothing stayed the same, the test would not be fair. The results are what you measure, so you cannot decide them beforehand."
         },
         {
           "ask": "Why should you repeat each parachute drop three times?",
@@ -569,12 +721,20 @@
             "To make it unfair",
             "To change the answer",
             "To use more paper"
-          ]
+          ],
+          "whyRight": "A single result might be wrong because of a gust of wind or a slow press on the stopwatch. If three results are close together, you can trust them more, and you can also work out an average.",
+          "whyNot": "Repeating a test in the same way does not make it unfair. Scientists do not repeat tests to get a different answer, but to find out whether the answer is dependable. Using paper has nothing to do with it."
         },
         {
           "ask": "What is the best way to record fall times for five parachutes?",
           "answer": "A results table",
-          "distractors": ["A Venn diagram", "A storyboard", "A Carroll diagram"]
+          "distractors": [
+            "A Venn diagram",
+            "A storyboard",
+            "A Carroll diagram"
+          ],
+          "whyRight": "A results table has rows and columns with headings, so each parachute's times are easy to find and compare. You can then turn them into a graph.",
+          "whyNot": "Venn diagrams and Carroll diagrams are for sorting things into groups. A storyboard shows events in pictures. None of them is a clear way to set out a list of measured times."
         },
         {
           "ask": "Bigger parachutes fell more slowly. What does this show about bigger canopies?",
@@ -584,13 +744,17 @@
             "More gravity",
             "Less friction"
           ],
-          "model": "parachute"
+          "model": "parachute",
+          "whyRight": "A bigger canopy has to push more air out of the way as it falls. The air pushes back up with more force, so the parachute falls more slowly.",
+          "whyNot": "With less air resistance, or a stronger pull of gravity, the big parachutes would have fallen faster. Friction acts where two surfaces rub together, so it does not explain how canopy size slows a fall."
         },
         {
           "ask": "Testing clay boat shapes for water resistance: what must be the same for each?",
           "answer": "The amount of clay",
           "distractors": ["The shape", "Nothing at all", "The results"],
-          "model": "clay-boat"
+          "model": "clay-boat",
+          "whyRight": "This test is about shape, so everything else has to be controlled. If one boat had more clay, it would be heavier, and you could not tell whether the shape or the weight had made the difference.",
+          "whyNot": "The shape is the variable being tested, so it must change. If nothing at all stayed the same, the test would not be fair. The results are what you find out, so they may well be different for each boat."
         }
       ]
     }

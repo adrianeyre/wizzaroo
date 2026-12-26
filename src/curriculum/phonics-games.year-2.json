@@ -14,24 +14,132 @@
       "instruction": "Tap the letters that finish the word with the right j sound spelling.",
       "hint": "Not quite. Use dge straight after a short vowel, and ge or g everywhere else.",
       "questions": [
-        { "prompt": "bri___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "ba___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "e___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "fu___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "ju___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "he___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "fri___", "answer": "dge", "distractors": ["ge", "j"] },
-        { "prompt": "hu___", "answer": "ge", "distractors": ["dge", "j"] },
-        { "prompt": "a___", "answer": "ge", "distractors": ["dge", "j"] },
-        { "prompt": "pa___", "answer": "ge", "distractors": ["dge", "j"] },
-        { "prompt": "sta___", "answer": "ge", "distractors": ["dge", "j"] },
-        { "prompt": "lar___", "answer": "ge", "distractors": ["dge", "j"] },
-        { "prompt": "chan___", "answer": "ge", "distractors": ["dge", "j"] },
-        { "prompt": "___iant", "answer": "g", "distractors": ["j", "dge"] },
-        { "prompt": "___em", "answer": "g", "distractors": ["j", "dge"] },
-        { "prompt": "ma___ic", "answer": "g", "distractors": ["j", "dge"] },
-        { "prompt": "ener___y", "answer": "g", "distractors": ["j", "dge"] },
-        { "prompt": "___acket", "answer": "j", "distractors": ["g", "dge"] }
+        {
+          "prompt": "bri___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "The i in bridge is short, as in bin. Straight after a short vowel like that, the j sound at the end of a word is spelt dge.",
+          "whyNot": "The letters ge come after a long vowel or another sound, as in huge. English words do not end in the letter j."
+        },
+        {
+          "prompt": "ba___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "A badge has a short a, as in bad. When the j sound comes straight after a short vowel, we write dge.",
+          "whyNot": "With ge you would get bage, which looks as if it rhymes with page. The letter j does not go at the end of English words."
+        },
+        {
+          "prompt": "e___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "Edge starts with a short e, as in egg. A short vowel just before the j sound tells you to write dge.",
+          "whyNot": "The letters ge follow a long vowel or another sound, as in cage. English words do not end in j, so ej can't be right."
+        },
+        {
+          "prompt": "fu___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "Fudge has a short u, as in fun. The letters dge come straight after a short vowel at the end of a word.",
+          "whyNot": "With ge you would get fuge, which looks as if it rhymes with huge. The letter j does not go at the end of English words."
+        },
+        {
+          "prompt": "ju___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "Judge has a short u, as in jug. It begins with the letter j, but the j sound at the end is spelt dge after a short vowel.",
+          "whyNot": "With ge you would get juge, with a long u as in huge. The letter j can start a word, as it does here, but it does not end one."
+        },
+        {
+          "prompt": "he___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "A hedge is a row of bushes. The e is short, as in hen, so the j sound at the end is spelt dge.",
+          "whyNot": "The letters ge follow a long vowel or another sound, as in stage. English words do not end in j, so hej can't be right."
+        },
+        {
+          "prompt": "fri___",
+          "answer": "dge",
+          "distractors": ["ge", "j"],
+          "whyRight": "Fridge has a short i, as in frill. Straight after a short vowel, the j sound is spelt dge.",
+          "whyNot": "The letters ge follow a long vowel or another sound, as in large. English words do not end in the letter j."
+        },
+        {
+          "prompt": "hu___",
+          "answer": "ge",
+          "distractors": ["dge", "j"],
+          "whyRight": "Huge has a long u that says its own name. After a long vowel, the j sound at the end is spelt ge.",
+          "whyNot": "The letters dge only come after a short vowel, as in fudge. English words do not end in the letter j."
+        },
+        {
+          "prompt": "a___",
+          "answer": "ge",
+          "distractors": ["dge", "j"],
+          "whyRight": "The a in age is long, because it says its own name. After a long vowel, the j sound at the end is spelt ge.",
+          "whyNot": "The letters dge come after a short vowel, as in badge. English words do not end in j, so aj can't be right."
+        },
+        {
+          "prompt": "pa___",
+          "answer": "ge",
+          "distractors": ["dge", "j"],
+          "whyRight": "Page has a long a, as in day. The letters ge make the j sound, and the e at the end helps the a to stay long.",
+          "whyNot": "With dge you would get padge, which would rhyme with badge. The letter j does not go at the end of English words."
+        },
+        {
+          "prompt": "sta___",
+          "answer": "ge",
+          "distractors": ["dge", "j"],
+          "whyRight": "Stage has a long a, as in stay. After a long vowel, the j sound at the end is spelt ge.",
+          "whyNot": "With dge you would get stadge, which would rhyme with badge. English words do not end in the letter j."
+        },
+        {
+          "prompt": "lar___",
+          "answer": "ge",
+          "distractors": ["dge", "j"],
+          "whyRight": "In large, the j sound comes after the ar sound, not after a short vowel. That is why it is spelt ge.",
+          "whyNot": "The letters dge need a short vowel just before them, as in hedge. English words do not end in the letter j."
+        },
+        {
+          "prompt": "chan___",
+          "answer": "ge",
+          "distractors": ["dge", "j"],
+          "whyRight": "In change, the letter n comes just before the j sound. After a letter like n, we write ge.",
+          "whyNot": "The letters dge come straight after a short vowel, with nothing in between, as in bridge. English words do not end in the letter j."
+        },
+        {
+          "prompt": "___iant",
+          "answer": "g",
+          "distractors": ["j", "dge"],
+          "whyRight": "A giant is somebody very big. The letter g can make a j sound when it comes before e, i or y, and here it comes before i.",
+          "whyNot": "The letter j makes the same sound, but this word is spelt with g. The letters dge never start a word."
+        },
+        {
+          "prompt": "___em",
+          "answer": "g",
+          "distractors": ["j", "dge"],
+          "whyRight": "A gem is a sparkling stone. The letter g can make a j sound when it comes before e, and here the next letter is e.",
+          "whyNot": "The letter j makes the same sound, as in jelly, but gem is spelt with g. The letters dge never start a word."
+        },
+        {
+          "prompt": "ma___ic",
+          "answer": "g",
+          "distractors": ["j", "dge"],
+          "whyRight": "In magic, the letter g comes just before i. The letters e, i and y can make g sound soft, like j.",
+          "whyNot": "The letter j sounds the same, but it is not used in the middle of magic. The letters dge mostly come at the end of a word, as in badge."
+        },
+        {
+          "prompt": "ener___y",
+          "answer": "g",
+          "distractors": ["j", "dge"],
+          "whyRight": "In energy, the letter g comes just before y. The letters e, i and y can make g sound soft, like j.",
+          "whyNot": "The letter j sounds the same, but it hardly ever comes before y. The letters dge need a short vowel just before them, as in hedge."
+        },
+        {
+          "prompt": "___acket",
+          "answer": "j",
+          "distractors": ["g", "dge"],
+          "whyRight": "Jacket starts with j because the next letter is a. Before a, o or u, the j sound is spelt with the letter j.",
+          "whyNot": "Before a, the letter g makes a hard sound, as in gap. The letters dge never start a word."
+        }
       ]
     },
     {
@@ -47,22 +155,118 @@
       "instruction": "Tap the letter that spells the s sound in this word.",
       "hint": "Nearly! When the s sound comes before e, i or y, it is often spelt c.",
       "questions": [
-        { "prompt": "___ity", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "pen___il", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "i___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "fan___y", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "___ircle", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "___entre", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "fa___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "spa___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "dan___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "pla___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "___ircus", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "bi___ycle", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "fen___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "twi___e", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "___ereal", "answer": "c", "distractors": ["s", "ss"] },
-        { "prompt": "lettu___e", "answer": "c", "distractors": ["s", "ss"] }
+        {
+          "prompt": "___ity",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The letter c makes a soft s sound when it comes before e, i or y. In city, the next letter is i.",
+          "whyNot": "The letter s would sound the same, but city is spelt with c. The letters ss never start a word."
+        },
+        {
+          "prompt": "pen___il",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in pencil comes just before i. That makes it soft, so it sounds like s instead of the c in cat.",
+          "whyNot": "The letter s sounds the same, but it is not how we write pencil. The letters ss come after a short vowel, as in dress."
+        },
+        {
+          "prompt": "i___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in ice comes just before e, and that makes it sound like s. The e at the end keeps the i long too.",
+          "whyNot": "The letter s in this spot can sound like z, as it does in rise. The letters ss come after a short vowel, as in kiss."
+        },
+        {
+          "prompt": "fan___y",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in fancy comes just before y. The letters e, i and y all make c sound soft, like s.",
+          "whyNot": "The letter s sounds the same, but fancy is spelt with c. The letters ss come after a short vowel, as in messy, not after n."
+        },
+        {
+          "prompt": "___ircle",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "Circle has two c's. The first comes before i, so it sounds like s. The second comes before l, so it is hard, as in cat.",
+          "whyNot": "The letter s would sound the same, but circle is spelt with c. The letters ss never start a word."
+        },
+        {
+          "prompt": "___entre",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The centre is the middle of something. The c comes just before e, and that makes it sound like s.",
+          "whyNot": "The letter s would sound the same, as in send, but centre is spelt with c. The letters ss never start a word."
+        },
+        {
+          "prompt": "fa___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in face comes just before e, and that makes it sound like s. The e at the end keeps the a long too.",
+          "whyNot": "The letter s in this spot can sound like z, as it does in phase. The letters ss come after a short vowel, as in glass."
+        },
+        {
+          "prompt": "spa___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in space comes just before e, so it is soft and sounds like s. Space rhymes with face, and both end in ace.",
+          "whyNot": "The letter s here would not match the pattern in face and place. The letters ss come after a short vowel, as in mess."
+        },
+        {
+          "prompt": "dan___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in dance comes just before e, and that makes it sound like s. Many words end in nce, such as prince and fence.",
+          "whyNot": "The letter s sounds the same, but dance is spelt with c. The letters ss do not come after n."
+        },
+        {
+          "prompt": "pla___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in place comes just before e, so it is soft and sounds like s. Place rhymes with face, and both end in ace.",
+          "whyNot": "The letter s in this spot can sound like z, as it does in nose. The letters ss come after a short vowel, as in kiss."
+        },
+        {
+          "prompt": "___ircus",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "Circus has two c's. The first comes before i, so it sounds like s. The second comes before u, so it is hard, as in cup.",
+          "whyNot": "The letter s would sound the same, but circus is spelt with c at the start. The letters ss never start a word."
+        },
+        {
+          "prompt": "bi___ycle",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "Bicycle has two c's. The first comes before y, so it sounds like s. The second comes before l, so it is hard, as in cat.",
+          "whyNot": "The letter s would sound the same, but bicycle is spelt with c. The letters ss come after a short vowel, but this i is long."
+        },
+        {
+          "prompt": "fen___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in fence comes just before e, and that makes it sound like s. Dance and prince have the same nce ending.",
+          "whyNot": "The letter s sounds the same, but fence is spelt with c. The letters ss do not come after n."
+        },
+        {
+          "prompt": "twi___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "Twice means two times. The c comes just before e, so it is soft and sounds like s, just as it does in ice.",
+          "whyNot": "The letter s in this spot can sound like z, as it does in rise. The letters ss come after a short vowel, but this i is long."
+        },
+        {
+          "prompt": "___ereal",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "Cereal is a breakfast food. The c comes just before e, and that makes it sound like s.",
+          "whyNot": "A serial, with s, is a story told in parts, so it is easy to mix them up. The letters ss never start a word."
+        },
+        {
+          "prompt": "lettu___e",
+          "answer": "c",
+          "distractors": ["s", "ss"],
+          "whyRight": "The c in lettuce comes just before e at the end. That makes it soft, so it sounds like s.",
+          "whyNot": "The letter s sounds the same, but lettuce is spelt with c. The letters ss come at the end of words like dress, with no e after them."
+        }
       ]
     },
     {
@@ -78,47 +282,103 @@
       "instruction": "Tap the letters that start the word. Watch out for a silent letter!",
       "hint": "Not quite. Some words start with a silent letter: k in kn, g in gn, w in wr.",
       "questions": [
-        { "prompt": "___ee", "answer": "kn", "distractors": ["gn", "wr"] },
-        { "prompt": "___ock", "answer": "kn", "distractors": ["gn", "wr"] },
+        {
+          "prompt": "___ee",
+          "answer": "kn",
+          "distractors": ["gn", "wr"],
+          "whyRight": "Your knee is where your leg bends. The k is silent, but long ago people said it, and we still write it.",
+          "whyNot": "The letters gn also sound like n, but they start words like gnome. The letters wr sound like r, as in write."
+        },
+        {
+          "prompt": "___ock",
+          "answer": "kn",
+          "distractors": ["gn", "wr"],
+          "whyRight": "You knock on a door. The k at the start is silent now, so you only hear n, but we still write kn.",
+          "whyNot": "The letters gn also sound like n, but they start words like gnat. The letters wr sound like r, as in wrong."
+        },
         {
           "prompt": "___ife",
           "answer": "kn",
-          "distractors": ["n", "gn", "wr"]
+          "distractors": ["n", "gn", "wr"],
+          "whyRight": "A knife is for cutting. The k at the start is silent, so you only hear n, but you must still write it.",
+          "whyNot": "With just n, the silent k is missing. The letters gn start words like gnome. The letters wr sound like r."
         },
         {
           "prompt": "___eel",
           "answer": "kn",
-          "distractors": ["n", "gn", "wr"]
+          "distractors": ["n", "gn", "wr"],
+          "whyRight": "You kneel on your knees, and both words start with the same silent k. Remembering knee helps you to spell kneel.",
+          "whyNot": "With just n, the silent k is missing. The letters gn start words like gnaw. The letters wr sound like r."
         },
         {
           "prompt": "___uckle",
           "answer": "kn",
-          "distractors": ["n", "gn", "wr"]
+          "distractors": ["n", "gn", "wr"],
+          "whyRight": "Your knuckles are the bendy parts of your fingers. The word starts with a silent k, just like knee and knock.",
+          "whyNot": "With just n, the silent k is missing. The letters gn start words like gnat. The letters wr sound like r."
         },
-        { "prompt": "___at", "answer": "gn", "distractors": ["kn", "n", "wr"] },
-        { "prompt": "___aw", "answer": "gn", "distractors": ["kn", "wr"] },
-        { "prompt": "___ome", "answer": "gn", "distractors": ["kn", "wr"] },
+        {
+          "prompt": "___at",
+          "answer": "gn",
+          "distractors": ["kn", "n", "wr"],
+          "whyRight": "A gnat is a tiny flying insect. The g at the start is silent, so you only hear n.",
+          "whyNot": "The letters kn also sound like n, but they start words like knee. With just n, the silent g is missing. The letters wr sound like r."
+        },
+        {
+          "prompt": "___aw",
+          "answer": "gn",
+          "distractors": ["kn", "wr"],
+          "whyRight": "To gnaw is to chew and chew, as a dog does with a bone. The g at the start is silent, so you only hear n.",
+          "whyNot": "The letters kn also sound like n, but they start words like knock. The letters wr sound like r, as in write."
+        },
+        {
+          "prompt": "___ome",
+          "answer": "gn",
+          "distractors": ["kn", "wr"],
+          "whyRight": "A gnome is a little man in stories, with a pointed hat. The g at the start is silent, so you only hear n.",
+          "whyNot": "The letters kn also sound like n, but they start words like knife. The letters wr sound like r, as in wrist."
+        },
         {
           "prompt": "___ong",
           "answer": "wr",
-          "distractors": ["r", "kn", "gn"]
+          "distractors": ["r", "kn", "gn"],
+          "whyRight": "Wrong is the opposite of right. The w at the start is silent, so you only hear r, but we still write wr.",
+          "whyNot": "With just r, the silent w is missing. The letters kn and gn both sound like n, not r."
         },
-        { "prompt": "___ist", "answer": "wr", "distractors": ["r", "n", "kn"] },
-        { "prompt": "___en", "answer": "wr", "distractors": ["r", "n", "kn"] },
+        {
+          "prompt": "___ist",
+          "answer": "wr",
+          "distractors": ["r", "n", "kn"],
+          "whyRight": "Your wrist joins your hand to your arm. The w at the start is silent, so you only hear r.",
+          "whyNot": "With just r, the silent w is missing. The letter n makes a different sound, and the letters kn sound like n too."
+        },
+        {
+          "prompt": "___en",
+          "answer": "wr",
+          "distractors": ["r", "n", "kn"],
+          "whyRight": "A wren is a small brown bird. The w at the start is silent, so you only hear r.",
+          "whyNot": "With just r, the silent w is missing. The letter n makes a different sound, and the letters kn sound like n too."
+        },
         {
           "prompt": "___itten",
           "answer": "wr",
-          "distractors": ["r", "n", "kn"]
+          "distractors": ["r", "n", "kn"],
+          "whyRight": "Written comes from the word write, so both start with the same silent w. You only hear r.",
+          "whyNot": "With just r, the silent w is missing. The letter n makes a different sound, and the letters kn sound like n too."
         },
         {
           "prompt": "___iting",
           "answer": "wr",
-          "distractors": ["r", "kn", "gn"]
+          "distractors": ["r", "kn", "gn"],
+          "whyRight": "Writing comes from the word write, so both start with the same silent w. You only hear r.",
+          "whyNot": "With just r, the silent w is missing. The letters kn and gn both sound like n, not r."
         },
         {
           "prompt": "___iggle",
           "answer": "wr",
-          "distractors": ["r", "kn", "gn"]
+          "distractors": ["r", "kn", "gn"],
+          "whyRight": "To wriggle is to twist about like a worm. The w at the start is silent, so you only hear r.",
+          "whyNot": "With just r, the silent w is missing. The letters kn and gn both sound like n, not r."
         }
       ]
     },
@@ -138,78 +398,114 @@
         {
           "prompt": "tab__",
           "answer": "le",
-          "distractors": ["el", "al", "il"]
+          "distractors": ["el", "al", "il"],
+          "whyRight": "Table ends in le. This is the most common way to spell the l sound at the end of a word, and it often comes after a tall letter like b.",
+          "whyNot": "The ending el is in words like camel. The ending al is in words like metal. The ending il is in words like pencil."
         },
-        { "prompt": "app__", "answer": "le", "distractors": ["el", "il"] },
+        {
+          "prompt": "app__",
+          "answer": "le",
+          "distractors": ["el", "il"],
+          "whyRight": "Apple ends in le, the most common spelling for this ending. It often comes after letters with a stick or a tail, like p.",
+          "whyNot": "The ending el is in words like tunnel. The ending il is in words like fossil. They sound alike, but apple does not use them."
+        },
         {
           "prompt": "litt__",
           "answer": "le",
-          "distractors": ["el", "al", "il"]
+          "distractors": ["el", "al", "il"],
+          "whyRight": "Little ends in le, the most common spelling for this ending. It often comes after a tall letter like t.",
+          "whyNot": "The ending el is in words like towel. The ending al is in words like animal. The ending il is in words like nostril."
         },
         {
           "prompt": "midd__",
           "answer": "le",
-          "distractors": ["el", "al", "il"]
+          "distractors": ["el", "al", "il"],
+          "whyRight": "Middle ends in le, the most common spelling for this ending. It often comes after a tall letter like d.",
+          "whyNot": "The ending el is in words like travel. The ending al is in words like hospital. The ending il is in words like pencil."
         },
         {
           "prompt": "cam__",
           "answer": "el",
-          "distractors": ["le", "al", "il"]
+          "distractors": ["le", "al", "il"],
+          "whyRight": "Camel ends in el. We often use el after letters with no stick and no tail, like m.",
+          "whyNot": "The ending le is in words like table. The ending al is in words like metal. The ending il is in words like fossil."
         },
         {
           "prompt": "tunn__",
           "answer": "el",
-          "distractors": ["le", "al", "il"]
+          "distractors": ["le", "al", "il"],
+          "whyRight": "Tunnel ends in el. We often use el after letters with no stick and no tail, like n.",
+          "whyNot": "The ending le is in words like little. The ending al is in words like animal. The ending il is in words like nostril."
         },
         {
           "prompt": "squirr__",
           "answer": "el",
-          "distractors": ["le", "al", "il"]
+          "distractors": ["le", "al", "il"],
+          "whyRight": "Squirrel ends in el. We often use el after letters with no stick and no tail, like r.",
+          "whyNot": "The ending le is in words like apple. The ending al is in words like hospital. The ending il is in words like pencil."
         },
         {
           "prompt": "tow__",
           "answer": "el",
-          "distractors": ["le", "al", "il"]
+          "distractors": ["le", "al", "il"],
+          "whyRight": "Towel ends in el. We often use el after letters with no stick and no tail, like w.",
+          "whyNot": "The ending le is in words like middle. The ending al is in words like metal. The ending il is in words like fossil."
         },
         {
           "prompt": "trav__",
           "answer": "el",
-          "distractors": ["le", "al", "il"]
+          "distractors": ["le", "al", "il"],
+          "whyRight": "Travel ends in el. We often use el after letters with no stick and no tail, like v.",
+          "whyNot": "The ending le is in words like table. The ending al is in words like animal. The ending il is in words like nostril."
         },
         {
           "prompt": "tins__",
           "answer": "el",
-          "distractors": ["le", "al", "il"]
+          "distractors": ["le", "al", "il"],
+          "whyRight": "Tinsel ends in el. We often use el after letters with no stick and no tail, like s.",
+          "whyNot": "The ending le is in words like little. The ending al is in words like hospital. The ending il is in words like pencil."
         },
         {
           "prompt": "met__",
           "answer": "al",
-          "distractors": ["le", "el", "il"]
+          "distractors": ["le", "el", "il"],
+          "whyRight": "Metal ends in al. Not many naming words end this way, so it helps to learn metal, hospital, animal and pedal together.",
+          "whyNot": "The ending le is in words like little. The ending el is in words like camel. The ending il is in words like pencil."
         },
         {
           "prompt": "hospit__",
           "answer": "al",
-          "distractors": ["le", "el", "il"]
+          "distractors": ["le", "el", "il"],
+          "whyRight": "Hospital ends in al. Not many naming words end this way, so it helps to learn hospital, metal, animal and pedal together.",
+          "whyNot": "The ending le is in words like middle. The ending el is in words like towel. The ending il is in words like fossil."
         },
         {
           "prompt": "anim__",
           "answer": "al",
-          "distractors": ["le", "el", "il"]
+          "distractors": ["le", "el", "il"],
+          "whyRight": "Animal ends in al. Not many naming words end this way, so it helps to learn animal, metal, hospital and pedal together.",
+          "whyNot": "The ending le is in words like apple. The ending el is in words like tunnel. The ending il is in words like nostril."
         },
         {
           "prompt": "penc__",
           "answer": "il",
-          "distractors": ["le", "el", "al"]
+          "distractors": ["le", "el", "al"],
+          "whyRight": "Pencil ends in il. Only a few words do this, so it helps to learn pencil, fossil and nostril as a little group.",
+          "whyNot": "The ending le is in words like table. The ending el is in words like tinsel. The ending al is in words like metal."
         },
         {
           "prompt": "foss__",
           "answer": "il",
-          "distractors": ["le", "el", "al"]
+          "distractors": ["le", "el", "al"],
+          "whyRight": "Fossil ends in il. Only a few words do this, so it helps to learn fossil, pencil and nostril as a little group.",
+          "whyNot": "The ending le is in words like middle. The ending el is in words like squirrel. The ending al is in words like animal."
         },
         {
           "prompt": "nostr__",
           "answer": "il",
-          "distractors": ["le", "el", "al"]
+          "distractors": ["le", "el", "al"],
+          "whyRight": "Nostril ends in il. Only a few words do this, so it helps to learn nostril, pencil and fossil as a little group.",
+          "whyNot": "The ending le is in words like little. The ending el is in words like travel. The ending al is in words like hospital."
         }
       ]
     },
@@ -229,82 +525,114 @@
         {
           "prompt": "baby + es",
           "answer": "babies",
-          "distractors": ["babys", "babyes", "babeys"]
+          "distractors": ["babys", "babyes", "babeys"],
+          "whyRight": "In baby, the y comes after the consonant b. So the y changes to i, and then we add es.",
+          "whyNot": "Babys has not changed the y and has no e. Babyes still has its y. Babeys has an e where the i should be and has kept the y."
         },
         {
           "prompt": "fly + es",
           "answer": "flies",
-          "distractors": ["flys", "flyes", "fleis"]
+          "distractors": ["flys", "flyes", "fleis"],
+          "whyRight": "In fly, the y comes after the consonant l. So the y changes to i, and then we add es.",
+          "whyNot": "Flys has not changed the y and has no e. Flyes still has its y. Fleis has the e and the i the wrong way round."
         },
         {
           "prompt": "cry + es",
           "answer": "cries",
-          "distractors": ["crys", "cryes", "creis"]
+          "distractors": ["crys", "cryes", "creis"],
+          "whyRight": "In cry, the y comes after the consonant r. So the y changes to i, and then we add es.",
+          "whyNot": "Crys has not changed the y and has no e. Cryes still has its y. Creis has the e and the i the wrong way round."
         },
         {
           "prompt": "lady + es",
           "answer": "ladies",
-          "distractors": ["ladys", "ladyes", "ladeis"]
+          "distractors": ["ladys", "ladyes", "ladeis"],
+          "whyRight": "In lady, the y comes after the consonant d. So the y changes to i, and then we add es.",
+          "whyNot": "Ladys has not changed the y and has no e. Ladyes still has its y. Ladeis has the e and the i the wrong way round."
         },
         {
           "prompt": "spy + es",
           "answer": "spies",
-          "distractors": ["spys", "spyes", "speis"]
+          "distractors": ["spys", "spyes", "speis"],
+          "whyRight": "In spy, the y comes after the consonant p. So the y changes to i, and then we add es.",
+          "whyNot": "Spys has not changed the y and has no e. Spyes still has its y. Speis has the e and the i the wrong way round."
         },
         {
           "prompt": "party + es",
           "answer": "parties",
-          "distractors": ["partys", "partyes", "partis"]
+          "distractors": ["partys", "partyes", "partis"],
+          "whyRight": "In party, the y comes after the consonant t. So the y changes to i, and then we add es.",
+          "whyNot": "Partys has not changed the y and has no e. Partyes still has its y. Partis has the i but is missing the e."
         },
         {
           "prompt": "try + ed",
           "answer": "tried",
-          "distractors": ["tryed", "trid", "treid"]
+          "distractors": ["tryed", "trid", "treid"],
+          "whyRight": "In try, the y comes after the consonant r. So the y changes to i, and then we add ed.",
+          "whyNot": "Tryed still has its y. Trid has the i but is missing the e. Treid has the e and the i the wrong way round."
         },
         {
           "prompt": "copy + ed",
           "answer": "copied",
-          "distractors": ["copyed", "copid", "coppied"]
+          "distractors": ["copyed", "copid", "coppied"],
+          "whyRight": "In copy, the y comes after the consonant p. So the y changes to i, and then we add ed.",
+          "whyNot": "Copyed still has its y. Copid is missing the e. Coppied has an extra p, but copy only has one."
         },
         {
           "prompt": "carry + ed",
           "answer": "carried",
-          "distractors": ["carryed", "caried", "carred"]
+          "distractors": ["carryed", "caried", "carred"],
+          "whyRight": "In carry, the y comes after the consonant r. So the y changes to i, and then we add ed.",
+          "whyNot": "Carryed still has its y. Caried has lost one r. Carred has lost the i."
         },
         {
           "prompt": "reply + ed",
           "answer": "replied",
-          "distractors": ["replyed", "replid", "repleid"]
+          "distractors": ["replyed", "replid", "repleid"],
+          "whyRight": "In reply, the y comes after the consonant l. So the y changes to i, and then we add ed.",
+          "whyNot": "Replyed still has its y. Replid is missing the e. Repleid has the e and the i the wrong way round."
         },
         {
           "prompt": "happy + er",
           "answer": "happier",
-          "distractors": ["happyer", "happer", "hapier"]
+          "distractors": ["happyer", "happer", "hapier"],
+          "whyRight": "In happy, the y comes after the consonant p. So the y changes to i, and then we add er.",
+          "whyNot": "Happyer still has its y. Happer has lost the i. Hapier has lost one p."
         },
         {
           "prompt": "funny + est",
           "answer": "funniest",
-          "distractors": ["funnyest", "funiest", "funneyest"]
+          "distractors": ["funnyest", "funiest", "funneyest"],
+          "whyRight": "In funny, the y comes after the consonant n. So the y changes to i, and then we add est.",
+          "whyNot": "Funnyest still has its y. Funiest has lost one n. Funneyest has added an e and kept the y."
         },
         {
           "prompt": "easy + est",
           "answer": "easiest",
-          "distractors": ["easyest", "easist", "eazyest"]
+          "distractors": ["easyest", "easist", "eazyest"],
+          "whyRight": "In easy, the y comes after the consonant s. So the y changes to i, and then we add est.",
+          "whyNot": "Easyest still has its y. Easist is missing the e from est. Eazyest has a z and has kept the y, but easy is spelt with s."
         },
         {
           "prompt": "copy + ing",
           "answer": "copying",
-          "distractors": ["copiing", "copyng", "coppying"]
+          "distractors": ["copiing", "copyng", "coppying"],
+          "whyRight": "The ending ing already starts with i. The y stays in copying, so that we don't get two i's together.",
+          "whyNot": "Copiing has two i's together. Copyng is missing the i from ing. Coppying has an extra p, but copy only has one."
         },
         {
           "prompt": "cry + ing",
           "answer": "crying",
-          "distractors": ["criing", "cryng", "criying"]
+          "distractors": ["criing", "cryng", "criying"],
+          "whyRight": "The ending ing already starts with i. The y stays in crying, so that we don't get two i's together.",
+          "whyNot": "Criing has two i's together. Cryng is missing the i from ing. Criying has an extra i before the y."
         },
         {
           "prompt": "worry + ing",
           "answer": "worrying",
-          "distractors": ["worriing", "worying", "worrieing"]
+          "distractors": ["worriing", "worying", "worrieing"],
+          "whyRight": "The ending ing already starts with i. The y stays in worrying, so that we don't get two i's together.",
+          "whyNot": "Worriing has two i's together. Worying has lost one r. Worrieing has changed the y to ie, but the y should stay."
         }
       ]
     },
@@ -324,82 +652,114 @@
         {
           "prompt": "hike + ing",
           "answer": "hiking",
-          "distractors": ["hikeing", "hikking", "hikin"]
+          "distractors": ["hikeing", "hikking", "hikin"],
+          "whyRight": "Hike ends in e, and ing starts with a vowel. So we drop the e and then add ing.",
+          "whyNot": "Hikeing still has the e. Hikking has a double k that it does not need. Hikin is missing the g at the end."
         },
         {
           "prompt": "smile + ing",
           "answer": "smiling",
-          "distractors": ["smileing", "smilling", "smilin"]
+          "distractors": ["smileing", "smilling", "smilin"],
+          "whyRight": "Smile ends in e, and ing starts with a vowel. So we drop the e and then add ing.",
+          "whyNot": "Smileing still has the e. Smilling has a double l that would make the i short. Smilin is missing the g at the end."
         },
         {
           "prompt": "write + ing",
           "answer": "writing",
-          "distractors": ["writeing", "writting", "writin"]
+          "distractors": ["writeing", "writting", "writin"],
+          "whyRight": "Write ends in e, and ing starts with a vowel. So we drop the e and then add ing.",
+          "whyNot": "Writeing still has the e. Writting has a double t that would make the i short, as in written. Writin is missing the g at the end."
         },
         {
           "prompt": "come + ing",
           "answer": "coming",
-          "distractors": ["comeing", "comming", "comin"]
+          "distractors": ["comeing", "comming", "comin"],
+          "whyRight": "Come ends in e, and ing starts with a vowel. So we drop the e and then add ing.",
+          "whyNot": "Comeing still has the e. Comming has a double m that it does not need. Comin is missing the g at the end."
         },
         {
           "prompt": "hope + ed",
           "answer": "hoped",
-          "distractors": ["hopeed", "hopped", "hopd"]
+          "distractors": ["hopeed", "hopped", "hopd"],
+          "whyRight": "Hope ends in e, and ed starts with a vowel. So we drop the e and then add ed.",
+          "whyNot": "Hopeed has two e's together. Hopped is a real word, but it comes from hop, like a rabbit. Hopd has no e at all."
         },
         {
           "prompt": "dance + ed",
           "answer": "danced",
-          "distractors": ["danceed", "dancd", "dansed"]
+          "distractors": ["danceed", "dancd", "dansed"],
+          "whyRight": "Dance ends in e, and ed starts with a vowel. So we drop the e and then add ed. The c still sounds like s.",
+          "whyNot": "Danceed has two e's together. Dancd has no e at all. Dansed has s, but dance is spelt with c."
         },
         {
           "prompt": "like + ed",
           "answer": "liked",
-          "distractors": ["likeed", "likked", "likd"]
+          "distractors": ["likeed", "likked", "likd"],
+          "whyRight": "Like ends in e, and ed starts with a vowel. So we drop the e and then add ed.",
+          "whyNot": "Likeed has two e's together. Likked has a double k that it does not need. Likd has no e at all."
         },
         {
           "prompt": "nice + er",
           "answer": "nicer",
-          "distractors": ["niceer", "nicr", "niccer"]
+          "distractors": ["niceer", "nicr", "niccer"],
+          "whyRight": "Nice ends in e, and er starts with a vowel. So we drop the e and then add er.",
+          "whyNot": "Niceer has two e's together. Nicr has no e at all. Niccer has a double c that it does not need."
         },
         {
           "prompt": "wide + er",
           "answer": "wider",
-          "distractors": ["wideer", "widder", "widr"]
+          "distractors": ["wideer", "widder", "widr"],
+          "whyRight": "Wide ends in e, and er starts with a vowel. So we drop the e and then add er.",
+          "whyNot": "Wideer has two e's together. Widder has a double d that would make the i short. Widr has no e at all."
         },
         {
           "prompt": "bake + er",
           "answer": "baker",
-          "distractors": ["bakeer", "bakker", "bakr"]
+          "distractors": ["bakeer", "bakker", "bakr"],
+          "whyRight": "Bake ends in e, and er starts with a vowel. So we drop the e and then add er. A baker is somebody who bakes.",
+          "whyNot": "Bakeer has two e's together. Bakker has a double k that it does not need. Bakr has no e at all."
         },
         {
           "prompt": "ride + er",
           "answer": "rider",
-          "distractors": ["rideer", "ridder", "ridr"]
+          "distractors": ["rideer", "ridder", "ridr"],
+          "whyRight": "Ride ends in e, and er starts with a vowel. So we drop the e and then add er. A rider is somebody who rides.",
+          "whyNot": "Rideer has two e's together. Ridder has a double d that would make the i short. Ridr has no e at all."
         },
         {
           "prompt": "late + est",
           "answer": "latest",
-          "distractors": ["lateest", "lattest", "latst"]
+          "distractors": ["lateest", "lattest", "latst"],
+          "whyRight": "Late ends in e, and est starts with a vowel. So we drop the e and then add est.",
+          "whyNot": "Lateest has two e's together. Lattest has a double t that would make the a short. Latst has no e at all."
         },
         {
           "prompt": "safe + est",
           "answer": "safest",
-          "distractors": ["safeest", "saffest", "safst"]
+          "distractors": ["safeest", "saffest", "safst"],
+          "whyRight": "Safe ends in e, and est starts with a vowel. So we drop the e and then add est.",
+          "whyNot": "Safeest has two e's together. Saffest has a double f that would make the a short. Safst has no e at all."
         },
         {
           "prompt": "shine + y",
           "answer": "shiny",
-          "distractors": ["shiney", "shineey", "shinie"]
+          "distractors": ["shiney", "shineey", "shinie"],
+          "whyRight": "Shine ends in e, and the ending y works like a vowel. So we drop the e and then add y.",
+          "whyNot": "Shiney still has the e. Shineey has an extra e as well. Shinie has ie at the end, but we need y."
         },
         {
           "prompt": "ice + y",
           "answer": "icy",
-          "distractors": ["icey", "iccy", "icie"]
+          "distractors": ["icey", "iccy", "icie"],
+          "whyRight": "Ice ends in e, and the ending y works like a vowel. So we drop the e and then add y.",
+          "whyNot": "Icey still has the e. Iccy has a double c that it does not need. Icie has ie at the end, but we need y."
         },
         {
           "prompt": "wave + y",
           "answer": "wavy",
-          "distractors": ["wavey", "wavvy", "wavie"]
+          "distractors": ["wavey", "wavvy", "wavie"],
+          "whyRight": "Wave ends in e, and the ending y works like a vowel. So we drop the e and then add y.",
+          "whyNot": "Wavey still has the e. Wavvy has a double v that it does not need. Wavie has ie at the end, but we need y."
         }
       ]
     },
@@ -419,82 +779,114 @@
         {
           "prompt": "pat + ing",
           "answer": "patting",
-          "distractors": ["pating", "pattin", "patteing"]
+          "distractors": ["pating", "pattin", "patteing"],
+          "whyRight": "Pat has a short a and one consonant after it. We double the t before ing, and that keeps the a short.",
+          "whyNot": "Pating has only one t, so it looks as if it rhymes with skating. Pattin is missing the g. Patteing has an extra e."
         },
         {
           "prompt": "hop + ing",
           "answer": "hopping",
-          "distractors": ["hoping", "hopin", "hopeing"]
+          "distractors": ["hoping", "hopin", "hopeing"],
+          "whyRight": "Hop has a short o and one consonant after it. We double the p before ing, and that keeps the o short.",
+          "whyNot": "Hoping is a real word, but it comes from hope. Hopin has one p and no g. Hopeing has one p and an extra e."
         },
         {
           "prompt": "swim + ing",
           "answer": "swimming",
-          "distractors": ["swiming", "swimmin", "swimmeing"]
+          "distractors": ["swiming", "swimmin", "swimmeing"],
+          "whyRight": "Swim has a short i and one consonant after it. We double the m before ing, and that keeps the i short.",
+          "whyNot": "Swiming has only one m, so the i looks long. Swimmin is missing the g. Swimmeing has an extra e."
         },
         {
           "prompt": "drop + ing",
           "answer": "dropping",
-          "distractors": ["droping", "droppin", "droppeing"]
+          "distractors": ["droping", "droppin", "droppeing"],
+          "whyRight": "Drop has a short o and one consonant after it. We double the p before ing, and that keeps the o short.",
+          "whyNot": "Droping has only one p, so the o looks long. Droppin is missing the g. Droppeing has an extra e."
         },
         {
           "prompt": "dig + ing",
           "answer": "digging",
-          "distractors": ["diging", "diggin", "diggeing"]
+          "distractors": ["diging", "diggin", "diggeing"],
+          "whyRight": "Dig has a short i and one consonant after it. We double the g before ing, and that keeps the i short.",
+          "whyNot": "Diging has only one g in the middle, so the i looks long. Diggin is missing the g at the end. Diggeing has an extra e."
         },
         {
           "prompt": "hum + ed",
           "answer": "hummed",
-          "distractors": ["humed", "hummd", "humd"]
+          "distractors": ["humed", "hummd", "humd"],
+          "whyRight": "Hum has a short u and one consonant after it. We double the m before ed, and that keeps the u short.",
+          "whyNot": "Humed has only one m, so the u looks long. Hummd is missing the e. Humd has only one m and no e."
         },
         {
           "prompt": "stop + ed",
           "answer": "stopped",
-          "distractors": ["stoped", "stopd", "stoppd"]
+          "distractors": ["stoped", "stopd", "stoppd"],
+          "whyRight": "Stop has a short o and one consonant after it. We double the p before ed, and that keeps the o short.",
+          "whyNot": "Stoped has only one p, so the o looks long. Stopd has only one p and no e. Stoppd is missing the e."
         },
         {
           "prompt": "clap + ed",
           "answer": "clapped",
-          "distractors": ["claped", "clapd", "clappd"]
+          "distractors": ["claped", "clapd", "clappd"],
+          "whyRight": "Clap has a short a and one consonant after it. We double the p before ed, and that keeps the a short.",
+          "whyNot": "Claped has only one p, so it looks as if it rhymes with taped. Clapd has only one p and no e. Clappd is missing the e."
         },
         {
           "prompt": "skip + ed",
           "answer": "skipped",
-          "distractors": ["skiped", "skipd", "skippd"]
+          "distractors": ["skiped", "skipd", "skippd"],
+          "whyRight": "Skip has a short i and one consonant after it. We double the p before ed, and that keeps the i short.",
+          "whyNot": "Skiped has only one p, so it looks as if it rhymes with wiped. Skipd has only one p and no e. Skippd is missing the e."
         },
         {
           "prompt": "sad + er",
           "answer": "sadder",
-          "distractors": ["sader", "saddr", "saddar"]
+          "distractors": ["sader", "saddr", "saddar"],
+          "whyRight": "Sad has a short a and one consonant after it. We double the d before er, and that keeps the a short.",
+          "whyNot": "Sader has only one d, so the a looks long. Saddr is missing the e. Saddar has a where the e should be."
         },
         {
           "prompt": "hot + er",
           "answer": "hotter",
-          "distractors": ["hoter", "hottr", "hottar"]
+          "distractors": ["hoter", "hottr", "hottar"],
+          "whyRight": "Hot has a short o and one consonant after it. We double the t before er, and that keeps the o short.",
+          "whyNot": "Hoter has only one t, so the o looks long. Hottr is missing the e. Hottar has a where the e should be."
         },
         {
           "prompt": "big + est",
           "answer": "biggest",
-          "distractors": ["bigest", "biggst", "biggist"]
+          "distractors": ["bigest", "biggst", "biggist"],
+          "whyRight": "Big has a short i and one consonant after it. We double the g before est, and that keeps the i short.",
+          "whyNot": "Bigest has only one g, so the i looks long. Biggst is missing the e. Biggist has i where the e should be."
         },
         {
           "prompt": "wet + est",
           "answer": "wettest",
-          "distractors": ["wetest", "wettist", "wettst"]
+          "distractors": ["wetest", "wettist", "wettst"],
+          "whyRight": "Wet has a short e and one consonant after it. We double the t before est, and that keeps the e short.",
+          "whyNot": "Wetest has only one t, so the first e looks long. Wettist has i where the second e should be. Wettst is missing the second e."
         },
         {
           "prompt": "run + y",
           "answer": "runny",
-          "distractors": ["runy", "runney", "runnie"]
+          "distractors": ["runy", "runney", "runnie"],
+          "whyRight": "Run has a short u and one consonant after it. We double the n before y, and that keeps the u short.",
+          "whyNot": "Runy has only one n, so the u looks long. Runney has an extra e. Runnie has ie at the end, but we need y."
         },
         {
           "prompt": "fun + y",
           "answer": "funny",
-          "distractors": ["funy", "funney", "funnie"]
+          "distractors": ["funy", "funney", "funnie"],
+          "whyRight": "Fun has a short u and one consonant after it. We double the n before y, and that keeps the u short.",
+          "whyNot": "Funy has only one n, so the u looks long. Funney has an extra e. Funnie has ie at the end, but we need y."
         },
         {
           "prompt": "sun + y",
           "answer": "sunny",
-          "distractors": ["suny", "sunney", "sunnie"]
+          "distractors": ["suny", "sunney", "sunnie"],
+          "whyRight": "Sun has a short u and one consonant after it. We double the n before y, and that keeps the u short.",
+          "whyNot": "Suny has only one n, so the u looks long. Sunney has an extra e. Sunnie has ie at the end, but we need y."
         }
       ]
     },
@@ -514,87 +906,121 @@
         {
           "prompt": "care|ful",
           "answer": "careful",
-          "distractors": ["carefull", "carful", "carefel"]
+          "distractors": ["carefull", "carful", "carefel"],
+          "whyRight": "The ending ful means full of, but it has only one l. Care keeps its e, because ful starts with a consonant.",
+          "whyNot": "Carefull has two l's, like the word full. Carful has lost the e from care. Carefel has fel where ful should be."
         },
         {
           "prompt": "help|ful",
           "answer": "helpful",
-          "distractors": ["helpfull", "helpfel", "helpfoll"]
+          "distractors": ["helpfull", "helpfel", "helpfoll"],
+          "whyRight": "The ending ful means full of, but it has only one l. Helpful means full of help.",
+          "whyNot": "Helpfull has two l's, like the word full. Helpfel has e where the u should be. Helpfoll has o in place of u, and an extra l."
         },
         {
           "prompt": "play|ful",
           "answer": "playful",
-          "distractors": ["playfull", "plaiful", "playfel"]
+          "distractors": ["playfull", "plaiful", "playfel"],
+          "whyRight": "The ending ful means full of, but it has only one l. The y in play comes after a vowel, so it stays.",
+          "whyNot": "Playfull has two l's, like the word full. Plaiful has changed the y to i, but it should stay. Playfel has e where the u should be."
         },
         {
           "prompt": "enjoy|ment",
           "answer": "enjoyment",
-          "distractors": ["enjoymint", "enjoiment", "enjoyement"]
+          "distractors": ["enjoymint", "enjoiment", "enjoyement"],
+          "whyRight": "We add ment to the end of enjoy. The y comes after the vowel o, so it stays the same.",
+          "whyNot": "Enjoymint has mint, like the sweet, but the ending is ment. Enjoiment has changed the y to i. Enjoyement has an extra e."
         },
         {
           "prompt": "pay|ment",
           "answer": "payment",
-          "distractors": ["paymint", "paiment", "paymant"]
+          "distractors": ["paymint", "paiment", "paymant"],
+          "whyRight": "We add ment to the end of pay. The y comes after the vowel a, so it stays the same.",
+          "whyNot": "Paymint has mint, like the sweet, but the ending is ment. Paiment has changed the y to i. Paymant has a where the e should be."
         },
         {
           "prompt": "merry|ment",
           "answer": "merriment",
-          "distractors": ["merryment", "merriement", "merement"]
+          "distractors": ["merryment", "merriement", "merement"],
+          "whyRight": "In merry, the y comes after the consonant r. So the y changes to i, and then we add ment.",
+          "whyNot": "Merryment still has its y. Merriement has an extra e after the i. Merement has lost one r and the i."
         },
         {
           "prompt": "sad|ness",
           "answer": "sadness",
-          "distractors": ["sadnes", "saddness", "sadniss"]
+          "distractors": ["sadnes", "saddness", "sadniss"],
+          "whyRight": "The ending ness turns a describing word into a naming word. We just add it to sad, and ness always ends in ss.",
+          "whyNot": "Sadnes has only one s at the end. Saddness has a double d that it does not need. Sadniss has i where the e should be."
         },
         {
           "prompt": "dark|ness",
           "answer": "darkness",
-          "distractors": ["darknes", "darkniss", "darkeness"]
+          "distractors": ["darknes", "darkniss", "darkeness"],
+          "whyRight": "The ending ness turns a describing word into a naming word. We just add it to dark, and ness always ends in ss.",
+          "whyNot": "Darknes has only one s at the end. Darkniss has i where the e should be. Darkeness has an extra e in the middle."
         },
         {
           "prompt": "ill|ness",
           "answer": "illness",
-          "distractors": ["ilness", "illnes", "illniss"]
+          "distractors": ["ilness", "illnes", "illniss"],
+          "whyRight": "We just add ness to the end of ill. Ill keeps both of its l's, and ness always ends in ss.",
+          "whyNot": "Ilness has lost one l. Illnes has only one s at the end. Illniss has i where the e should be."
         },
         {
           "prompt": "happy|ness",
           "answer": "happiness",
-          "distractors": ["happyness", "hapiness", "happines"]
+          "distractors": ["happyness", "hapiness", "happines"],
+          "whyRight": "In happy, the y comes after the consonant p. So the y changes to i, and then we add ness.",
+          "whyNot": "Happyness still has its y. Hapiness has lost one p. Happines has only one s at the end."
         },
         {
           "prompt": "hope|less",
           "answer": "hopeless",
-          "distractors": ["hopeles", "hoples", "hopeliss"]
+          "distractors": ["hopeles", "hoples", "hopeliss"],
+          "whyRight": "The ending less means without, so hopeless means without hope. Hope keeps its e, because less starts with a consonant.",
+          "whyNot": "Hopeles has only one s at the end. Hoples has lost the e from hope, and an s. Hopeliss has i where the e should be."
         },
         {
           "prompt": "home|less",
           "answer": "homeless",
-          "distractors": ["homeles", "homless", "homeliss"]
+          "distractors": ["homeles", "homless", "homeliss"],
+          "whyRight": "The ending less means without, so homeless means without a home. Home keeps its e, because less starts with a consonant.",
+          "whyNot": "Homeles has only one s at the end. Homless has lost the e from home. Homeliss has i where the second e should be."
         },
         {
           "prompt": "penny|less",
           "answer": "penniless",
-          "distractors": ["pennyless", "peniless", "pennieless"]
+          "distractors": ["pennyless", "peniless", "pennieless"],
+          "whyRight": "The ending less means without. In penny, the y comes after the consonant n, so the y changes to i first.",
+          "whyNot": "Pennyless still has its y. Peniless has lost one n. Pennieless has an extra e after the i."
         },
         {
           "prompt": "bad|ly",
           "answer": "badly",
-          "distractors": ["badley", "baddly", "badlee"]
+          "distractors": ["badley", "baddly", "badlee"],
+          "whyRight": "The ending ly tells you how something is done. We just add it to bad, and nothing else changes.",
+          "whyNot": "Badley has an extra e. Baddly has a double d that it does not need. Badlee ends in ee, but the ending is ly."
         },
         {
           "prompt": "kind|ly",
           "answer": "kindly",
-          "distractors": ["kindley", "kindlee", "kindely"]
+          "distractors": ["kindley", "kindlee", "kindely"],
+          "whyRight": "The ending ly tells you how something is done. We just add it to kind, and nothing else changes.",
+          "whyNot": "Kindley has an extra e. Kindlee ends in ee, but the ending is ly. Kindely has an extra e in the middle."
         },
         {
           "prompt": "quick|ly",
           "answer": "quickly",
-          "distractors": ["quickley", "quikly", "quicklee"]
+          "distractors": ["quickley", "quikly", "quicklee"],
+          "whyRight": "The ending ly tells you how something is done. We just add it to quick, and nothing else changes.",
+          "whyNot": "Quickley has an extra e. Quikly has lost the c from quick. Quicklee ends in ee, but the ending is ly."
         },
         {
           "prompt": "happy|ly",
           "answer": "happily",
-          "distractors": ["happyly", "hapily", "happilly"]
+          "distractors": ["happyly", "hapily", "happilly"],
+          "whyRight": "In happy, the y comes after the consonant p. So the y changes to i, and then we add ly.",
+          "whyNot": "Happyly still has its first y. Hapily has lost one p. Happilly has an extra l."
         }
       ]
     },
@@ -614,82 +1040,114 @@
         {
           "prompt": "do not",
           "answer": "don't",
-          "distractors": ["dont", "do'nt", "don,t"]
+          "distractors": ["dont", "do'nt", "don,t"],
+          "whyRight": "The apostrophe goes where a letter is missing. In don't, the o from not is gone, so it sits between the n and the t.",
+          "whyNot": "Dont has no apostrophe. In do'nt it is in the wrong place, because no letter is missing there. In don,t there is a comma instead."
         },
         {
           "prompt": "cannot",
           "answer": "can't",
-          "distractors": ["cant", "ca'nt", "can,t"]
+          "distractors": ["cant", "ca'nt", "can,t"],
+          "whyRight": "The apostrophe goes where letters are missing. Cannot loses an n and an o, so the apostrophe sits just before the t.",
+          "whyNot": "Cant has no apostrophe. In ca'nt it is on the wrong side of the n. In can,t there is a comma instead."
         },
         {
           "prompt": "did not",
           "answer": "didn't",
-          "distractors": ["didnt", "did'nt", "didn,t"]
+          "distractors": ["didnt", "did'nt", "didn,t"],
+          "whyRight": "The apostrophe goes where a letter is missing. In didn't, the o from not is gone, so it sits between the n and the t.",
+          "whyNot": "Didnt has no apostrophe. In did'nt it is in the wrong place, because no letter is missing there. In didn,t there is a comma instead."
         },
         {
           "prompt": "has not",
           "answer": "hasn't",
-          "distractors": ["hasnt", "has'nt", "hasn,t"]
+          "distractors": ["hasnt", "has'nt", "hasn,t"],
+          "whyRight": "The apostrophe goes where a letter is missing. In hasn't, the o from not is gone, so it sits between the n and the t.",
+          "whyNot": "Hasnt has no apostrophe. In has'nt it is in the wrong place, because no letter is missing there. In hasn,t there is a comma instead."
         },
         {
           "prompt": "is not",
           "answer": "isn't",
-          "distractors": ["isnt", "is'nt", "isn,t"]
+          "distractors": ["isnt", "is'nt", "isn,t"],
+          "whyRight": "The apostrophe goes where a letter is missing. In isn't, the o from not is gone, so it sits between the n and the t.",
+          "whyNot": "Isnt has no apostrophe. In is'nt it is in the wrong place, because no letter is missing there. In isn,t there is a comma instead."
         },
         {
           "prompt": "could not",
           "answer": "couldn't",
-          "distractors": ["couldnt", "could'nt", "couldn,t"]
+          "distractors": ["couldnt", "could'nt", "couldn,t"],
+          "whyRight": "The apostrophe goes where a letter is missing. In couldn't, the o from not is gone, so it sits between the n and the t.",
+          "whyNot": "Couldnt has no apostrophe. In could'nt it is in the wrong place, because no letter is missing there. In couldn,t there is a comma instead."
         },
         {
           "prompt": "would not",
           "answer": "wouldn't",
-          "distractors": ["wouldnt", "would'nt", "wouldn,t"]
+          "distractors": ["wouldnt", "would'nt", "wouldn,t"],
+          "whyRight": "The apostrophe goes where a letter is missing. In wouldn't, the o from not is gone, so it sits between the n and the t.",
+          "whyNot": "Wouldnt has no apostrophe. In would'nt it is in the wrong place, because no letter is missing there. In wouldn,t there is a comma instead."
         },
         {
           "prompt": "it is",
           "answer": "it's",
-          "distractors": ["its", "it,s", "its'"]
+          "distractors": ["its", "it,s", "its'"],
+          "whyRight": "The i from is has gone, and the apostrophe takes its place. So it is turns into it's.",
+          "whyNot": "Its with no apostrophe means belonging to it, as in its tail. In it,s there is a comma instead. In its' the apostrophe comes after the s, but the missing i was before it."
         },
         {
           "prompt": "she is",
           "answer": "she's",
-          "distractors": ["shes", "she'is", "s'hes"]
+          "distractors": ["shes", "she'is", "s'hes"],
+          "whyRight": "The i from is has gone, and the apostrophe takes its place. So she is turns into she's.",
+          "whyNot": "Shes has no apostrophe. She'is still has the i that should be missing. In s'hes the apostrophe is in the middle of she, where no letter is missing."
         },
         {
           "prompt": "I will",
           "answer": "I'll",
-          "distractors": ["Ill", "I'l", "Il'l"]
+          "distractors": ["Ill", "I'l", "Il'l"],
+          "whyRight": "The w and the i from will have gone, and the apostrophe takes their place. Both l's stay.",
+          "whyNot": "Ill with no apostrophe means not well. I'l has lost an l. In Il'l the apostrophe is between the l's, but the missing letters were before them."
         },
         {
           "prompt": "he will",
           "answer": "he'll",
-          "distractors": ["he'l", "hel'l", "he,ll"]
+          "distractors": ["he'l", "hel'l", "he,ll"],
+          "whyRight": "The w and the i from will have gone, and the apostrophe takes their place. Both l's stay.",
+          "whyNot": "He'l has lost an l. In hel'l the apostrophe is between the l's, but the missing letters were before them. In he,ll there is a comma instead."
         },
         {
           "prompt": "I am",
           "answer": "I'm",
-          "distractors": ["Im", "I'am", "I,m"]
+          "distractors": ["Im", "I'am", "I,m"],
+          "whyRight": "The a from am has gone, and the apostrophe takes its place. So I am turns into I'm.",
+          "whyNot": "Im has no apostrophe. I'am still has the a that should be missing. In I,m there is a comma instead."
         },
         {
           "prompt": "we are",
           "answer": "we're",
-          "distractors": ["were", "we'r", "wer'e"]
+          "distractors": ["were", "we'r", "wer'e"],
+          "whyRight": "The a from are has gone, and the apostrophe takes its place. The r and the e stay.",
+          "whyNot": "Were with no apostrophe is a different word, as in we were late. We'r has lost its last e. In wer'e the apostrophe is in the wrong place."
         },
         {
           "prompt": "they are",
           "answer": "they're",
-          "distractors": ["theyre", "they'r", "the'yre"]
+          "distractors": ["theyre", "they'r", "the'yre"],
+          "whyRight": "The a from are has gone, and the apostrophe takes its place. The r and the e stay.",
+          "whyNot": "Theyre has no apostrophe. They'r has lost its last e. In the'yre the apostrophe is in the middle of they, where no letter is missing."
         },
         {
           "prompt": "you are",
           "answer": "you're",
-          "distractors": ["youre", "your", "you'r"]
+          "distractors": ["youre", "your", "you'r"],
+          "whyRight": "The a from are has gone, and the apostrophe takes its place. The r and the e stay.",
+          "whyNot": "Youre has no apostrophe. Your means belonging to you, as in your coat. You'r has lost its last e."
         },
         {
           "prompt": "let us",
           "answer": "let's",
-          "distractors": ["lets", "let'us", "le'ts"]
+          "distractors": ["lets", "let'us", "le'ts"],
+          "whyRight": "The u from us has gone, and the apostrophe takes its place. So let us turns into let's.",
+          "whyNot": "Lets with no apostrophe means allows, as in she lets me play. Let'us still has the u that should be missing. In le'ts the apostrophe is in the wrong place."
         }
       ]
     },
@@ -709,122 +1167,170 @@
         {
           "prompt": "The bird is over ___.",
           "answer": "there",
-          "distractors": ["their", "they're"]
+          "distractors": ["their", "they're"],
+          "whyRight": "There tells us about a place. The word here is hiding inside it, and here is a place word too.",
+          "whyNot": "Their means belonging to them, as in their coats. They're is short for they are. Neither one tells us where the bird is."
         },
         {
           "prompt": "The children hung up ___ coats.",
           "answer": "their",
-          "distractors": ["there", "they're"]
+          "distractors": ["there", "they're"],
+          "whyRight": "Their means belonging to them. The coats belong to the children, so this is the word we need.",
+          "whyNot": "There tells us about a place, as in over there. They're is short for they are, and they are coats does not make sense here."
         },
         {
           "prompt": "Look, ___ coming now!",
           "answer": "they're",
-          "distractors": ["there", "their"]
+          "distractors": ["there", "their"],
+          "whyRight": "They're is short for they are. You can check by saying the long form: look, they are coming now.",
+          "whyNot": "There tells us about a place, as in over there. Their means belonging to them, as in their coats."
         },
         {
           "prompt": "Come over ___ and sit down.",
           "answer": "here",
-          "distractors": ["hear"]
+          "distractors": ["hear"],
+          "whyRight": "Here means in this place. It is a place word, and you can find it inside there and where.",
+          "whyNot": "Hear is what you do with your ears. You can spot the word ear inside it."
         },
         {
           "prompt": "Can you ___ the music?",
           "answer": "hear",
-          "distractors": ["here"]
+          "distractors": ["here"],
+          "whyRight": "You hear with your ears, and the word ear is hiding inside hear. That is a handy way to remember it.",
+          "whyNot": "Here means in this place, as in come here. It does not have anything to do with ears."
         },
         {
           "prompt": "Please be ___ in the library.",
           "answer": "quiet",
-          "distractors": ["quite"]
+          "distractors": ["quite"],
+          "whyRight": "Quiet means making very little noise, which is what people do in a library. It has two beats: qui, et.",
+          "whyNot": "Quite means fairly or very, as in quite big. It ends in te and has only one beat."
         },
         {
           "prompt": "The cake is ___ big.",
           "answer": "quite",
-          "distractors": ["quiet"]
+          "distractors": ["quiet"],
+          "whyRight": "Quite means fairly or very, so it tells us how big the cake is. It has only one beat when you say it.",
+          "whyNot": "Quiet means making very little noise. A cake can't be quiet big. The word quiet ends in et and has two beats."
         },
         {
           "prompt": "We swam in the ___ at the beach.",
           "answer": "sea",
-          "distractors": ["see"]
+          "distractors": ["see"],
+          "whyRight": "The sea is the salty water at the beach. It is spelt with ea, just like beach.",
+          "whyNot": "See is what you do with your eyes, as in I see you. It is not something you can swim in."
         },
         {
           "prompt": "I can ___ a rainbow.",
           "answer": "see",
-          "distractors": ["sea"]
+          "distractors": ["sea"],
+          "whyRight": "You see with your eyes. The two e's in the middle of the word can remind you of two eyes.",
+          "whyNot": "The sea is the salty water at the beach. We need a doing word here, because it is about looking."
         },
         {
           "prompt": "The brown ___ ate some honey.",
           "answer": "bear",
-          "distractors": ["bare"]
+          "distractors": ["bare"],
+          "whyRight": "A bear is a big, furry animal. It is spelt with ear, and a bear has furry ears.",
+          "whyNot": "Bare means with nothing covering it, as in bare feet. It is not the name of an animal."
         },
         {
           "prompt": "He walked on the sand in ___ feet.",
           "answer": "bare",
-          "distractors": ["bear"]
+          "distractors": ["bear"],
+          "whyRight": "Bare means with nothing covering it. He had no shoes or socks on, so his feet were bare.",
+          "whyNot": "A bear is a big, furry animal. The words sound the same, but his feet were not animals."
         },
         {
           "prompt": "Our team ___ the race.",
           "answer": "won",
-          "distractors": ["one"]
+          "distractors": ["one"],
+          "whyRight": "Won means came first. It is what you say after you win, and both words start with w.",
+          "whyNot": "One is the number 1. The words sound the same, but this sentence is about winning, not counting."
         },
         {
           "prompt": "I have ___ little sister.",
           "answer": "one",
-          "distractors": ["won"]
+          "distractors": ["won"],
+          "whyRight": "One is the number 1, and this sentence tells us how many sisters there are.",
+          "whyNot": "Won means came first, as in we won the race. The words sound the same, but this sentence is about counting."
         },
         {
           "prompt": "The ___ is shining brightly.",
           "answer": "sun",
-          "distractors": ["son"]
+          "distractors": ["son"],
+          "whyRight": "The sun is the bright star that lights up our day. It is spelt with u, as in up.",
+          "whyNot": "A son is somebody's boy child. The words sound the same, but a son does not shine in the sky."
         },
         {
           "prompt": "My aunt has a ___ and a daughter.",
           "answer": "son",
-          "distractors": ["sun"]
+          "distractors": ["sun"],
+          "whyRight": "A son is somebody's boy child, and a daughter is somebody's girl child. The two words go together.",
+          "whyNot": "The sun shines in the sky. The words sound the same, but this sentence is about a family."
         },
         {
           "prompt": "I am going ___ the park.",
           "answer": "to",
-          "distractors": ["too", "two"]
+          "distractors": ["too", "two"],
+          "whyRight": "To can show where somebody is going. Here it points the way to the park.",
+          "whyNot": "Too means as well, or more than is needed, as in too hot. Two is the number 2."
         },
         {
           "prompt": "I have ___ hands.",
           "answer": "two",
-          "distractors": ["to", "too"]
+          "distractors": ["to", "too"],
+          "whyRight": "Two is the number 2. This sentence counts hands, so we need the number word with w in it.",
+          "whyNot": "To can show where somebody is going, as in to the park. Too means as well, or more than is needed."
         },
         {
           "prompt": "This soup is ___ hot to eat.",
           "answer": "too",
-          "distractors": ["to", "two"]
+          "distractors": ["to", "two"],
+          "whyRight": "Too can mean more than is needed. The soup has more heat than you want, and the extra o can remind you of extra.",
+          "whyNot": "To can show where somebody is going, or go before a doing word, as in to eat. Two is the number 2."
         },
         {
           "prompt": "A ___ buzzed around the flowers.",
           "answer": "bee",
-          "distractors": ["be"]
+          "distractors": ["be"],
+          "whyRight": "A bee is a buzzing insect that visits flowers. It has two e's, and you can find it at the start of beehive.",
+          "whyNot": "Be is a doing word, as in I will be good. It is not the name of an insect."
         },
         {
           "prompt": "I want to ___ a vet.",
           "answer": "be",
-          "distractors": ["bee"]
+          "distractors": ["bee"],
+          "whyRight": "Be is a doing word here. It tells us what somebody would like to become when they grow up.",
+          "whyNot": "A bee is a buzzing insect. The words sound the same, but the sentence does not say the person wants an insect."
         },
         {
           "prompt": "The sky is ___ today.",
           "answer": "blue",
-          "distractors": ["blew"]
+          "distractors": ["blew"],
+          "whyRight": "Blue is a colour, and the sky can be that colour. It is spelt with ue at the end.",
+          "whyNot": "Blew is what the wind did, as in the wind blew hard. It is not a colour."
         },
         {
           "prompt": "The wind ___ my hat away.",
           "answer": "blew",
-          "distractors": ["blue"]
+          "distractors": ["blue"],
+          "whyRight": "Blew tells us what the wind did in the past. Today it blows, and yesterday it blew. Both words have a w.",
+          "whyNot": "Blue is a colour, like the sky on a sunny day. It does not tell us what the wind did."
         },
         {
           "prompt": "The ___ wore shiny armour.",
           "answer": "knight",
-          "distractors": ["night"]
+          "distractors": ["night"],
+          "whyRight": "A knight was a soldier in armour long ago. The word starts with a silent k, just like knee.",
+          "whyNot": "Night is the dark time when we sleep. The words sound the same, but night can't wear armour."
         },
         {
           "prompt": "Owls hunt at ___.",
           "answer": "night",
-          "distractors": ["knight"]
+          "distractors": ["knight"],
+          "whyRight": "Night is the dark time, and that is when owls wake up and hunt. It has no silent k at the start.",
+          "whyNot": "A knight was a soldier in armour long ago. The words sound the same, but this sentence is about a time."
         }
       ]
     }

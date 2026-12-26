@@ -24,6 +24,8 @@ const crystalBlend = {
     prompt: `sh|i|p${String(index)}`,
     answer: `ship${String(index)}`,
     distractors: ["shop", "chip", "sip"],
+    whyRight: "It is the only one that fits.",
+    whyNot: "The others do not fit here.",
   })),
 };
 

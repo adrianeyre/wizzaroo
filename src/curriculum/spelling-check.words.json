@@ -2,701 +2,1121 @@
   {
     "word": "accommodate",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The new hotel can accommodate fifty guests."
+    "sentence": "The new hotel can accommodate fifty guests.",
+    "tip": "Accommodate has two sets of double letters: double c and double m. Think of a hotel with room for two cs and two ms.",
+    "misspelling": "accomodate",
+    "misspellingNote": "It has only one m, so one of the two pairs of double letters is missing."
   },
   {
     "word": "accompany",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Will you accompany me to the shops?"
+    "sentence": "Will you accompany me to the shops?",
+    "tip": "Accompany is built from ac- and company. If you go in someone's company, you accompany them, so keep the double c and the whole of company.",
+    "misspelling": "acompany",
+    "misspellingNote": "The prefix ac- brings its own c, and company starts with another, so there must be two."
   },
   {
     "word": "according",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We built the model according to the instructions."
+    "sentence": "We built the model according to the instructions.",
+    "tip": "According starts with ac- joined to cord, which gives the double c. The ending is the ordinary -ing.",
+    "misspelling": "acording",
+    "misspellingNote": "The first c belongs to the prefix ac- and the second starts cord, so one c is missing."
   },
   {
     "word": "achieve",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "If you keep practising, you will achieve your goal."
+    "sentence": "If you keep practising, you will achieve your goal.",
+    "tip": "The long e sound after the letters ch is spelt ie, following the pattern i before e except after c. The letter before the ie is h, so the rule holds.",
+    "misspelling": "acheive",
+    "misspellingNote": "The e and the i have swapped places. The ei spelling usually comes straight after a c, as in receive."
   },
   {
     "word": "aggressive",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The swan became aggressive when we went near its nest."
+    "sentence": "The swan became aggressive when we went near its nest.",
+    "tip": "Aggressive has double g and double s. The ending is -ive, just as in active and massive.",
+    "misspelling": "agressive",
+    "misspellingNote": "One g has been dropped. You only hear one g sound, but the word is written with two."
   },
   {
     "word": "amateur",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "My uncle is a keen amateur photographer."
+    "sentence": "My uncle is a keen amateur photographer.",
+    "tip": "Amateur comes from French, which is why the end is spelt -eur. Split it into am, at and eur to remember every letter.",
+    "misspelling": "amature",
+    "misspellingNote": "The ending follows the sound, as in mature, but amateur keeps its French -eur ending."
   },
   {
     "word": "ancient",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We explored an ancient castle on the hill."
+    "sentence": "We explored an ancient castle on the hill.",
+    "tip": "The sh sound in the middle is spelt ci, and the ending is -ent. Say it as an-ci-ent when you write it.",
+    "misspelling": "anchent",
+    "misspellingNote": "The letters ch have been used for the sound in the middle, but this word spells it ci."
   },
   {
     "word": "apparent",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "It soon became apparent that we were lost."
+    "sentence": "It soon became apparent that we were lost.",
+    "tip": "Apparent has double p, a single r and the ending -ent. You can find the word parent inside it: ap + parent.",
+    "misspelling": "apparant",
+    "misspellingNote": "The ending sounds the same as -ant, but the word parent is inside it, and parent ends in -ent."
   },
   {
     "word": "appreciate",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We really appreciate all of your help."
+    "sentence": "We really appreciate all of your help.",
+    "tip": "Appreciate starts with app- and spells the sh sound with ci, as in special. Say ap-pre-ci-ate in your head as you write it.",
+    "misspelling": "appreshiate",
+    "misspellingNote": "The sh sound has been written with the letters sh, but here it is spelt ci."
   },
   {
     "word": "attached",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A label was attached to the parcel."
+    "sentence": "A label was attached to the parcel.",
+    "tip": "Attached has double t near the start, then ach, with no extra t before the ch. The -ed shows the past tense.",
+    "misspelling": "attatched",
+    "misspellingNote": "An extra t has slipped in before the ch, as in patched. Attach ends in -ach, so it doesn't need one."
   },
   {
     "word": "available",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Tickets for the school play are available from the office."
+    "sentence": "Tickets for the school play are available from the office.",
+    "tip": "Available is avail + able. The middle is spelt ai, as in sail, and the ending is -able.",
+    "misspelling": "availible",
+    "misspellingNote": "The endings -able and -ible sound alike. Avail is a whole word on its own, which is a clue that -able is needed."
   },
   {
     "word": "average",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The average height of the class was measured."
+    "sentence": "The average height of the class was measured.",
+    "tip": "The middle e in average is hardly heard, so say a-ver-age slowly when you write it. The ending is -age, as in village.",
+    "misspelling": "avrage",
+    "misspellingNote": "The unstressed e in the middle has been left out because most people don't pronounce it clearly."
   },
   {
     "word": "awkward",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "There was an awkward silence after the joke."
+    "sentence": "There was an awkward silence after the joke.",
+    "tip": "Awkward has a w on each side of the k: awk, then ward. The ending -ward is the same as in forward and backward.",
+    "misspelling": "akward",
+    "misspellingNote": "The first w is missing. The or sound at the start is spelt aw, as in awful."
   },
   {
     "word": "bargain",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The winter coat was a real bargain in the sale."
+    "sentence": "The winter coat was a real bargain in the sale.",
+    "tip": "The end of bargain is spelt -ain, even though it sounds like -in. Remember that you gain when you find a bargain.",
+    "misspelling": "bargin",
+    "misspellingNote": "The a has been lost because the ending is unstressed. The word gain is hiding inside bargain."
   },
   {
     "word": "bruise",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "She had a purple bruise on her knee after the fall."
+    "sentence": "She had a purple bruise on her knee after the fall.",
+    "tip": "The long oo sound in bruise is spelt ui, as in fruit and juice. It ends in -se.",
+    "misspelling": "bruse",
+    "misspellingNote": "The i is missing. The oo sound needs both letters, u and i, just as it does in fruit."
   },
   {
     "word": "category",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Which category of animal does a whale belong to?"
+    "sentence": "Which category of animal does a whale belong to?",
+    "tip": "The middle letter of category is e: cat-e-gory. The first part is spelt just like the animal, cat.",
+    "misspelling": "catagory",
+    "misspellingNote": "The unstressed vowel in the middle is easy to mishear as an a, but it is written with an e."
   },
   {
     "word": "cemetery",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The old church has a quiet cemetery behind it."
+    "sentence": "The old church has a quiet cemetery behind it.",
+    "tip": "Every vowel you write in cemetery is an e, until the y at the end. It also starts with a soft c, because c before e says s.",
+    "misspelling": "cemetary",
+    "misspellingNote": "The ending has been spelt -ary, as in library, but all three vowels before the y are e."
   },
   {
     "word": "committee",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The school committee planned the summer fair."
+    "sentence": "The school committee planned the summer fair.",
+    "tip": "Committee has three pairs of double letters: mm, tt and ee. It grows from the verb commit.",
+    "misspelling": "comittee",
+    "misspellingNote": "One m has been left out. All three pairs, mm, tt and ee, must be doubled."
   },
   {
     "word": "communicate",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Dolphins communicate using clicks and whistles."
+    "sentence": "Dolphins communicate using clicks and whistles.",
+    "tip": "Communicate has double m, like common and community. After that every letter is single: com-mun-i-cate.",
+    "misspelling": "comunicate",
+    "misspellingNote": "One m has been left out. The first m closes com and the second starts mun."
   },
   {
     "word": "community",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The whole community helped to clean the beach."
+    "sentence": "The whole community helped to clean the beach.",
+    "tip": "Community has double m and ends in -unity. People in a community show unity, which means being together.",
+    "misspelling": "comunity",
+    "misspellingNote": "One m has been left out. The word is com + munity, so an m is needed on each side of the join."
   },
   {
     "word": "competition",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Our class won the poetry competition."
+    "sentence": "Our class won the poetry competition.",
+    "tip": "Competition comes from the verb compete, so the vowel after the p is e. The ending is -ition, as in position.",
+    "misspelling": "compitition",
+    "misspellingNote": "The unstressed vowel after the p sounds like i, but compete shows that it should be e."
   },
   {
     "word": "conscience",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "His conscience told him to hand in the wallet he had found."
+    "sentence": "His conscience told him to hand in the wallet he had found.",
+    "tip": "Conscience is con + science. The word science is inside it, even though the sound is more like shunss.",
+    "misspelling": "conshence",
+    "misspellingNote": "The middle has been spelt by its sound. The letters sci make the sh sound here."
   },
   {
     "word": "conscious",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Be conscious of other people when you ride your bike on the path."
+    "sentence": "Be conscious of other people when you ride your bike on the path.",
+    "tip": "Conscious spells the sh sound with sci and ends in -ous. It means awake or aware of something.",
+    "misspelling": "concious",
+    "misspellingNote": "The s before the c is missing. The sh sound here needs all three letters, sci."
   },
   {
     "word": "controversy",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The plan for a new road caused a lot of controversy in the village."
+    "sentence": "The plan for a new road caused a lot of controversy in the village.",
+    "tip": "Controversy is contro + versy, with an o in the middle. The related word controversial keeps the same o.",
+    "misspelling": "contraversy",
+    "misspellingNote": "The unstressed vowel in the middle has become an a, but the first part is spelt contro-."
   },
   {
     "word": "convenience",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The shop stays open late for the convenience of its customers."
+    "sentence": "The shop stays open late for the convenience of its customers.",
+    "tip": "The middle of convenience is spelt -veni-, with an i before the -ence. Say con-ve-ni-ence to hear all four parts.",
+    "misspelling": "convenence",
+    "misspellingNote": "The i has been left out. The matching adjective is convenient, which has the same i."
   },
   {
     "word": "correspond",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "I correspond with a pen pal who lives in France."
+    "sentence": "I correspond with a pen pal who lives in France.",
+    "tip": "Correspond is cor- joined to respond, which gives the double r. When you write to someone, they respond.",
+    "misspelling": "corespond",
+    "misspellingNote": "One r is missing. Respond already starts with r, and the prefix cor- adds another."
   },
   {
     "word": "criticise",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "It is easy to criticise but harder to help."
+    "sentence": "It is easy to criticise but harder to help.",
+    "tip": "Criticise is the noun critic with -ise added. The c makes an s sound because it is now followed by an i.",
+    "misspelling": "critisise",
+    "misspellingNote": "An s has replaced the c. The word is built from critic, so the c stays even though its sound changes."
   },
   {
     "word": "curiosity",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The kitten's curiosity led it into the cupboard."
+    "sentence": "The kitten's curiosity led it into the cupboard.",
+    "tip": "When curious becomes curiosity, the u of -ous disappears, leaving -osity. The same thing happens in generous and generosity.",
+    "misspelling": "curiousity",
+    "misspellingNote": "The u from curious has been kept, but it drops out before the ending -ity."
   },
   {
     "word": "definite",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We need a definite answer by Friday."
+    "sentence": "We need a definite answer by Friday.",
+    "tip": "Definite has the word finite inside it: de + finite. Both of the vowels after the f are i, before the silent e at the end.",
+    "misspelling": "definate",
+    "misspellingNote": "The unstressed ending sounds like -it or -at, but the word finite shows that it needs an i."
   },
   {
     "word": "desperate",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The thirsty explorers were desperate for water."
+    "sentence": "The thirsty explorers were desperate for water.",
+    "tip": "The middle of desperate is spelt -per-, with an e: des-per-ate. The ending is -ate, as in private.",
+    "misspelling": "desparate",
+    "misspellingNote": "The word has been confused with separate, which has an a in the middle. Desperate has an e there."
   },
   {
     "word": "determined",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Ravi was determined to finish the race."
+    "sentence": "Ravi was determined to finish the race.",
+    "tip": "Determined is determine + -ed, with the final e dropped before the ending. Its middle, term, is spelt like a school term, and the next part is -ine.",
+    "misspelling": "determind",
+    "misspellingNote": "The e of the -ed ending is missing. This is a past tense form, so it needs the full -ed."
   },
   {
     "word": "develop",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Tadpoles slowly develop into frogs."
+    "sentence": "Tadpoles slowly develop into frogs.",
+    "tip": "Develop has only seven letters: de-vel-op. There is one l, and no e at the end.",
+    "misspelling": "develope",
+    "misspellingNote": "An extra e has been added to the end. Words such as envelope have one, but the verb develop does not."
   },
   {
     "word": "dictionary",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "You can look up the meaning in a dictionary."
+    "sentence": "You can look up the meaning in a dictionary.",
+    "tip": "Dictionary is diction + -ary. The -tion part makes the shun sound, and the ending is -ary, as in library.",
+    "misspelling": "dictionery",
+    "misspellingNote": "The ending has been spelt -ery, as in bakery, because the vowel is unstressed. This word ends in -ary."
   },
   {
     "word": "disastrous",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The flood had disastrous effects on the farm."
+    "sentence": "The flood had disastrous effects on the farm.",
+    "tip": "Disastrous comes from disaster, but the e is dropped before -ous is added. That leaves disastr + ous.",
+    "misspelling": "disasterous",
+    "misspellingNote": "The e from disaster has been kept. It drops out here, just as the e in monster drops out of monstrous."
   },
   {
     "word": "embarrass",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Please don't embarrass me in front of my friends."
+    "sentence": "Please don't embarrass me in front of my friends.",
+    "tip": "Embarrass has double r and double s. Remember that you go really red and smile shyly: two rs and two ss.",
+    "misspelling": "embarass",
+    "misspellingNote": "One r is missing. The word needs two rs as well as two ss."
   },
   {
     "word": "environment",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We should all help to protect the environment."
+    "sentence": "We should all help to protect the environment.",
+    "tip": "Environment is environ + -ment, so there is an n before the m. Think of the iron hiding inside env-iron-ment.",
+    "misspelling": "enviroment",
+    "misspellingNote": "The n before the m is hard to hear, so it has been left out."
   },
   {
     "word": "equipment",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The PE equipment is kept in the shed."
+    "sentence": "The PE equipment is kept in the shed.",
+    "tip": "Equipment is simply equip + -ment. Nothing changes where the two parts join, so there is no extra letter.",
+    "misspelling": "equiptment",
+    "misspellingNote": "A t has crept in because the mouth almost makes one between p and m. The verb is equip, with no t."
   },
   {
     "word": "especially",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "I love fruit, especially strawberries."
+    "sentence": "I love fruit, especially strawberries.",
+    "tip": "Especially is especial + -ly, which gives the double l. The sh sound is spelt ci, as in special.",
+    "misspelling": "especialy",
+    "misspellingNote": "One l is missing. The first belongs to especial and the second to the suffix -ly."
   },
   {
     "word": "exaggerate",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Don't exaggerate, because the fish wasn't that big!"
+    "sentence": "Don't exaggerate, because the fish wasn't that big!",
+    "tip": "Exaggerate has double g, even though it makes a soft j sound. After it comes a single r: ex-agg-er-ate.",
+    "misspelling": "exagerate",
+    "misspellingNote": "One g is missing. The word sounds as though it needs only one, so the double letter must be learnt."
   },
   {
     "word": "excellent",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "You did an excellent job on your project."
+    "sentence": "You did an excellent job on your project.",
+    "tip": "Excellent comes from the verb excel. It has a c after the x, then double l, and it ends in -ent.",
+    "misspelling": "excelent",
+    "misspellingNote": "One l is missing. The l of excel is doubled before the ending -ent."
   },
   {
     "word": "existence",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "For years, people doubted the existence of the giant squid."
+    "sentence": "For years, people doubted the existence of the giant squid.",
+    "tip": "Existence is exist + -ence. The verb exist stays whole, and the ending uses e both times.",
+    "misspelling": "existance",
+    "misspellingNote": "The endings -ance and -ence sound the same. The related word existent also has an e, which helps you choose."
   },
   {
     "word": "explanation",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Our teacher gave a clear explanation of the rules."
+    "sentence": "Our teacher gave a clear explanation of the rules.",
+    "tip": "When explain becomes explanation, the i disappears. The middle is spelt plan, so you plan a good explanation.",
+    "misspelling": "explaination",
+    "misspellingNote": "The i from explain has been kept, but the noun drops it."
   },
   {
     "word": "familiar",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The tune sounded familiar to me."
+    "sentence": "The tune sounded familiar to me.",
+    "tip": "Familiar begins like family, but with an i after the l. It ends in -iar: fam-il-iar.",
+    "misspelling": "familier",
+    "misspellingNote": "The unstressed ending sounds like -er, but the related word familiarity lets you hear the a clearly."
   },
   {
     "word": "foreign",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Learning a foreign language can be great fun."
+    "sentence": "Learning a foreign language can be great fun.",
+    "tip": "Foreign has a silent g before the n, just like reign and sovereign. The letters before it are ei.",
+    "misspelling": "foriegn",
+    "misspellingNote": "The i and the e have swapped places. In foreign the e comes first, as in reign."
   },
   {
     "word": "forty",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "There are forty children in the school choir."
+    "sentence": "There are forty children in the school choir.",
+    "tip": "Forty has no u, even though it comes from four. It is one of the few number words that changes its spelling.",
+    "misspelling": "fourty",
+    "misspellingNote": "The u from four and fourteen has been kept, but it drops out in forty."
   },
   {
     "word": "frequently",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Buses run frequently from the station."
+    "sentence": "Buses run frequently from the station.",
+    "tip": "Frequently is frequent + -ly. The start is fre-, then qu together, then -ent.",
+    "misspelling": "frequantly",
+    "misspellingNote": "The unstressed vowel has been written as an a. The related word frequency also shows that it is an e."
   },
   {
     "word": "government",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The government has announced a new law."
+    "sentence": "The government has announced a new law.",
+    "tip": "Government is the verb govern + -ment. Keeping govern whole reminds you to write the n before the m.",
+    "misspelling": "goverment",
+    "misspellingNote": "The n is hard to hear before the m, so it has been left out. It belongs to govern."
   },
   {
     "word": "guarantee",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "I can't guarantee that it will be sunny tomorrow."
+    "sentence": "I can't guarantee that it will be sunny tomorrow.",
+    "tip": "Guarantee starts with gua-, as in guard, and ends in double e. The u is silent and comes before the a.",
+    "misspelling": "garantee",
+    "misspellingNote": "The silent u is missing. It follows the g here, just as it does in guard."
   },
   {
     "word": "harass",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Visitors must not harass the animals at the farm."
+    "sentence": "Visitors must not harass the animals at the farm.",
+    "tip": "Harass has a single r but double s. That makes it different from embarrass, which doubles both.",
+    "misspelling": "harrass",
+    "misspellingNote": "An extra r has been added, probably from embarrass. Harass needs only one."
   },
   {
     "word": "hindrance",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The heavy bag was a hindrance on the long walk."
+    "sentence": "The heavy bag was a hindrance on the long walk.",
+    "tip": "Hindrance comes from the verb hinder, but the e is dropped before -ance is added.",
+    "misspelling": "hinderance",
+    "misspellingNote": "The e of hinder has been kept. It disappears in this noun, as the e of enter does in entrance."
   },
   {
     "word": "identity",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The superhero kept her real identity a secret."
+    "sentence": "The superhero kept her real identity a secret.",
+    "tip": "Identity begins like identical, iden-, and finishes with -tity. Say all four beats: i-den-ti-ty.",
+    "misspelling": "idenity",
+    "misspellingNote": "The first t has been lost because it is often said very lightly. Each of the last two beats begins with a t."
   },
   {
     "word": "immediately",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Come inside immediately, because it's starting to pour!"
+    "sentence": "Come inside immediately, because it's starting to pour!",
+    "tip": "Immediately has double m and keeps the whole of immediate before -ly. That is why there is an e before the l.",
+    "misspelling": "immediatly",
+    "misspellingNote": "The e at the end of immediate has been dropped. It stays, because -ly starts with a consonant."
   },
   {
     "word": "individual",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Each individual runner will receive a medal."
+    "sentence": "Each individual runner will receive a medal.",
+    "tip": "Individual is in + divid + ual. The start of divide is inside it, and the ending is -ual, as in usual.",
+    "misspelling": "indivisual",
+    "misspellingNote": "An s has replaced the second d. The word is linked to divide, so the d stays."
   },
   {
     "word": "interfere",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Please don't interfere with the science experiment."
+    "sentence": "Please don't interfere with the science experiment.",
+    "tip": "Interfere is inter- + fere. It ends in -ere, like here, with an e on both sides of the last r.",
+    "misspelling": "interfear",
+    "misspellingNote": "The ending has been spelt like the word fear. It sounds the same, but interfere ends in -ere."
   },
   {
     "word": "interrupt",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "It is rude to interrupt when someone is speaking."
+    "sentence": "It is rude to interrupt when someone is speaking.",
+    "tip": "Interrupt is inter- joined to rupt, which means break. The prefix ends in r and rupt begins with r, so there are two.",
+    "misspelling": "interupt",
+    "misspellingNote": "One r is missing. When you interrupt you break in, so inter- and rupt must both be complete."
   },
   {
     "word": "language",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Sign language uses the hands to make words."
+    "sentence": "Sign language uses the hands to make words.",
+    "tip": "In language the u comes before the a: lang-u-age. The u makes the w sound and the ending is -age.",
+    "misspelling": "langauge",
+    "misspellingNote": "The u and the a have swapped places. The u must come straight after the g to make the gw sound."
   },
   {
     "word": "leisure",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The town has opened a new leisure centre."
+    "sentence": "The town has opened a new leisure centre.",
+    "tip": "Leisure is spelt with ei after the l, even though it sounds like a short e. The ending is -sure, as in treasure and measure.",
+    "misspelling": "liesure",
+    "misspellingNote": "The i and the e are the wrong way round. Leisure doesn't follow the i before e pattern."
   },
   {
     "word": "lightning",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A flash of lightning lit up the sky."
+    "sentence": "A flash of lightning lit up the sky.",
+    "tip": "Lightning, the flash in the sky, is light + ning, with no e. It has just two beats.",
+    "misspelling": "lightening",
+    "misspellingNote": "This is a real word, but it means making something lighter. The flash in a storm has no e."
   },
   {
     "word": "marvellous",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We had a marvellous time at the seaside."
+    "sentence": "We had a marvellous time at the seaside.",
+    "tip": "Marvellous is marvel + -ous, and in British spelling the l is doubled. The ending is -ous, as in famous.",
+    "misspelling": "marvelous",
+    "misspellingNote": "This is the American spelling. In British English the l doubles before the ending is added."
   },
   {
     "word": "mischievous",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The mischievous puppy chewed my slipper."
+    "sentence": "The mischievous puppy chewed my slipper.",
+    "tip": "Mischievous comes from mischief, with the f changed to v. It has three beats, mis-chie-vous, and no i after the v.",
+    "misspelling": "mischievious",
+    "misspellingNote": "An extra i has been added after the v because many people say the word with four beats."
   },
   {
     "word": "muscle",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Your heart is a muscle that never stops working."
+    "sentence": "Your heart is a muscle that never stops working.",
+    "tip": "Muscle has a silent c between the s and the l. You can hear that c in the related word muscular.",
+    "misspelling": "mussel",
+    "misspellingNote": "This is a real word that sounds the same, but it names a kind of shellfish. The one in your body has a silent c."
   },
   {
     "word": "necessary",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Is it necessary to bring a packed lunch?"
+    "sentence": "Is it necessary to bring a packed lunch?",
+    "tip": "Necessary has one c and two ss. Think of a shirt: it needs one collar and two sleeves.",
+    "misspelling": "neccessary",
+    "misspellingNote": "The c has been doubled. Only the s is doubled in this word."
   },
   {
     "word": "neighbour",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Our neighbour feeds the cat when we are away."
+    "sentence": "Our neighbour feeds the cat when we are away.",
+    "tip": "The ay sound in neighbour is spelt eigh, as in eight and weigh. The ending is -our, as in colour.",
+    "misspelling": "nieghbour",
+    "misspellingNote": "The i and the e have swapped places. When the sound is ay, as in eight, the e comes first."
   },
   {
     "word": "nuisance",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The wasps were a nuisance at the picnic."
+    "sentence": "The wasps were a nuisance at the picnic.",
+    "tip": "Nuisance starts with nui-, as in fruit and juice, where ui makes a long oo sound. It ends in -ance.",
+    "misspelling": "nusance",
+    "misspellingNote": "The silent-seeming i is missing. The letters u and i work together here, as they do in fruit."
   },
   {
     "word": "occupy",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A book of puzzles will occupy you on the journey."
+    "sentence": "A book of puzzles will occupy you on the journey.",
+    "tip": "Occupy has double c, a single p and a y at the end that says its own name. Split it into oc-cu-py.",
+    "misspelling": "ocupy",
+    "misspellingNote": "One c is missing. The first c closes oc and the second starts cu."
   },
   {
     "word": "occur",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Earthquakes occur when parts of the Earth's crust move."
+    "sentence": "Earthquakes occur when parts of the Earth's crust move.",
+    "tip": "Occur has double c but only one r. The r only doubles when you add an ending, as in occurred.",
+    "misspelling": "ocur",
+    "misspellingNote": "One c is missing. The base word needs two cs, and it is the r that stays single."
   },
   {
     "word": "opportunity",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The trip is a wonderful opportunity to learn."
+    "sentence": "The trip is a wonderful opportunity to learn.",
+    "tip": "Opportunity is op + port + unity, so the double p comes where op meets port. Think of finding a safe port on a journey.",
+    "misspelling": "oppertunity",
+    "misspellingNote": "The unstressed vowel sounds like er, but the word port is inside opportunity, so it needs an o."
   },
   {
     "word": "parliament",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Each country's parliament makes new laws."
+    "sentence": "Each country's parliament makes new laws.",
+    "tip": "Parliament hides the letters lia in the middle: par-lia-ment. The a is silent, so remember I AM in parl-i-am-ent.",
+    "misspelling": "parliment",
+    "misspellingNote": "The silent a in the middle is missing. You can't hear it, but it is always written."
   },
   {
     "word": "persuade",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Can you persuade Dad to let us stay up late?"
+    "sentence": "Can you persuade Dad to let us stay up late?",
+    "tip": "Persuade begins with per- and uses su to make the sw sound. It ends in -ade, as in made.",
+    "misspelling": "perswade",
+    "misspellingNote": "A w has been used for the sound, but it is spelt with a u, as in suede and suite."
   },
   {
     "word": "physical",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Swimming is good physical exercise."
+    "sentence": "Swimming is good physical exercise.",
+    "tip": "Physical starts with ph for the f sound, followed by y for the short i sound. Words from Greek, like physics, often do this.",
+    "misspelling": "phisical",
+    "misspellingNote": "The y has been replaced by an i. Physical keeps the y of physics."
   },
   {
     "word": "prejudice",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We should treat everyone fairly and without prejudice."
+    "sentence": "We should treat everyone fairly and without prejudice.",
+    "tip": "Prejudice is linked to judging before you know the facts: pre- means before. The middle is jud, with no g, and the ending is -ice.",
+    "misspelling": "predjudice",
+    "misspellingNote": "An extra d has been added before the j. The prefix is simply pre-, and jud comes straight after it."
   },
   {
     "word": "privilege",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "It was a privilege to meet the famous author."
+    "sentence": "It was a privilege to meet the famous author.",
+    "tip": "Privilege has an i on each side of the v, then an e on each side of the g. It ends in -lege, with no d.",
+    "misspelling": "priviledge",
+    "misspellingNote": "A d has been added, as in ledge and knowledge. Privilege makes its j sound with just ge."
   },
   {
     "word": "profession",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Nursing is a caring profession."
+    "sentence": "Nursing is a caring profession.",
+    "tip": "Profession has one f and double s. The shun sound is spelt -ssion, as in discussion.",
+    "misspelling": "proffession",
+    "misspellingNote": "The f has been doubled. Only the s is doubled, because pro- is joined to -fession."
   },
   {
     "word": "programme",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "My favourite television programme starts at six o'clock."
+    "sentence": "My favourite television programme starts at six o'clock.",
+    "tip": "A television programme ends in double m and an e in British English. Only a computer program has the short spelling.",
+    "misspelling": "program",
+    "misspellingNote": "This spelling is used for computer programs, and in American English. A television show needs the longer form."
   },
   {
     "word": "pronunciation",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The pronunciation of some place names is tricky."
+    "sentence": "The pronunciation of some place names is tricky.",
+    "tip": "Pronunciation has nun in the middle, not noun. The o of pronounce drops out when the verb becomes a noun.",
+    "misspelling": "pronounciation",
+    "misspellingNote": "The o from pronounce has been kept, but the noun is both said and spelt with nun."
   },
   {
     "word": "queue",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We waited in a long queue for the roller coaster."
+    "sentence": "We waited in a long queue for the roller coaster.",
+    "tip": "Queue is a q followed by four vowels: ue and then ue again. Picture the vowels waiting in line behind the q.",
+    "misspelling": "que",
+    "misspellingNote": "One pair of vowels is missing. The letters ue are written twice, although you only hear the name of the letter q."
   },
   {
     "word": "recognise",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Did you recognise your old teacher at the party?"
+    "sentence": "Did you recognise your old teacher at the party?",
+    "tip": "Recognise is re- + cog + nise. Say the g clearly in your head, and use the British ending -ise.",
+    "misspelling": "reconise",
+    "misspellingNote": "The g has been left out because some people don't say it. It is there in recognition too."
   },
   {
     "word": "recommend",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "I would recommend the chocolate cake."
+    "sentence": "I would recommend the chocolate cake.",
+    "tip": "Recommend is re- + commend. Commend has a double m, and nothing is added when re- joins it, so there is one c.",
+    "misspelling": "reccomend",
+    "misspellingNote": "The wrong letter has been doubled. The c is single and the m is double."
   },
   {
     "word": "relevant",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Only include facts that are relevant to the question."
+    "sentence": "Only include facts that are relevant to the question.",
+    "tip": "Relevant is spelt rel-e-vant: first the l, then the v. The ending is -ant, as in important.",
+    "misspelling": "revelant",
+    "misspellingNote": "The l and the v have swapped places, which is easy to do when saying the word quickly."
   },
   {
     "word": "restaurant",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "We had pizza at an Italian restaurant."
+    "sentence": "We had pizza at an Italian restaurant.",
+    "tip": "The middle of restaurant is spelt -tau-, because it is a French word. Write it as rest-au-rant.",
+    "misspelling": "restarant",
+    "misspellingNote": "The u is missing. It can't be heard, but the French spelling au is kept."
   },
   {
     "word": "rhyme",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Can you think of a word that will rhyme with moon?"
+    "sentence": "Can you think of a word that will rhyme with moon?",
+    "tip": "Rhyme has a silent h after the r, and a y making the long i sound. The e at the end works with the y.",
+    "misspelling": "ryme",
+    "misspellingNote": "The silent h is missing. Rhyme and rhythm both start with rhy-."
   },
   {
     "word": "rhythm",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Clap along to the rhythm of the music."
+    "sentence": "Clap along to the rhythm of the music.",
+    "tip": "Rhythm has no a, e, i, o or u at all. Remember the sentence: rhythm helps your two hips move.",
+    "misspelling": "rythm",
+    "misspellingNote": "The first h is missing. The word starts with rhy-, as rhyme does, and has another h after the t."
   },
   {
     "word": "sacrifice",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The team made a sacrifice by training every weekend."
+    "sentence": "The team made a sacrifice by training every weekend.",
+    "tip": "Sacrifice is sacri- + fice. The letter after the r is i, and the ending is -ice, although it rhymes with twice.",
+    "misspelling": "sacrafice",
+    "misspellingNote": "The unstressed vowel in the middle has been written as an a, but it is an i."
   },
   {
     "word": "secretary",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The school secretary answered the phone."
+    "sentence": "The school secretary answered the phone.",
+    "tip": "The word secret is at the start of secretary, because a secretary once looked after secret papers. The ending is -ary.",
+    "misspelling": "secretery",
+    "misspellingNote": "The ending has been spelt -ery. The vowel is hard to hear, but secretary ends in -ary."
   },
   {
     "word": "shoulder",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The parrot sat on the pirate's shoulder."
+    "sentence": "The parrot sat on the pirate's shoulder.",
+    "tip": "The long o sound in shoulder is spelt ou, as in soul and mould. After it come l and d.",
+    "misspelling": "sholder",
+    "misspellingNote": "The u is missing. The long o sound needs both letters here, although old words such as hold manage without."
   },
   {
     "word": "signature",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Please write your signature at the bottom of the form."
+    "sentence": "Please write your signature at the bottom of the form.",
+    "tip": "Signature starts with the whole word sign, and here you can hear its g. The ending is -ature, as in nature.",
+    "misspelling": "signiture",
+    "misspellingNote": "The vowel after the n is unstressed, so it has been written as an i. The ending is -ature, with an a."
   },
   {
     "word": "sincerely",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "I sincerely hope you feel better soon."
+    "sentence": "I sincerely hope you feel better soon.",
+    "tip": "Sincerely is sincere + -ly. The final e of sincere stays, because -ly begins with a consonant.",
+    "misspelling": "sincerly",
+    "misspellingNote": "The e before the -ly is missing. The base word is sincere, and all of it is kept."
   },
   {
     "word": "soldier",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A soldier stood on guard at the palace gate."
+    "sentence": "A soldier stood on guard at the palace gate.",
+    "tip": "In soldier the letters di make a j sound, followed by -er. Split it into sol-di-er to write every letter.",
+    "misspelling": "soilder",
+    "misspellingNote": "The i has moved too early in the word. It comes after the d, not before the l."
   },
   {
     "word": "stomach",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "My stomach rumbled loudly before lunch."
+    "sentence": "My stomach rumbled loudly before lunch.",
+    "tip": "Stomach ends in -ach, where ch makes a k sound, as in school. The first vowel is an o that sounds like a short u.",
+    "misspelling": "stomack",
+    "misspellingNote": "The k sound at the end has been written ck. This word uses the Greek spelling ch."
   },
   {
     "word": "sufficient",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "There was sufficient food for everyone at the party."
+    "sentence": "There was sufficient food for everyone at the party.",
+    "tip": "Sufficient has double f and spells the sh sound with ci. The ending is -ent: suf-fi-ci-ent.",
+    "misspelling": "sufficent",
+    "misspellingNote": "The second i is missing. The c needs that i after it to make the sh sound."
   },
   {
     "word": "suggest",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "I suggest that we leave early to avoid the traffic."
+    "sentence": "I suggest that we leave early to avoid the traffic.",
+    "tip": "Suggest has double g: the prefix sug- ends in one and gest starts with the other. The ending is -est.",
+    "misspelling": "sugest",
+    "misspellingNote": "One g is missing. You hear only one soft g sound, but two are written."
   },
   {
     "word": "symbol",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A dove is often used as a symbol of peace."
+    "sentence": "A dove is often used as a symbol of peace.",
+    "tip": "Symbol uses y for the short i sound, as in system and mystery. It ends in -ol.",
+    "misspelling": "symbel",
+    "misspellingNote": "The unstressed ending sounds like -el or -al, but symbol ends in -ol. You can hear that o in symbolic."
   },
   {
     "word": "system",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Our school has a new recycling system."
+    "sentence": "Our school has a new recycling system.",
+    "tip": "System uses y for the short i sound, and it ends in -em. The related word systematic lets you hear the e.",
+    "misspelling": "sistem",
+    "misspellingNote": "The short i sound has been written with an i. In this word, which comes from Greek, it is a y."
   },
   {
     "word": "temperature",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The nurse took my temperature."
+    "sentence": "The nurse took my temperature.",
+    "tip": "Temperature is temper + -ature. The second e and the a are often swallowed, so say tem-per-a-ture as you write.",
+    "misspelling": "temprature",
+    "misspellingNote": "The e after the p is missing. Most people don't say it clearly, but temper is there in full."
   },
   {
     "word": "thorough",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The kitchen floor needs a thorough clean."
+    "sentence": "The kitchen floor needs a thorough clean.",
+    "tip": "Thorough ends in -ough, which here makes just an uh sound. Look for the word rough at the end of it.",
+    "misspelling": "through",
+    "misspellingNote": "This is a different word, as in walking through a door. Thorough has an extra o after the h and means complete and careful."
   },
   {
     "word": "twelfth",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "Today is my sister's twelfth birthday."
+    "sentence": "Today is my sister's twelfth birthday.",
+    "tip": "Twelfth keeps an f from twelve, whose v changes to f before -th. Write twelf, then th.",
+    "misspelling": "twelth",
+    "misspellingNote": "The f is missing because it is hard to hear between the l and the th."
   },
   {
     "word": "variety",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "The market sells a variety of cheeses."
+    "sentence": "The market sells a variety of cheeses.",
+    "tip": "Variety comes from the verb vary, with the y changed to i. The ending is -ety: var-i-ety.",
+    "misspelling": "variaty",
+    "misspellingNote": "An a has replaced the e. After an i, this ending is spelt -ety, as in society and anxiety."
   },
   {
     "word": "vegetable",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A carrot is my favourite vegetable."
+    "sentence": "A carrot is my favourite vegetable.",
+    "tip": "The middle of vegetable is easy to swallow. Say ve-get-able when you write it, so that you include get and able.",
+    "misspelling": "vegtable",
+    "misspellingNote": "The second e is missing because most people don't pronounce it."
   },
   {
     "word": "vehicle",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A tractor is a useful vehicle on a farm."
+    "sentence": "A tractor is a useful vehicle on a farm.",
+    "tip": "Vehicle has a silent h between the e and the i. You can hear the h in the related word vehicular.",
+    "misspelling": "veicle",
+    "misspellingNote": "The h is missing. It is silent in vehicle, but it must be written."
   },
   {
     "word": "yacht",
     "skillId": "english.word-list-upper-key-stage-2",
-    "sentence": "A white yacht sailed into the harbour."
+    "sentence": "A white yacht sailed into the harbour.",
+    "tip": "Yacht comes from Dutch, which explains the odd ach in the middle. The ch is silent: y-ach-t.",
+    "misspelling": "yaht",
+    "misspellingNote": "The c has been left out. The silent part of this word is two letters, ch."
   },
   {
     "word": "vicious",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "A vicious storm blew down the garden fence."
+    "sentence": "A vicious storm blew down the garden fence.",
+    "tip": "Vicious comes from vice, and words whose root ends in -ce usually take -cious. The ci makes the sh sound.",
+    "misspelling": "vitious",
+    "misspellingNote": "The ending -tious sounds the same, but the c in vice shows that this word needs -cious."
   },
   {
     "word": "delicious",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "The soup Grandma made was delicious."
+    "sentence": "The soup Grandma made was delicious.",
+    "tip": "Delicious ends in -cious, where ci makes the sh sound. The vowel after the d is an e: de-li-cious.",
+    "misspelling": "delitious",
+    "misspellingNote": "The ending -tious sounds the same, but delicious belongs with the -cious words, such as precious and spacious."
   },
   {
     "word": "ambitious",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "She has an ambitious plan to climb the highest mountain in Wales."
+    "sentence": "She has an ambitious plan to climb the highest mountain in Wales.",
+    "tip": "Ambitious comes from ambition. The t in ambition tells you to use the ending -tious.",
+    "misspelling": "ambicious",
+    "misspellingNote": "The ending -cious sounds the same, but the related noun ambition has a t, not a c."
   },
   {
     "word": "cautious",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "Be cautious when you cross the busy road."
+    "sentence": "Be cautious when you cross the busy road.",
+    "tip": "Cautious comes from caution. The t in caution tells you to use -tious, and the or sound is spelt au.",
+    "misspelling": "caucious",
+    "misspellingNote": "The ending -cious sounds the same, but the related noun caution has a t, not a c."
   },
   {
     "word": "official",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "The official result will be announced tomorrow."
+    "sentence": "The official result will be announced tomorrow.",
+    "tip": "Official has double f and ends in -cial. After a vowel, the shul sound is usually spelt -cial, and it matches the c in office.",
+    "misspelling": "offitial",
+    "misspellingNote": "The ending -tial sounds the same, but the c in office shows that -cial is needed."
   },
   {
     "word": "essential",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "Water is essential for all living things."
+    "sentence": "Water is essential for all living things.",
+    "tip": "Essential has double s and ends in -tial. After a consonant, such as n, the shul sound is usually spelt -tial.",
+    "misspelling": "essencial",
+    "misspellingNote": "The c of essence has been kept, but the ending changes to -tial after the n."
   },
   {
     "word": "adorable",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "The baby panda at the zoo was adorable."
+    "sentence": "The baby panda at the zoo was adorable.",
+    "tip": "Adorable is adore + -able, with the final e dropped. Because adore is a whole word, -able is the ending to expect.",
+    "misspelling": "adoreable",
+    "misspellingNote": "The e of adore has been kept. It drops out because -able begins with a vowel."
   },
   {
     "word": "sensible",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "Wearing a helmet is the sensible thing to do."
+    "sentence": "Wearing a helmet is the sensible thing to do.",
+    "tip": "Sensible comes from sense, with the e dropped before -ible. It belongs with terrible, horrible and possible.",
+    "misspelling": "sensable",
+    "misspellingNote": "The endings -able and -ible sound alike. Sensible is one of the smaller group of words that take -ible."
   },
   {
     "word": "reliable",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "Our old car is slow but very reliable."
+    "sentence": "Our old car is slow but very reliable.",
+    "tip": "Reliable is rely + -able. The y follows a consonant, so it changes to an i before the ending.",
+    "misspelling": "relyable",
+    "misspellingNote": "The y of rely has been kept. A y after a consonant changes to i before an ending like -able."
   },
   {
     "word": "possible",
     "skillId": "english.suffixes-able-ible-cious-cial",
-    "sentence": "Is it possible to see the sea from here?"
+    "sentence": "Is it possible to see the sea from here?",
+    "tip": "Possible has double s and ends in -ible. Taking the ending away leaves poss, which isn't a whole word, and that is a clue to use -ible.",
+    "misspelling": "possable",
+    "misspellingNote": "The endings -able and -ible sound alike. The -able ending usually follows a whole word, and poss isn't one."
   },
   {
     "word": "observant",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "An observant pupil spotted the mistake on the board."
+    "sentence": "An observant pupil spotted the mistake on the board.",
+    "tip": "Observant ends in -ant. The related word observation has a clear a sound in the same place, which tells you to use -ant.",
+    "misspelling": "observent",
+    "misspellingNote": "The endings -ant and -ent sound the same. The a in observation is the clue that it should be -ant."
   },
   {
     "word": "hesitant",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "He was hesitant to dive into the cold water."
+    "sentence": "He was hesitant to dive into the cold water.",
+    "tip": "Hesitant ends in -ant. The related word hesitation has a clear a sound in the same place, which tells you to use -ant.",
+    "misspelling": "hesitent",
+    "misspellingNote": "The endings -ant and -ent sound the same. The a in hesitation is the clue that it should be -ant."
   },
   {
     "word": "innocent",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "The judge decided that the man was innocent."
+    "sentence": "The judge decided that the man was innocent.",
+    "tip": "Innocent has double n, and it ends in -ent. The c is soft, sounding like s, and a c is only soft before e, i or y.",
+    "misspelling": "innocant",
+    "misspellingNote": "The endings -ant and -ent sound the same, but an a after the c would give it a hard k sound."
   },
   {
     "word": "confident",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "I feel confident about my times tables."
+    "sentence": "I feel confident about my times tables.",
+    "tip": "Confident ends in -ent, matching the noun confidence. The vowel in the middle is an i: con-fi-dent.",
+    "misspelling": "confidant",
+    "misspellingNote": "This is a real word, but it means someone you trust with secrets. The adjective meaning sure of yourself ends in -ent."
   },
   {
     "word": "referring",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "Which book are you referring to?"
+    "sentence": "Which book are you referring to?",
+    "tip": "The stress in referring stays on -fer-, so the r is doubled before -ing. Refer becomes re-FERR-ing.",
+    "misspelling": "refering",
+    "misspellingNote": "One r is missing. The r doubles because -fer- is still stressed when the ending is added."
   },
   {
     "word": "preferred",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "She preferred the blue dress to the red one."
+    "sentence": "She preferred the blue dress to the red one.",
+    "tip": "The stress in preferred stays on -fer-, so the r is doubled before -ed. Prefer becomes pre-FERRED.",
+    "misspelling": "prefered",
+    "misspellingNote": "One r is missing. The r doubles because -fer- is still stressed when the ending is added."
   },
   {
     "word": "transferred",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "The footballer transferred to a new club."
+    "sentence": "The footballer transferred to a new club.",
+    "tip": "Transfer ends in -fer, and its r is doubled before -ed. The -fer- part is still said strongly in transferred.",
+    "misspelling": "transfered",
+    "misspellingNote": "One r is missing. The final r of transfer is doubled before -ed and -ing."
   },
   {
     "word": "reference",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "Keep the atlas on your desk for reference."
+    "sentence": "Keep the atlas on your desk for reference.",
+    "tip": "In reference the stress moves to the first part, REF-er-ence. Because -fer- is no longer stressed, the r stays single.",
+    "misspelling": "referrence",
+    "misspellingNote": "The r has been doubled, as in referring. It only doubles when -fer- is stressed, and here it isn't."
   },
   {
     "word": "obedience",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "Our dog won a prize for obedience."
+    "sentence": "Our dog won a prize for obedience.",
+    "tip": "Obedience matches the adjective obedient, so it ends in -ence. The i comes before the ending: o-be-di-ence.",
+    "misspelling": "obediance",
+    "misspellingNote": "The endings -ance and -ence sound the same. Obedient has -ent, so its noun has -ence."
   },
   {
     "word": "tolerance",
     "skillId": "english.suffixes-fer-ant-ance-ent-ence",
-    "sentence": "Kindness and tolerance help everyone to get along."
+    "sentence": "Kindness and tolerance help everyone to get along.",
+    "tip": "Tolerance matches the adjective tolerant, so it ends in -ance. The related word toleration also has a clear a.",
+    "misspelling": "tolerence",
+    "misspellingNote": "The endings -ance and -ence sound the same. The a in tolerant and toleration shows which one to use."
   },
   {
     "word": "advice",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "My grandad gave me some good advice."
+    "sentence": "My grandad gave me some good advice.",
+    "tip": "Advice with a c is the noun, the thing that you give. It rhymes with ice, which is also a noun.",
+    "misspelling": "advise",
+    "misspellingNote": "With an s this is the verb, what someone does when they give advice. The sentence says some good, so a noun must follow."
   },
   {
     "word": "advise",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "The doctor will advise you on what to do."
+    "sentence": "The doctor will advise you on what to do.",
+    "tip": "Advise with an s is the verb, the action of telling someone what to do. The s makes a z sound, so it rhymes with wise.",
+    "misspelling": "advice",
+    "misspellingNote": "With a c this is the noun, the thing that is given. After the word will, the sentence needs a verb."
   },
   {
     "word": "aloud",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "Please read the poem aloud to the class."
+    "sentence": "Please read the poem aloud to the class.",
+    "tip": "Aloud means out loud, so that people can hear. The word loud is inside it: a + loud.",
+    "misspelling": "allowed",
+    "misspellingNote": "This word sounds the same but means given permission. Reading so that the class can hear needs loud inside it."
   },
   {
     "word": "allowed",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "Dogs are not allowed in the café."
+    "sentence": "Dogs are not allowed in the café.",
+    "tip": "Allowed means given permission. It is the verb allow + -ed, so it keeps the double l and the ow.",
+    "misspelling": "aloud",
+    "misspellingNote": "This word sounds the same but means out loud. The sentence is about permission for dogs, so it needs allow."
   },
   {
     "word": "affect",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "The rain did not affect our plans."
+    "sentence": "The rain did not affect our plans.",
+    "tip": "Affect is usually a verb meaning to change or influence something. Remember that a is for action: the rain did not affect our plans.",
+    "misspelling": "effect",
+    "misspellingNote": "Effect is usually a noun meaning a result. After did not, the sentence needs a verb, so it must start with a."
   },
   {
     "word": "effect",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "The medicine had a good effect on my cough."
+    "sentence": "The medicine had a good effect on my cough.",
+    "tip": "Effect is usually a noun meaning a result. The words a good come before it, which shows that a noun is needed.",
+    "misspelling": "affect",
+    "misspellingNote": "Affect is usually a verb meaning to change something. This sentence needs the noun, the result of taking the medicine."
   },
   {
     "word": "dessert",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "For dessert we had apple pie and custard."
+    "sentence": "For dessert we had apple pie and custard.",
+    "tip": "Dessert, the sweet course, has double s. Remember that you might like a second helping, so it has a second s.",
+    "misspelling": "desert",
+    "misspellingNote": "With one s this is a dry, sandy place. Pudding needs the double s."
   },
   {
     "word": "desert",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "Camels can cross the hot, dry desert."
+    "sentence": "Camels can cross the hot, dry desert.",
+    "tip": "A desert, the dry place, has only one s. Think of one s for sand.",
+    "misspelling": "dessert",
+    "misspellingNote": "With double s this is the sweet course after a meal. Camels cross the place with one s."
   },
   {
     "word": "cereal",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "I eat a bowl of cereal for breakfast."
+    "sentence": "I eat a bowl of cereal for breakfast.",
+    "tip": "Cereal, the breakfast food, starts with a soft c and ends in -eal. A meal of cereal has eal at the end of both words.",
+    "misspelling": "serial",
+    "misspellingNote": "This word sounds the same but means a story told in parts. The food made from grain starts with c."
   },
   {
     "word": "guessed",
     "skillId": "english.homophones-advice-to-guessed",
-    "sentence": "Nobody guessed the answer to the riddle."
+    "sentence": "Nobody guessed the answer to the riddle.",
+    "tip": "Guessed is guess + -ed, the past tense of guess. It has a silent u after the g, and double s.",
+    "misspelling": "guest",
+    "misspellingNote": "This word sounds the same but means a visitor. The sentence needs a past tense verb, so it ends in -ed."
   },
   {
     "word": "stationery",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "Pens and paper are kept in the stationery cupboard."
+    "sentence": "Pens and paper are kept in the stationery cupboard.",
+    "tip": "Stationery with an e means writing materials. Remember that e is for envelope.",
+    "misspelling": "stationary",
+    "misspellingNote": "With an a, this word means not moving. Pens and paper need the e of envelope."
   },
   {
     "word": "stationary",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "The car was stationary at the red light."
+    "sentence": "The car was stationary at the red light.",
+    "tip": "Stationary with an a means not moving. Remember that a is for at a standstill, or for a parked car.",
+    "misspelling": "stationery",
+    "misspellingNote": "With an e, this word means pens, paper and envelopes. A car that has stopped needs the a."
   },
   {
     "word": "principal",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "The principal reason for the trip is to learn about rivers."
+    "sentence": "The principal reason for the trip is to learn about rivers.",
+    "tip": "Principal here means main or most important, and it ends in -pal. It has an a, just like the word main.",
+    "misspelling": "principle",
+    "misspellingNote": "This word sounds the same but means a rule or a belief. The main reason needs the ending -pal."
   },
   {
     "word": "mourning",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "The whole village was in mourning for the old fisherman."
+    "sentence": "The whole village was in mourning for the old fisherman.",
+    "tip": "Mourning with a u means feeling and showing sadness after someone has died. The first part is mourn, with our in the middle.",
+    "misspelling": "morning",
+    "misspellingNote": "Without the u, this is the early part of the day. The villagers were sad, so the word needs its u."
   },
   {
     "word": "passed",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "We passed the bakery on the way to school."
+    "sentence": "We passed the bakery on the way to school.",
+    "tip": "Passed is the past tense of the verb pass, so it is pass + -ed. It tells you what we did.",
+    "misspelling": "past",
+    "misspellingNote": "This word sounds the same, but it isn't a verb. After we, the sentence needs the action, pass with -ed."
   },
   {
     "word": "past",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "Walk past the church and turn left."
+    "sentence": "Walk past the church and turn left.",
+    "tip": "Past here is a preposition that shows where to walk. The verb in the sentence is walk, so past isn't an action.",
+    "misspelling": "passed",
+    "misspellingNote": "This is the past tense of pass. The sentence already has its verb, walk, so it needs the preposition."
   },
   {
     "word": "proceed",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "Please proceed calmly to the nearest exit."
+    "sentence": "Please proceed calmly to the nearest exit.",
+    "tip": "Proceed means go forward or carry on. It ends in -ceed, like succeed and exceed.",
+    "misspelling": "precede",
+    "misspellingNote": "This is a different word that means to come before something. Going forward is pro- followed by -ceed."
   },
   {
     "word": "weary",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "The weary travellers rested by the fire."
+    "sentence": "The weary travellers rested by the fire.",
+    "tip": "Weary means very tired. The first part is spelt wear, because hard work can wear you out.",
+    "misspelling": "wary",
+    "misspellingNote": "Without the e, this word means careful of danger. Tired travellers need the ea spelling."
   },
   {
     "word": "steel",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "The bridge is built from steel and concrete."
+    "sentence": "The bridge is built from steel and concrete.",
+    "tip": "Steel is a strong metal, spelt with double e.",
+    "misspelling": "steal",
+    "misspellingNote": "This word sounds the same but means to take something that isn't yours. The metal has double e."
   },
   {
     "word": "herd",
     "skillId": "english.homophones-heard-to-wary",
-    "sentence": "A herd of cows blocked the lane."
+    "sentence": "A herd of cows blocked the lane.",
+    "tip": "A herd is a group of animals such as cows. It is spelt with er, like the word her.",
+    "misspelling": "heard",
+    "misspellingNote": "This word sounds the same but is the past tense of hear, and it has ear inside it. The group of cows doesn't."
   }
 ]

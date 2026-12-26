@@ -16,47 +16,65 @@
         {
           "ask": "A design specification lists what a product must do.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A specification is a detailed list of requirements, such as size, strength, cost and who the product is for. The maker works from it, and it is used again at the end to judge whether the product succeeds.",
+          "whyNot": "It is not a set of instructions for making the product, or an advert for it. Without a list of what the product must do, there would be nothing to design towards or to test against."
         },
         {
           "ask": "'Looks nice' is a precise, measurable criterion.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A measurable criterion can be checked with a test or a number. \"Looks nice\" is only an opinion, because two people may look at the same product and disagree. \"Has at least three colours\" could be checked.",
+          "whyNot": "Appearance does matter to users, so it can seem like a good criterion. The trouble is that nobody can measure \"nice\", so you could never prove whether the product had met it."
         },
         {
           "ask": "Testing ideas with real users is a good research method.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Real users show you problems that a designer may not notice, such as a lid that is hard to open. Their reactions are evidence, so you can improve the design for the people who will really use it.",
+          "whyNot": "A designer who relies only on their own opinion is guessing. What suits the designer may not suit the user, so testing with users is a very useful form of research."
         },
         {
           "ask": "Innovative products copy an existing design exactly.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Innovative means new and original. An innovative product may learn from older designs, but it solves the problem in a fresh way or adds something that did not exist before.",
+          "whyNot": "Designers do study existing products, which is easy to confuse with copying them. An exact copy brings in no new idea, so it cannot be called innovative."
         },
         {
           "ask": "'Must hold 1 kg without breaking' is a good criterion.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "This criterion is clear and can be tested. You can hang a 1 kg mass on the product and see whether it breaks, so everyone will agree on the result.",
+          "whyNot": "A weak criterion would say something vague like \"must be strong\". This one gives an exact load, so there is no argument about what strong means."
         },
         {
           "ask": "A product for older people might need large, easy-grip buttons.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Some people find that their eyesight or grip becomes weaker as they get older. Large buttons are easier to see and press, and a good grip stops the product from slipping.",
+          "whyNot": "Not every older person needs these features, but the statement says \"might\", and many would find them helpful. Small, smooth buttons could make a product difficult for them to use."
         },
         {
           "ask": "The target market is the group a product is aimed at.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A product cannot suit everybody perfectly, so designers choose a group to aim it at. Knowing the target market, such as young cyclists, helps them to choose the right size, style and price.",
+          "whyNot": "It is not a place where you shop, even though the word market can mean that. Here, market means the people who might buy or use the product."
         },
         {
           "ask": "Design criteria should be written after the product is finished.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Criteria guide every decision, so they need to be agreed before the designing and making begin. At the end, you test the finished product against them.",
+          "whyNot": "You do use the criteria at the end, for the evaluation, which is why this can seem right. If they were only written then, you would have had nothing to aim for while you were making it."
         },
         {
           "ask": "Comparing similar products in shops is a kind of market research.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Market research means finding out what is already on sale and what people want. Comparing products shows you their features, prices and weaknesses, so you can spot a chance to do better.",
+          "whyNot": "Research does not have to be a survey or an experiment. Looking carefully at real products and noting what you find is a useful method too."
         }
       ]
     },
@@ -74,32 +92,44 @@
         {
           "ask": "Which drawing shows parts spread apart to show how they fit?",
           "answer": "Exploded diagram",
-          "distractors": ["Cross-section", "Bar chart", "Mind map"]
+          "distractors": ["Cross-section", "Bar chart", "Mind map"],
+          "whyRight": "In an exploded diagram the parts are drawn separately but kept in line with each other. You can see every piece and the order in which they fit together, as in flat-pack furniture instructions.",
+          "whyNot": "A cross-section shows the inside of a product as if it had been sliced, with its parts still in place. A bar chart compares numbers. A mind map links ideas around a topic."
         },
         {
           "ask": "Which drawing shows a product as if cut in half to see inside?",
           "answer": "Cross-section",
-          "distractors": ["Exploded diagram", "Mind map", "Timeline"]
+          "distractors": ["Exploded diagram", "Mind map", "Timeline"],
+          "whyRight": "A cross-section is drawn as if a slice had been made straight through the product. It shows hidden details, such as how thick the walls are and what is inside.",
+          "whyNot": "An exploded diagram pulls the parts away from each other instead of slicing them. A mind map links ideas. A timeline shows events in order of date."
         },
         {
           "ask": "CAD lets designers draw their ideas using a...",
           "answer": "Computer",
-          "distractors": ["Paintbrush", "Saw", "Chisel"]
+          "distractors": ["Paintbrush", "Saw", "Chisel"],
+          "whyRight": "CAD stands for computer-aided design. The software lets designers draw accurately, turn the design round on the screen and make changes without starting again.",
+          "whyNot": "A paintbrush can be used for ideas on paper, but there is no computer aid in that. A saw and a chisel are for shaping wood, not for drawing."
         },
         {
           "ask": "Which machine builds a solid object from a CAD file?",
           "answer": "3D printer",
-          "distractors": ["Toaster", "Stapler", "Hole punch"]
+          "distractors": ["Toaster", "Stapler", "Hole punch"],
+          "whyRight": "A 3D printer follows the CAD file and lays down thin layers of material, often melted plastic. The layers build up one on top of another until the solid object is complete.",
+          "whyNot": "A toaster only heats bread. A stapler joins sheets of paper and a hole punch makes holes in them. None of them can follow a computer file to build something."
         },
         {
           "ask": "Which machine cuts precise shapes from a CAD drawing with a beam?",
           "answer": "Laser cutter",
-          "distractors": ["Hand drill", "Coping saw", "Glue gun"]
+          "distractors": ["Hand drill", "Coping saw", "Glue gun"],
+          "whyRight": "A laser is a very narrow, powerful beam of light. A computer steers it along the lines of the drawing, and it burns or melts through the material to leave a precise edge.",
+          "whyNot": "A hand drill makes round holes with a spinning bit. A coping saw cuts curves with a thin blade moved by hand. A glue gun joins parts and does not cut them."
         },
         {
           "ask": "A working test version of a product is a...",
           "answer": "Prototype",
-          "distractors": ["Receipt", "Advert", "Recipe"]
+          "distractors": ["Receipt", "Advert", "Recipe"],
+          "whyRight": "A prototype lets you try out the design before you make the final product. Any faults you find can be put right while changes are still quick and cheap.",
+          "whyNot": "A receipt proves that you have paid for something. An advert tries to persuade people to buy. A recipe gives instructions for cooking."
         },
         {
           "ask": "Why add annotations to a sketch?",
@@ -108,17 +138,23 @@
             "To make it messy",
             "To hide details",
             "To fill space"
-          ]
+          ],
+          "whyRight": "Annotations are short notes added to a drawing. They tell other people about things the picture cannot show, such as the materials, the sizes and the reasons for your choices.",
+          "whyNot": "Notes should be neat, so the sketch stays clear and is not messy. They reveal details and do not hide them. If a note does not tell the reader something useful, it is not worth adding just to fill a space."
         },
         {
           "ask": "One advantage of CAD is that changes are...",
           "answer": "Quick to make",
-          "distractors": ["Impossible", "Very slow", "Always wrong"]
+          "distractors": ["Impossible", "Very slow", "Always wrong"],
+          "whyRight": "A CAD drawing is stored as a file, so you can move a line or alter a size in moments. On paper you might have to rub out a lot or draw the whole design again.",
+          "whyNot": "Changes are possible at any time, because the file can always be edited. They are usually quicker than on paper, not slower. A change is only wrong if the designer makes a mistake."
         },
         {
           "ask": "A pattern piece is used to cut out...",
           "answer": "Fabric shapes",
-          "distractors": ["Circuits", "Gears", "Cakes"]
+          "distractors": ["Circuits", "Gears", "Cakes"],
+          "whyRight": "A pattern piece is a template, usually made of paper, that shows the exact shape of one part. You pin it to the fabric and cut round it, so that all the parts fit together when sewn.",
+          "whyNot": "Circuits are built from electrical components. Gears are toothed wheels that are moulded or cut by machine. Cakes are shaped by their tins, or sliced with a knife."
         }
       ]
     },
@@ -136,49 +172,67 @@
         {
           "ask": "Which of these is a hardwood?",
           "answer": "Oak",
-          "distractors": ["Pine", "MDF", "Plywood"]
+          "distractors": ["Pine", "MDF", "Plywood"],
+          "whyRight": "Hardwoods come from broad-leaved trees, most of which lose their leaves in autumn. The oak is one of these. It grows slowly, so its wood is dense and strong.",
+          "whyNot": "Pine comes from a cone-bearing tree, so it is a softwood. MDF and plywood are manufactured boards, which means they are made in factories from wood fibres or thin layers of wood."
         },
         {
           "ask": "Which of these is a softwood?",
           "answer": "Pine",
-          "distractors": ["Oak", "Beech", "Mahogany"]
+          "distractors": ["Oak", "Beech", "Mahogany"],
+          "whyRight": "Softwoods come from trees that have cones, and most of these keep their needles all year. Pine is one of them. It grows quickly, so it is cheaper than most hardwoods.",
+          "whyNot": "Oak, beech and mahogany all come from broad-leaved trees, so they are hardwoods. The names describe the type of tree, not just how hard the wood feels."
         },
         {
           "ask": "Which manufactured board is made from wood fibres?",
           "answer": "MDF",
-          "distractors": ["Oak", "Pine", "Ash"]
+          "distractors": ["Oak", "Pine", "Ash"],
+          "whyRight": "MDF stands for medium-density fibreboard. Wood is broken down into fine fibres, mixed with glue and pressed into flat, smooth sheets.",
+          "whyNot": "Oak, pine and ash are natural timbers that are sawn straight from the trunk of a tree. They have a visible grain, but MDF does not."
         },
         {
           "ask": "Plywood is thin layers of wood glued with the grain...",
           "answer": "At right angles",
-          "distractors": ["In one direction", "In circles", "With no glue"]
+          "distractors": ["In one direction", "In circles", "With no glue"],
+          "whyRight": "Wood is stronger along its grain than across it. By turning each layer through 90 degrees, plywood becomes strong in both directions and is less likely to split or warp.",
+          "whyNot": "If every layer ran in one direction, the board would still split easily along the grain. The grain in wood does not run in circles. Without glue, the layers would simply fall apart."
         },
         {
           "ask": "Which light metal is used to make kitchen foil?",
           "answer": "Aluminium",
           "distractors": ["Lead", "Gold", "Iron"],
-          "model": "kitchen-foil"
+          "model": "kitchen-foil",
+          "whyRight": "Aluminium has a low density, so it is very light, and it can be rolled into extremely thin sheets. It does not rust and it folds easily round food.",
+          "whyNot": "Lead is very heavy and is poisonous, so it must not touch food. Gold can be rolled very thin, but it is heavy and far too expensive. Iron is heavier and would rust."
         },
         {
           "ask": "Which metal is best for electrical wiring in a model?",
           "answer": "Copper",
-          "distractors": ["Lead", "Zinc", "Tin"]
+          "distractors": ["Lead", "Zinc", "Tin"],
+          "whyRight": "Copper is one of the best electrical conductors, and it bends without snapping. That makes it ideal for thin, flexible wires, and it costs far less than silver.",
+          "whyNot": "Lead, zinc and tin are metals too, so they do conduct electricity. None of them does it as well as copper, and lead is also poisonous."
         },
         {
           "ask": "Corrugated plastic is good for outdoor signs because it is...",
           "answer": "Waterproof",
           "distractors": ["Absorbent", "Magnetic", "Edible"],
-          "model": "corrugated-plastic"
+          "model": "corrugated-plastic",
+          "whyRight": "Rain cannot soak into plastic, so the sign keeps its shape and does not go soggy. The hollow ridges inside also make it stiff and light.",
+          "whyNot": "An absorbent material would soak up rain and be spoiled. Plastic is not magnetic. It is certainly not edible, and that would not help a sign to last outdoors."
         },
         {
           "ask": "Clear acrylic sheet suits a display case because it is...",
           "answer": "Transparent",
-          "distractors": ["Absorbent", "Soft", "Magnetic"]
+          "distractors": ["Absorbent", "Soft", "Magnetic"],
+          "whyRight": "Transparent means that light passes straight through, so you can see clearly what is on the other side. Acrylic is also tougher than glass, so it protects the objects inside.",
+          "whyNot": "Acrylic does not absorb water. It is rigid and not soft. It is not magnetic, and none of these three properties would help people to see what is on display."
         },
         {
           "ask": "Which of these is mostly an aesthetic quality?",
           "answer": "Texture",
-          "distractors": ["Strength", "Hardness", "Conductivity"]
+          "distractors": ["Strength", "Hardness", "Conductivity"],
+          "whyRight": "Aesthetic qualities are to do with how a product appeals to our senses. Texture is the way a surface looks and feels, such as rough bark or smooth silk.",
+          "whyNot": "Strength, hardness and conductivity are functional properties. They can be measured, and they tell you how well a material will do a job, not how attractive it is."
         }
       ]
     },
@@ -196,50 +250,68 @@
         {
           "ask": "A cam changes turning (rotary) motion into...",
           "answer": "Up-and-down motion",
-          "distractors": ["Faster spinning", "Sideways rolling", "No motion"]
+          "distractors": ["Faster spinning", "Sideways rolling", "No motion"],
+          "whyRight": "As the shaped cam turns, its edge moves nearer to and further from the centre. The part resting on it is pushed up and then drops back, and this movement is called reciprocating motion.",
+          "whyNot": "A cam does not speed up a spin, because that is a job for gears or pulleys. The follower is held in a guide, so it does not roll sideways. A cam passes movement on, so there is certainly some motion."
         },
         {
           "ask": "The part that rests on a cam and moves up and down is the...",
           "answer": "Follower",
-          "distractors": ["Driver", "Pulley", "Pivot"]
+          "distractors": ["Driver", "Pulley", "Pivot"],
+          "whyRight": "The follower rests on the edge of the cam and follows its shape. When the edge rises the follower rises, and when the edge falls away the follower drops.",
+          "whyNot": "A driver is the part that supplies the turning movement. A pulley is a grooved wheel for a belt or rope. A pivot is a fixed point that a lever turns around."
         },
         {
           "ask": "Which cam gives a slow rise, then a sudden drop?",
           "answer": "Snail cam",
-          "distractors": ["Round cam", "Pear cam", "Oval cam"]
+          "distractors": ["Round cam", "Pear cam", "Oval cam"],
+          "whyRight": "A snail cam is shaped like a spiral with a step in it. The follower climbs slowly up the spiral, and when it reaches the step it falls straight down.",
+          "whyNot": "A round cam lifts and lowers the follower smoothly. A pear cam makes it rise, fall and then rest. An oval cam lifts it gently twice in each turn."
         },
         {
           "ask": "An off-centre round cam makes the follower...",
           "answer": "Rise and fall evenly",
           "distractors": ["Drop suddenly", "Never move", "Spin round"],
-          "model": "eccentric-cam"
+          "model": "eccentric-cam",
+          "whyRight": "The hole is not in the middle, so the edge of the circle is further from the axle on one side than on the other. As it turns, the follower goes smoothly up and smoothly down.",
+          "whyNot": "A sudden drop needs a step, as on a snail cam. The follower would stay still only if the hole were exactly in the centre. A guide holds the follower, so it goes up and down and does not spin round."
         },
         {
           "ask": "In one turn, an oval cam lifts the follower...",
           "answer": "Twice",
           "distractors": ["Once", "Never", "Ten times"],
-          "model": "oval-cam"
+          "model": "oval-cam",
+          "whyRight": "An oval has two ends that are further from the centre than its sides. Each end pushes the follower up as it passes, so one turn gives two lifts.",
+          "whyNot": "One lift per turn comes from a cam with a single high point, such as a pear cam. Never would need a perfect circle turning on its centre. Ten lifts would need a cam with ten bumps."
         },
         {
           "ask": "The rod that a cam is fixed to and turns with is the...",
           "answer": "Camshaft",
-          "distractors": ["Follower", "Pulley belt", "Lever"]
+          "distractors": ["Follower", "Pulley belt", "Lever"],
+          "whyRight": "A shaft is a rod that turns. The cam is fixed firmly to the camshaft, so when the shaft goes round the cam has to go round with it.",
+          "whyNot": "The follower rests on top of the cam and is not fixed to it. A pulley belt is a loop that links two pulleys. A lever is a bar that turns around a pivot."
         },
         {
           "ask": "A crank handle is used to...",
           "answer": "Turn the camshaft",
-          "distractors": ["Stop the toy", "Light a bulb", "Glue the frame"]
+          "distractors": ["Stop the toy", "Light a bulb", "Glue the frame"],
+          "whyRight": "A crank is an arm that sticks out from the end of the shaft. Pushing it round in a circle gives you extra leverage, so it is easy to turn the camshaft and all its cams.",
+          "whyNot": "Turning the crank starts the toy moving, and it is not a brake. Lighting a bulb needs an electric circuit. The frame is joined with glue, but a handle has nothing to do with that."
         },
         {
           "ask": "Which toy might use cams?",
           "answer": "A bobbing toy horse",
-          "distractors": ["A paper plane", "A beanbag", "A kite"]
+          "distractors": ["A paper plane", "A beanbag", "A kite"],
+          "whyRight": "Bobbing is an up-and-down movement, and that is just what a cam gives to its follower. The horse is fixed to the follower, so it rises and falls as the handle is turned.",
+          "whyNot": "A paper plane glides on the air and has no moving parts. A beanbag is simply a filled fabric bag. A kite is lifted by the wind and controlled with a string."
         },
         {
           "ask": "A pear-shaped cam makes the follower...",
           "answer": "Rise, fall and rest",
           "distractors": ["Spin round", "Never move", "Drop suddenly"],
-          "model": "pear-cam"
+          "model": "pear-cam",
+          "whyRight": "Part of a pear cam is round, and part sticks out to a point. The point lifts and lowers the follower, and then the round part keeps it at the same level, which is called a rest or dwell.",
+          "whyNot": "The cam spins, but the follower only goes up and down. It does move, because the point pushes it up. A sudden drop happens with a snail cam, which has a step in its edge."
         }
       ]
     },
@@ -257,51 +329,69 @@
         {
           "ask": "Which switch is turned on by a magnet?",
           "answer": "Reed switch",
-          "distractors": ["Toggle switch", "Push switch", "Tilt switch"]
+          "distractors": ["Toggle switch", "Push switch", "Tilt switch"],
+          "whyRight": "A reed switch has two thin metal strips sealed inside a small glass tube. When a magnet comes near, the strips are pulled together, and that completes the circuit.",
+          "whyNot": "A toggle switch is flicked by hand. A push switch is pressed with a finger. A tilt switch works when it is tipped, often because a small ball rolls onto its contacts."
         },
         {
           "ask": "Which switch works when it is tipped over?",
           "answer": "Tilt switch",
-          "distractors": ["Reed switch", "Toggle switch", "Pressure pad"]
+          "distractors": ["Reed switch", "Toggle switch", "Pressure pad"],
+          "whyRight": "Inside many tilt switches is a small metal ball. When the switch tips, the ball rolls onto or away from the contacts, and this turns the circuit on or off.",
+          "whyNot": "A reed switch needs a magnet. A toggle switch has a lever that you flick. A pressure pad works when something presses down on it."
         },
         {
           "ask": "Which switch stays on until you flick it back?",
           "answer": "Toggle switch",
-          "distractors": ["Push-to-make switch", "Reed switch", "Pressure pad"]
+          "distractors": ["Push-to-make switch", "Reed switch", "Pressure pad"],
+          "whyRight": "A toggle switch has a small lever that clicks into place. It stays in that position without being held, so the circuit stays on until you flick the lever back.",
+          "whyNot": "A push-to-make switch goes off as soon as you let go. A reed switch changes when a magnet moves near or away. A pressure pad works only while there is weight on it."
         },
         {
           "ask": "A doorbell rings only while pressed. Which switch?",
           "answer": "Push-to-make switch",
           "distractors": ["Toggle switch", "Tilt switch", "Reed switch"],
-          "model": "doorbell"
+          "model": "doorbell",
+          "whyRight": "Pressing this switch makes the circuit complete, which is how it gets its name. A spring breaks the circuit again when you let go, so the bell stops.",
+          "whyNot": "A toggle switch would stay on and the bell would keep ringing. A tilt switch would need the button to be tipped over. A reed switch would need the visitor to bring a magnet."
         },
         {
           "ask": "Which switch could tell when someone steps on a mat?",
           "answer": "Pressure pad",
-          "distractors": ["Tilt switch", "Reed switch", "Toggle switch"]
+          "distractors": ["Tilt switch", "Reed switch", "Toggle switch"],
+          "whyRight": "A pressure pad has two conducting layers with a gap between them. A person's weight squashes the layers together, which completes the circuit, so it can be hidden under a mat.",
+          "whyNot": "A tilt switch works when it is tipped, but a mat stays flat. A reed switch responds to a magnet. A toggle switch has to be flicked by hand."
         },
         {
           "ask": "A fridge light goes off when the door presses on it. Which switch?",
           "answer": "Push-to-break",
           "distractors": ["Push-to-make", "Tilt switch", "Reed switch"],
-          "model": "fridge"
+          "model": "fridge",
+          "whyRight": "A push-to-break switch is normally on, and pressing it breaks the circuit. The closed door holds the switch in, so the light is off until you open the door.",
+          "whyNot": "A push-to-make switch works the other way round, so the light would be on while the door was shut. A tilt switch needs to be tipped. A reed switch is worked by a magnet and not by being pressed."
         },
         {
           "ask": "Swapping the battery round makes a motor...",
           "answer": "Spin the other way",
           "distractors": ["Stop for ever", "Light up", "Make a beep"],
-          "model": "motor"
+          "model": "motor",
+          "whyRight": "Swapping the battery round reverses the direction in which the electric current flows. The turning force in a simple motor depends on that direction, so the motor spins the opposite way.",
+          "whyNot": "The motor still receives energy, so it does not stop for ever. Motors produce movement, not light. A beep comes from a buzzer, which is a different output component."
         },
         {
           "ask": "Which output suits a burglar alarm?",
           "answer": "Buzzer",
-          "distractors": ["Motor", "Switch", "Cell"]
+          "distractors": ["Motor", "Switch", "Cell"],
+          "whyRight": "An alarm has to attract attention, even when nobody is looking. A buzzer changes electrical energy into a loud sound that people can hear from another room.",
+          "whyNot": "A motor makes something turn, which would be easy to miss. A switch is an input, so it could trigger the alarm but not give the warning. A cell supplies the electricity."
         },
         {
           "ask": "An LED only lights if it is connected...",
           "answer": "The right way round",
           "distractors": ["Upside down", "In water", "With no cell"],
-          "model": "led"
+          "model": "led",
+          "whyRight": "An LED is a light-emitting diode, and a diode lets current flow in only one direction. The longer leg must be connected towards the positive side of the battery.",
+          "whyNot": "Which way up it is held makes no difference, because only the direction of the connection matters. It does not need water, and water could damage the circuit. With no cell, there is no energy to light it."
         }
       ]
     },
@@ -320,55 +410,73 @@
           "ask": "Which group does a light sensor belong in?",
           "answer": "Input",
           "distractors": ["Output", "Power supply", "Controller"],
-          "model": "light-sensor"
+          "model": "light-sensor",
+          "whyRight": "An input sends information into a system. A light sensor detects how bright it is and passes that reading to the controller, which can then decide what to do.",
+          "whyNot": "An output does something, such as making light or movement. A power supply gives electrical energy. A controller makes the decisions using the information it receives."
         },
         {
           "ask": "Which group does a motor belong in?",
           "answer": "Output",
           "distractors": ["Input", "Power supply", "Controller"],
-          "model": "motor"
+          "model": "motor",
+          "whyRight": "An output is the part of a system that carries out an action. A motor receives a signal and turns, so it produces movement.",
+          "whyNot": "An input detects something and sends information in, but a motor does not detect anything. A power supply provides the energy that the motor uses. A controller decides when the motor should turn."
         },
         {
           "ask": "Which group does a buzzer belong in?",
           "answer": "Output",
           "distractors": ["Input", "Power supply", "Controller"],
-          "model": "buzzer"
+          "model": "buzzer",
+          "whyRight": "An output is the part of a system that carries out an action. When the signal reaches the buzzer, it makes a sound that people can hear.",
+          "whyNot": "An input collects information, as a sensor or a switch does. A power supply provides the energy. A controller decides when the buzzer should sound."
         },
         {
           "ask": "Which group does a push switch belong in?",
           "answer": "Input",
           "distractors": ["Output", "Power supply", "Controller"],
-          "model": "push-switch"
+          "model": "push-switch",
+          "whyRight": "An input gives information to a system. Pressing the switch tells the system that somebody wants something to happen, such as ringing a bell.",
+          "whyNot": "An output is the action that follows, such as the sound of the bell. A power supply gives the energy. A controller works out how to respond, but a switch only sends the signal."
         },
         {
           "ask": "Which group does a temperature sensor belong in?",
           "answer": "Input",
           "distractors": ["Output", "Power supply", "Controller"],
-          "model": "temperature-sensor"
+          "model": "temperature-sensor",
+          "whyRight": "An input sends information into a system. This sensor measures how hot or cold it is and passes the reading on, for example to control a heater or a fan.",
+          "whyNot": "The heater or fan would be the output, because it carries out the action. A power supply provides the energy. The controller compares the reading with its program and makes the decision."
         },
         {
           "ask": "Which group does an LED belong in?",
           "answer": "Output",
           "distractors": ["Input", "Power supply", "Controller"],
-          "model": "led"
+          "model": "led",
+          "whyRight": "An output is the part of a system that carries out an action. An LED gives out light when current flows through it, so it might show that something is switched on.",
+          "whyNot": "An input detects something, but in this kind of system an LED only shows a result. It uses energy, so it is not the power supply. It cannot make decisions like a controller."
         },
         {
           "ask": "Which group does a battery pack belong in?",
           "answer": "Power supply",
           "distractors": ["Input", "Output", "Controller"],
-          "model": "battery-pack"
+          "model": "battery-pack",
+          "whyRight": "A battery pack contains cells that store energy. It pushes current round the circuit, so all the other parts are able to work.",
+          "whyNot": "An input, such as a sensor, gives information. An output, such as a motor, carries out an action. A controller makes decisions. All three need energy, and the battery pack is what provides it."
         },
         {
           "ask": "Which group does a programmable microcontroller belong in?",
           "answer": "Controller",
           "distractors": ["Input", "Output", "Power supply"],
-          "model": "microcontroller"
+          "model": "microcontroller",
+          "whyRight": "A microcontroller is a tiny computer on a chip. It reads the inputs, follows the instructions in its program and then switches the outputs on or off.",
+          "whyNot": "Inputs such as sensors send information to it, and outputs such as buzzers obey it. The battery supplies its energy. The microcontroller is the part in the middle that makes the decisions."
         },
         {
           "ask": "Which group does a motion sensor belong in?",
           "answer": "Input",
           "distractors": ["Output", "Power supply", "Controller"],
-          "model": "motion-sensor"
+          "model": "motion-sensor",
+          "whyRight": "An input sends information into a system. A motion sensor detects that something has moved and tells the controller, which might then turn on a light.",
+          "whyNot": "The light that comes on is the output. A power supply gives energy to the system. The controller decides what to do, but it relies on the sensor to know that something has moved."
         }
       ]
     },
@@ -386,38 +494,52 @@
         {
           "ask": "A strut in a frame resists being...",
           "answer": "Squashed",
-          "distractors": ["Stretched", "Painted", "Heated"]
+          "distractors": ["Stretched", "Painted", "Heated"],
+          "whyRight": "A strut is a stiff bar that is pushed from both ends, like the leg of a table. That squashing force is called compression, and the strut pushes back against it.",
+          "whyNot": "A part that resists stretching is called a tie. Paint and heat are not forces, so they are not what a strut is there to resist."
         },
         {
           "ask": "A tie in a frame resists being...",
           "answer": "Stretched",
-          "distractors": ["Squashed", "Painted", "Heated"]
+          "distractors": ["Squashed", "Painted", "Heated"],
+          "whyRight": "A tie is pulled from both ends and holds two parts of a frame together. That pulling force is called tension, and a tie can even be a thin cable or rope.",
+          "whyNot": "A part that resists squashing is called a strut, and it needs to be stiff. Painting and heating are not forces, so a tie does not work against them."
         },
         {
           "ask": "Two diagonals crossing inside a rectangle frame is called...",
           "answer": "Cross-bracing",
-          "distractors": ["Laminating", "Kneading", "Corrugating"]
+          "distractors": ["Laminating", "Kneading", "Corrugating"],
+          "whyRight": "To brace something means to support it. The two diagonals make a cross and divide the rectangle into triangles, so whichever way the frame is pushed, it cannot lean over.",
+          "whyNot": "Laminating means gluing thin layers together. Kneading is what you do to bread dough. Corrugating means shaping a sheet into waves to make it stiffer."
         },
         {
           "ask": "Why are bike frames made of tubes, not solid rods?",
           "answer": "Strong but light",
           "distractors": ["Heavier", "Bendier", "Softer"],
-          "model": "bike-frame"
+          "model": "bike-frame",
+          "whyRight": "Most of the bending strength of a rod comes from the material near its outside edge. A tube keeps that part and leaves out the middle, so it saves a lot of weight but stays strong.",
+          "whyNot": "A heavier frame would be harder to pedal, and tubes are lighter than solid rods of the same width. A frame that was bendy or soft would not support the rider safely."
         },
         {
           "ask": "Which beam shape makes steel girders stiff but light?",
           "answer": "I-beam",
-          "distractors": ["Flat strip", "Round ball", "Thin sheet"]
+          "distractors": ["Flat strip", "Round ball", "Thin sheet"],
+          "whyRight": "An I-beam looks like a capital letter I from the end. The top and bottom take most of the squashing and stretching, and the thin upright part joins them, so little steel is wasted.",
+          "whyNot": "A flat strip or a thin sheet bends easily because it has no height to resist the load. A round ball is not long enough to cross a gap at all."
         },
         {
           "ask": "Why do tall towers have wide, deep foundations?",
           "answer": "For stability",
-          "distractors": ["To look smart", "To be lighter", "To hold water"]
+          "distractors": ["To look smart", "To be lighter", "To hold water"],
+          "whyRight": "Foundations spread the tower's weight over a large area of ground and hold it firmly below the surface. This stops the tower from sinking, leaning or tipping in strong winds.",
+          "whyNot": "Foundations are buried, so they are not there to look smart. They are extremely heavy, and that weight helps to steady the tower. They are not made to hold water."
         },
         {
           "ask": "Laminating thin layers of card makes it...",
           "answer": "Thicker and stiffer",
-          "distractors": ["Thinner", "Floppier", "Lighter"]
+          "distractors": ["Thinner", "Floppier", "Lighter"],
+          "whyRight": "Laminating means bonding layers together. The layers cannot slide over one another, so they act as a single thick sheet that is much harder to bend.",
+          "whyNot": "Adding layers makes the card thicker, so it cannot be thinner. It becomes stiffer, not floppier. Every layer and the glue add weight, so it is not lighter either."
         },
         {
           "ask": "What does an arch do with the load on top?",
@@ -427,12 +549,16 @@
             "Makes it vanish",
             "Lets it drop"
           ],
-          "model": "arch-bridge"
+          "model": "arch-bridge",
+          "whyRight": "Each block in the curve presses against the next one. The load travels down both sides of the arch to its ends, where strong supports called abutments push back.",
+          "whyNot": "Gravity pulls a load down, and an arch cannot pull it up. The weight does not vanish, because it has to go somewhere. An arch that is well built does not let the load drop."
         },
         {
           "ask": "A geodesic dome is built from many...",
           "answer": "Triangles",
-          "distractors": ["Circles", "Ribbons", "Cubes"]
+          "distractors": ["Circles", "Ribbons", "Cubes"],
+          "whyRight": "A triangle is the only simple straight-sided shape that stays rigid when its corners are pushed. Joining many of them makes a dome that is light but very strong, like those at the Eden Project in Cornwall.",
+          "whyNot": "The whole dome looks round, but its frame is made of straight bars and not circles. Ribbons would be too floppy to hold it up. Cubes would not fit together to make a smooth curved shell."
         }
       ]
     },
@@ -450,50 +576,68 @@
         {
           "ask": "Who wrote what is often called the first computer program, in 1843?",
           "answer": "Ada Lovelace",
-          "distractors": ["Mary Anderson", "Josephine Cochrane", "Mary Quant"]
+          "distractors": ["Mary Anderson", "Josephine Cochrane", "Mary Quant"],
+          "whyRight": "Ada Lovelace wrote notes about Charles Babbage's Analytical Engine, a computing machine that was never finished. They included step-by-step instructions for it to calculate a set of numbers.",
+          "whyNot": "Mary Anderson patented a windscreen wiper. Josephine Cochrane invented a successful dishwasher. Mary Quant was a fashion designer who became famous in the 1960s."
         },
         {
           "ask": "Which engineer designed the Clifton Suspension Bridge?",
           "answer": "Brunel",
           "distractors": ["Dyson", "Edison", "Baird"],
-          "model": "clifton-suspension-bridge"
+          "model": "clifton-suspension-bridge",
+          "whyRight": "Isambard Kingdom Brunel won a competition to design the bridge over the Avon Gorge in Bristol when he was only in his twenties. It was finished in 1864, after his death.",
+          "whyNot": "James Dyson designed vacuum cleaners and Thomas Edison worked on electric light. John Logie Baird demonstrated an early television. None of them was a bridge engineer."
         },
         {
           "ask": "Alec Issigonis designed which small car, launched in 1959?",
           "answer": "The Mini",
-          "distractors": ["Model T", "The Beetle", "Land Rover"]
+          "distractors": ["Model T", "The Beetle", "Land Rover"],
+          "whyRight": "Alec Issigonis turned the engine sideways and placed the wheels right at the corners. This left most of the tiny car free for passengers and luggage, and the Mini became a British icon.",
+          "whyNot": "The Model T was made by Henry Ford in America from 1908. The Beetle was designed in Germany in the 1930s. The Land Rover is a larger British vehicle, first shown in 1948."
         },
         {
           "ask": "James Dyson made over 5,000 prototypes of his...",
           "answer": "Vacuum cleaner",
-          "distractors": ["Toaster", "Kettle", "Bicycle"]
+          "distractors": ["Toaster", "Kettle", "Bicycle"],
+          "whyRight": "Dyson wanted a cleaner that did not lose suction as its bag filled up. He made 5,127 prototypes, changing one thing at a time, before his cyclone design worked well.",
+          "whyNot": "He did not become famous for a toaster, a kettle or a bicycle. All three were in use long before he began, and his breakthrough was the bagless cleaner."
         },
         {
           "ask": "Tim Berners-Lee invented the World Wide Web while working at...",
           "answer": "CERN",
-          "distractors": ["NASA", "The BBC", "Buckingham Palace"]
+          "distractors": ["NASA", "The BBC", "Buckingham Palace"],
+          "whyRight": "CERN is a huge science laboratory near Geneva in Switzerland. Researchers there came from many countries, so in 1989 he suggested linked pages to help them share information.",
+          "whyNot": "NASA is the American space agency. The BBC makes radio and television programmes. Buckingham Palace is a royal home, although he was later knighted by the Queen for his work."
         },
         {
           "ask": "Percy Shaw's cat's eyes help drivers to...",
           "answer": "See lanes at night",
           "distractors": ["Park cars", "Go faster", "Find petrol"],
-          "model": "cats-eye"
+          "model": "cats-eye",
+          "whyRight": "The studs contain reflectors that send light from the headlights straight back to the driver. They mark the lanes clearly in darkness and fog, without needing any electricity.",
+          "whyNot": "They mark out the road and are not a guide for parking. They are there for safety, not to make cars go faster. They do not show where petrol is sold."
         },
         {
           "ask": "Trevor Baylis invented a radio powered by...",
           "answer": "Winding it up",
-          "distractors": ["Petrol", "Water", "Candles"]
+          "distractors": ["Petrol", "Water", "Candles"],
+          "whyRight": "Turning the handle winds up a spring, and as the spring unwinds it drives a small generator. Baylis wanted people with no mains power or batteries to be able to hear health information.",
+          "whyNot": "Petrol would be expensive and smoky to use in a small radio. Water could power a generator, but it would not be easy to carry about. Candles give light and heat, not the electricity a radio needs."
         },
         {
           "ask": "Who invented the jet engine, patenting it in 1930?",
           "answer": "Frank Whittle",
           "distractors": ["Percy Shaw", "Alec Issigonis", "John Logie Baird"],
-          "model": "jet-engine"
+          "model": "jet-engine",
+          "whyRight": "Frank Whittle was a young Royal Air Force officer who realised that planes could fly higher and faster without propellers. He patented his turbojet design in 1930, and it flew in a British plane in 1941.",
+          "whyNot": "Percy Shaw invented cat's eyes for roads. Alec Issigonis designed the Mini car. John Logie Baird demonstrated an early television system in 1926."
         },
         {
           "ask": "Christopher Cockerell invented a vehicle that rides on air. What is it?",
           "answer": "Hovercraft",
-          "distractors": ["Helicopter", "Submarine", "Monorail"]
+          "distractors": ["Helicopter", "Submarine", "Monorail"],
+          "whyRight": "A hovercraft blows air underneath itself, and a flexible skirt helps to trap it. This cushion of air lifts it, so it can travel over both water and land with very little friction.",
+          "whyNot": "A helicopter flies high using spinning blades. A submarine travels under the water. A monorail runs along a single rail. None of them rides just above the surface on a cushion of air."
         }
       ]
     },
@@ -512,55 +656,73 @@
           "ask": "Which group does wheat in a field belong in?",
           "answer": "Grown",
           "distractors": ["Reared", "Caught", "Processed"],
-          "model": "wheat"
+          "model": "wheat",
+          "whyRight": "Grown foods come from plants. Farmers sow wheat seeds in a field and harvest the ripe grain in summer.",
+          "whyNot": "Reared is the word for animals raised on farms. Caught is for wild fish and shellfish. The wheat would be processed only after harvest, when it is milled into flour."
         },
         {
           "ask": "Which group does lamb from a sheep farm belong in?",
           "answer": "Reared",
           "distractors": ["Grown", "Caught", "Processed"],
-          "model": "sheep"
+          "model": "sheep",
+          "whyRight": "To rear an animal means to look after it while it grows. Sheep farmers feed and protect their lambs until they are ready to be sold for meat.",
+          "whyNot": "Grown describes plants and crops. Caught describes wild animals such as sea fish. Processed means changed into another food, and here the lamb is described as coming straight from the farm."
         },
         {
           "ask": "Which group does mackerel landed by a fishing boat belong in?",
           "answer": "Caught",
           "distractors": ["Grown", "Reared", "Processed"],
-          "model": "mackerel"
+          "model": "mackerel",
+          "whyRight": "Mackerel are wild fish that swim in the sea. Nobody raises them on a farm, so fishing boats go out to catch them with nets or lines.",
+          "whyNot": "Grown describes plants. Reared would mean that people had raised the fish, as they do on a salmon farm. Processed would mean it had been changed, for example by being smoked or put in a tin."
         },
         {
           "ask": "Which group does cheese made from milk belong in?",
           "answer": "Processed",
           "distractors": ["Grown", "Reared", "Caught"],
-          "model": "cheese"
+          "model": "cheese",
+          "whyRight": "Processed means that a food has been changed from its original form. To make cheese, milk is thickened, the liquid is drained away and the solid part is pressed and left to ripen.",
+          "whyNot": "Cheese is not a plant, so it is not grown. The cow is reared, but the cheese is made later from its milk. Nothing has been caught from the wild."
         },
         {
           "ask": "Which group do potatoes dug from a field belong in?",
           "answer": "Grown",
           "distractors": ["Reared", "Caught", "Processed"],
-          "model": "potato"
+          "model": "potato",
+          "whyRight": "Potatoes are the swollen underground stems of a plant. Farmers plant them in spring and dig up the crop when it is ready, so they are grown.",
+          "whyNot": "Reared is used for animals, and caught is used for wild fish. Potatoes would be processed only if they were turned into something else, such as crisps or frozen chips."
         },
         {
           "ask": "Which group do chickens raised on a farm belong in?",
           "answer": "Reared",
           "distractors": ["Grown", "Caught", "Processed"],
-          "model": "hen"
+          "model": "hen",
+          "whyRight": "Rearing means feeding and caring for animals as they grow. Farmers give chickens food, water and shelter, and keep them for their meat or eggs.",
+          "whyNot": "Chickens do grow bigger, but the word grown is used here for plants. They are farm birds and are not caught from the wild. Processed would describe something made from them, such as nuggets."
         },
         {
           "ask": "Which group does a crab from a lobster pot at sea belong in?",
           "answer": "Caught",
           "distractors": ["Grown", "Reared", "Processed"],
-          "model": "crab"
+          "model": "crab",
+          "whyRight": "Crabs live wild on the sea bed. Fishers lower a baited pot on a rope, and the crab climbs in and cannot easily get out, so it has been caught.",
+          "whyNot": "Grown describes plants. Reared would mean that people had raised the crab on a farm. Processed would mean it had been turned into another food, such as crab paste."
         },
         {
           "ask": "Which group does bread baked from flour belong in?",
           "answer": "Processed",
           "distractors": ["Grown", "Reared", "Caught"],
-          "model": "bread"
+          "model": "bread",
+          "whyRight": "Bread does not exist in nature. Wheat is grown, milled into flour, mixed with water and yeast, and then baked, so the final food is processed.",
+          "whyNot": "It is the wheat that is grown, not the loaf itself. Reared is used for farm animals. Caught is used for wild fish and shellfish."
         },
         {
           "ask": "Which group does strawberry jam belong in?",
           "answer": "Processed",
           "distractors": ["Grown", "Reared", "Caught"],
-          "model": "jam-jar"
+          "model": "jam-jar",
+          "whyRight": "To make jam, strawberries are boiled with sugar until the mixture sets. The fruit has been changed into a new food that keeps for much longer, so it is processed.",
+          "whyNot": "The strawberries were grown, but the jam was made from them afterwards in a pan or factory. Reared is for animals and caught is for wild fish, so neither fits."
         }
       ]
     },
@@ -578,42 +740,62 @@
         {
           "ask": "Bread: mix flour, yeast and water, knead, then...?",
           "answer": "Leave it to rise",
-          "distractors": ["Eat it raw", "Grate it", "Peel it"]
+          "distractors": ["Eat it raw", "Grate it", "Peel it"],
+          "whyRight": "Yeast needs time to feed on the sugars in the dough and give off carbon dioxide gas. The bubbles stretch the dough, and it often doubles in size, which makes the bread light.",
+          "whyNot": "Raw dough is unpleasant to eat, and raw flour can carry germs. Dough is soft and sticky, so it cannot be grated. It has no skin to peel."
         },
         {
           "ask": "Bread: knead, rise, shape, prove again, then...?",
           "answer": "Bake in the oven",
-          "distractors": ["Add the yeast", "Weigh the flour", "Wash your hands"]
+          "distractors": [
+            "Add the yeast",
+            "Weigh the flour",
+            "Wash your hands"
+          ],
+          "whyRight": "Proving is the final rise after shaping. The heat of the oven then makes the gas bubbles expand, kills the yeast and sets the dough into a firm loaf with a golden crust.",
+          "whyNot": "The yeast must go in at the start, or the dough could not have risen. The flour is weighed before any mixing begins. Hands are washed before you touch the ingredients."
         },
         {
           "ask": "Soup: wash your hands, wash the vegetables, then...?",
           "answer": "Peel and chop them",
-          "distractors": ["Serve the soup", "Blend the soup", "Eat the soup"]
+          "distractors": ["Serve the soup", "Blend the soup", "Eat the soup"],
+          "whyRight": "Washing removes soil and germs from the vegetables. Then you peel off any tough skin and chop the rest into even pieces, so that they all cook in the same time.",
+          "whyNot": "The soup cannot be served or eaten yet, because nothing has been cooked. Blending comes near the end, once the vegetables are soft."
         },
         {
           "ask": "Soup: chop veg, soften in a little oil, add stock, then...?",
           "answer": "Simmer until soft",
-          "distractors": ["Peel the veg", "Wash your hands", "Grate it"]
+          "distractors": ["Peel the veg", "Wash your hands", "Grate it"],
+          "whyRight": "Simmering means cooking gently, just below boiling. The hot stock softens the vegetables and draws out their flavour, ready for blending or serving.",
+          "whyNot": "Peeling must be done before the vegetables are chopped. You wash your hands before you begin. You cannot grate a pan of liquid soup."
         },
         {
           "ask": "Pizza: make dough, roll it out, spread tomato sauce, then...?",
           "answer": "Add toppings",
-          "distractors": ["Knead it", "Weigh the flour", "Wash up"]
+          "distractors": ["Knead it", "Weigh the flour", "Wash up"],
+          "whyRight": "The sauce goes on first, because it keeps the base moist and helps the toppings stick. Cheese and vegetables are then laid on top, and the pizza is ready for the oven.",
+          "whyNot": "Kneading happens while the dough is being made, and doing it now would squash the sauce into it. The flour is weighed at the very start. Washing up can wait until the pizza is in the oven."
         },
         {
           "ask": "Couscous: pour on boiling water, cover, wait, then...?",
           "answer": "Fluff with a fork",
-          "distractors": ["Add more water", "Weigh it", "Wash hands"]
+          "distractors": ["Add more water", "Weigh it", "Wash hands"],
+          "whyRight": "The tiny grains swell as they soak up the water, and they stick together. A fork separates them gently, so the couscous is light and not lumpy.",
+          "whyNot": "The right amount of water has already been soaked up, so more would make it soggy. You weigh couscous while it is dry. Your hands should have been washed before you started."
         },
         {
           "ask": "Cheese scones: rub butter into flour, stir in cheese, then...?",
           "answer": "Add milk and mix",
-          "distractors": ["Bake them", "Cut them out", "Serve them"]
+          "distractors": ["Bake them", "Cut them out", "Serve them"],
+          "whyRight": "The dry ingredients need a liquid to bind them into a dough. The milk does this, and it also helps the raising agent to work, so the scones will rise.",
+          "whyNot": "There is no dough yet, so you cannot cut out the scones. Baking comes after cutting out, and serving comes last of all, when they are cooked."
         },
         {
           "ask": "Omelette: crack the eggs, whisk them, then...?",
           "answer": "Pour into hot pan",
-          "distractors": ["Peel the eggs", "Grate the eggs", "Serve it"]
+          "distractors": ["Peel the eggs", "Grate the eggs", "Serve it"],
+          "whyRight": "Whisking mixes the yolks and whites and adds a little air. In a hot pan the runny egg quickly sets into a solid layer, because heat changes the protein in it.",
+          "whyNot": "You peel eggs only when they are hard-boiled, and these have already been cracked. Runny egg cannot be grated. It should not be served yet, because it is still raw."
         },
         {
           "ask": "Cook the dish, serve it, then...?",
@@ -622,7 +804,9 @@
             "Weigh ingredients",
             "Preheat the oven",
             "Peel the onions"
-          ]
+          ],
+          "whyRight": "Food left on dishes and worktops lets bacteria grow and can attract pests. Washing up and wiping down leaves the kitchen clean and safe for the next person.",
+          "whyNot": "Weighing ingredients, preheating the oven and peeling onions are all done at the start or while you prepare the food. The meal has already been cooked and served."
         }
       ]
     }

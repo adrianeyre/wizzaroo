@@ -137,11 +137,11 @@ const tryDealing = (
   return tiles;
 };
 
-export const dealMahjong = (
+const findDeal = (
   slots: readonly TileSlot[],
   pairs: readonly FacePair[],
   random: () => number,
-): MahjongTile[] => {
+): MahjongTile[] | undefined => {
   const usedSlots = slots.slice(0, pairs.length * 2);
   for (let attempt = 0; attempt < dealTries; attempt++) {
     const dealt = tryDealing(usedSlots, pairs, random);
@@ -156,7 +156,19 @@ export const dealMahjong = (
         .map((tile, id) => ({ ...tile, id }));
     }
   }
-  throw new Error("the Mahjong layout could not be dealt");
+  return undefined;
+};
+
+export const dealMahjong = (
+  slots: readonly TileSlot[],
+  pairs: readonly FacePair[],
+  random: () => number,
+): MahjongTile[] => {
+  const dealt = findDeal(slots, pairs, random);
+  if (dealt === undefined) {
+    throw new Error("the Mahjong layout could not be dealt");
+  }
+  return dealt;
 };
 
 export const pairUpTiles = (tiles: readonly MahjongTile[]): FacePair[] => {
@@ -169,15 +181,21 @@ export const pairUpTiles = (tiles: readonly MahjongTile[]): FacePair[] => {
   );
 };
 
+// Where the tiles left are stacked up so that no pair can come free, such as
+// one tile on top of another, they are laid out flat instead.
+const flatSlots = smallLayout.filter(({ layer }) => layer === 0);
+
 export const reshuffleMahjong = (
   tiles: readonly MahjongTile[],
   random: () => number,
-): MahjongTile[] =>
-  dealMahjong(
-    tiles.map(({ slot }) => slot),
-    shuffle(pairUpTiles(tiles), random),
-    random,
-  ).map((tile, index) => ({ ...tile, id: tiles[index].id }));
+): MahjongTile[] => {
+  const pairs = shuffle(pairUpTiles(tiles), random);
+  const slots = tiles.map(({ slot }) => slot);
+  const dealt =
+    findDeal(slots, pairs, random) ??
+    dealMahjong(flatSlots.slice(0, tiles.length), pairs, random);
+  return dealt.map((tile, index) => ({ ...tile, id: tiles[index].id }));
+};
 
 export const isMahjongMatch = (
   first: MahjongTile,

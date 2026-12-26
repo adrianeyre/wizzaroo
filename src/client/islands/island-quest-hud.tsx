@@ -12,6 +12,7 @@ import {
   usePictureUrls,
   type ItemShot,
 } from "../character/item-picture.js";
+import { AnswerExplanationPanel } from "../answer-explanation.js";
 import { AwardStage } from "../awards/award-stage.js";
 import { ModalDialog } from "../modal-dialog.js";
 import { MovablePopup } from "../movable-popup.js";
@@ -531,9 +532,33 @@ export const QuestQuestionCard = ({
   onClose: () => void;
 }) => {
   const [wrongChoices, setWrongChoices] = useState<readonly string[]>([]);
+  const [isAnsweredRight, setIsAnsweredRight] = useState(false);
   const choices = shuffleChoices(puzzle);
   if (puzzle.question === undefined) {
     return null;
+  }
+  const rightChoice = choices.find(({ isRight }) => isRight);
+  const isEveryTryUsed = wrongChoices.length >= choices.length - 1;
+  if (rightChoice !== undefined && (isAnsweredRight || isEveryTryUsed)) {
+    // Over either way, so closing the card carries on too.
+    return (
+      <QuestCard
+        title={puzzle.title}
+        text={puzzle.question.prompt}
+        closeLabel="Carry on with the Quest"
+        onClose={onAnswered}
+      >
+        <AnswerExplanationPanel
+          tone={isAnsweredRight ? "right" : "answer-shown"}
+          answer={rightChoice.text}
+          whyRight={puzzle.question.whyRight}
+          whyNot={puzzle.question.whyNot}
+          wrongAnswers={wrongChoices}
+          continueLabel="Carry on"
+          onContinue={onAnswered}
+        />
+      </QuestCard>
+    );
   }
   return (
     <QuestCard
@@ -555,7 +580,7 @@ export const QuestQuestionCard = ({
             disabled={wrongChoices.includes(text)}
             onClick={() => {
               if (isRight) {
-                onAnswered();
+                setIsAnsweredRight(true);
                 return;
               }
               setWrongChoices((wrong) => [...wrong, text]);

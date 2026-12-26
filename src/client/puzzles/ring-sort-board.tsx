@@ -8,10 +8,24 @@ import {
   type RingSortCard,
   type RingSortRing,
 } from "./ring-sort.js";
+import { explainRing, explainWrongRings } from "./ring-sort-explanations.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 type Feedback =
   | { kind: "start" }
-  | { kind: "sorted"; card: RingSortCard; left: number }
+  | {
+      kind: "sorted";
+      card: RingSortCard;
+      ring: RingSortRing;
+      left: number;
+      isShown: boolean;
+    }
   | { kind: "wrong"; ring: RingSortRing }
   | { kind: "hint"; ring: RingSortRing };
 
@@ -26,10 +40,15 @@ const describeFeedback = (feedback: Feedback): string => {
   switch (feedback.kind) {
     case "start":
       return "Roll up, roll up! Read the card on the cart, then send it to its ring.";
-    case "sorted":
-      return feedback.left === 0
-        ? `${feedback.card.explanation} Every card is sorted. Take a bow, ringmaster!`
-        : `${feedback.card.explanation} ${cheers[feedback.left % cheers.length]}`;
+    case "sorted": {
+      const place = `“${feedback.card.word}” goes in the ${feedback.ring.label} ring.`;
+      if (feedback.left === 0) {
+        return `${place} Every card is sorted. Take a bow, ringmaster!`;
+      }
+      return feedback.isShown
+        ? `${place} The ringmaster put it there for you. Read why, then try the next card.`
+        : `${place} ${cheers[feedback.left % cheers.length]}`;
+    }
     case "wrong":
       return `The ${feedback.ring.label} ring sends the card back. Read it again and try another ring.`;
     case "hint":
@@ -255,6 +274,8 @@ export const RingSortBoard = ({
   const { rings, cards } = puzzle;
   const [position, setPosition] = useState(0);
   const [wrongSinceLastCard, setWrongSinceLastCard] = useState(0);
+  const [triedRingIds, setTriedRingIds] = useState<readonly string[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [feedback, setFeedback] = useState<Feedback>({ kind: "start" });
   const [hintRingId, setHintRingId] = useState<string>();
   const [shake, setShake] = useState<{ ringId: string; nonce: number }>();
@@ -265,6 +286,45 @@ export const RingSortBoard = ({
   const isFinished = card === undefined;
   const lastSortedRingId = cards.at(position - 1)?.ringId;
 
+  const settleCard = (
+    sortedCard: RingSortCard,
+    ring: RingSortRing,
+    wrongTotal: number,
+    tried: readonly string[],
+    isShown: boolean,
+  ) => {
+    const answer =
+      sortedCard.sortedText === sortedCard.word
+        ? ring.label
+        : sortedCard.sortedText;
+    const whyRight = explainRing(yearGroup, sortedCard);
+    setSettledSteps([
+      isShown
+        ? settleShown(
+            answer,
+            {
+              whyRight,
+              whyNot: explainWrongRings(yearGroup, sortedCard, tried),
+            },
+            tried.map(
+              (ringId) =>
+                rings.find(({ id }) => id === ringId)?.label ?? ringId,
+            ),
+          )
+        : settleRight(answer, whyRight),
+    ]);
+    const left = cards.length - position - 1;
+    onStepAnswered(wrongTotal);
+    setWrongSinceLastCard(0);
+    setTriedRingIds([]);
+    setShake(undefined);
+    setPosition(position + 1);
+    setFeedback({ kind: "sorted", card: sortedCard, ring, left, isShown });
+    if (left === 0) {
+      onSolved();
+    }
+  };
+
   const sortInto = (ringId: string) => {
     if (card === undefined) {
       return;
@@ -274,24 +334,23 @@ export const RingSortBoard = ({
       return;
     }
     setHintRingId(undefined);
-    if (!isRightRing(card, ringId)) {
-      setWrongSinceLastCard((count) => count + 1);
-      setShake((previous) => ({
-        ringId,
-        nonce: (previous?.nonce ?? 0) + 1,
-      }));
-      setFeedback({ kind: "wrong", ring });
+    if (isRightRing(card, ringId)) {
+      settleCard(card, ring, wrongSinceLastCard, triedRingIds, false);
       return;
     }
-    const left = cards.length - position - 1;
-    onStepAnswered(wrongSinceLastCard);
-    setWrongSinceLastCard(0);
-    setShake(undefined);
-    setPosition(position + 1);
-    setFeedback({ kind: "sorted", card, left });
-    if (left === 0) {
-      onSolved();
+    const nowTried = [...triedRingIds, ringId];
+    const rightRing = rings.find(({ id }) => id === card.ringId);
+    if (isOutOfTries(nowTried.length) && rightRing !== undefined) {
+      settleCard(card, rightRing, wrongSinceLastCard + 1, nowTried, true);
+      return;
     }
+    setTriedRingIds(nowTried);
+    setWrongSinceLastCard(wrongSinceLastCard + 1);
+    setShake((previous) => ({
+      ringId,
+      nonce: (previous?.nonce ?? 0) + 1,
+    }));
+    setFeedback({ kind: "wrong", ring });
   };
 
   const showHint = () => {
@@ -498,6 +557,7 @@ export const RingSortBoard = ({
             {describeFeedback(feedback)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{position}</strong> of {cards.length} cards sorted
         </p>

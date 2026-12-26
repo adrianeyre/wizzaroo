@@ -10,6 +10,17 @@ import {
   mineFieldPlans,
   type MineField,
 } from "./mine-sweeper.js";
+import {
+  explainDugMine,
+  explainMineClue,
+} from "./mine-sweeper-explanations.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  describePlace,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 import { ReadAloudMessage } from "../read-aloud-button.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
 
@@ -20,13 +31,15 @@ type Feedback =
   | { kind: "safe" }
   | { kind: "mine" }
   | { kind: "flagged-open" }
+  | { kind: "open-mine" }
   | { kind: "cleared" };
 
 const feedbackTexts: Record<Feedback["kind"], string> = {
   none: "Dig any square to start. Your first dig is always safe.",
   safe: "Safe! Work out each sum to see how many mines are next to it.",
   mine: "Oops, a mine! It's made safe now, but check the sums around it.",
-  "flagged-open": "That square is already dug.",
+  "flagged-open": "That square is already dug. Here is what its number means.",
+  "open-mine": "You already dug up that mine. It's safe now.",
   cleared: "Every safe square is dug. You cleared the field!",
 };
 
@@ -118,6 +131,7 @@ export const MineSweeperBoard = ({
   const [mode, setMode] = useState<DigMode>("dig");
   const [focused, setFocused] = useState(0);
   const [feedback, setFeedback] = useState<Feedback>({ kind: "none" });
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const isCleared = field !== undefined && isMineFieldCleared(field, opened);
 
   const finishIfCleared = (
@@ -144,23 +158,46 @@ export const MineSweeperBoard = ({
     onSolved();
   };
 
+  const explainClue = (
+    nowField: MineField,
+    nowClueFacts: readonly string[],
+    nowOpened: ReadonlySet<number>,
+    index: number,
+  ) => {
+    const fact = nowClueFacts[index];
+    const clue = nowField.clues[index];
+    setSettledSteps([
+      settleRight(
+        clue === 0
+          ? `0 mines beside ${describePlace(index, plan.columns)}`
+          : `${fact} = ${String(clue)}`,
+        explainMineClue(yearGroup, nowField, index, fact, nowOpened),
+      ),
+    ]);
+  };
+
   const dig = (index: number) => {
     if (flagged.has(index) || isCleared) {
       return;
     }
     if (opened.has(index)) {
-      setFeedback({ kind: "flagged-open" });
+      if (field?.mines[index] === false) {
+        explainClue(field, clueFacts, opened, index);
+        setFeedback({ kind: "flagged-open" });
+      } else {
+        setFeedback({ kind: "open-mine" });
+      }
       return;
     }
     const nowField = field ?? buildMineField(plan, index, random);
-    if (field === undefined) {
-      setField(nowField);
-      setClueFacts(
-        buildClueFacts(nowField, (answer) =>
-          buildNumberFact(numberFactSkillByYear[yearGroup], answer, random),
-        ),
-      );
-    }
+    const nowClueFacts =
+      field === undefined
+        ? buildClueFacts(nowField, (answer) =>
+            buildNumberFact(numberFactSkillByYear[yearGroup], answer, random),
+          )
+        : clueFacts;
+    setField(nowField);
+    setClueFacts(nowClueFacts);
     const nowOpened = digFrom(nowField, opened, flagged, index);
     setOpened(nowOpened);
     let nowDugMines = dugMines;
@@ -168,9 +205,17 @@ export const MineSweeperBoard = ({
       nowDugMines = new Set([...dugMines, index]);
       setDugMines(nowDugMines);
       setFeedback({ kind: "mine" });
+      setSettledSteps([
+        settleShown(
+          `a mine in ${describePlace(index, plan.columns)}`,
+          explainDugMine(yearGroup, nowField, index, nowClueFacts, opened),
+          ["Safe to dig"],
+        ),
+      ]);
       onStepAnswered(1);
     } else {
       setFeedback({ kind: "safe" });
+      explainClue(nowField, nowClueFacts, nowOpened, index);
     }
     finishIfCleared(nowField, nowOpened, nowDugMines);
   };
@@ -308,6 +353,7 @@ export const MineSweeperBoard = ({
           <strong>{Math.max(0, minesLeft)}</strong> of {plan.mineCount} mines
           left to find
         </p>
+        <StepExplanationList steps={settledSteps} />
         <div className="dig-mode" role="group" aria-label="What a tap does">
           <button
             type="button"
@@ -332,7 +378,8 @@ export const MineSweeperBoard = ({
         </div>
         <p className="puzzle-tip">
           Tip: right-click, or press F, to flag a square.{" "}
-          {cellCount - plan.mineCount} squares are safe.
+          {cellCount - plan.mineCount} squares are safe. Tap a sum again to read
+          what it tells you.
         </p>
       </aside>
     </div>

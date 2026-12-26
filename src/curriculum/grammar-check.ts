@@ -268,6 +268,8 @@ export const buildReusedGrammarQuestion = (
     answerShape: "choice",
     choices: shuffleValues([question.answer, ...question.slips], random),
     acceptedAnswers: [question.answer],
+    whyRight: question.whyRight,
+    whyNot: question.whyNot,
   });
 
 const buildGrammarQuestion = (

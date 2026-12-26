@@ -113,7 +113,9 @@ A lab game is a multiple-choice Game written as data and played in the lab ([ADR
         {
           "ask": "Which coin is worth the most?",
           "answer": "£2",
-          "distractors": ["£1", "50p", "20p"]
+          "distractors": ["£1", "50p", "20p"],
+          "whyRight": "A £2 coin is worth two pounds. That is the same as two £1 coins.",
+          "whyNot": "£1 is only half as much as £2. 50p and 20p are pence, and both are less than one pound. 50 looks big, but pounds are worth more than pence."
         }
       ]
     }
@@ -129,6 +131,7 @@ A lab game is a multiple-choice Game written as data and played in the lab ([ADR
 | `strand`               | The Curriculum Point the game serves; its Skill must also be listed in that point's `skillIds`                                                                                                                                                                                                                 |
 | `statutoryRequirement` | The National Curriculum statement the game teaches                                                                                                                                                                                                                                                             |
 | `questions`            | At least 6, each `ask` 100 characters or fewer; 3 different distractors of 20 characters or fewer, or True and False for a true-false game                                                                                                                                                                     |
+| `whyRight`, `whyNot`   | On every question, 15 to 420 characters each: why the answer is right, and why each distractor isn't, in words for the game's Year Group ([ADR 0082](../architectural-decision-record/0082-every-answer-is-explained.md)). Every other curriculum file with written questions needs them too                   |
 | `model`                | Optional, on a question: the one thing it asks about, shown on the turntable in place of the game's `prop`. One of the props or an item in `src/curriculum/lab-items.ts`, and never the answer or a choice ([ADR 0076](../architectural-decision-record/0076-a-lab-question-shows-the-thing-it-asks-about.md)) |
 
 A game's `prop` is turned for every question that names no `model` of its own, so it should suit the whole game and show none of its answers. Each item is drawn from coloured parts in `src/client/lab-items/`, in at most 1,700 triangles so it fits above any station's choices; `pnpm test` checks every item against that budget and every question's item at its game's station. To add one, list its key in `lab-items.ts` and add its builder to the group file it belongs in: the type refuses a key with no model.

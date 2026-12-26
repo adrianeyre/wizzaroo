@@ -19,12 +19,22 @@ export type FairShareQuestion = PictureQuestion<SharePicture>;
 
 export type FairShareYear = 1 | 2 | 6;
 
+/** Counting up in equal groups, as in 5 + 5 + 5, for as many as fit to read. */
+const describeRepeatedAdding = (groupCount: number, perGroup: number) =>
+  Array.from({ length: groupCount }, () => formatNumber(perGroup)).join(" + ");
+
 const buildDouble = (number: number): FairShareQuestion =>
   buildNumberQuestion(
     `Double ${formatNumber(number)} is ?`,
     { kind: "groups", groupCount: 2, perGroup: number },
     number * 2,
     [number, number * 2 + 1, number * 2 - 1, number + 2, number * 2 + 2],
+    "",
+    {
+      whyRight: `Double means two lots of the same number. ${formatNumber(number)} + ${formatNumber(number)} = ${formatNumber(number * 2)}.`,
+      whyNot:
+        "To double, add the number to itself, once. Then count every one with care.",
+    },
   );
 
 const buildGroups = (groupCount: number, perGroup: number): FairShareQuestion =>
@@ -39,6 +49,11 @@ const buildGroups = (groupCount: number, perGroup: number): FairShareQuestion =>
       (groupCount - 1) * perGroup,
       (groupCount + 1) * perGroup,
     ],
+    "",
+    {
+      whyRight: `Each group has ${formatNumber(perGroup)}. Add them up: ${describeRepeatedAdding(groupCount, perGroup)} = ${formatNumber(groupCount * perGroup)}.`,
+      whyNot: `Every group must be counted once. We add ${formatNumber(perGroup)} again and again, ${formatNumber(groupCount)} times.`,
+    },
   );
 
 const buildTimes = (groupCount: number, table: number): FairShareQuestion =>
@@ -53,6 +68,11 @@ const buildTimes = (groupCount: number, table: number): FairShareQuestion =>
       groupCount * table + 1,
       groupCount * table - 1,
     ],
+    "",
+    {
+      whyRight: `${formatNumber(groupCount)} × ${formatNumber(table)} means ${formatNumber(groupCount)} groups of ${formatNumber(table)}. ${describeRepeatedAdding(groupCount, table)} = ${formatNumber(groupCount * table)}.`,
+      whyNot: `The sign × means times, so we count groups. Adding ${formatNumber(groupCount)} and ${formatNumber(table)} is not the same, and one group too many or too few changes the answer.`,
+    },
   );
 
 const buildArray = (rows: number, columns: number): FairShareQuestion =>
@@ -67,6 +87,12 @@ const buildArray = (rows: number, columns: number): FairShareQuestion =>
       rows * (columns - 1),
       (rows + 1) * columns,
     ],
+    "",
+    {
+      whyRight: `There are ${formatNumber(rows)} rows, with ${formatNumber(columns)} fish in each. ${describeRepeatedAdding(rows, columns)} = ${formatNumber(rows * columns)}.`,
+      whyNot:
+        "We need every fish in every row. Counting one twice, or missing one, gives a different number.",
+    },
   );
 
 const buildSharing = (total: number, groupCount: number): FairShareQuestion =>
@@ -81,6 +107,11 @@ const buildSharing = (total: number, groupCount: number): FairShareQuestion =>
       total - groupCount,
       groupCount,
     ],
+    "",
+    {
+      whyRight: `Each crab gets the same. ${formatNumber(groupCount)} crabs with ${formatNumber(total / groupCount)} pearls each uses all ${formatNumber(total)} pearls.`,
+      whyNot: `Fair sharing gives every crab the same, with no pearls left over. Any other number leaves some pearls, or needs more than ${formatNumber(total)}.`,
+    },
   );
 
 const buildDivision = (total: number, divisor: number): FairShareQuestion =>
@@ -95,6 +126,11 @@ const buildDivision = (total: number, divisor: number): FairShareQuestion =>
       total + divisor,
       divisor,
     ],
+    "",
+    {
+      whyRight: `${formatNumber(total)} ÷ ${formatNumber(divisor)} asks how many are in each part when ${formatNumber(total)} is shared into ${formatNumber(divisor)} equal parts. ${formatNumber(divisor)} × ${formatNumber(total / divisor)} = ${formatNumber(total)}, so each part has ${formatNumber(total / divisor)}.`,
+      whyNot: `The sign ÷ means share equally, not take away or add. You can check a number by multiplying it by ${formatNumber(divisor)}: only the right one makes ${formatNumber(total)}.`,
+    },
   );
 
 const buildMissingFactor = (factor: number, table: number): FairShareQuestion =>
@@ -103,6 +139,11 @@ const buildMissingFactor = (factor: number, table: number): FairShareQuestion =>
     { kind: "array", rows: factor, columns: table },
     factor,
     [factor * table - table, factor + 1, factor - 1, table, factor + 2],
+    "",
+    {
+      whyRight: `We need to know how many groups of ${formatNumber(table)} make ${formatNumber(factor * table)}. ${describeRepeatedAdding(factor, table)} = ${formatNumber(factor * table)}, and that is ${formatNumber(factor)} groups.`,
+      whyNot: `Put each number in the gap to check it. Only ${formatNumber(factor)} groups of ${formatNumber(table)} make ${formatNumber(factor * table)}.`,
+    },
   );
 
 const buildSwapped = (first: number, table: number): FairShareQuestion =>
@@ -111,6 +152,11 @@ const buildSwapped = (first: number, table: number): FairShareQuestion =>
     { kind: "array", rows: first, columns: table },
     first,
     [table, first * table, first + 1, first - 1, first + table],
+    "",
+    {
+      whyRight: `You can multiply numbers in any order. ${formatNumber(first)} × ${formatNumber(table)} and ${formatNumber(table)} × ${formatNumber(first)} both make ${formatNumber(first * table)}.`,
+      whyNot: `Both sides must make ${formatNumber(first * table)}. The numbers just swap places, so the gap needs the ${formatNumber(first)} that is on the other side.`,
+    },
   );
 
 const buildOddOrEven = (answer: number): FairShareQuestion => {
@@ -120,6 +166,18 @@ const buildOddOrEven = (answer: number): FairShareQuestion => {
     { kind: "pairs" },
     answer,
     [answer - 1, answer + 1, answer + 3],
+    "",
+    isEven
+      ? {
+          whyRight: `${formatNumber(answer)} makes ${formatNumber(answer / 2)} pairs with none left over. Numbers that make pairs like this are even.`,
+          whyNot:
+            "The others each have one left without a partner. That makes them odd numbers. Odd numbers end in 1, 3, 5, 7 or 9.",
+        }
+      : {
+          whyRight: `${formatNumber(answer)} makes ${formatNumber((answer - 1) / 2)} pairs, and one is left over. A number with one left over is odd.`,
+          whyNot:
+            "The others all make pairs with none left over. That makes them even numbers. Even numbers end in 0, 2, 4, 6 or 8.",
+        },
   );
 };
 
@@ -140,6 +198,11 @@ const buildRatio = (
       second * groupCount - second,
       second * groupCount + 1,
     ],
+    "",
+    {
+      whyRight: `${formatNumber(first * groupCount)} red pearls ÷ ${formatNumber(first)} in each group makes ${formatNumber(groupCount)} groups. Each group has ${formatNumber(second)} blue, so ${formatNumber(groupCount)} × ${formatNumber(second)} = ${formatNumber(second * groupCount)} blue pearls.`,
+      whyNot: `A ratio grows by multiplying both parts by the same number. Adding instead, counting the red pearls, or counting red and blue together does not keep ${formatNumber(second)} blue for every ${formatNumber(first)} red.`,
+    },
   );
 
 const buildScaleUp = (length: number, factor: number): FairShareQuestion =>
@@ -154,6 +217,10 @@ const buildScaleUp = (length: number, factor: number): FairShareQuestion =>
       length * factor + 1,
     ],
     " cm",
+    {
+      whyRight: `A scale factor of ${formatNumber(factor)} makes every length ${formatNumber(factor)} times as long. ${formatNumber(length)} cm × ${formatNumber(factor)} = ${formatNumber(length * factor)} cm.`,
+      whyNot: `Scaling means multiplying, not adding. Adding ${formatNumber(factor)} cm, or using one lot of ${formatNumber(length)} cm too many or too few, would not keep the boat the same shape.`,
+    },
   );
 
 const buildMapScale = (
@@ -176,6 +243,10 @@ const buildMapScale = (
       length * 10,
     ],
     " m",
+    {
+      whyRight: `Each centimetre on the map is ${formatNumber(metresPerCentimetre)} m in real life. ${formatNumber(length)} × ${formatNumber(metresPerCentimetre)} m = ${formatNumber(length * metresPerCentimetre)} m.`,
+      whyNot: `Every one of the ${formatNumber(length)} cm must be multiplied by ${formatNumber(metresPerCentimetre)} m. Adding the two numbers, using a different scale, or missing out a centimetre gives the wrong distance.`,
+    },
   );
 
 const buildScaleFactor = (length: number, factor: number): FairShareQuestion =>
@@ -184,6 +255,11 @@ const buildScaleFactor = (length: number, factor: number): FairShareQuestion =>
     { kind: "scale", length, factor, isFactorAsked: true },
     factor,
     [length * factor - length, factor + 1, factor - 1, length, factor * 2],
+    "",
+    {
+      whyRight: `The scale factor is how many times bigger the shell is. ${formatNumber(length * factor)} ÷ ${formatNumber(length)} = ${formatNumber(factor)}, so it is ${formatNumber(factor)} times as long.`,
+      whyNot: `A scale factor multiplies, so we divide to find it. Taking ${formatNumber(length)} from ${formatNumber(length * factor)} gives how much longer the shell is, not how many times longer. Check by multiplying: only ${formatNumber(factor)} × ${formatNumber(length)} makes ${formatNumber(length * factor)}.`,
+    },
   );
 
 const buildUnequalShare = (
@@ -210,6 +286,11 @@ const buildUnequalShare = (
       total - partSize,
       (isBiggerAsked ? secondShare : firstShare) * 2,
     ],
+    "",
+    {
+      whyRight: `${formatNumber(firstParts)} + ${formatNumber(secondParts)} = ${formatNumber(firstParts + secondParts)} equal parts. ${formatNumber(total)} ÷ ${formatNumber(firstParts + secondParts)} = ${formatNumber(partSize)} pearls in each part. The ${isBiggerAsked ? "blue" : "red"} crab has ${formatNumber(isBiggerAsked ? secondParts : firstParts)} of the parts, so it gets ${formatNumber(isBiggerAsked ? secondShare : firstShare)} pearls.`,
+      whyNot: `One part is ${formatNumber(partSize)} pearls and the ${isBiggerAsked ? "red" : "blue"} crab gets ${formatNumber(isBiggerAsked ? firstShare : secondShare)}. The shares are not equal halves, and the two together must add up to ${formatNumber(total)}.`,
+    },
   );
 };
 

@@ -1,17 +1,19 @@
 /** What the page and the Piper worker say to each other (ADR 0062). */
 
+import type { VoiceFile } from "./voice-file-store.js";
+
 export { piperVoiceCacheName } from "../offline/caching-rules.js";
 
 export type PiperRequest =
   | {
       kind: "speak";
       requestId: number;
-      modelPath: string;
-      configPath: string;
+      model: VoiceFile;
+      config: VoiceFile;
       speakerId: number;
       sentences: readonly string[];
     }
-  | { kind: "download"; modelPath: string; configPath: string }
+  | { kind: "download"; model: VoiceFile; config: VoiceFile }
   | { kind: "stop" };
 
 export type PiperResponse =

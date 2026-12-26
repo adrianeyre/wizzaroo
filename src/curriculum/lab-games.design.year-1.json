@@ -16,38 +16,52 @@
         {
           "ask": "Which tool is best for cutting paper?",
           "answer": "Scissors",
-          "distractors": ["Hammer", "Spoon", "Ruler"]
+          "distractors": ["Hammer", "Spoon", "Ruler"],
+          "whyRight": "Scissors have two sharp blades. The blades close together and snip the paper.",
+          "whyNot": "A hammer bangs nails. A spoon scoops food. A ruler measures and helps you draw lines. None of them has blades to snip with."
         },
         {
           "ask": "Which tool is best for sticking two sheets of paper together?",
           "answer": "Glue stick",
-          "distractors": ["Scissors", "Pencil", "Rubber"]
+          "distractors": ["Scissors", "Pencil", "Rubber"],
+          "whyRight": "Glue is sticky. It holds one sheet tight against the other.",
+          "whyNot": "Scissors cut paper apart. A pencil draws on it. A rubber takes pencil marks away. None of them is sticky."
         },
         {
           "ask": "Which tool helps you draw a straight line?",
           "answer": "Ruler",
-          "distractors": ["Sponge", "Scissors", "Whisk"]
+          "distractors": ["Sponge", "Scissors", "Whisk"],
+          "whyRight": "A ruler has a long, straight edge. Your pencil slides along it and stays straight.",
+          "whyNot": "A sponge is soft and squashy. Scissors are for cutting. A whisk mixes food. They have no long, straight edge to draw along."
         },
         {
           "ask": "Which tool makes a neat hole in paper?",
           "answer": "Hole punch",
-          "distractors": ["Glue stick", "Ruler", "Crayon"]
+          "distractors": ["Glue stick", "Ruler", "Crayon"],
+          "whyRight": "A hole punch has a small, round cutter inside. You press down and it pops out a neat circle.",
+          "whyNot": "A glue stick sticks things. A ruler measures things. A crayon colours things in. None of them can cut a round hole."
         },
         {
           "ask": "Which tool is best for stirring a cake mix?",
           "answer": "Wooden spoon",
           "distractors": ["Scissors", "Hole punch", "Ruler"],
-          "model": "mixing-bowl"
+          "model": "mixing-bowl",
+          "whyRight": "A wooden spoon is long and strong. It can push thick cake mix round the bowl.",
+          "whyNot": "Scissors cut and a hole punch makes holes. A ruler is for measuring. They are not made for mixing food."
         },
         {
           "ask": "Which tool measures how long a strip of card is?",
           "answer": "Ruler",
-          "distractors": ["Glue stick", "Whisk", "Sponge"]
+          "distractors": ["Glue stick", "Whisk", "Sponge"],
+          "whyRight": "A ruler has numbers and marks along its edge. You read them to see how long the card is.",
+          "whyNot": "A glue stick joins things. A whisk mixes food. A sponge wipes up. They have no numbers to measure with."
         },
         {
           "ask": "Which tool could join two pieces of fabric?",
           "answer": "Needle and thread",
-          "distractors": ["Ruler", "Pencil", "Hole punch"]
+          "distractors": ["Ruler", "Pencil", "Hole punch"],
+          "whyRight": "The needle pulls the thread in and out of the fabric. The stitches hold the two pieces together.",
+          "whyNot": "A ruler measures and a pencil draws. A hole punch only makes holes. None of them holds fabric together."
         },
         {
           "ask": "How should you carry scissors safely?",
@@ -57,13 +71,17 @@
             "Waving them about",
             "Running with them"
           ],
-          "model": "scissors"
+          "model": "scissors",
+          "whyRight": "Hold the closed blades in your hand and point them down. Then the sharp parts cannot poke anyone.",
+          "whyNot": "Open blades pointing up could cut someone. Waving them could hurt a friend. If you run, you could trip and fall on them."
         },
         {
           "ask": "Which tool spreads butter on bread safely?",
           "answer": "Butter knife",
           "distractors": ["Whisk", "Ruler", "Hole punch"],
-          "model": "slice-of-bread"
+          "model": "slice-of-bread",
+          "whyRight": "A butter knife is flat with a smooth, blunt edge. It spreads butter and is not sharp.",
+          "whyNot": "A whisk is made of wires for mixing. A ruler is for measuring. A hole punch is for paper. They do not belong on your bread."
         }
       ]
     },
@@ -82,55 +100,73 @@
           "ask": "Which group does a T-shirt usually belong in?",
           "answer": "Fabric",
           "distractors": ["Metal", "Wood", "Glass"],
-          "model": "t-shirt"
+          "model": "t-shirt",
+          "whyRight": "A T-shirt is soft and bends when you move. It is made from cloth, and cloth is called fabric.",
+          "whyNot": "Metal, wood and glass are all hard. A T-shirt made from them could not bend or feel soft."
         },
         {
           "ask": "Which group does a window pane usually belong in?",
           "answer": "Glass",
           "distractors": ["Fabric", "Paper", "Wood"],
-          "model": "window-pane"
+          "model": "window-pane",
+          "whyRight": "Glass is clear, so you can see outside. It keeps out the wind and rain too.",
+          "whyNot": "You cannot see through fabric or wood very well. Paper would go soggy in the rain."
         },
         {
           "ask": "Which group does a saucepan usually belong in?",
           "answer": "Metal",
           "distractors": ["Paper", "Fabric", "Card"],
-          "model": "saucepan"
+          "model": "saucepan",
+          "whyRight": "Metal is strong and lets heat through to the food. It does not burn on the cooker.",
+          "whyNot": "Paper, fabric and card could all catch fire on a hot cooker. They would also go soggy."
         },
         {
           "ask": "Which group does a cereal box belong in?",
           "answer": "Card",
           "distractors": ["Metal", "Glass", "Fabric"],
-          "model": "cereal-box"
+          "model": "cereal-box",
+          "whyRight": "Card is like thick paper. It is light and folds into a box shape.",
+          "whyNot": "Metal is hard to fold and glass can smash. Fabric is too floppy to stand up as a box."
         },
         {
           "ask": "Which group does a seaside bucket usually belong in?",
           "answer": "Plastic",
           "distractors": ["Paper", "Glass", "Fabric"],
-          "model": "bucket-and-spade"
+          "model": "bucket-and-spade",
+          "whyRight": "Plastic is light and strong, and water does not soak in. That is just right for wet sand.",
+          "whyNot": "Paper would go soggy. Glass could smash and cut you. Water would leak through fabric."
         },
         {
           "ask": "Which group does a sock belong in?",
           "answer": "Fabric",
           "distractors": ["Glass", "Metal", "Card"],
-          "model": "sock"
+          "model": "sock",
+          "whyRight": "A sock is soft and stretchy. It is knitted from thread, so it is fabric.",
+          "whyNot": "Glass and metal are hard and would hurt your feet. Card is too stiff to stretch over your toes."
         },
         {
           "ask": "Which group does a paper clip belong in?",
           "answer": "Metal",
           "distractors": ["Fabric", "Card", "Wood"],
-          "model": "paper-clip"
+          "model": "paper-clip",
+          "whyRight": "A paper clip is made from thin metal wire. It bends into shape and springs back to grip paper.",
+          "whyNot": "Fabric is too floppy to grip paper. Card would soon go flat. Wood would snap if you bent it like that."
         },
         {
           "ask": "Which group does a page in a book belong in?",
           "answer": "Paper",
           "distractors": ["Metal", "Glass", "Plastic"],
-          "model": "book"
+          "model": "book",
+          "whyRight": "Paper is thin and light. It is easy to print on and easy to turn over.",
+          "whyNot": "Metal pages would be heavy. Glass pages could break. Most book pages are not plastic, as paper is easier to print on."
         },
         {
           "ask": "Which group does a garden fence usually belong in?",
           "answer": "Wood",
           "distractors": ["Paper", "Glass", "Fabric"],
-          "model": "garden-fence"
+          "model": "garden-fence",
+          "whyRight": "Wood comes from trees. It is strong and can stand outside for a long time.",
+          "whyNot": "Paper would go soggy in the rain. Glass could smash. Fabric would flap about in the wind."
         }
       ]
     },
@@ -149,55 +185,73 @@
           "ask": "Which group does an apple belong in?",
           "answer": "Fruit and veg",
           "distractors": ["Starchy food", "Dairy", "Eat less often"],
-          "model": "apple"
+          "model": "apple",
+          "whyRight": "An apple is a fruit. It grows on a tree and has seeds inside.",
+          "whyNot": "Starchy foods are things like bread and rice. Dairy foods are made from milk. We eat less of sweet treats, but apples are good to eat every day."
         },
         {
           "ask": "Which group does bread belong in?",
           "answer": "Starchy food",
           "distractors": ["Fruit and veg", "Protein", "Dairy"],
-          "model": "bread"
+          "model": "bread",
+          "whyRight": "Bread is made from wheat flour. It is full of starch, which gives you energy to play.",
+          "whyNot": "Fruit and veg are things like apples and peas. Protein foods are things like fish and eggs. Dairy foods are made from milk."
         },
         {
           "ask": "Which group does cheese belong in?",
           "answer": "Dairy",
           "distractors": ["Starchy food", "Fruit and veg", "Protein"],
-          "model": "cheese"
+          "model": "cheese",
+          "whyRight": "Cheese is made from milk. Foods made from milk are called dairy.",
+          "whyNot": "Starchy foods are things like bread. Fruit and veg grow on plants. Cheese has some protein, but its milk puts it in the dairy group."
         },
         {
           "ask": "Which group does fish belong in?",
           "answer": "Protein",
           "distractors": ["Dairy", "Starchy food", "Fruit and veg"],
-          "model": "fish"
+          "model": "fish",
+          "whyRight": "Fish is full of protein. Protein helps your body grow and mend.",
+          "whyNot": "Dairy foods are made from milk. Starchy foods are things like bread and pasta. Fruit and veg come from plants, but a fish is an animal."
         },
         {
           "ask": "Which group do sweets belong in?",
           "answer": "Eat less often",
           "distractors": ["Fruit and veg", "Protein", "Dairy"],
-          "model": "sweet"
+          "model": "sweet",
+          "whyRight": "Sweets are full of sugar. Too much sugar can hurt your teeth, so they are just for now and then.",
+          "whyNot": "Some sweets taste of fruit, but they are not fruit. Protein foods are things like eggs. Dairy foods are made from milk."
         },
         {
           "ask": "Which group does pasta belong in?",
           "answer": "Starchy food",
           "distractors": ["Protein", "Dairy", "Eat less often"],
-          "model": "pasta"
+          "model": "pasta",
+          "whyRight": "Pasta is made from wheat, just like bread. Its starch gives you energy.",
+          "whyNot": "Protein foods are things like fish and eggs. Dairy foods are made from milk. Pasta is a good everyday food, so it is not one to eat less often."
         },
         {
           "ask": "Which group does a carrot belong in?",
           "answer": "Fruit and veg",
           "distractors": ["Dairy", "Protein", "Eat less often"],
-          "model": "carrot"
+          "model": "carrot",
+          "whyRight": "A carrot is a vegetable. It is the root of a plant, and it is good for you.",
+          "whyNot": "Dairy foods come from milk. Protein foods are things like fish and eggs. Carrots are good to eat often, not less often."
         },
         {
           "ask": "Which group do eggs belong in?",
           "answer": "Protein",
           "distractors": ["Fruit and veg", "Starchy food", "Eat less often"],
-          "model": "egg"
+          "model": "egg",
+          "whyRight": "Eggs are full of protein. Protein helps your body grow strong.",
+          "whyNot": "Eggs come from hens, so they are not fruit or veg. Starchy foods are things like bread. Eggs are healthy, so they are not an eat less often food."
         },
         {
           "ask": "Which group does yoghurt belong in?",
           "answer": "Dairy",
           "distractors": ["Starchy food", "Eat less often", "Fruit and veg"],
-          "model": "yoghurt"
+          "model": "yoghurt",
+          "whyRight": "Yoghurt is made from milk. Foods made from milk are called dairy.",
+          "whyNot": "Starchy foods are things like bread and rice. Plain yoghurt is healthy, so it is not a treat food. Fruit can be stirred in, but the yoghurt is still milk."
         }
       ]
     },
@@ -216,50 +270,68 @@
           "ask": "I come from cows and I am white. What am I?",
           "answer": "Milk",
           "distractors": ["Juice", "Flour", "Honey"],
-          "model": "cow"
+          "model": "cow",
+          "whyRight": "Mother cows make milk. The farmer milks them, and the milk is white.",
+          "whyNot": "Juice is squeezed from fruit. Flour is white, but it is made from wheat. Honey is golden and is made by bees."
         },
         {
           "ask": "Bees make me from the nectar of flowers. What am I?",
           "answer": "Honey",
           "distractors": ["Milk", "Jam", "Butter"],
-          "model": "bee"
+          "model": "bee",
+          "whyRight": "Bees sip nectar, a sweet juice in flowers. They carry it home and turn it into honey.",
+          "whyNot": "Milk comes from cows, and butter is made from milk. Jam is made by people, who cook fruit with sugar."
         },
         {
           "ask": "Hens lay me. What am I?",
           "answer": "Egg",
           "distractors": ["Apple", "Potato", "Cheese"],
-          "model": "hen"
+          "model": "hen",
+          "whyRight": "A hen is a mother chicken. Eggs come out of her body, and we call that laying.",
+          "whyNot": "An apple grows on a tree. A potato grows under the ground. Cheese is made from milk."
         },
         {
           "ask": "I am made by grinding wheat and I am used to make bread. What am I?",
           "answer": "Flour",
           "distractors": ["Sugar", "Salt", "Rice"],
-          "model": "wheat"
+          "model": "wheat",
+          "whyRight": "Wheat grains are crushed into a soft powder. That powder is flour, and it makes bread dough.",
+          "whyNot": "Sugar comes from sweet plants. Salt comes from the sea or from rocks. Rice is a different grain, and it does not come from wheat."
         },
         {
           "ask": "I grow under the ground and can be mashed or made into chips. What am I?",
           "answer": "Potato",
-          "distractors": ["Apple", "Banana", "Egg"]
+          "distractors": ["Apple", "Banana", "Egg"],
+          "whyRight": "Potatoes grow in the soil. Farmers dig them up, and we cook them as mash or chips.",
+          "whyNot": "Apples and bananas grow up above the ground. Eggs are laid by hens. We do not make chips from them."
         },
         {
           "ask": "I grow on trees in an orchard and can be red or green. What am I?",
           "answer": "Apple",
-          "distractors": ["Carrot", "Potato", "Onion"]
+          "distractors": ["Carrot", "Potato", "Onion"],
+          "whyRight": "An orchard is a field of fruit trees. Apples hang on the branches and can be red or green.",
+          "whyNot": "Carrots, potatoes and onions do not grow on trees. They all grow down in the soil."
         },
         {
           "ask": "I am made from milk and cheddar is one kind of me. What am I?",
           "answer": "Cheese",
-          "distractors": ["Bread", "Honey", "Jam"]
+          "distractors": ["Bread", "Honey", "Jam"],
+          "whyRight": "Milk is made thick, then pressed into cheese. Cheddar is the name of one kind.",
+          "whyNot": "Bread is made from flour. Honey is made by bees. Jam is made from fruit and sugar."
         },
         {
           "ask": "I am an orange root that grows in the soil. What am I?",
           "answer": "Carrot",
-          "distractors": ["Orange", "Pumpkin", "Apple"]
+          "distractors": ["Orange", "Pumpkin", "Apple"],
+          "whyRight": "A carrot is a root, so it grows down into the soil. We pull it up to eat it.",
+          "whyNot": "An orange has the right colour, but it grows on a tree. A pumpkin grows on top of the ground. An apple grows on a tree too."
         },
         {
           "ask": "I am a fish caught at sea and often served with chips. What am I?",
           "answer": "Cod",
-          "distractors": ["Chicken", "Beef", "Lamb"]
+          "distractors": ["Chicken", "Beef", "Lamb"],
+          "whyRight": "Cod is a fish that swims in the sea. Fishing boats catch it, and it is tasty with chips.",
+          "whyNot": "Chicken, beef and lamb are not fish. Chicken is a bird. Beef comes from cows and lamb comes from sheep."
         }
       ]
     },
@@ -278,24 +350,32 @@
           "ask": "Who is a rattle designed for?",
           "answer": "A baby",
           "distractors": ["A pilot", "A chef", "A builder"],
-          "model": "rattle"
+          "model": "rattle",
+          "whyRight": "Babies like to shake things and hear a sound. A rattle is small and light for tiny hands.",
+          "whyNot": "A pilot flies planes. A chef cooks food. A builder makes houses. They need tools for work, not a shaking toy."
         },
         {
           "ask": "A cup for a toddler should be...",
           "answer": "Hard to spill",
-          "distractors": ["Made of glass", "Very heavy", "Full of holes"]
+          "distractors": ["Made of glass", "Very heavy", "Full of holes"],
+          "whyRight": "Toddlers are still learning to drink from a cup. A lid or wide bottom helps to stop spills.",
+          "whyNot": "Glass could smash. A heavy cup is hard for little hands to lift. A cup full of holes would leak."
         },
         {
           "ask": "Why does a raincoat need to be waterproof?",
           "answer": "To keep you dry",
           "distractors": ["To keep you wet", "To look shiny", "To be heavy"],
-          "model": "raincoat"
+          "model": "raincoat",
+          "whyRight": "Waterproof means water cannot get through. The rain runs off the coat and you stay dry.",
+          "whyNot": "A coat that lets you get wet is not doing its job. Some raincoats are shiny, but that does not stop rain. A heavy coat is hard to wear."
         },
         {
           "ask": "A bag for carrying books needs to be...",
           "answer": "Strong",
           "distractors": ["See-through", "Tiny", "Made of tissue"],
-          "model": "school-bag"
+          "model": "school-bag",
+          "whyRight": "Books are heavy. A strong bag can hold them without ripping.",
+          "whyNot": "Seeing through a bag does not help it hold books. A tiny bag is too small. Tissue would tear straight away."
         },
         {
           "ask": "What is a sun hat with a wide brim for?",
@@ -305,28 +385,38 @@
             "Carrying shopping",
             "Holding pencils"
           ],
-          "model": "sun-hat"
+          "model": "sun-hat",
+          "whyRight": "The brim is the part that sticks out all round. It makes a shadow that keeps the sun off your face.",
+          "whyNot": "A sun hat is not for making ears wet. We carry shopping in a bag. We keep pencils in a pot."
         },
         {
           "ask": "A lunchbox needs a lid that...",
           "answer": "Closes tightly",
           "distractors": ["Falls off", "Has big holes", "Is made of paper"],
-          "model": "lunchbox"
+          "model": "lunchbox",
+          "whyRight": "A tight lid keeps the food inside. It keeps the food clean too.",
+          "whyNot": "If the lid falls off, your lunch falls out. Food could drop through big holes. A paper lid would tear easily."
         },
         {
           "ask": "Party hats for a birthday should look...",
           "answer": "Bright and fun",
-          "distractors": ["Dull and grey", "Torn", "Dirty"]
+          "distractors": ["Dull and grey", "Torn", "Dirty"],
+          "whyRight": "A birthday is a happy day. Bright colours make a party hat look cheerful.",
+          "whyNot": "Dull and grey does not feel like a party. Torn hats fall apart. Nobody wants to wear a dirty hat."
         },
         {
           "ask": "A toy for a baby must NOT have...",
           "answer": "Small loose parts",
-          "distractors": ["Soft edges", "Bright colours", "A smooth shape"]
+          "distractors": ["Soft edges", "Bright colours", "A smooth shape"],
+          "whyRight": "Babies put toys in their mouths. A small part could make a baby choke.",
+          "whyNot": "Soft edges do not hurt a baby. Bright colours are fun to look at. A smooth shape has nothing sharp on it. Those are all good things."
         },
         {
           "ask": "A pencil pot must be able to...",
           "answer": "Hold pencils",
-          "distractors": ["Fly", "Float away", "Make music"]
+          "distractors": ["Fly", "Float away", "Make music"],
+          "whyRight": "The job of a pencil pot is to keep pencils together. If it holds them well, it works.",
+          "whyNot": "A pencil pot stays on a desk, so it does not need to fly or float away. Making music is a job for a drum or a bell."
         }
       ]
     },
@@ -345,7 +435,9 @@
           "ask": "Why does a toothbrush have a long handle?",
           "answer": "To reach your teeth",
           "distractors": ["To look tall", "To be heavy", "To float"],
-          "model": "toothbrush"
+          "model": "toothbrush",
+          "whyRight": "The handle helps the brush reach right to the back. You can clean every tooth.",
+          "whyNot": "The handle is not there to look tall. A heavy brush would tire your hand. A toothbrush does not need to float."
         },
         {
           "ask": "Why are wellies made of rubber?",
@@ -355,25 +447,33 @@
             "It is soft like wool",
             "It is crunchy"
           ],
-          "model": "wellington-boot"
+          "model": "wellington-boot",
+          "whyRight": "Rubber does not let water in. You can jump in puddles and your feet stay dry.",
+          "whyNot": "You cannot see through most wellies. Rubber is not fluffy like wool. It bends when you walk, so it is not crunchy."
         },
         {
           "ask": "Why do scissors for children have rounded tips?",
           "answer": "To be safer",
           "distractors": ["To cut faster", "To look funny", "To be heavier"],
-          "model": "safety-scissors"
+          "model": "safety-scissors",
+          "whyRight": "Rounded tips are not pointy. They are less likely to poke you.",
+          "whyNot": "Round tips do not make the blades cut faster. They are not there to look funny. They do not make the scissors heavier."
         },
         {
           "ask": "Why does a mug have a handle?",
           "answer": "Easy to hold",
           "distractors": ["To look tall", "To make it heavy", "To pour faster"],
-          "model": "mug"
+          "model": "mug",
+          "whyRight": "You can hold the handle and lift the mug. It keeps your fingers away from the hot part.",
+          "whyNot": "The handle does not make a mug taller. A heavy mug would be harder to lift. A handle does not make a drink pour faster."
         },
         {
           "ask": "Why is a bike helmet hard?",
           "answer": "To protect your head",
           "distractors": ["To keep you cool", "To look shiny", "To be noisy"],
-          "model": "bike-helmet"
+          "model": "bike-helmet",
+          "whyRight": "If you fall, the hard helmet takes the bump. That helps to keep your head safe.",
+          "whyNot": "Air holes keep you cool, not the hard shell. Shiny does not keep you safe. A helmet has no need to be noisy."
         },
         {
           "ask": "Why is a teddy bear made of soft fabric?",
@@ -383,7 +483,9 @@
             "To be hard as metal",
             "To be heavy"
           ],
-          "model": "teddy-bear"
+          "model": "teddy-bear",
+          "whyRight": "Soft fabric feels lovely on your skin. That makes a teddy just right for hugs.",
+          "whyNot": "Soft fabric soaks up water, so it is not waterproof. It is not hard like metal. A teddy is light, so you can carry it."
         },
         {
           "ask": "When you test a product, what should you ask?",
@@ -392,19 +494,25 @@
             "What day is it?",
             "Is it lunchtime?",
             "Is it raining?"
-          ]
+          ],
+          "whyRight": "A product is made to do a job. Testing shows you if it does the job well.",
+          "whyNot": "The day, lunchtime and the rain are not about the product. They cannot tell you if it does its job."
         },
         {
           "ask": "Why does a lunchbox have a clip on the lid?",
           "answer": "To keep it shut",
           "distractors": ["To make it heavy", "To look old", "To let food out"],
-          "model": "lunchbox"
+          "model": "lunchbox",
+          "whyRight": "The clip holds the lid down. Your lunch stays inside, even if the box gets a bump.",
+          "whyNot": "A clip is small, so it is not there to add weight. It does not make the box look old. It keeps food in, not out."
         },
         {
           "ask": "Why do many drink bottles have a screw lid?",
           "answer": "To stop spills",
           "distractors": ["To make noise", "To look tall", "To make it hot"],
-          "model": "drink-bottle"
+          "model": "drink-bottle",
+          "whyRight": "You twist the lid round until it is tight. Then the drink cannot leak out.",
+          "whyNot": "A screw lid is quiet, not noisy. It is not there to make the bottle tall. A lid cannot heat up your drink."
         }
       ]
     },
@@ -422,49 +530,67 @@
         {
           "ask": "A card strip moves a rocket up and down a slot. Which group?",
           "answer": "Slider",
-          "distractors": ["Lever", "Wheel", "Spring"]
+          "distractors": ["Lever", "Wheel", "Spring"],
+          "whyRight": "A slider moves in a straight line. The strip slides up and down the slot.",
+          "whyNot": "A lever turns around one point. A wheel goes round and round. A spring squashes and bounces back. The rocket just slides."
         },
         {
           "ask": "A card arm turns around a split pin to wave. Which group?",
           "answer": "Lever",
-          "distractors": ["Slider", "Wheel", "Spring"]
+          "distractors": ["Slider", "Wheel", "Spring"],
+          "whyRight": "A lever is an arm that turns around one point. Here the split pin is that point.",
+          "whyNot": "A slider moves in a straight line. A wheel rolls round and round. A spring bounces back. The arm swings on its pin."
         },
         {
           "ask": "A drawer moves in and out in a straight line. Which group?",
           "answer": "Slider",
           "distractors": ["Lever", "Wheel", "Spring"],
-          "model": "chest-of-drawers"
+          "model": "chest-of-drawers",
+          "whyRight": "A slider moves along a straight path. The drawer goes straight out and straight back in.",
+          "whyNot": "A lever tips or turns around a point. A wheel spins round. A spring is bouncy. A drawer does not turn or bounce to open."
         },
         {
           "ask": "A seesaw tips up and down around its middle. Which group?",
           "answer": "Lever",
           "distractors": ["Slider", "Wheel", "Spring"],
-          "model": "seesaw"
+          "model": "seesaw",
+          "whyRight": "A lever turns around one point. The seesaw turns around the point in its middle.",
+          "whyNot": "A slider moves in a straight line. A wheel spins all the way round. A spring squashes and bounces. The seesaw tips."
         },
         {
           "ask": "A toy car rolls along on round parts. Which group?",
           "answer": "Wheel",
-          "distractors": ["Lever", "Slider", "Spring"]
+          "distractors": ["Lever", "Slider", "Spring"],
+          "whyRight": "Wheels are round, so they can roll. They turn round and round as the car moves.",
+          "whyNot": "A lever tips around a point. A slider moves in a slot. A spring squashes and bounces. None of them rolls along."
         },
         {
           "ask": "What is the point that a lever turns around called?",
           "answer": "Pivot",
-          "distractors": ["Slot", "Wheel", "Handle"]
+          "distractors": ["Slot", "Wheel", "Handle"],
+          "whyRight": "The pivot stays in one place. The rest of the lever turns around it.",
+          "whyNot": "A slot is a gap for a slider. A wheel is round and rolls. A handle is the part you hold."
         },
         {
           "ask": "What can you use as a pivot in a card picture?",
           "answer": "Split pin",
-          "distractors": ["Glue stick", "Crayon", "Rubber"]
+          "distractors": ["Glue stick", "Crayon", "Rubber"],
+          "whyRight": "A split pin goes through a hole and opens out at the back. The card can still turn around it.",
+          "whyNot": "A glue stick holds card still, so it cannot turn. A crayon colours in. A rubber takes away pencil marks."
         },
         {
           "ask": "What is the gap cut for a slider to move along?",
           "answer": "Slot",
-          "distractors": ["Pivot", "Axle", "Hinge"]
+          "distractors": ["Pivot", "Axle", "Hinge"],
+          "whyRight": "A slot is a long, thin gap in the card. The slider moves along inside it.",
+          "whyNot": "A pivot is a point that a lever turns on. An axle is a rod for wheels. A hinge lets a door swing open."
         },
         {
           "ask": "How does a slider move?",
           "answer": "In a straight line",
-          "distractors": ["Round and round", "It stays still", "In a spiral"]
+          "distractors": ["Round and round", "It stays still", "In a spiral"],
+          "whyRight": "The slot is straight. So the slider can only go straight along it and back again.",
+          "whyNot": "A wheel goes round and round, but a slider does not. If it stayed still, it would not be a slider. A spiral is a curly path."
         }
       ]
     },
@@ -482,37 +608,51 @@
         {
           "ask": "What is the rod that joins two wheels called?",
           "answer": "Axle",
-          "distractors": ["Lever", "Pivot", "Slider"]
+          "distractors": ["Lever", "Pivot", "Slider"],
+          "whyRight": "An axle is a rod with a wheel at each end. It lets the wheels turn.",
+          "whyNot": "A lever is an arm that tips or turns. A pivot is the point it turns on. A slider moves in a straight line."
         },
         {
           "ask": "Which shape must a wheel be to roll smoothly?",
           "answer": "Circle",
-          "distractors": ["Square", "Triangle", "Star"]
+          "distractors": ["Square", "Triangle", "Star"],
+          "whyRight": "A circle has no corners. It rolls along without any bumps.",
+          "whyNot": "A square, a triangle and a star all have corners. The corners would go bump, bump, bump."
         },
         {
           "ask": "Where should the hole for the axle go in a wheel?",
           "answer": "In the centre",
-          "distractors": ["Near the edge", "On the side", "At the top"]
+          "distractors": ["Near the edge", "On the side", "At the top"],
+          "whyRight": "The centre is the very middle. The wheel spins evenly when the axle goes there.",
+          "whyNot": "If the hole is near the edge, on the side or at the top, it is not in the middle. The wheel would go up and down."
         },
         {
           "ask": "How many wheels does a bicycle have?",
           "answer": "Two",
-          "distractors": ["One", "Four", "Six"]
+          "distractors": ["One", "Four", "Six"],
+          "whyRight": "A bicycle has one wheel at the front and one at the back. One and one make two.",
+          "whyNot": "One wheel is a unicycle. Most cars have four wheels. Some big lorries have six wheels."
         },
         {
           "ask": "Which of these has wheels and axles?",
           "answer": "A toy car",
-          "distractors": ["A spoon", "A cup", "A hat"]
+          "distractors": ["A spoon", "A cup", "A hat"],
+          "whyRight": "A toy car has round wheels underneath. Rods called axles hold them on, so the car can roll.",
+          "whyNot": "You eat with a spoon. You drink from a cup. You wear a hat. None of them has wheels to roll on."
         },
         {
           "ask": "How many wheels does a wheelbarrow usually have?",
           "answer": "One",
-          "distractors": ["Three", "Four", "Six"]
+          "distractors": ["Three", "Four", "Six"],
+          "whyRight": "There is one wheel at the front. You lift the handles at the back and push.",
+          "whyNot": "A tricycle has three wheels. Most cars have four. Some big lorries have six. A wheelbarrow just needs one at the front."
         },
         {
           "ask": "Why might a wheel wobble as it rolls?",
           "answer": "Hole off the centre",
-          "distractors": ["It is round", "It is painted", "It is light"]
+          "distractors": ["It is round", "It is painted", "It is light"],
+          "whyRight": "A wheel spins evenly around its middle. If the hole is not in the middle, the wheel goes up and down.",
+          "whyNot": "A wheel should be round, as that helps it roll. Paint only changes the colour. A light wheel can still roll well."
         },
         {
           "ask": "What could you use as a simple axle on a model?",
@@ -521,12 +661,16 @@
             "A cotton wool ball",
             "A sheet of paper",
             "A piece of string"
-          ]
+          ],
+          "whyRight": "A dowel is a thin, round wooden stick. It is straight and strong, so it can hold wheels.",
+          "whyNot": "Cotton wool is too soft. A flat sheet of paper is too bendy. String is floppy and cannot hold wheels up."
         },
         {
           "ask": "What could hold an axle onto a model but let it turn?",
           "answer": "A drinking straw",
-          "distractors": ["Lots of glue", "A lump of clay", "A staple"]
+          "distractors": ["Lots of glue", "A lump of clay", "A staple"],
+          "whyRight": "A straw is a tube. The axle goes inside, and it still has room to spin.",
+          "whyNot": "Lots of glue would stick the axle still. Clay would grip it tight. A staple could squash it or let it slip out."
         }
       ]
     },
@@ -544,48 +688,66 @@
         {
           "ask": "A wide base helps a tower stand up.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A wide base covers lots of floor. That makes it hard for the tower to tip over.",
+          "whyNot": "A wide base does not make a tower wobbly. It is a narrow base that makes a tower fall easily."
         },
         {
           "ask": "A tall, thin tower is more stable than a short, wide one.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A tall, thin tower is easy to tip. A short, wide tower is steady on the ground.",
+          "whyNot": "Tall towers look grand, but they are easy to knock over. Short and wide is the steady shape."
         },
         {
           "ask": "Folding card makes it stiffer.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Stiff means hard to bend. Each fold makes a little ridge that helps the card stay straight.",
+          "whyNot": "Folding does not make card floppy. Flat card bends easily, but folded card is harder to bend."
         },
         {
           "ask": "Rolling paper into a tube makes it stronger.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "A tube is round all the way along. It is hard to bend, so it can hold things up.",
+          "whyNot": "It is still the same paper, but the shape has changed. Flat paper flops, and a tube stands up."
         },
         {
           "ask": "A flat sheet of paper is stiffer than a folded one.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Flat paper droops when you hold one end. Folds help it to stay straight.",
+          "whyNot": "The flat sheet is the floppy one. The folds are what make paper stiff."
         },
         {
           "ask": "Putting heavy blocks at the top makes a tower more stable.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "A tower with a heavy top tips over easily. Put the heavy blocks at the bottom.",
+          "whyNot": "Heavy blocks do help, but only when they are down low. Up at the top they make a tower fall."
         },
         {
           "ask": "Wet card is stronger than dry card.",
           "answer": "False",
-          "distractors": ["True"]
+          "distractors": ["True"],
+          "whyRight": "Water makes card soft and soggy. Then it bends and tears.",
+          "whyNot": "Wet card may feel heavy, but it is weak. Dry card stays stiff and strong."
         },
         {
           "ask": "A bridge is a kind of structure.",
           "answer": "True",
           "distractors": ["False"],
-          "model": "bridge"
+          "model": "bridge",
+          "whyRight": "A structure is something built to stand up or hold things. A bridge holds people and cars.",
+          "whyNot": "A structure does not have to be a house. Bridges, towers and chairs are structures too."
         },
         {
           "ask": "Joining card with lots of tape can make a model stronger.",
           "answer": "True",
-          "distractors": ["False"]
+          "distractors": ["False"],
+          "whyRight": "Tape holds the pieces of card close together. Then they do not come apart so easily.",
+          "whyNot": "Tape does not make the card weak. It is loose joins that make a model fall apart."
         }
       ]
     },
@@ -603,27 +765,37 @@
         {
           "ask": "What is a quick model of your idea made from paper or card?",
           "answer": "A mock-up",
-          "distractors": ["A recipe", "A poem", "A map"]
+          "distractors": ["A recipe", "A poem", "A map"],
+          "whyRight": "A mock-up is a quick try-out model. You can see your idea before you make the real thing.",
+          "whyNot": "A recipe tells you how to cook. A poem is made of words. A map shows you where places are."
         },
         {
           "ask": "What can you draw around to cut the same shape again and again?",
           "answer": "A template",
-          "distractors": ["A pillow", "A puddle", "A song"]
+          "distractors": ["A pillow", "A puddle", "A song"],
+          "whyRight": "A template is a shape made from card. You draw round it and get the same shape each time.",
+          "whyNot": "A pillow is too soft to draw round. A puddle changes shape. A song is for singing."
         },
         {
           "ask": "What is a good way to show your idea before you make it?",
           "answer": "Draw it",
-          "distractors": ["Hide it", "Forget it", "Throw it away"]
+          "distractors": ["Hide it", "Forget it", "Throw it away"],
+          "whyRight": "A drawing shows what is in your head. Other people can see your idea too.",
+          "whyNot": "If you hide it, no one can see it. If you forget it or throw it away, the idea is gone."
         },
         {
           "ask": "How can you share your idea with a friend?",
           "answer": "Talk about it",
-          "distractors": ["Keep it secret", "Hide your drawing", "Say nothing"]
+          "distractors": ["Keep it secret", "Hide your drawing", "Say nothing"],
+          "whyRight": "Your friend cannot see inside your head. When you talk, they find out about your idea.",
+          "whyNot": "If you keep it secret, hide the drawing or say nothing, your friend will not know your idea."
         },
         {
           "ask": "What should you add to your drawing to explain it?",
           "answer": "Labels",
-          "distractors": ["Stickers", "Glitter", "Crumbs"]
+          "distractors": ["Stickers", "Glitter", "Crumbs"],
+          "whyRight": "Labels are words that name the parts. They tell people what each part is.",
+          "whyNot": "Stickers and glitter look pretty, but they do not explain. Crumbs just make a mess."
         },
         {
           "ask": "Why make a mock-up before the real thing?",
@@ -632,12 +804,16 @@
             "To waste paper",
             "To skip making",
             "To hide the idea"
-          ]
+          ],
+          "whyRight": "A mock-up lets you check your idea first. You can find a problem and fix it.",
+          "whyNot": "A mock-up is a good use of paper, not a waste. You still make the real thing after. It helps to show your idea, not hide it."
         },
         {
           "ask": "What can a computer help you do with an idea?",
           "answer": "Draw and share it",
-          "distractors": ["Eat it", "Water it", "Post it in a bin"]
+          "distractors": ["Eat it", "Water it", "Post it in a bin"],
+          "whyRight": "You can draw on a computer and change bits easily. You can print it or send it to a friend.",
+          "whyNot": "You eat food, not ideas. You water plants. Things in a bin are thrown away, not shared."
         },
         {
           "ask": "After talking with a friend, you might...",
@@ -646,7 +822,9 @@
             "Stop designing",
             "Rip up the plan",
             "Forget the user"
-          ]
+          ],
+          "whyRight": "A friend may spot something you missed. You can use that to make your idea better.",
+          "whyNot": "A talk helps you carry on, so you do not need to stop. Keep the plan, as you can change it. Always think about the user, who is the person it is for."
         }
       ]
     }

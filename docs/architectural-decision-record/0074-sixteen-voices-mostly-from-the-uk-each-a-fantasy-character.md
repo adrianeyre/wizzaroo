@@ -2,6 +2,8 @@
 
 > **Personal use only.** Wizzaroo is intended for your own personal use only. It is not intended for use with or by a school, teacher, parent or student. Only use it for yourself.
 
+> **Update:** Cori is now called Helen ([ADR 0083](./0083-the-talking-face-can-be-moved-and-cori-is-called-helen.md)).
+
 Settings offered 270 voices ([ADR 0062](./0062-read-it-to-me-speaks-with-every-piper-voice-on-the-device.md)), folded into an accordion ([ADR 0067](./0067-every-voice-reads-only-in-its-own-voice.md)), each with a lettered badge, and almost all of them American. Wizzaroo is a UK app. The owner asked for at most sixteen voices, in one section, each a unique, high quality, fun 3D fantasy character of a different look and ethnicity, with one US English female and one US English male voice and the rest from the UK and Ireland, and **Adrian**, a UK English male voice, as the default. This amends ADR 0062 and ADR 0067.
 
 ## The voices

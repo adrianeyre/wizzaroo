@@ -18,7 +18,9 @@
             }
           },
           "answer": "Italy",
-          "wrongAnswers": ["Spain", "Greece", "Portugal"]
+          "wrongAnswers": ["Spain", "Greece", "Portugal"],
+          "whyRight": "Italy is the long country shaped like a boot, sticking out into the Mediterranean Sea. The pin is on its capital city, Rome.",
+          "whyNot": "Spain and Portugal are further west, on a big square of land beside the Atlantic Ocean. Greece is further east and has lots of small islands."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -29,7 +31,9 @@
             }
           },
           "answer": "France",
-          "wrongAnswers": ["Germany", "Poland", "Norway"]
+          "wrongAnswers": ["Germany", "Poland", "Norway"],
+          "whyRight": "France is just across the English Channel from the UK. The pin is on its capital city, Paris.",
+          "whyNot": "Germany is to the east of France, and Poland is further east still. Norway is far to the north, across the North Sea."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -40,7 +44,9 @@
             }
           },
           "answer": "Spain",
-          "wrongAnswers": ["Italy", "Austria", "Sweden"]
+          "wrongAnswers": ["Italy", "Austria", "Sweden"],
+          "whyRight": "Spain is in the south-west of Europe and shares its square-shaped land with Portugal. The pin is on Madrid, right in the middle.",
+          "whyNot": "Italy is further east and is shaped like a boot. Austria is among the mountains in the middle of Europe. Sweden is far to the north."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -51,7 +57,9 @@
             }
           },
           "answer": "Germany",
-          "wrongAnswers": ["France", "Greece", "Portugal"]
+          "wrongAnswers": ["France", "Greece", "Portugal"],
+          "whyRight": "Germany is a large country in the middle of Europe. The pin is on its capital city, Berlin, which is in the east of the country.",
+          "whyNot": "France is to the west of Germany. Greece is far to the south-east, by the Mediterranean Sea. Portugal is far to the south-west, by the Atlantic Ocean."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -62,7 +70,9 @@
             }
           },
           "answer": "Poland",
-          "wrongAnswers": ["Spain", "Ireland", "Italy"]
+          "wrongAnswers": ["Spain", "Ireland", "Italy"],
+          "whyRight": "Poland is to the east of Germany and has a coast on the Baltic Sea. The pin is on its capital city, Warsaw.",
+          "whyNot": "Spain and Italy are both in the south of Europe, by the Mediterranean Sea. Ireland is an island far to the west, next to Great Britain."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -73,7 +83,9 @@
             }
           },
           "answer": "Greece",
-          "wrongAnswers": ["Norway", "Netherlands", "France"]
+          "wrongAnswers": ["Norway", "Netherlands", "France"],
+          "whyRight": "Greece is in the south-east of Europe and has thousands of islands. The pin is on its capital city, Athens.",
+          "whyNot": "Norway is far to the north, where it is much colder. The Netherlands and France are both further west, with coasts that face the UK."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -84,7 +96,9 @@
             }
           },
           "answer": "Norway",
-          "wrongAnswers": ["Greece", "Spain", "Austria"]
+          "wrongAnswers": ["Greece", "Spain", "Austria"],
+          "whyRight": "Norway is a long, thin country in the north of Europe, across the North Sea from the UK. The pin is on its capital city, Oslo.",
+          "whyNot": "Greece and Spain are at the other end of Europe, in the warm south. Austria is in the middle of Europe and has no coast."
         },
         {
           "ask": "Which country has the pin landed in?",
@@ -95,7 +109,9 @@
             }
           },
           "answer": "Netherlands",
-          "wrongAnswers": ["Italy", "Sweden", "Poland"]
+          "wrongAnswers": ["Italy", "Sweden", "Poland"],
+          "whyRight": "The Netherlands is a small, flat country beside the North Sea. The pin is on its capital city, Amsterdam.",
+          "whyNot": "Italy is in the south of Europe and is shaped like a boot. Sweden is further north, across the sea. Poland is to the east, on the other side of Germany."
         },
         {
           "ask": "The pin marks a capital city. Which city is it?",
@@ -106,7 +122,9 @@
             }
           },
           "answer": "Stockholm",
-          "wrongAnswers": ["Madrid", "Athens", "Lisbon"]
+          "wrongAnswers": ["Madrid", "Athens", "Lisbon"],
+          "whyRight": "The pin is in Sweden, in the north of Europe. Its capital city is Stockholm, which is built on islands beside the Baltic Sea.",
+          "whyNot": "Madrid is the capital of Spain, Athens is the capital of Greece and Lisbon is the capital of Portugal. All three are in the warmer south of Europe."
         },
         {
           "ask": "The pin marks a capital city. Which city is it?",
@@ -117,7 +135,9 @@
             }
           },
           "answer": "Lisbon",
-          "wrongAnswers": ["Warsaw", "Oslo", "Berlin"]
+          "wrongAnswers": ["Warsaw", "Oslo", "Berlin"],
+          "whyRight": "The pin is in Portugal, on the western edge of Europe. Its capital city is Lisbon, close to the Atlantic Ocean.",
+          "whyNot": "Warsaw is the capital of Poland and Berlin is the capital of Germany, so both are much further east. Oslo is the capital of Norway, far to the north."
         },
         {
           "ask": "The pin marks a capital city. Which city is it?",
@@ -128,7 +148,9 @@
             }
           },
           "answer": "Dublin",
-          "wrongAnswers": ["Rome", "Vienna", "Athens"]
+          "wrongAnswers": ["Rome", "Vienna", "Athens"],
+          "whyRight": "The pin is on the east coast of Ireland, across the Irish Sea from Wales. The capital city there is Dublin.",
+          "whyNot": "Rome is the capital of Italy, Vienna is the capital of Austria and Athens is the capital of Greece. They are all much further east than Ireland."
         },
         {
           "ask": "The pin marks a capital city. Which city is it?",
@@ -139,7 +161,9 @@
             }
           },
           "answer": "Vienna",
-          "wrongAnswers": ["Dublin", "Lisbon", "Oslo"]
+          "wrongAnswers": ["Dublin", "Lisbon", "Oslo"],
+          "whyRight": "The pin is in Austria, a country in the middle of Europe with no coast. Its capital city is Vienna, on the River Danube.",
+          "whyNot": "Dublin is the capital of Ireland and Lisbon is the capital of Portugal, so both are far to the west. Oslo is the capital of Norway, far to the north."
         }
       ]
     },
@@ -159,7 +183,9 @@
             "points": 8
           },
           "answer": "South-west",
-          "wrongAnswers": ["South-east", "North-west", "North-east"]
+          "wrongAnswers": ["South-east", "North-west", "North-east"],
+          "whyRight": "South is behind Wizz and west is on the left. The cave is halfway between them, so its direction is south-west.",
+          "whyNot": "South-east is behind Wizz but on the right, by the castle. North-west is in front on the left, by the volcano. North-east is in front on the right, by the treasure chest."
         },
         {
           "ask": "What is to the north-east of Wizz?",
@@ -169,7 +195,9 @@
             "points": 8
           },
           "answer": "Windmill",
-          "wrongAnswers": ["Cave", "Castle", "Lighthouse", "Bridge"]
+          "wrongAnswers": ["Cave", "Castle", "Lighthouse", "Bridge"],
+          "whyRight": "North is straight ahead and east is on the right. North-east is halfway between them, and that is where the windmill stands.",
+          "whyNot": "The other landmarks are in other directions. It is easy to mix up north-east and north-west, but west is on the left when you face north, and east is on the right."
         },
         {
           "ask": "Which direction is the lighthouse from Wizz?",
@@ -179,7 +207,9 @@
             "points": 8
           },
           "answer": "North",
-          "wrongAnswers": ["South", "East", "North-west"]
+          "wrongAnswers": ["South", "East", "North-west"],
+          "whyRight": "Wizz is facing north, and the lighthouse is straight ahead. That makes its direction exactly north.",
+          "whyNot": "South is behind Wizz, by the cave. East is on the right, by the windmill. North-west is in front but turned a little to the left, by the treasure chest."
         },
         {
           "ask": "What is to the south of Wizz?",
@@ -189,7 +219,9 @@
             "points": 8
           },
           "answer": "Treasure chest",
-          "wrongAnswers": ["Volcano", "Palm tree", "Windmill", "Castle"]
+          "wrongAnswers": ["Volcano", "Palm tree", "Windmill", "Castle"],
+          "whyRight": "Wizz is facing north, so south is directly behind. The treasure chest is right behind Wizz.",
+          "whyNot": "The other landmarks are not directly behind Wizz. South-east and south-west are also partly behind, but each one is off to one side."
         },
         {
           "ask": "Which direction is the castle from Wizz?",
@@ -199,7 +231,9 @@
             "points": 8
           },
           "answer": "South-east",
-          "wrongAnswers": ["South-west", "North-east", "North-west"]
+          "wrongAnswers": ["South-west", "North-east", "North-west"],
+          "whyRight": "South is behind Wizz and east is on the right. The castle is halfway between them, so its direction is south-east.",
+          "whyNot": "South-west is behind Wizz but on the left, by the lighthouse. North-east is in front on the right, by the volcano. North-west is in front on the left, by the palm tree."
         },
         {
           "ask": "What is to the north of Wizz?",
@@ -209,7 +243,9 @@
             "points": 8
           },
           "answer": "Volcano",
-          "wrongAnswers": ["Bridge", "Cave", "Treasure chest", "Lighthouse"]
+          "wrongAnswers": ["Bridge", "Cave", "Treasure chest", "Lighthouse"],
+          "whyRight": "Wizz is facing north, so whatever is straight ahead is to the north. That is the volcano.",
+          "whyNot": "The other landmarks are not straight ahead. North-east and north-west are partly in front of Wizz, but each one is off to one side."
         },
         {
           "ask": "Which direction is the palm tree from Wizz?",
@@ -219,7 +255,9 @@
             "points": 8
           },
           "answer": "West",
-          "wrongAnswers": ["East", "North", "South-west"]
+          "wrongAnswers": ["East", "North", "South-west"],
+          "whyRight": "When you face north, west is directly on your left. The palm tree is straight out on Wizz's left side.",
+          "whyNot": "East is on the right, by the castle. North is straight ahead, by the treasure chest. South-west is on the left too, but further back, by the volcano."
         },
         {
           "ask": "What is to the south-east of Wizz?",
@@ -229,7 +267,9 @@
             "points": 8
           },
           "answer": "Cave",
-          "wrongAnswers": ["Windmill", "Lighthouse", "Palm tree", "Castle"]
+          "wrongAnswers": ["Windmill", "Lighthouse", "Palm tree", "Castle"],
+          "whyRight": "South is behind Wizz and east is on the right. South-east is halfway between them, and the cave is there.",
+          "whyNot": "The other landmarks are in other directions. It is easy to mix up south-east and south-west, but when you face north, east is on the right and west is on the left."
         },
         {
           "ask": "Which direction is the volcano from Wizz?",
@@ -239,7 +279,9 @@
             "points": 8
           },
           "answer": "North-west",
-          "wrongAnswers": ["North-east", "South-west", "South-east"]
+          "wrongAnswers": ["North-east", "South-west", "South-east"],
+          "whyRight": "North is straight ahead and west is on the left. The volcano is halfway between them, so its direction is north-west.",
+          "whyNot": "North-east is in front but on the right, by the castle. South-west is on the left but behind, by the bridge. South-east is behind on the right, by the palm tree."
         },
         {
           "ask": "What is to the south-west of Wizz?",
@@ -249,7 +291,9 @@
             "points": 8
           },
           "answer": "Bridge",
-          "wrongAnswers": ["Treasure chest", "Volcano", "Windmill", "Cave"]
+          "wrongAnswers": ["Treasure chest", "Volcano", "Windmill", "Cave"],
+          "whyRight": "South is behind Wizz and west is on the left. South-west is halfway between them, and the bridge is there.",
+          "whyNot": "The other landmarks are in other directions. South-west needs both parts to match. It must be behind Wizz and also on the left."
         },
         {
           "ask": "Which direction is the bridge from Wizz?",
@@ -259,7 +303,9 @@
             "points": 8
           },
           "answer": "East",
-          "wrongAnswers": ["West", "South", "North-east"]
+          "wrongAnswers": ["West", "South", "North-east"],
+          "whyRight": "When you face north, east is directly on your right. The bridge is straight out on Wizz's right side.",
+          "whyNot": "West is on the left, by the lighthouse. South is behind, by the volcano. North-east is on the right too, but further forward, by the palm tree."
         },
         {
           "ask": "What is to the east of Wizz?",
@@ -269,7 +315,9 @@
             "points": 8
           },
           "answer": "Palm tree",
-          "wrongAnswers": ["Castle", "Lighthouse", "Cave", "Bridge"]
+          "wrongAnswers": ["Castle", "Lighthouse", "Cave", "Bridge"],
+          "whyRight": "Wizz is facing north, so east is directly on the right. The palm tree is straight out on that side.",
+          "whyNot": "The other landmarks are not straight out on the right. North-east and south-east are on the right too, but one is further forward and the other is further back."
         }
       ]
     },
@@ -289,7 +337,9 @@
             "y": 4
           },
           "answer": "C4",
-          "wrongAnswers": ["D3", "D4", "B4", "C5"]
+          "wrongAnswers": ["D3", "D4", "B4", "C5"],
+          "whyRight": "Go along the bottom first and you reach the letter C. Then go up the side and you reach 4. Put the letter first to make C4.",
+          "whyNot": "The other squares are close by, but they use a different letter or a different number. The pin has to line up with C along the bottom and with 4 up the side."
         },
         {
           "ask": "What is the grid reference of the pin?",
@@ -299,7 +349,9 @@
             "y": 3
           },
           "answer": "A3",
-          "wrongAnswers": ["C1", "B3", "A4", "A2"]
+          "wrongAnswers": ["C1", "B3", "A4", "A2"],
+          "whyRight": "The pin is in the very first column, which is A. Going up the side, it lines up with 3, so the square is A3.",
+          "whyNot": "The other squares are in the next column, one row too high or low, or have the letter and number swapped round. Column A comes first, and C is the third column."
         },
         {
           "ask": "Find the pin. Which square is it in?",
@@ -309,7 +361,9 @@
             "y": 1
           },
           "answer": "E1",
-          "wrongAnswers": ["A5", "F1", "D1", "E2"]
+          "wrongAnswers": ["A5", "F1", "D1", "E2"],
+          "whyRight": "Go along the bottom to the fifth letter, which is E. The pin is in the bottom row, which is 1, so the square is E1.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. The fifth column and first row make E1, but the first column and fifth row would make A5."
         },
         {
           "ask": "Which square is the pin in?",
@@ -319,7 +373,9 @@
             "y": 6
           },
           "answer": "B6",
-          "wrongAnswers": ["F2", "C6", "A6", "B5"]
+          "wrongAnswers": ["F2", "C6", "A6", "B5"],
+          "whyRight": "Go along the bottom to the second letter, which is B. Then go up to the top row, which is 6. That makes B6.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. Going along six and up two would lead to a different square, F2."
         },
         {
           "ask": "What is the grid reference of the pin?",
@@ -329,7 +385,9 @@
             "y": 2
           },
           "answer": "F2",
-          "wrongAnswers": ["B6", "E2", "F3", "F1"]
+          "wrongAnswers": ["B6", "E2", "F3", "F1"],
+          "whyRight": "Go along the bottom to the last letter, which is F. Then go up to the second row. That makes F2.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. Going along two and up six would lead to a different square, B6."
         },
         {
           "ask": "Find the pin. Which square is it in?",
@@ -339,7 +397,9 @@
             "y": 5
           },
           "answer": "D5",
-          "wrongAnswers": ["E4", "E5", "C5", "D6"]
+          "wrongAnswers": ["E4", "E5", "C5", "D6"],
+          "whyRight": "Go along the bottom to the fourth letter, which is D. Then go up the side to 5. That makes D5.",
+          "whyNot": "The other squares are close by, but they use a different letter or a different number. The pin has to line up with D along the bottom and with 5 up the side."
         },
         {
           "ask": "Which square is the pin in?",
@@ -349,7 +409,9 @@
             "y": 1
           },
           "answer": "A1",
-          "wrongAnswers": ["B1", "A2", "B2"]
+          "wrongAnswers": ["B1", "A2", "B2"],
+          "whyRight": "The pin is in the bottom left corner. That is the first column, A, and the first row, 1, so the square is A1.",
+          "whyNot": "B1 is one square too far to the right. A2 is one square too high. B2 is one square too far to the right and one too high."
         },
         {
           "ask": "What is the grid reference of the pin?",
@@ -359,7 +421,9 @@
             "y": 2
           },
           "answer": "C2",
-          "wrongAnswers": ["B3", "D2", "B2", "C3"]
+          "wrongAnswers": ["B3", "D2", "B2", "C3"],
+          "whyRight": "Go along the bottom to the third letter, which is C. Then go up to the second row. That makes C2.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. Going along two and up three would lead to a different square, B3."
         },
         {
           "ask": "Find the pin. Which square is it in?",
@@ -369,7 +433,9 @@
             "y": 6
           },
           "answer": "E6",
-          "wrongAnswers": ["F5", "F6", "D6", "E5"]
+          "wrongAnswers": ["F5", "F6", "D6", "E5"],
+          "whyRight": "Go along the bottom to the fifth letter, which is E. Then go up to the top row, which is 6. That makes E6.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. The letters stop at F, so going along six and up five would lead to F5."
         },
         {
           "ask": "Which square is the pin in?",
@@ -379,7 +445,9 @@
             "y": 5
           },
           "answer": "F5",
-          "wrongAnswers": ["E6", "E5", "F6", "F4"]
+          "wrongAnswers": ["E6", "E5", "F6", "F4"],
+          "whyRight": "Go along the bottom to the last letter, which is F. Then go up the side to 5, just below the top row. That makes F5.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. Going along five and up six would lead to a different square, E6."
         },
         {
           "ask": "What is the grid reference of the pin?",
@@ -389,7 +457,9 @@
             "y": 3
           },
           "answer": "B3",
-          "wrongAnswers": ["C2", "C3", "A3", "B4"]
+          "wrongAnswers": ["C2", "C3", "A3", "B4"],
+          "whyRight": "Go along the bottom to the second letter, which is B. Then go up the side to 3. That makes B3.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. Going along three and up two would lead to a different square, C2."
         },
         {
           "ask": "Find the pin. Which square is it in?",
@@ -399,7 +469,9 @@
             "y": 1
           },
           "answer": "D1",
-          "wrongAnswers": ["A4", "E1", "C1", "D2"]
+          "wrongAnswers": ["A4", "E1", "C1", "D2"],
+          "whyRight": "Go along the bottom to the fourth letter, which is D. The pin is in the bottom row, which is 1, so the square is D1.",
+          "whyNot": "The other squares are one column or one row away, or mix up along and up. Going along one and up four would lead to a different square, A4."
         }
       ]
     },
@@ -417,7 +489,9 @@
             "part": "crater"
           },
           "answer": "Crater",
-          "wrongAnswers": ["Magma chamber", "Side vent", "Lava flow"]
+          "wrongAnswers": ["Magma chamber", "Side vent", "Lava flow"],
+          "whyRight": "The crater is the bowl-shaped hollow at the top of a volcano. It is left behind when eruptions blast rock out.",
+          "whyNot": "The magma chamber is the store of melted rock deep underground. The side vent is a smaller opening on the slope. The lava flow is melted rock running down the outside."
         },
         {
           "ask": "Which part of the volcano is glowing?",
@@ -425,7 +499,9 @@
             "part": "main-vent"
           },
           "answer": "Main vent",
-          "wrongAnswers": ["Ash cloud", "Crater", "Magma chamber"]
+          "wrongAnswers": ["Ash cloud", "Crater", "Magma chamber"],
+          "whyRight": "The main vent is the long pipe up the middle of the volcano. Magma, which is melted rock, rises through it to the top.",
+          "whyNot": "The ash cloud is in the air above the volcano. The crater is the hollow at the top of the pipe. The magma chamber is the store at the bottom of it."
         },
         {
           "ask": "Which part of the volcano is glowing?",
@@ -433,7 +509,9 @@
             "part": "side-vent"
           },
           "answer": "Side vent",
-          "wrongAnswers": ["Magma chamber", "Ash cloud", "Crater"]
+          "wrongAnswers": ["Magma chamber", "Ash cloud", "Crater"],
+          "whyRight": "A side vent is a smaller pipe that branches off the main one. It opens on the slope of the volcano, not at the top.",
+          "whyNot": "The magma chamber is the big store of melted rock underground. The ash cloud is in the air. The crater is the hollow at the very top."
         },
         {
           "ask": "Which part of the volcano is glowing?",
@@ -441,7 +519,9 @@
             "part": "magma-chamber"
           },
           "answer": "Magma chamber",
-          "wrongAnswers": ["Crater", "Ash cloud", "Lava flow"]
+          "wrongAnswers": ["Crater", "Ash cloud", "Lava flow"],
+          "whyRight": "The magma chamber is a huge space deep under the volcano. Melted rock, called magma, collects there before an eruption.",
+          "whyNot": "The crater is the hollow at the top. The ash cloud is high in the air. The lava flow is melted rock that has already come out and is running down the slope."
         },
         {
           "ask": "Which part of the volcano is glowing?",
@@ -449,7 +529,9 @@
             "part": "lava-flow"
           },
           "answer": "Lava flow",
-          "wrongAnswers": ["Magma chamber", "Main vent", "Crater"]
+          "wrongAnswers": ["Magma chamber", "Main vent", "Crater"],
+          "whyRight": "Melted rock that has come out of a volcano is called lava. A lava flow is a river of it running down the slope.",
+          "whyNot": "The magma chamber holds melted rock that is still underground. The main vent is the pipe it rises through. The crater is the hollow at the top."
         },
         {
           "ask": "Which part of the volcano is glowing?",
@@ -457,7 +539,9 @@
             "part": "ash-cloud"
           },
           "answer": "Ash cloud",
-          "wrongAnswers": ["Magma chamber", "Side vent", "Lava flow"]
+          "wrongAnswers": ["Magma chamber", "Side vent", "Lava flow"],
+          "whyRight": "An eruption can blast rock into tiny pieces called ash. The ash rises into the sky and makes a dark, thick cloud.",
+          "whyNot": "The magma chamber is deep underground. The side vent is a small opening on the slope. The lava flow is melted rock running down the outside."
         },
         {
           "ask": "The main vent opens out here at the top. What is it?",
@@ -465,7 +549,9 @@
             "part": "crater"
           },
           "answer": "Crater",
-          "wrongAnswers": ["Magma chamber", "Ash cloud", "Lava flow"]
+          "wrongAnswers": ["Magma chamber", "Ash cloud", "Lava flow"],
+          "whyRight": "The main vent is like a pipe, and the crater is the bowl-shaped hollow where it ends. Ash and lava burst out from here.",
+          "whyNot": "The magma chamber is at the other end of the pipe, deep underground. The ash cloud is up in the air. The lava flow is melted rock running down the slope."
         },
         {
           "ask": "Which part carries magma straight up to the top?",
@@ -473,7 +559,9 @@
             "part": "main-vent"
           },
           "answer": "Main vent",
-          "wrongAnswers": ["Ash cloud", "Lava flow", "Crater"]
+          "wrongAnswers": ["Ash cloud", "Lava flow", "Crater"],
+          "whyRight": "The main vent is the pipe that joins the magma chamber to the crater. When pressure builds up, magma is pushed up through it.",
+          "whyNot": "The ash cloud is already out in the air. The lava flow carries melted rock down the outside, not up the inside. The crater is where the pipe ends."
         },
         {
           "ask": "Magma escapes through this smaller opening. What is it?",
@@ -481,7 +569,9 @@
             "part": "side-vent"
           },
           "answer": "Side vent",
-          "wrongAnswers": ["Magma chamber", "Ash cloud", "Lava flow"]
+          "wrongAnswers": ["Magma chamber", "Ash cloud", "Lava flow"],
+          "whyRight": "A vent is an opening that lets magma out. This one is on the side of the volcano and is smaller than the main one, so it is a side vent.",
+          "whyNot": "The magma chamber is a store, not an opening. The ash cloud is tiny bits of rock in the air. The lava flow is what runs down the slope after magma escapes."
         },
         {
           "ask": "What is stored deep down in the glowing part?",
@@ -489,7 +579,9 @@
             "part": "magma-chamber"
           },
           "answer": "Magma",
-          "wrongAnswers": ["Ice", "Sand", "Seawater"]
+          "wrongAnswers": ["Ice", "Sand", "Seawater"],
+          "whyRight": "The glowing part is the magma chamber. It is so hot deep underground that rock can melt, and this melted rock is called magma.",
+          "whyNot": "Ice would melt at once in that heat. Sand is found on beaches and in deserts. Seawater fills the sea, not the space under a volcano."
         },
         {
           "ask": "What do we call molten rock once it erupts?",
@@ -497,7 +589,9 @@
             "part": "lava-flow"
           },
           "answer": "Lava",
-          "wrongAnswers": ["Magma", "Ash", "Crust"]
+          "wrongAnswers": ["Magma", "Ash", "Crust"],
+          "whyRight": "Molten means melted by great heat. The rock is called lava once it has come out of the volcano.",
+          "whyNot": "Magma is the same melted rock while it is still underground. Ash is tiny bits of solid rock blown into the air. Crust is the Earth's hard outer layer."
         },
         {
           "ask": "What is the glowing cloud made of?",
@@ -505,7 +599,9 @@
             "part": "ash-cloud"
           },
           "answer": "Tiny bits of rock",
-          "wrongAnswers": ["Water droplets", "Snowflakes", "Pollen"]
+          "wrongAnswers": ["Water droplets", "Snowflakes", "Pollen"],
+          "whyRight": "The explosion blasts rock into tiny, sharp bits called ash. The cloud looks like smoke, but nothing has burned to make it.",
+          "whyNot": "Water droplets make the ordinary clouds that bring rain. Snowflakes are ice crystals that fall in cold weather. Pollen is a fine powder made by flowers."
         }
       ]
     },
@@ -523,7 +619,9 @@
             "part": "crust"
           },
           "answer": "Crust",
-          "wrongAnswers": ["Mantle", "Outer core", "Inner core"]
+          "wrongAnswers": ["Mantle", "Outer core", "Inner core"],
+          "whyRight": "The crust is the outside layer of the Earth. It is made of hard rock and is very thin, like the skin of an apple.",
+          "whyNot": "The mantle is the thick layer just beneath the crust. The outer core is deeper and made of liquid metal. The inner core is the ball right in the centre."
         },
         {
           "ask": "Which layer of the Earth is glowing?",
@@ -531,7 +629,9 @@
             "part": "mantle"
           },
           "answer": "Mantle",
-          "wrongAnswers": ["Crust", "Outer core", "Inner core"]
+          "wrongAnswers": ["Crust", "Outer core", "Inner core"],
+          "whyRight": "The mantle is the thick layer just under the crust. It is made of very hot rock and is the biggest layer of all.",
+          "whyNot": "The crust is the thin layer on the outside. The outer core is below the mantle and is made of liquid metal. The inner core is the ball right in the centre."
         },
         {
           "ask": "Which layer of the Earth is glowing?",
@@ -539,7 +639,9 @@
             "part": "outer-core"
           },
           "answer": "Outer core",
-          "wrongAnswers": ["Crust", "Mantle", "Inner core"]
+          "wrongAnswers": ["Crust", "Mantle", "Inner core"],
+          "whyRight": "The outer core is the layer below the mantle. It is made of metal so hot that it has melted, and it wraps around the inner core.",
+          "whyNot": "The crust is the thin layer on the outside. The mantle is the thick layer of hot rock below it. The inner core is the solid ball in the very middle."
         },
         {
           "ask": "Which layer of the Earth is glowing?",
@@ -547,7 +649,9 @@
             "part": "inner-core"
           },
           "answer": "Inner core",
-          "wrongAnswers": ["Crust", "Mantle", "Outer core"]
+          "wrongAnswers": ["Crust", "Mantle", "Outer core"],
+          "whyRight": "The inner core is the ball at the very centre of the Earth. It is made of solid metal, mostly iron.",
+          "whyNot": "The crust is the thin layer on the outside. The mantle is the thick layer of hot rock. The outer core is liquid metal that wraps around the inner core."
         },
         {
           "ask": "We live on this thin, rocky outer layer. What is it?",
@@ -555,7 +659,9 @@
             "part": "crust"
           },
           "answer": "Crust",
-          "wrongAnswers": ["Mantle", "Outer core", "Inner core"]
+          "wrongAnswers": ["Mantle", "Outer core", "Inner core"],
+          "whyRight": "The crust is the hard rock beneath our feet. All the land and the floors of the oceans are part of it.",
+          "whyNot": "The mantle, the outer core and the inner core are all deep underground and far too hot for living things. Nobody has ever travelled down to them."
         },
         {
           "ask": "Which layer of the Earth is the thinnest?",
@@ -563,7 +669,9 @@
             "part": "crust"
           },
           "answer": "Crust",
-          "wrongAnswers": ["Mantle", "Outer core", "Inner core"]
+          "wrongAnswers": ["Mantle", "Outer core", "Inner core"],
+          "whyRight": "Most of the crust is less than 70 kilometres thick. That sounds a lot, but every other layer is more than 1,000 kilometres thick.",
+          "whyNot": "The mantle is the thickest layer. The outer core is thousands of kilometres thick, and the inner core is a huge ball of metal. The crust is like the skin on an apple."
         },
         {
           "ask": "Which layer of the Earth is the thickest?",
@@ -571,7 +679,9 @@
             "part": "mantle"
           },
           "answer": "Mantle",
-          "wrongAnswers": ["Crust", "Outer core", "Inner core"]
+          "wrongAnswers": ["Crust", "Outer core", "Inner core"],
+          "whyRight": "The mantle is about 2,900 kilometres thick. It fills most of the space inside the Earth.",
+          "whyNot": "The crust is the thinnest layer. The outer core is about 2,200 kilometres thick, so it comes second. The inner core is a smaller ball in the middle."
         },
         {
           "ask": "This layer is hot rock that moves very slowly. What is it?",
@@ -579,7 +689,9 @@
             "part": "mantle"
           },
           "answer": "Mantle",
-          "wrongAnswers": ["Crust", "Outer core", "Inner core"]
+          "wrongAnswers": ["Crust", "Outer core", "Inner core"],
+          "whyRight": "The mantle is made of hot rock. It is mostly solid, but it can creep along very slowly, a few centimetres each year.",
+          "whyNot": "The crust is cool, hard rock on the outside. The outer core and the inner core are not made of rock. They are made of metal."
         },
         {
           "ask": "Which layer is made of liquid metal?",
@@ -587,7 +699,9 @@
             "part": "outer-core"
           },
           "answer": "Outer core",
-          "wrongAnswers": ["Crust", "Mantle", "Inner core"]
+          "wrongAnswers": ["Crust", "Mantle", "Inner core"],
+          "whyRight": "The outer core is so hot that its iron and nickel, which are metals, have melted. That makes it a liquid.",
+          "whyNot": "The crust and the mantle are made of rock, not metal. The inner core is metal too, but it is squeezed so hard that it stays solid."
         },
         {
           "ask": "What is the glowing layer made of?",
@@ -595,7 +709,9 @@
             "part": "outer-core"
           },
           "answer": "Liquid metal",
-          "wrongAnswers": ["Solid metal", "Solid rock", "Seawater"]
+          "wrongAnswers": ["Solid metal", "Solid rock", "Seawater"],
+          "whyRight": "The glowing layer is the outer core. The great heat there keeps its metals, mostly iron, melted.",
+          "whyNot": "Solid metal is found in the inner core, right in the centre. Solid rock makes up the crust. Seawater is only on top of the crust, in the oceans."
         },
         {
           "ask": "What is the glowing layer made of?",
@@ -603,7 +719,9 @@
             "part": "inner-core"
           },
           "answer": "Solid metal",
-          "wrongAnswers": ["Liquid metal", "Solid rock", "Seawater"]
+          "wrongAnswers": ["Liquid metal", "Solid rock", "Seawater"],
+          "whyRight": "The glowing layer is the inner core. It is very hot, but the layers above press on it so hard that the metal stays solid.",
+          "whyNot": "Liquid metal is in the outer core, the next layer out. Solid rock makes up the crust. Seawater is only on top of the crust, in the oceans."
         },
         {
           "ask": "Which layer of the Earth is the hottest?",
@@ -611,7 +729,9 @@
             "part": "inner-core"
           },
           "answer": "Inner core",
-          "wrongAnswers": ["Crust", "Mantle", "Outer core"]
+          "wrongAnswers": ["Crust", "Mantle", "Outer core"],
+          "whyRight": "The Earth gets hotter the deeper you go. The inner core is the deepest layer, and it is about as hot as the surface of the Sun.",
+          "whyNot": "The crust is the coolest layer because it is on the outside. The mantle is hotter, and the outer core is hotter still, but neither is as deep as the inner core."
         }
       ]
     },
@@ -633,7 +753,9 @@
             }
           },
           "answer": "London",
-          "wrongAnswers": ["Manchester", "Cardiff", "Edinburgh"]
+          "wrongAnswers": ["Manchester", "Cardiff", "Edinburgh"],
+          "whyRight": "The glowing nation is England. Its capital, London, is in the south-east on the River Thames.",
+          "whyNot": "Manchester is in England too, but it is not the capital. Cardiff is the capital of Wales, and Edinburgh is the capital of Scotland."
         },
         {
           "ask": "The pin marks the capital of the glowing nation. Which city?",
@@ -645,7 +767,9 @@
             }
           },
           "answer": "Edinburgh",
-          "wrongAnswers": ["Belfast", "London", "Cardiff"]
+          "wrongAnswers": ["Belfast", "London", "Cardiff"],
+          "whyRight": "The glowing nation is Scotland. Its capital, Edinburgh, is on the east side, near the sea.",
+          "whyNot": "Belfast is the capital of Northern Ireland. London is the capital of England. Cardiff is the capital of Wales."
         },
         {
           "ask": "The pin marks the capital of the glowing nation. Which city?",
@@ -657,7 +781,9 @@
             }
           },
           "answer": "Cardiff",
-          "wrongAnswers": ["Belfast", "Edinburgh", "Leeds"]
+          "wrongAnswers": ["Belfast", "Edinburgh", "Leeds"],
+          "whyRight": "The glowing nation is Wales. Its capital, Cardiff, is on the south coast.",
+          "whyNot": "Belfast is the capital of Northern Ireland, and Edinburgh is the capital of Scotland. Leeds is a city in the north of England, and it is not a capital."
         },
         {
           "ask": "The pin marks the capital of the glowing nation. Which city?",
@@ -669,7 +795,9 @@
             }
           },
           "answer": "Belfast",
-          "wrongAnswers": ["Cardiff", "Glasgow", "London"]
+          "wrongAnswers": ["Cardiff", "Glasgow", "London"],
+          "whyRight": "The glowing nation is Northern Ireland. Its capital, Belfast, is on the east coast, where ships were built.",
+          "whyNot": "Cardiff is the capital of Wales, and London is the capital of England. Glasgow is a big city in Scotland, but it is not a capital."
         },
         {
           "ask": "Which city is the pin on?",
@@ -680,7 +808,9 @@
             }
           },
           "answer": "Manchester",
-          "wrongAnswers": ["Bristol", "Aberdeen", "Cardiff"]
+          "wrongAnswers": ["Bristol", "Aberdeen", "Cardiff"],
+          "whyRight": "Manchester is in the north-west of England, inland from Liverpool. It is famous for its football teams and its old cotton mills.",
+          "whyNot": "Bristol is in the south-west of England. Aberdeen is far to the north, in Scotland. Cardiff is on the south coast of Wales."
         },
         {
           "ask": "Which city is the pin on?",
@@ -691,7 +821,9 @@
             }
           },
           "answer": "Birmingham",
-          "wrongAnswers": ["Glasgow", "Belfast", "Newcastle upon Tyne"]
+          "wrongAnswers": ["Glasgow", "Belfast", "Newcastle upon Tyne"],
+          "whyRight": "Birmingham is in the middle part of England, called the Midlands. It has more people than any other UK city except London.",
+          "whyNot": "Glasgow is in Scotland. Belfast is across the Irish Sea in Northern Ireland. Newcastle upon Tyne is in the north-east of England, near Scotland."
         },
         {
           "ask": "This is Scotland's biggest city. Which is it?",
@@ -702,7 +834,9 @@
             }
           },
           "answer": "Glasgow",
-          "wrongAnswers": ["Bristol", "Birmingham", "Cardiff"]
+          "wrongAnswers": ["Bristol", "Birmingham", "Cardiff"],
+          "whyRight": "Glasgow has more people than any other city in Scotland. It is in the west, on the River Clyde.",
+          "whyNot": "Bristol and Birmingham are both big cities in England. Cardiff is the biggest city in Wales."
         },
         {
           "ask": "This port city sits on the River Mersey. Which is it?",
@@ -713,7 +847,9 @@
             }
           },
           "answer": "Liverpool",
-          "wrongAnswers": ["Aberdeen", "London", "Cardiff"]
+          "wrongAnswers": ["Aberdeen", "London", "Cardiff"],
+          "whyRight": "Liverpool is in the north-west of England, where the River Mersey meets the Irish Sea. Ships have used its docks for hundreds of years.",
+          "whyNot": "Aberdeen is a port in Scotland, on the North Sea. London is on the River Thames. Cardiff is a port in Wales, on the River Taff."
         },
         {
           "ask": "Which city is the pin on?",
@@ -724,7 +860,9 @@
             }
           },
           "answer": "Leeds",
-          "wrongAnswers": ["Bristol", "Belfast", "Aberdeen"]
+          "wrongAnswers": ["Bristol", "Belfast", "Aberdeen"],
+          "whyRight": "Leeds is in the north of England, in West Yorkshire. It is east of Manchester, on the other side of the Pennine hills.",
+          "whyNot": "Bristol is in the south-west of England. Belfast is in Northern Ireland, across the Irish Sea. Aberdeen is much further north, in Scotland."
         },
         {
           "ask": "Which city is the pin on?",
@@ -735,7 +873,9 @@
             }
           },
           "answer": "Newcastle upon Tyne",
-          "wrongAnswers": ["Cardiff", "Birmingham", "Bristol"]
+          "wrongAnswers": ["Cardiff", "Birmingham", "Bristol"],
+          "whyRight": "Newcastle upon Tyne is in the north-east of England, close to Scotland. Its name tells you that it stands on the River Tyne.",
+          "whyNot": "Cardiff is in the south of Wales. Birmingham is in the middle of England. Bristol is in the south-west of England."
         },
         {
           "ask": "Which city is the pin on?",
@@ -746,7 +886,9 @@
             }
           },
           "answer": "Bristol",
-          "wrongAnswers": ["Edinburgh", "Leeds", "Belfast"]
+          "wrongAnswers": ["Edinburgh", "Leeds", "Belfast"],
+          "whyRight": "Bristol is in the south-west of England, across the water from South Wales. It is famous for its high bridge over the River Avon.",
+          "whyNot": "Edinburgh is far to the north, in Scotland. Leeds is in the north of England. Belfast is across the Irish Sea in Northern Ireland."
         },
         {
           "ask": "This city in north-east Scotland is near the North Sea. Which?",
@@ -757,7 +899,9 @@
             }
           },
           "answer": "Aberdeen",
-          "wrongAnswers": ["Bristol", "Cardiff", "Birmingham"]
+          "wrongAnswers": ["Bristol", "Cardiff", "Birmingham"],
+          "whyRight": "Aberdeen is on the north-east coast of Scotland. Its harbour is used by ships working on the North Sea.",
+          "whyNot": "Bristol and Birmingham are both in England. Bristol is in the south-west and Birmingham is in the middle. Cardiff is in Wales."
         }
       ]
     },
@@ -775,7 +919,9 @@
             "biome": "rainforest"
           },
           "answer": "Tropical",
-          "wrongAnswers": ["Polar", "Dry", "Temperate"]
+          "wrongAnswers": ["Polar", "Dry", "Temperate"],
+          "whyRight": "Climate means the usual weather of a place over many years. Rainforests grow near the Equator, where it is hot and wet all year, and that climate is called tropical.",
+          "whyNot": "Polar places are freezing cold. Dry places get hardly any rain, but a rainforest gets lots. Temperate places are mild and have four seasons."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -783,7 +929,9 @@
             "biome": "savanna"
           },
           "answer": "Tropical",
-          "wrongAnswers": ["Polar", "Temperate", "Mountain"]
+          "wrongAnswers": ["Polar", "Temperate", "Mountain"],
+          "whyRight": "This is savanna, a grassy land with a few trees and animals like giraffes. It is hot all year with a wet season and a dry season, so it is tropical.",
+          "whyNot": "Polar places are freezing. Temperate places are mild, with a cool winter. Mountain places get colder the higher you go."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -791,7 +939,9 @@
             "biome": "coral-reef"
           },
           "answer": "Tropical",
-          "wrongAnswers": ["Polar", "Mountain", "Temperate"]
+          "wrongAnswers": ["Polar", "Mountain", "Temperate"],
+          "whyRight": "Coral reefs grow in warm, shallow, sunny seas. Most are near the Equator, so they are in the tropical zone.",
+          "whyNot": "Polar seas are icy. Mountain places are high up on land. Temperate seas, like those round the UK, are too cool for a coral reef like this one."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -799,7 +949,9 @@
             "biome": "desert"
           },
           "answer": "Dry",
-          "wrongAnswers": ["Polar", "Temperate", "Mountain"]
+          "wrongAnswers": ["Polar", "Temperate", "Mountain"],
+          "whyRight": "A desert gets hardly any rain. That is why it belongs to the dry climate zone, and why plants like cactuses store water.",
+          "whyNot": "Polar places are freezing and icy. Temperate places are mild and get rain all year. Mountain places are high up and cold at the top."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -807,7 +959,9 @@
             "biome": "polar"
           },
           "answer": "Polar",
-          "wrongAnswers": ["Tropical", "Temperate", "Mountain"]
+          "wrongAnswers": ["Tropical", "Temperate", "Mountain"],
+          "whyRight": "This land has ice, snow and penguins. The polar zones are the freezing places around the North Pole and South Pole.",
+          "whyNot": "Tropical places are hot because they are near the Equator. Temperate places are mild, with four seasons. Mountain places are cold at the top because they are high up, not because they are near a pole."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -815,7 +969,9 @@
             "biome": "tundra"
           },
           "answer": "Polar",
-          "wrongAnswers": ["Tropical", "Temperate", "Dry"]
+          "wrongAnswers": ["Tropical", "Temperate", "Dry"],
+          "whyRight": "This is tundra, a cold land with no trees, where the soil under the ground stays frozen. It is found close to the Arctic, so it is polar.",
+          "whyNot": "Tropical places are hot and have plenty of plants. Temperate places are mild enough for forests. A dry climate zone is a desert with hardly any rain."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -823,7 +979,9 @@
             "biome": "temperate-forest"
           },
           "answer": "Temperate",
-          "wrongAnswers": ["Tropical", "Polar", "Dry"]
+          "wrongAnswers": ["Tropical", "Polar", "Dry"],
+          "whyRight": "These trees lose their leaves in autumn. That happens in temperate places like the UK, which are mild and have four seasons.",
+          "whyNot": "Tropical places are hot all year, so they have no cold winter. Polar places are too cold for trees like these. Dry places do not get enough rain for a leafy wood."
         },
         {
           "ask": "Which climate zone does this place belong to?",
@@ -831,7 +989,9 @@
             "biome": "mountain"
           },
           "answer": "Mountain",
-          "wrongAnswers": ["Tropical", "Dry", "Temperate"]
+          "wrongAnswers": ["Tropical", "Dry", "Temperate"],
+          "whyRight": "It gets colder as you climb higher, so there can be snow at the top and trees lower down. That gives mountains a climate of their own.",
+          "whyNot": "Tropical places are hot and low. Dry places are deserts with little rain. Temperate places are mild, without snow lying on them for most of the year."
         },
         {
           "ask": "What is the weather like here?",
@@ -843,7 +1003,9 @@
             "Hot and very dry",
             "Freezing all year",
             "Mild with four seasons"
-          ]
+          ],
+          "whyRight": "This is a rainforest near the Equator. The Sun is strong all year and it rains on most days, which helps the trees grow tall.",
+          "whyNot": "Hot and very dry weather makes a desert. Freezing weather is found near the poles. Mild weather with four seasons is what we have in the UK."
         },
         {
           "ask": "What is the weather like here?",
@@ -855,7 +1017,9 @@
             "Hot and wet all year",
             "Freezing all year",
             "Mild with four seasons"
-          ]
+          ],
+          "whyRight": "This is a desert. The strong Sun makes it hot in the day, and hardly any rain falls, so few plants can grow.",
+          "whyNot": "Hot and wet weather makes a rainforest full of trees. Freezing weather is found near the poles. Mild weather with four seasons is what we have in the UK."
         },
         {
           "ask": "What is the weather like here?",
@@ -867,7 +1031,9 @@
             "Hot and wet all year",
             "Hot and very dry",
             "Mild with four seasons"
-          ]
+          ],
+          "whyRight": "This is a polar place, close to one of the poles. The Sun is always low in the sky there, so the ice and snow hardly melt.",
+          "whyNot": "Hot and wet weather makes a rainforest. Hot and very dry weather makes a desert like the Sahara. Mild weather with four seasons is what we have in the UK."
         },
         {
           "ask": "What is the weather like here?",
@@ -879,7 +1045,9 @@
             "Hot and wet all year",
             "Hot and very dry",
             "Freezing all year"
-          ]
+          ],
+          "whyRight": "This wood is in a temperate place, like the UK. It is never very hot or very cold for long, and it has spring, summer, autumn and winter.",
+          "whyNot": "Hot and wet places near the Equator do not have a cold winter. Hot and very dry places are deserts. Freezing places are near the poles, where trees cannot grow."
         }
       ]
     },
@@ -897,7 +1065,9 @@
             "tile": "residential"
           },
           "answer": "Residential",
-          "wrongAnswers": ["Commercial", "Industrial", "Agricultural"]
+          "wrongAnswers": ["Commercial", "Industrial", "Agricultural"],
+          "whyRight": "Residential land is where people live. The clue here is the homes. A resident is someone who lives in a place.",
+          "whyNot": "Commercial land has shops and offices. Industrial land has factories. Agricultural land has farms with crops and animals."
         },
         {
           "ask": "What type of land use is shown here?",
@@ -905,7 +1075,9 @@
             "tile": "commercial"
           },
           "answer": "Commercial",
-          "wrongAnswers": ["Industrial", "Agricultural", "Recreational"]
+          "wrongAnswers": ["Industrial", "Agricultural", "Recreational"],
+          "whyRight": "Commercial land is used for buying, selling and office work. The clue here is the shops and offices.",
+          "whyNot": "Industrial land has factories where things are made. Agricultural land is farmland. Recreational land is for sport and fun."
         },
         {
           "ask": "What type of land use is shown here?",
@@ -913,7 +1085,9 @@
             "tile": "industrial"
           },
           "answer": "Industrial",
-          "wrongAnswers": ["Agricultural", "Recreational", "Transport"]
+          "wrongAnswers": ["Agricultural", "Recreational", "Transport"],
+          "whyRight": "Industrial land is used for making things. The clue here is the factory buildings.",
+          "whyNot": "Agricultural land is farmland. Recreational land is for sport and fun, like parks. Transport land has roads, railways and stations."
         },
         {
           "ask": "What type of land use is shown here?",
@@ -921,7 +1095,9 @@
             "tile": "agricultural"
           },
           "answer": "Agricultural",
-          "wrongAnswers": ["Recreational", "Transport", "Residential"]
+          "wrongAnswers": ["Recreational", "Transport", "Residential"],
+          "whyRight": "Agricultural land is used for farming. Agriculture is another word for growing crops and keeping animals.",
+          "whyNot": "Recreational land is for sport and fun. Transport land has roads, railways and stations. Residential land is where people have their homes."
         },
         {
           "ask": "What type of land use is shown here?",
@@ -929,7 +1105,9 @@
             "tile": "recreational"
           },
           "answer": "Recreational",
-          "wrongAnswers": ["Transport", "Residential", "Commercial"]
+          "wrongAnswers": ["Transport", "Residential", "Commercial"],
+          "whyRight": "Recreational land is used for sport and fun. Recreation means the things we enjoy in our free time.",
+          "whyNot": "Transport land is for getting from place to place. Residential land is where people have their homes. Commercial land has shops and offices."
         },
         {
           "ask": "What type of land use is shown here?",
@@ -937,7 +1115,9 @@
             "tile": "transport"
           },
           "answer": "Transport",
-          "wrongAnswers": ["Residential", "Commercial", "Industrial"]
+          "wrongAnswers": ["Residential", "Commercial", "Industrial"],
+          "whyRight": "Transport land helps people and things get from place to place. Roads, railways and stations are all part of it.",
+          "whyNot": "Residential land is where people have their homes. Commercial land has shops and offices. Industrial land has factories."
         },
         {
           "ask": "What is this land mainly used for?",
@@ -945,7 +1125,9 @@
             "tile": "residential"
           },
           "answer": "Homes",
-          "wrongAnswers": ["Shops and offices", "Farming", "Leisure and sport"]
+          "wrongAnswers": ["Shops and offices", "Farming", "Leisure and sport"],
+          "whyRight": "This land is full of houses, so people live here. Land used this way is called residential.",
+          "whyNot": "Shops and offices make land commercial. Farming needs open fields. Leisure and sport need places like parks and pitches."
         },
         {
           "ask": "What is this land mainly used for?",
@@ -957,7 +1139,9 @@
             "Factories",
             "Leisure and sport",
             "Moving people and goods"
-          ]
+          ],
+          "whyRight": "People come here to buy things and to work in offices. Land used this way is called commercial.",
+          "whyNot": "Factories are for making things. Leisure and sport happen in places like parks. Moving people and goods happens on roads and railways."
         },
         {
           "ask": "What is this land mainly used for?",
@@ -965,7 +1149,9 @@
             "tile": "industrial"
           },
           "answer": "Factories",
-          "wrongAnswers": ["Farming", "Moving people and goods", "Homes"]
+          "wrongAnswers": ["Farming", "Moving people and goods", "Homes"],
+          "whyRight": "Things are made here, using big machines. Land used this way is called industrial.",
+          "whyNot": "Farming needs open fields for crops and animals. Moving people and goods happens on roads and railways. Homes are places to live."
         },
         {
           "ask": "What is this land mainly used for?",
@@ -973,7 +1159,9 @@
             "tile": "agricultural"
           },
           "answer": "Farming",
-          "wrongAnswers": ["Leisure and sport", "Homes", "Shops and offices"]
+          "wrongAnswers": ["Leisure and sport", "Homes", "Shops and offices"],
+          "whyRight": "Crops are grown and animals are kept on this land. Land used this way is called agricultural, and it gives us food.",
+          "whyNot": "Leisure and sport happen in places like parks and pitches. Homes are places to live. Shops and offices are for buying things and for desk work."
         },
         {
           "ask": "What is this land mainly used for?",
@@ -985,7 +1173,9 @@
             "Moving people and goods",
             "Shops and offices",
             "Factories"
-          ]
+          ],
+          "whyRight": "People come here to play, exercise and relax. Land used this way is called recreational.",
+          "whyNot": "Moving people and goods happens on roads and railways. Shops and offices are for buying things and for desk work. Factories are for making things."
         },
         {
           "ask": "What is this land mainly used for?",
@@ -993,7 +1183,9 @@
             "tile": "transport"
           },
           "answer": "Moving people and goods",
-          "wrongAnswers": ["Homes", "Factories", "Farming"]
+          "wrongAnswers": ["Homes", "Factories", "Farming"],
+          "whyRight": "This land is used for travel, so people can get around and goods can be delivered. Land used this way is called transport.",
+          "whyNot": "Homes are places to live. Factories are where goods are made, before they are moved. Farming needs open fields."
         }
       ]
     },
@@ -1015,7 +1207,9 @@
             "Church with a spire",
             "Railway station",
             "Viewpoint"
-          ]
+          ],
+          "whyRight": "The cross means a church. The black square underneath stands for the tower, because most church towers are square when you look down on them.",
+          "whyNot": "A church with a spire has a black circle under its cross. A railway station is a red box on a black line. A viewpoint is a fan of blue lines."
         },
         {
           "ask": "Which place does this symbol mark on the map?",
@@ -1023,7 +1217,9 @@
             "symbol": "church-with-spire"
           },
           "answer": "Church with a spire",
-          "wrongAnswers": ["Post office", "Campsite", "Information centre"]
+          "wrongAnswers": ["Post office", "Campsite", "Information centre"],
+          "whyRight": "The cross means a church. The black circle underneath stands for a spire, which is a tall, pointed top.",
+          "whyNot": "A post office is marked with the letters PO. A campsite is marked with a white tent. An information centre is marked with the letter i."
         },
         {
           "ask": "What does this map symbol show?",
@@ -1031,7 +1227,9 @@
             "symbol": "post-office"
           },
           "answer": "Post office",
-          "wrongAnswers": ["Parking", "Picnic site", "Coniferous wood"]
+          "wrongAnswers": ["Parking", "Picnic site", "Coniferous wood"],
+          "whyRight": "The letters PO are short for Post Office. Short letters save space on a busy map.",
+          "whyNot": "Parking is marked with a P on its own, on a blue square. A picnic site is marked with a table. A coniferous wood is marked with pointed trees."
         },
         {
           "ask": "Which place does this symbol mark on the map?",
@@ -1039,7 +1237,9 @@
             "symbol": "parking"
           },
           "answer": "Parking",
-          "wrongAnswers": ["Railway station", "Viewpoint", "Deciduous wood"]
+          "wrongAnswers": ["Railway station", "Viewpoint", "Deciduous wood"],
+          "whyRight": "The white P on a blue square stands for parking. You see the same letter on road signs.",
+          "whyNot": "A railway station is a red box on a black line. A viewpoint is a fan of blue lines. A deciduous wood is marked with round-topped trees."
         },
         {
           "ask": "What does this map symbol show?",
@@ -1047,7 +1247,9 @@
             "symbol": "railway-station"
           },
           "answer": "Railway station",
-          "wrongAnswers": ["Campsite", "Information centre", "Trig point"]
+          "wrongAnswers": ["Campsite", "Information centre", "Trig point"],
+          "whyRight": "The black line is the railway track, and the red box on it marks the station where trains stop.",
+          "whyNot": "A campsite is marked with a white tent. An information centre is marked with the letter i. A trig point is a blue triangle with a dot inside."
         },
         {
           "ask": "Which place does this symbol mark on the map?",
@@ -1059,7 +1261,9 @@
             "Picnic site",
             "Coniferous wood",
             "Church with a tower"
-          ]
+          ],
+          "whyRight": "The symbol is a white tent on a blue square. It marks a place where people can put up tents and stay.",
+          "whyNot": "A picnic site is marked with a table, for eating rather than sleeping. A coniferous wood has pointed green trees. A church with a tower has a cross on a black square."
         },
         {
           "ask": "What does this map symbol show?",
@@ -1067,7 +1271,13 @@
             "symbol": "picnic-site"
           },
           "answer": "Picnic site",
-          "wrongAnswers": ["Viewpoint", "Deciduous wood", "Church with a spire"]
+          "wrongAnswers": [
+            "Viewpoint",
+            "Deciduous wood",
+            "Church with a spire"
+          ],
+          "whyRight": "The symbol is a table with benches. It marks a place to stop and eat outdoors.",
+          "whyNot": "A viewpoint is a fan of blue lines. A deciduous wood is marked with round-topped trees. A church with a spire has a cross on a black circle."
         },
         {
           "ask": "Which place does this symbol mark on the map?",
@@ -1075,7 +1285,9 @@
             "symbol": "viewpoint"
           },
           "answer": "Viewpoint",
-          "wrongAnswers": ["Information centre", "Trig point", "Post office"]
+          "wrongAnswers": ["Information centre", "Trig point", "Post office"],
+          "whyRight": "The blue lines spread out like a fan, just as your eyes look out over a wide view. A viewpoint is a good place to see far away.",
+          "whyNot": "An information centre is marked with the letter i. A trig point is a blue triangle with a dot inside. A post office is marked with the letters PO."
         },
         {
           "ask": "What does this map symbol show?",
@@ -1083,7 +1295,9 @@
             "symbol": "information-centre"
           },
           "answer": "Information centre",
-          "wrongAnswers": ["Coniferous wood", "Church with a tower", "Parking"]
+          "wrongAnswers": ["Coniferous wood", "Church with a tower", "Parking"],
+          "whyRight": "The letter i is short for information. Visitors go there to get maps and find out what to see nearby.",
+          "whyNot": "A coniferous wood is marked with pointed trees. A church with a tower has a cross on a black square. Parking is marked with the letter P."
         },
         {
           "ask": "Which place does this symbol mark on the map?",
@@ -1095,7 +1309,9 @@
             "Deciduous wood",
             "Church with a spire",
             "Railway station"
-          ]
+          ],
+          "whyRight": "The little trees are pointed, like Christmas trees. Conifers have cones and thin needles, and most stay green all year.",
+          "whyNot": "A deciduous wood has round-topped trees. A church with a spire has a cross on a black circle. A railway station is a red box on a black line."
         },
         {
           "ask": "What does this map symbol show?",
@@ -1103,7 +1319,9 @@
             "symbol": "deciduous-wood"
           },
           "answer": "Deciduous wood",
-          "wrongAnswers": ["Trig point", "Post office", "Campsite"]
+          "wrongAnswers": ["Trig point", "Post office", "Campsite"],
+          "whyRight": "The little trees have round tops, like oak trees. Deciduous trees lose their leaves in autumn.",
+          "whyNot": "A trig point is a blue triangle with a dot inside. A post office is marked with the letters PO. A campsite is marked with a white tent."
         },
         {
           "ask": "Which place does this symbol mark on the map?",
@@ -1111,7 +1329,9 @@
             "symbol": "trig-point"
           },
           "answer": "Trig point",
-          "wrongAnswers": ["Church with a tower", "Parking", "Picnic site"]
+          "wrongAnswers": ["Church with a tower", "Parking", "Picnic site"],
+          "whyRight": "The blue triangle with a dot marks a trig point. It is a stone pillar, often on a hill, that map makers used for measuring. The number is its height in metres.",
+          "whyNot": "A church with a tower has a cross on a black square. Parking is marked with the letter P. A picnic site is marked with a table."
         }
       ]
     },
@@ -1148,7 +1368,9 @@
             ]
           },
           "answer": "January",
-          "wrongAnswers": ["February", "March", "April"]
+          "wrongAnswers": ["February", "March", "April"],
+          "whyRight": "The tallest tower shows the most rain. January's tower reaches 90 mm.",
+          "whyNot": "February had 60 mm, March had 70 mm and April had 40 mm. All of those are less than 90 mm."
         },
         {
           "ask": "Which month was the driest?",
@@ -1175,7 +1397,9 @@
             ]
           },
           "answer": "April",
-          "wrongAnswers": ["January", "February", "March"]
+          "wrongAnswers": ["January", "February", "March"],
+          "whyRight": "The driest month has the least rain, so look for the shortest tower. April's tower only reaches 40 mm.",
+          "whyNot": "January was the wettest month, with 90 mm. February had 60 mm and March had 70 mm, which are both more than 40 mm."
         },
         {
           "ask": "How much rain fell in March?",
@@ -1202,7 +1426,9 @@
             ]
           },
           "answer": "70 mm",
-          "wrongAnswers": ["60 mm", "80 mm", "90 mm"]
+          "wrongAnswers": ["60 mm", "80 mm", "90 mm"],
+          "whyRight": "Find the tower labelled Mar and look across from its top to the scale. It lines up with 70 mm.",
+          "whyNot": "60 mm is the rainfall for February, and 90 mm is for January. 80 mm is one step of 10 too high on the scale."
         },
         {
           "ask": "How much more rain fell in January than in April?",
@@ -1229,7 +1455,9 @@
             ]
           },
           "answer": "50 mm",
-          "wrongAnswers": ["40 mm", "60 mm", "130 mm"]
+          "wrongAnswers": ["40 mm", "60 mm", "130 mm"],
+          "whyRight": "To find how much more, take the smaller number from the bigger one. January had 90 mm and April had 40 mm. 90 take away 40 is 50 mm.",
+          "whyNot": "40 mm is just April's rainfall. 60 mm is 10 too many. 130 mm is what you get if you add 90 and 40 instead of taking away."
         },
         {
           "ask": "What was the total rainfall for all three months?",
@@ -1252,7 +1480,9 @@
             ]
           },
           "answer": "340 mm",
-          "wrongAnswers": ["300 mm", "330 mm", "350 mm"]
+          "wrongAnswers": ["300 mm", "330 mm", "350 mm"],
+          "whyRight": "Total means add them all. 90 add 130 is 220, and 220 add 120 is 340 mm.",
+          "whyNot": "300 mm, 330 mm and 350 mm are close, but the adding has slipped. You can check by adding the hundreds and tens separately. 100 add 100 is 200, and 90 add 30 add 20 is 140."
         },
         {
           "ask": "Which two months had the same rainfall?",
@@ -1283,7 +1513,9 @@
             "July and August",
             "June and August",
             "August and September"
-          ]
+          ],
+          "whyRight": "Two towers of the same height mean the same rainfall. June and July both reach 50 mm.",
+          "whyNot": "August had 70 mm and September had 80 mm. Neither of those matches any other month, so no pair with August or September can be the same."
         },
         {
           "ask": "Which place had the least rain?",
@@ -1310,7 +1542,9 @@
             ]
           },
           "answer": "London",
-          "wrongAnswers": ["Fort William", "Belfast", "Cardiff"]
+          "wrongAnswers": ["Fort William", "Belfast", "Cardiff"],
+          "whyRight": "The least rain is the shortest tower. London's tower only reaches 50 mm.",
+          "whyNot": "Belfast had 80 mm, Cardiff had 90 mm and Fort William had 130 mm. All of those are more than 50 mm."
         },
         {
           "ask": "Which place had the most rain?",
@@ -1337,7 +1571,9 @@
             ]
           },
           "answer": "Fort William",
-          "wrongAnswers": ["London", "Belfast", "Cardiff"]
+          "wrongAnswers": ["London", "Belfast", "Cardiff"],
+          "whyRight": "The most rain is the tallest tower. Fort William's tower reaches 130 mm. It is near high mountains in the west of Scotland, which get lots of rain.",
+          "whyNot": "London had 50 mm, Belfast had 80 mm and Cardiff had 90 mm. All of those are less than 130 mm."
         },
         {
           "ask": "How much rain fell in Belfast?",
@@ -1364,7 +1600,9 @@
             ]
           },
           "answer": "80 mm",
-          "wrongAnswers": ["50 mm", "70 mm", "90 mm"]
+          "wrongAnswers": ["50 mm", "70 mm", "90 mm"],
+          "whyRight": "Find the tower labelled Belfast and look across from its top to the scale. It lines up with 80 mm.",
+          "whyNot": "50 mm is the rainfall for London, and 90 mm is for Cardiff. 70 mm is one step of 10 too low on the scale."
         },
         {
           "ask": "On which day did it not rain at all?",
@@ -1395,7 +1633,9 @@
             ]
           },
           "answer": "Tuesday",
-          "wrongAnswers": ["Monday", "Wednesday", "Thursday", "Friday"]
+          "wrongAnswers": ["Monday", "Wednesday", "Thursday", "Friday"],
+          "whyRight": "No rain means the reading is 0 mm. Tuesday has no tower at all, because its reading was 0.",
+          "whyNot": "Every other day has a tower, even if it is a short one. A short tower still means that some rain fell."
         },
         {
           "ask": "How many days had more than 5 mm of rain?",
@@ -1426,7 +1666,9 @@
             ]
           },
           "answer": "3 days",
-          "wrongAnswers": ["2 days", "4 days", "5 days"]
+          "wrongAnswers": ["2 days", "4 days", "5 days"],
+          "whyRight": "Look for readings above 5 mm. Wednesday had 12 mm, Thursday had 6 mm and Friday had 8 mm. That makes 3 days.",
+          "whyNot": "2 days misses one out, perhaps Thursday, which is only just above 5. 4 days counts Monday too, but its 4 mm is less than 5. 5 days counts the whole week."
         },
         {
           "ask": "How much rain fell on Wednesday and Friday altogether?",
@@ -1457,7 +1699,9 @@
             ]
           },
           "answer": "20 mm",
-          "wrongAnswers": ["4 mm", "18 mm", "22 mm"]
+          "wrongAnswers": ["4 mm", "18 mm", "22 mm"],
+          "whyRight": "Wednesday had 12 mm and Friday had 8 mm. Altogether means add, so 12 add 8 is 20 mm.",
+          "whyNot": "4 mm is what you get if you take 8 away from 12. 18 mm adds Wednesday and Thursday by mistake. 22 mm is 2 too many."
         }
       ]
     }

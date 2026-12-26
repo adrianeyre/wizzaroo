@@ -210,6 +210,7 @@ const sendVoiceFile = (
   reply: FastifyReply,
   file: PiperFile,
   body: NodeJS.ReadableStream,
+  bytes = file.bytes,
 ) =>
   reply
     .header(
@@ -218,9 +219,40 @@ const sendVoiceFile = (
         ? "application/json; charset=utf-8"
         : "application/octet-stream",
     )
-    .header("content-length", String(file.bytes))
+    .header("content-length", String(bytes))
     .header("cache-control", "public, max-age=31536000, immutable")
     .send(body);
+
+/** Where a request to carry on a broken download asks to start, such as `bytes=4194304-`; 0 for the whole file, or for a range that isn't to its end. */
+const readRangeStart = (header: string | undefined, bytes: number): number => {
+  const start = Number(/^bytes=(\d{1,12})-$/.exec(header ?? "")?.[1] ?? 0);
+  return start < bytes ? start : 0;
+};
+
+/** Sends a file the folder has, from wherever a broken download stopped (ADR 0084). */
+const sendKeptVoiceFile = (
+  reply: FastifyReply,
+  file: PiperFile,
+  path: string,
+  range: string | undefined,
+) => {
+  const start = readRangeStart(range, file.bytes);
+  reply.header("accept-ranges", "bytes");
+  if (start > 0) {
+    reply
+      .code(206)
+      .header(
+        "content-range",
+        `bytes ${String(start)}-${String(file.bytes - 1)}/${String(file.bytes)}`,
+      );
+  }
+  return sendVoiceFile(
+    reply,
+    file,
+    createReadStream(path, { start }),
+    file.bytes - start,
+  );
+};
 
 /**
  * Serves each pinned voice file at an address with its fingerprint in it,
@@ -255,7 +287,7 @@ export const registerVoiceRoutes = (
       }
       const path = join(directory, file.name);
       if (await isKeptWhole(directory, file)) {
-        return sendVoiceFile(reply, file, createReadStream(path));
+        return sendKeptVoiceFile(reply, file, path, request.headers.range);
       }
       if (streamMissingFile === undefined) {
         return reply.code(404).send({
@@ -271,7 +303,7 @@ export const registerVoiceRoutes = (
         } catch {
           return couldNotFetch();
         }
-        return sendVoiceFile(reply, file, createReadStream(path));
+        return sendKeptVoiceFile(reply, file, path, request.headers.range);
       }
       request.log.info(`fetching the missing voice file ${file.name}`);
       const relay = new PassThrough();

@@ -16,6 +16,17 @@ import {
 } from "./crossword.js";
 import { ReadAloudButton, ReadAloudMessage } from "../read-aloud-button.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
+import {
+  explainMisspellings,
+  explainSpelling,
+} from "./spelling-explanations.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
 
 const toKey = (row: number, column: number) =>
   `${String(row)},${String(column)}`;
@@ -29,6 +40,7 @@ const describeEntry = ({ number, direction }: CrosswordEntry) =>
 type Feedback =
   | { kind: "none" }
   | { kind: "right"; entry: CrosswordEntry; left: number }
+  | { kind: "shown"; entry: CrosswordEntry; left: number }
   | { kind: "wrong"; entry: CrosswordEntry };
 
 const describeFeedback = (feedback: Feedback): string => {
@@ -39,6 +51,10 @@ const describeFeedback = (feedback: Feedback): string => {
       return feedback.left === 0
         ? "Every word is spelled right. Crossword complete!"
         : `${describeEntry(feedback.entry)} is right! ${String(feedback.left)} to go.`;
+    case "shown":
+      return feedback.left === 0
+        ? `${describeEntry(feedback.entry)} is in the grid for you now. Crossword complete!`
+        : `${describeEntry(feedback.entry)} is in the grid for you now. Read why, then try another clue. ${String(feedback.left)} to go.`;
     case "wrong":
       return `${describeEntry(feedback.entry)} isn't spelled right yet. The wrong letters have gone, so try again.`;
   }
@@ -50,12 +66,9 @@ export const CrosswordBoard = ({
   onStepAnswered,
   onSolved,
 }: PuzzleBoardProps) => {
+  const spellingWords = spellingWordLists[spellingSkillByYear[yearGroup]];
   const [crossword] = useState(() =>
-    buildCrossword(
-      spellingWordLists[spellingSkillByYear[yearGroup]],
-      crosswordWordCounts[yearGroup],
-      random,
-    ),
+    buildCrossword(spellingWords, crosswordWordCounts[yearGroup], random),
   );
   const { rows, columns, entries } = crossword;
   const answerLetters = new Map(
@@ -73,9 +86,10 @@ export const CrosswordBoard = ({
     new Map(),
   );
   const [solved, setSolved] = useState<readonly number[]>([]);
-  const [wrongCounts, setWrongCounts] = useState<number[]>(() =>
-    entries.map(() => 0),
+  const [triedWords, setTriedWords] = useState<readonly (readonly string[])[]>(
+    () => entries.map(() => []),
   );
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [wrongEntry, setWrongEntry] = useState<number>();
   const [activeEntry, setActiveEntry] = useState(0);
   const [feedback, setFeedback] = useState<Feedback>({ kind: "none" });
@@ -92,45 +106,116 @@ export const CrosswordBoard = ({
       ?.focus();
   };
 
+  const explainEntry = (
+    { answer }: CrosswordEntry,
+    tried: readonly string[],
+    isShown: boolean,
+  ): SettledStep[] => {
+    const spellingWord = spellingWords.find(
+      ({ word }) => word.toUpperCase() === answer,
+    );
+    if (spellingWord === undefined) {
+      return [];
+    }
+    const { word } = spellingWord;
+    const whyRight = explainSpelling(spellingWord);
+    return [
+      isShown
+        ? settleShown(
+            word,
+            { whyRight, whyNot: explainMisspellings(tried, word) },
+            tried,
+          )
+        : settleRight(word, whyRight),
+    ];
+  };
+
   const checkEntries = (
     nowLetters: ReadonlyMap<string, string>,
     key: string,
   ) => {
-    let nowSolved = [...solved];
-    let nowLetterMap = new Map(nowLetters);
-    const nowWrongCounts = [...wrongCounts];
+    const nowLetterMap = new Map(nowLetters);
+    const nowSolved = [...solved];
+    const nowTriedWords = triedWords.map((tried) => [...tried]);
+    const nowSteps: SettledStep[] = [];
+    let nowFeedback: Feedback | undefined;
+
+    const readEntry = (entry: CrosswordEntry) =>
+      listEntryKeys(entry)
+        .map((cellKey) => nowLetterMap.get(cellKey) ?? " ")
+        .join("");
+    const rubOutWrongLetters = (entry: CrosswordEntry) => {
+      for (const cellKey of listEntryKeys(entry)) {
+        if (answerLetters.get(cellKey) !== nowLetterMap.get(cellKey)) {
+          nowLetterMap.delete(cellKey);
+        }
+      }
+    };
+    const settleEntry = (entryIndex: number, isShown: boolean) => {
+      const entry = entries[entryIndex];
+      const tried = nowTriedWords[entryIndex];
+      nowSolved.push(entryIndex);
+      onStepAnswered(tried.length);
+      nowSteps.push(...explainEntry(entry, tried, isShown));
+      const left = entries.length - nowSolved.length;
+      nowFeedback =
+        nowFeedback?.kind === "shown"
+          ? { ...nowFeedback, left }
+          : { kind: isShown ? "shown" : "right", entry, left };
+    };
+
     entries.forEach((entry, entryIndex) => {
-      const keys = listEntryKeys(entry);
-      if (!keys.includes(key) || nowSolved.includes(entryIndex)) {
+      if (
+        !listEntryKeys(entry).includes(key) ||
+        nowSolved.includes(entryIndex)
+      ) {
         return;
       }
-      const written = keys.map((cellKey) => nowLetterMap.get(cellKey) ?? "");
-      if (written.some((letter) => letter === "")) {
+      const written = readEntry(entry);
+      if (written.includes(" ")) {
         return;
       }
-      if (written.join("") === entry.answer) {
-        nowSolved = [...nowSolved, entryIndex];
-        onStepAnswered(nowWrongCounts[entryIndex]);
-        setFeedback({
-          kind: "right",
-          entry,
-          left: entries.length - nowSolved.length,
+      if (written === entry.answer) {
+        settleEntry(entryIndex, false);
+        return;
+      }
+      nowTriedWords[entryIndex].push(written.toLowerCase());
+      if (isOutOfTries(nowTriedWords[entryIndex].length)) {
+        listEntryKeys(entry).forEach((cellKey, position) => {
+          nowLetterMap.set(cellKey, entry.answer[position]);
         });
+        settleEntry(entryIndex, true);
         return;
       }
-      nowWrongCounts[entryIndex] += 1;
       setWrongEntry(entryIndex);
-      setFeedback({ kind: "wrong", entry });
-      nowLetterMap = new Map(
-        [...nowLetterMap].filter(
-          ([cellKey, letter]) =>
-            !keys.includes(cellKey) || answerLetters.get(cellKey) === letter,
-        ),
-      );
+      nowFeedback = { kind: "wrong", entry };
+      rubOutWrongLetters(entry);
     });
+
+    // Letters put in for the Child can fill the last gap of a word crossing
+    // theirs. It is settled if it is right; if not, it isn't a try of theirs.
+    if (nowSteps.some(({ tone }) => tone === "answer-shown")) {
+      entries.forEach((entry, entryIndex) => {
+        const written = readEntry(entry);
+        if (nowSolved.includes(entryIndex) || written.includes(" ")) {
+          return;
+        }
+        if (written === entry.answer) {
+          settleEntry(entryIndex, false);
+        } else {
+          rubOutWrongLetters(entry);
+        }
+      });
+    }
     setLetters(nowLetterMap);
     setSolved(nowSolved);
-    setWrongCounts(nowWrongCounts);
+    setTriedWords(nowTriedWords);
+    if (nowFeedback !== undefined) {
+      setFeedback(nowFeedback);
+    }
+    if (nowSteps.length > 0) {
+      setSettledSteps(nowSteps);
+    }
     if (nowSolved.length === entries.length && solved.length < entries.length) {
       onSolved();
     }
@@ -355,6 +440,7 @@ export const CrosswordBoard = ({
             {describeFeedback(feedback)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{solved.length}</strong> of {entries.length} words spelled
         </p>

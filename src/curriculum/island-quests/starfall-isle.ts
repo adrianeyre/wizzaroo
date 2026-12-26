@@ -620,6 +620,10 @@ export const starfallIsleQuest: IslandQuest = {
           "3 squares left of the origin and 2 squares down",
         ],
         answer: 0,
+        whyRight:
+          "The first coordinate tells you how far to move along the x-axis, and the second how far along the y-axis. −3 means 3 squares left of the origin, and positive 2 means 2 squares up.",
+        whyNot:
+          "Moving 3 squares right and 2 up reaches (3, 2), which misses the negative sign on the 3. Moving 3 left and 2 down reaches (−3, −2), where the second coordinate is negative too.",
         curriculumLink:
           "Year 6 Maths: describe positions on the full coordinate grid (all four quadrants)",
       },
@@ -663,6 +667,10 @@ export const starfallIsleQuest: IslandQuest = {
           "A circuit has one cell and one bulb. What happens to the bulb if you add a second cell?",
         choices: ["It glows brighter", "It glows dimmer", "It stops working"],
         answer: 0,
+        whyRight:
+          "A second cell raises the voltage of the circuit. The larger voltage pushes a greater current through the bulb, so it glows more brightly.",
+        whyNot:
+          "The bulb would glow more dimly if you added another bulb in series, or removed a cell, not if you added one. It would only stop working if the circuit was broken or the voltage was far too high for the bulb.",
         curriculumLink:
           "Year 6 Science: associate the brightness of a lamp or the volume of a buzzer with the number and voltage of cells used in the circuit",
       },
@@ -706,6 +714,10 @@ export const starfallIsleQuest: IslandQuest = {
           "The three heart-rate readings were 70, 80 and 90 beats per minute. What is the mean?",
         choices: ["80", "240", "90"],
         answer: 0,
+        whyRight:
+          "To find the mean, add the values and divide by how many there are. 70 + 80 + 90 = 240, and 240 ÷ 3 = 80 beats per minute.",
+        whyNot:
+          "240 is the total of the three readings, before dividing by 3. 90 is the highest reading, but the mean is the value you get by sharing the total equally.",
         curriculumLink:
           "Year 6 Maths: calculate and interpret the mean as an average",
       },
@@ -749,6 +761,10 @@ export const starfallIsleQuest: IslandQuest = {
           "The landing pad is a triangle with a base of 8 m and a height of 5 m. What is its area?",
         choices: ["20 m²", "40 m²", "13 m²"],
         answer: 0,
+        whyRight:
+          "The area of a triangle is half of its base multiplied by its height. 8 × 5 = 40, and half of 40 is 20 m².",
+        whyNot:
+          "40 m² is the area of a rectangle measuring 8 m by 5 m, and the triangle fills only half of it. 13 comes from adding 8 and 5, but area needs multiplication.",
         curriculumLink:
           "Year 6 Maths: calculate the area of parallelograms and triangles",
       },
@@ -795,6 +811,10 @@ export const starfallIsleQuest: IslandQuest = {
           "The dark sky reflects the star's picture onto our faces",
         ],
         answer: 0,
+        whyRight:
+          "Stars are light sources, so they give out their own light. That light travels in straight lines across space, and we see the star when some of it enters our eyes.",
+        whyNot:
+          "Our eyes do not send out beams, as they only take light in. The dark sky is not a mirror, so it cannot reflect a picture of the star onto our faces.",
         curriculumLink:
           "Year 6 Science: explain that we see things because light travels from light sources to our eyes or from light sources to objects and then to our eyes",
       },
@@ -842,6 +862,10 @@ export const starfallIsleQuest: IslandQuest = {
           "The finches swapped beaks with each other",
         ],
         answer: 0,
+        whyRight:
+          "Finches whose beaks suited the food on their island were more likely to survive and breed. They passed those beaks on to their young, so over many generations each island's finches became adapted to its food.",
+        whyNot:
+          "Rubbing a beak on rocks might wear it down, but that change would not be inherited by the chicks. A beak is a part of a bird's body, so finches cannot swap them.",
         curriculumLink:
           "Year 6 Science: identify how animals and plants are adapted to suit their environment in different ways and that adaptation may lead to evolution",
       },
@@ -885,6 +909,10 @@ export const starfallIsleQuest: IslandQuest = {
           "In the Second World War, codebreakers at Bletchley Park cracked the secret messages of which German code machine?",
         choices: ["Enigma", "The Spinning Jenny", "The Rosetta Stone"],
         answer: 0,
+        whyRight:
+          "Enigma scrambled German messages into code, and its settings were changed daily. Alan Turing and many others at Bletchley Park worked out how to read them, building on earlier work by Polish codebreakers.",
+        whyNot:
+          "The Spinning Jenny was an eighteenth-century machine for spinning thread during the Industrial Revolution. The Rosetta Stone is an ancient carved stone that helped scholars to read Egyptian hieroglyphs.",
         curriculumLink:
           "Year 6 History: a study of an aspect or theme in British history that extends pupils' chronological knowledge beyond 1066, such as a significant turning point in British history like the Second World War",
       },
@@ -928,6 +956,10 @@ export const starfallIsleQuest: IslandQuest = {
           "Which imaginary line runs round the middle of the Earth at 0° latitude?",
         choices: ["The Equator", "The Prime Meridian", "The Arctic Circle"],
         answer: 0,
+        whyRight:
+          "Latitude measures how far north or south of the Equator a place is. The Equator is the starting line, at 0°, and it divides the Earth into the Northern and Southern Hemispheres.",
+        whyNot:
+          "The Prime Meridian is at 0° longitude, not latitude, and runs from pole to pole through Greenwich. The Arctic Circle is a line of latitude, but it lies far to the north at about 66.5° N.",
         curriculumLink:
           "Year 6 Geography: identify the position and significance of latitude, longitude, Equator, Northern Hemisphere, Southern Hemisphere, the Tropics of Cancer and Capricorn, Arctic and Antarctic Circle, the Prime/Greenwich Meridian and time zones",
       },
@@ -974,6 +1006,10 @@ export const starfallIsleQuest: IslandQuest = {
           "Shadows are made of dark light that copies things",
         ],
         answer: 0,
+        whyRight:
+          "Bolt is opaque, so light cannot pass through him. Because light travels in straight lines, the rays that just miss his edges carry on and leave a dark area that matches his outline.",
+        whyNot:
+          "If light bent round Bolt, it would fill in the space behind him and there would be no clear shadow. There is no such thing as dark light, as a shadow is simply a place where light has been blocked.",
         curriculumLink:
           "Year 6 Science: use the idea that light travels in straight lines to explain why shadows have the same shape as the objects that cast them",
       },
@@ -1020,6 +1056,10 @@ export const starfallIsleQuest: IslandQuest = {
           "The radio operator is sending the reply to the stars.",
         ],
         answer: 0,
+        whyRight:
+          "In the passive voice, the subject has the action done to it. Here the subject is the reply, which was sent, and the person who did it comes after the word by.",
+        whyNot:
+          "The other two sentences are both active, because their subject, the radio operator, does the sending. One is in the past tense and one is in the present progressive, but changing the tense does not make a sentence passive.",
         curriculumLink:
           "Year 6 English: use the passive voice to affect the presentation of information in a sentence",
       },

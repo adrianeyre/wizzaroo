@@ -1,4 +1,9 @@
 import {
+  explanationFields,
+  readExplanation,
+  type AnswerExplanation,
+} from "./answer-explanations.js";
+import {
   findRepeat,
   InvalidCurriculumFileError,
   isNonEmptyList,
@@ -74,7 +79,7 @@ export type LabProp = (typeof labProps)[number];
 /** What the turntable shows for a question: one of the props, or an item of its own. */
 export type LabModel = LabProp | LabItem;
 
-export interface LabQuestion {
+export interface LabQuestion extends AnswerExplanation {
   ask: string;
   answer: string;
   distractors: string[];
@@ -124,7 +129,13 @@ const gameFields = [
   "questions",
   "skillId",
 ];
-const questionFields = ["ask", "answer", "distractors", "model"];
+const questionFields = [
+  "ask",
+  "answer",
+  "distractors",
+  "model",
+  ...explanationFields,
+];
 
 export const longestChoiceCharacters = 20;
 export const longestAskCharacters = 100;
@@ -235,6 +246,7 @@ const parseQuestion = (
     answer: readChoice(fields.get("answer"), `The answer of ${describedAs}`),
     distractors: parseDistractors(fields.get("distractors"), describedAs),
     ...readModel(fields.get("model"), describedAs),
+    ...readExplanation(fields, describedAs),
   };
   if (station === "true-false") {
     assertTrueFalseQuestion(question, describedAs);

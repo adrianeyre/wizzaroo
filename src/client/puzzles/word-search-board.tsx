@@ -11,6 +11,18 @@ import { ReadAloudMessage } from "../read-aloud-button.js";
 import type { PuzzleBoardProps } from "./puzzle-play.js";
 import { isSameCell, type GridCell } from "./shuffle.js";
 import {
+  explainHiddenWord,
+  explainWrongLines,
+  findNearestWord,
+} from "./spelling-explanations.js";
+import { StepExplanationList } from "./step-explanation-list.js";
+import {
+  isOutOfTries,
+  settleRight,
+  settleShown,
+  type SettledStep,
+} from "./step-explanations.js";
+import {
   buildStraightLine,
   buildWordSearch,
   findWordOnLine,
@@ -33,6 +45,7 @@ export const foundWordColours = [
 type Feedback =
   | { kind: "none" }
   | { kind: "found"; word: string }
+  | { kind: "shown"; word: string }
   | { kind: "again"; word: string }
   | { kind: "wrong" }
   | { kind: "not-straight" };
@@ -45,6 +58,10 @@ const describeFeedback = (feedback: Feedback, wordsLeft: number): string => {
       return wordsLeft === 0
         ? `You found ${feedback.word}! That's every word.`
         : `You found ${feedback.word}! ${String(wordsLeft)} to go.`;
+    case "shown":
+      return wordsLeft === 0
+        ? `${feedback.word} was the last word, and it's marked for you now.`
+        : `${feedback.word} was hiding here, so it's marked for you. ${String(wordsLeft)} to go.`;
     case "again":
       return `You've already found ${feedback.word}.`;
     case "wrong":
@@ -93,21 +110,28 @@ const LineMark = ({
   );
 };
 
+interface WrongLine {
+  cells: readonly GridCell[];
+  letters: string;
+}
+
 export const WordSearchBoard = ({
   yearGroup,
   random,
   onStepAnswered,
   onSolved,
 }: PuzzleBoardProps) => {
+  const spellingWords = spellingWordLists[spellingSkillByYear[yearGroup]];
   const [wordSearch] = useState(() =>
     buildWordSearch(
-      spellingWordLists[spellingSkillByYear[yearGroup]].map(({ word }) => word),
+      spellingWords.map(({ word }) => word),
       wordSearchPlans[yearGroup],
       random,
     ),
   );
   const [foundWords, setFoundWords] = useState<string[]>([]);
-  const [wrongSinceLastWord, setWrongSinceLastWord] = useState(0);
+  const [wrongLines, setWrongLines] = useState<readonly WrongLine[]>([]);
+  const [settledSteps, setSettledSteps] = useState<readonly SettledStep[]>([]);
   const [anchor, setAnchor] = useState<GridCell>();
   const [reach, setReach] = useState<GridCell>();
   const [isDragging, setIsDragging] = useState(false);
@@ -122,6 +146,43 @@ export const WordSearchBoard = ({
   const colourOf = (placedWord: PlacedWord) =>
     foundWordColours[words.indexOf(placedWord) % foundWordColours.length];
 
+  const settleWord = (
+    placedWord: PlacedWord,
+    lines: readonly WrongLine[],
+    isShown: boolean,
+  ) => {
+    const spellingWord = spellingWords.find(
+      ({ word }) => word.toUpperCase() === placedWord.word,
+    );
+    if (spellingWord !== undefined) {
+      const whyRight = explainHiddenWord(spellingWord, placedWord, size);
+      const lineLetters = lines.map((line) => line.letters);
+      setSettledSteps([
+        isShown
+          ? settleShown(
+              placedWord.word,
+              {
+                whyRight,
+                whyNot: explainWrongLines(
+                  lineLetters,
+                  words.map(({ word }) => word),
+                ),
+              },
+              lineLetters,
+            )
+          : settleRight(placedWord.word, whyRight),
+      ]);
+    }
+    const nowFound = [...foundWords, placedWord.word];
+    setFoundWords(nowFound);
+    setFeedback({ kind: isShown ? "shown" : "found", word: placedWord.word });
+    onStepAnswered(lines.length);
+    setWrongLines([]);
+    if (nowFound.length === words.length) {
+      onSolved();
+    }
+  };
+
   const checkLine = (start: GridCell, end: GridCell) => {
     setAnchor(undefined);
     setReach(undefined);
@@ -132,7 +193,26 @@ export const WordSearchBoard = ({
     }
     const placedWord = findWordOnLine(wordSearch, line);
     if (placedWord === undefined) {
-      setWrongSinceLastWord((count) => count + 1);
+      const nowLines = [
+        ...wrongLines,
+        {
+          cells: line,
+          letters: line.map(({ row, column }) => letters[row][column]).join(""),
+        },
+      ];
+      const nearest = findNearestWord(
+        words.filter(({ word }) => !foundWords.includes(word)),
+        nowLines.map(({ cells }) => cells),
+      );
+      if (nearest === undefined) {
+        setFeedback({ kind: "none" });
+        return;
+      }
+      if (isOutOfTries(nowLines.length)) {
+        settleWord(nearest, nowLines, true);
+        return;
+      }
+      setWrongLines(nowLines);
       setFeedback({ kind: "wrong" });
       setShakeCount((count) => count + 1);
       return;
@@ -141,14 +221,7 @@ export const WordSearchBoard = ({
       setFeedback({ kind: "again", word: placedWord.word });
       return;
     }
-    const nowFound = [...foundWords, placedWord.word];
-    setFoundWords(nowFound);
-    setFeedback({ kind: "found", word: placedWord.word });
-    onStepAnswered(wrongSinceLastWord);
-    setWrongSinceLastWord(0);
-    if (nowFound.length === words.length) {
-      onSolved();
-    }
+    settleWord(placedWord, wrongLines, false);
   };
 
   const chooseCell = (cell: GridCell) => {
@@ -315,6 +388,7 @@ export const WordSearchBoard = ({
             {describeFeedback(feedback, wordsLeft)}
           </p>
         </ReadAloudMessage>
+        <StepExplanationList steps={settledSteps} />
         <p className="puzzle-count">
           <strong>{foundWords.length}</strong> of {words.length} words found
         </p>

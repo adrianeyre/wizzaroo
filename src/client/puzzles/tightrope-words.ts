@@ -43,7 +43,7 @@ const letterTeam = (
 const doubledRule =
   "After a short vowel at the end of a short word, f, l, s and z are doubled.";
 const ckRule = "After a short vowel, the k sound at the end is spelled ck.";
-const nkRule = "After n, the k sound is spelled k, so the word ends in nk.";
+const nkRule = "After n, the k sound is spelled with just a k, not ck.";
 const tchRule = "After a short vowel, the ch sound is spelled tch.";
 
 const yearOneWords: readonly TightropeWord[] = [
@@ -85,14 +85,15 @@ const yearOneWords: readonly TightropeWord[] = [
   letterTeam("match", "tch", "a game of football", tchRule),
 ];
 
-const fulRule = "-ful means full of, but it only ever has one l.";
-const lessRule = "-less means without. Add it straight on to the root word.";
+const fulRule = "The ending -ful means full of, but it only ever has one l.";
+const lessRule =
+  "The ending -less means without. Add it straight on to the root word.";
 const nessRule =
-  "-ness turns a describing word into a feeling or a thing. Add it straight on.";
+  "The ending -ness turns a describing word into a feeling or a thing. Add it straight on.";
 const lyRule =
-  "-ly makes a word that tells you how. Add it straight on to the root word.";
+  "The ending -ly makes a word that tells you how. Add it straight on to the root word.";
 const yToIRule =
-  "happy ends in a consonant then y, so the y changes to i before the ending.";
+  "The word happy ends in a consonant and then y, so the y changes to i before the ending.";
 
 const yearTwoWords: readonly TightropeWord[] = [
   ending("careful", "ful", "full of care", fulRule, "care + ful"),
@@ -146,15 +147,16 @@ const yearTwoWords: readonly TightropeWord[] = [
 ];
 
 const disRule =
-  "dis- means not, or the opposite. The root word stays the same.";
-const misRule = "mis- means wrongly or badly. The root word stays the same.";
+  "The prefix dis- means not, or the opposite. The root word stays the same.";
+const misRule =
+  "The prefix mis- means wrongly or badly. The root word stays the same.";
 const misspellRule =
-  "mis- means wrongly. Add it to spell and you keep both s's: misspell.";
-const reRule = "re- means again or back.";
-const subRule = "sub- means under or below.";
-const superRule = "super- means above, or more than.";
-const antiRule = "anti- means against.";
-const autoRule = "auto- means self or own.";
+  "The prefix mis- means wrongly. Add it to spell and you keep both s's: misspell.";
+const reRule = "The prefix re- means again or back.";
+const subRule = "The prefix sub- means under or below.";
+const superRule = "The prefix super- means above, or more than.";
+const antiRule = "The prefix anti- means against.";
+const autoRule = "The prefix auto- means self or own.";
 
 const yearThreeWords: readonly TightropeWord[] = [
   prefixed(
@@ -287,9 +289,9 @@ const yearThreeWords: readonly TightropeWord[] = [
   ),
 ];
 
-const ousRule = "-ous means full of, and it is spelled o-u-s.";
+const ousRule = "The ending -ous means full of, and it is spelled o-u-s.";
 const tionRule = "If the root word ends in t or te, the ending is -tion.";
-const sionRule = "If the root word ends in d or se, the ending is -sion.";
+const sionRule = "If the root word ends in d, de or se, the ending is -sion.";
 const ssionRule = "If the root word ends in ss or mit, the ending is -ssion.";
 const cianRule =
   "If the root word ends in c or cs, the ending is -cian. It is for a person's job.";
@@ -315,14 +317,14 @@ const yearFourWords: readonly TightropeWord[] = [
     "humorous",
     "ous",
     "funny, making people laugh",
-    "humour drops its last u before -ous.",
+    "The word humour drops its last u before -ous.",
     "humour",
   ),
   ending(
     "various",
     "ous",
     "lots of different kinds",
-    "vary changes its y to i before -ous.",
+    "The word vary changes its y to i before -ous.",
     "vary",
   ),
   ending(
@@ -416,14 +418,17 @@ const yearFourWords: readonly TightropeWord[] = [
   ),
 ];
 
-const ableRule = "-able usually follows a whole root word: depend, dependable.";
+const ableRule =
+  "The ending -able usually follows a whole root word: depend, dependable.";
 const ibleRule =
-  "-ible usually follows a root that is not a whole word on its own: horr + ible.";
+  "The ending -ible usually follows a root that is not a whole word on its own: horr + ible.";
 const ciousRule =
   "After a vowel, the shus sound is usually spelled -cious. A root ending in ce keeps its c.";
 const tiousRule = "If the root word ends in -tion, the ending is -tious.";
-const cialRule = "-cial usually comes after a vowel: special, official.";
-const tialRule = "-tial usually comes after a consonant: partial, essential.";
+const cialRule =
+  "The ending -cial usually comes after a vowel: special, official.";
+const tialRule =
+  "The ending -tial usually comes after a consonant: partial, essential.";
 
 const yearFiveWords: readonly TightropeWord[] = [
   ending(
@@ -445,7 +450,7 @@ const yearFiveWords: readonly TightropeWord[] = [
     "reliable",
     "able",
     "you can trust it to work",
-    "rely changes its y to i before -able.",
+    "The word rely changes its y to i before -able.",
     "rely",
   ),
   ending(
@@ -499,14 +504,14 @@ const yearFiveWords: readonly TightropeWord[] = [
 ];
 
 const doubledFerRule =
-  "-fer is still stressed when the ending is added, so the r is doubled.";
+  "The syllable -fer is still stressed when the ending is added, so the r is doubled.";
 const singleFerRule =
   "The stress moves off -fer when the ending is added, so the r is not doubled.";
 const antRule =
   "Use -ant or -ance when a related word ends in -ation: hesitation, hesitant.";
 const softCRule =
-  "-ent and -ence come straight after a soft c, as in innocent.";
-const quRule = "-ent comes straight after qu, as in frequent.";
+  "The endings -ent and -ence come straight after a soft c, as in innocent.";
+const quRule = "The ending -ent comes straight after qu, as in frequent.";
 const confidentialRule =
   "The related word confidential has a clear e sound, so use -ent and -ence.";
 const learnByHeartRule =

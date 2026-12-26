@@ -1,97 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { computingGames } from "../../curriculum/computing-games.js";
-import { englishGameTypes } from "../../curriculum/english-games.js";
-import { geographyGames } from "../../curriculum/geography-games.js";
-import { historyQuests } from "../../curriculum/history-quests.js";
-import { labGames } from "../../curriculum/lab-games.js";
-import { musicGameTypes } from "../../curriculum/music-games.js";
-import { phonicsGames } from "../../curriculum/phonics-games.js";
-import { yearGroups } from "../../curriculum/skills.js";
 import { toSpokenWords } from "../voice-over/spoken-words.js";
 import {
-  buildMathsExtraMission,
-  buildMathsMission,
-  mathsExtraGameTypes,
-  mathsGameTypes,
-} from "./maths-missions.js";
-import {
-  buildComputingMission,
-  buildEnglishMission,
-  buildGeographyGameMission,
-  buildHistoryQuestMission,
-  buildLabMission,
-  buildMusicMission,
-  buildPhonicsGameMission,
-  type Mission,
-  type MissionParts,
-  type MissionQuestion,
-} from "./mission.js";
+  buildParts,
+  everyMission,
+  listQuestions,
+} from "./every-mission.test-support.js";
+import { buildMathsMission } from "./maths-missions.js";
+import type { MissionQuestion } from "./mission.js";
 import { describePartOfDay, describeQuestionAloud } from "./mission-text.js";
-
-const buildParts = (): MissionParts => {
-  let state = 7;
-  let count = 0;
-  return {
-    random: () => {
-      state = (state * 1_103_515_245 + 12_345) % 2_147_483_648;
-      return state / 2_147_483_648;
-    },
-    buildId: () => `activity-${String((count += 1))}`,
-  };
-};
-
-const listQuestions = (mission: Mission): MissionQuestion[] =>
-  mission.activities.flatMap(({ questions }) => questions);
-
-const everyMission = (): [string, Mission][] => [
-  ...mathsGameTypes.flatMap((gameType) =>
-    yearGroups.map((level): [string, Mission] => [
-      `${gameType} at Year ${String(level)}`,
-      buildMathsMission(gameType, { ...buildParts(), level }),
-    ]),
-  ),
-  ...mathsExtraGameTypes.flatMap((gameType) =>
-    yearGroups.flatMap((level): [string, Mission][] => {
-      const mission = buildMathsExtraMission(gameType, {
-        ...buildParts(),
-        level,
-      });
-      return mission === undefined
-        ? []
-        : [[`${gameType} at Year ${String(level)}`, mission]];
-    }),
-  ),
-  ...englishGameTypes.flatMap((gameType) =>
-    yearGroups.map((yearGroup): [string, Mission] => [
-      `${gameType} at Year ${String(yearGroup)}`,
-      buildEnglishMission(gameType, yearGroup, buildParts()),
-    ]),
-  ),
-  ...musicGameTypes.map((gameType): [string, Mission] => [
-    gameType,
-    buildMusicMission(gameType, buildParts()),
-  ]),
-  ...computingGames.map(({ gameType }): [string, Mission] => [
-    gameType,
-    buildComputingMission(gameType, buildParts()),
-  ]),
-  ...phonicsGames.map((game): [string, Mission] => [
-    `phonics ${game.skillId}`,
-    buildPhonicsGameMission(game, buildParts()),
-  ]),
-  ...labGames.map((game): [string, Mission] => [
-    `lab ${game.skillId}`,
-    buildLabMission(game, buildParts()),
-  ]),
-  ...geographyGames.map((game): [string, Mission] => [
-    `geography ${game.title}`,
-    buildGeographyGameMission(game, buildParts()),
-  ]),
-  ...historyQuests.map((quest): [string, Mission] => [
-    `history ${quest.title}`,
-    buildHistoryQuestMission(quest, buildParts()),
-  ]),
-];
 
 describe("describeQuestionAloud", () => {
   it.each(everyMission())(
@@ -117,6 +33,7 @@ describe("describeQuestionAloud", () => {
       },
       choices: ["3"],
       answer: "3",
+      explanation: { whyRight: "It fits.", whyNot: "They do not fit." },
     };
     expect(toSpokenWords(describeQuestionAloud(question) ?? "")).toBe(
       "7 plus what equals 10",
@@ -132,6 +49,7 @@ describe("describeQuestionAloud", () => {
       },
       choices: ["chip"],
       answer: "chip",
+      explanation: { whyRight: "It fits.", whyNot: "They do not fit." },
     };
     expect(describeQuestionAloud(question)).toBe(
       "Which word do the sounds make?",
@@ -143,6 +61,7 @@ describe("describeQuestionAloud", () => {
       prompt: { kind: "sound", sound: "s" },
       choices: ["s"],
       answer: "s",
+      explanation: { whyRight: "It fits.", whyNot: "They do not fit." },
     };
     expect(describeQuestionAloud(question)).toBeUndefined();
   });

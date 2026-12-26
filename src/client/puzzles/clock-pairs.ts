@@ -27,16 +27,30 @@ export type CardFace =
   | { kind: "span"; from: string; to: string }
   | { kind: "duration"; text: string };
 
+/** The times behind a pair, so it can be explained once it is found. */
+export type ClockWorking =
+  | { kind: "read"; time: ClockTime; dial: ClockDial }
+  | { kind: "twenty-four-hour"; minuteOfDay: number; isOnClock: boolean }
+  | { kind: "later"; start: number; minutesLater: number }
+  | {
+      kind: "span";
+      start: number;
+      duration: number;
+      isTwentyFourHour: boolean;
+    };
+
 export interface ClockPair {
   // The value both cards share: a minute of the day, or a length of time.
   key: number;
   faces: [CardFace, CardFace];
+  working: ClockWorking;
 }
 
 export interface ClockCard {
   id: number;
   pairKey: number;
   face: CardFace;
+  working: ClockWorking;
 }
 
 const minutesInAnHour = 60;
@@ -183,6 +197,7 @@ const buildYearOnePairs = (random: () => number): ClockPair[] => {
       { kind: "clock", time, dial: "arabic" },
       { kind: "words", text: describeClockTime(time) },
     ],
+    working: { kind: "read", time, dial: "arabic" },
   }));
 };
 
@@ -198,6 +213,7 @@ const buildYearTwoPairs = (random: () => number): ClockPair[] =>
       { kind: "clock", time, dial: "arabic" },
       { kind: "words", text: describeClockTime(time) },
     ],
+    working: { kind: "read", time, dial: "arabic" },
   }));
 
 const buildYearThreePairs = (random: () => number): ClockPair[] =>
@@ -213,6 +229,7 @@ const buildYearThreePairs = (random: () => number): ClockPair[] =>
       { kind: "clock", time, dial: "roman" },
       { kind: "digital", text: formatDigital(time) },
     ],
+    working: { kind: "read", time, dial: "roman" },
   }));
 
 const buildYearFourPairs = (random: () => number): ClockPair[] => {
@@ -247,6 +264,11 @@ const buildYearFourPairs = (random: () => number): ClockPair[] => {
           twelveHour,
           { kind: "digital", text: formatTwentyFourHour(minuteOfDay) },
         ],
+        working: {
+          kind: "twenty-four-hour",
+          minuteOfDay,
+          isOnClock: twelveHour.kind === "clock",
+        },
       };
     });
 };
@@ -294,6 +316,7 @@ const buildYearFivePairs = (random: () => number): ClockPair[] => {
     pairs.push({
       key: end,
       faces: [question, { kind: "digital", text: formatTwelveHour(end) }],
+      working: { kind: "later", start, minutesLater },
     });
   }
   return pairs;
@@ -317,14 +340,15 @@ const buildYearSixPairs = (random: () => number): ClockPair[] => {
       }
       timesUsed.add(start);
       timesUsed.add(end);
-      const format =
-        pairs.length % 2 === 0 ? formatTwelveHour : formatTwentyFourHour;
+      const isTwentyFourHour = pairs.length % 2 !== 0;
+      const format = isTwentyFourHour ? formatTwentyFourHour : formatTwelveHour;
       pairs.push({
         key: duration,
         faces: [
           { kind: "span", from: format(start), to: format(end) },
           { kind: "duration", text: formatLongDuration(duration) },
         ],
+        working: { kind: "span", start, duration, isTwentyFourHour },
       });
       break;
     }
@@ -357,8 +381,8 @@ export const dealClockCards = (
   random: () => number,
 ): ClockCard[] =>
   shuffle(
-    pairs.flatMap(({ key, faces }) =>
-      faces.map((face) => ({ pairKey: key, face })),
+    pairs.flatMap(({ key, faces, working }) =>
+      faces.map((face) => ({ pairKey: key, face, working })),
     ),
     random,
   ).map((card, id) => ({ id, ...card }));
