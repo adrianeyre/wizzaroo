@@ -5514,6 +5514,14 @@ describe("FamilyDevicePage", () => {
       );
       openPage();
       await playAsSparkle();
+      // The game is on screen a moment before the page's effect starts the Session and follows the page's visibility; on
+      // a busy runner the page could be hidden in between, unseen, so wait for the first Session to start.
+      await vi.waitFor(
+        () => {
+          expect(findUploadedPlayEvents(sparkle.id)).toHaveLength(1);
+        },
+        { timeout: slowestPageChangeMs },
+      );
 
       freezeClockAt(minutesAfterNow(5));
       setPageVisibility("hidden");
