@@ -4,8 +4,8 @@
 FROM node:26-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS build
 WORKDIR /app
 # pnpm's tarball is checked against the sha512 npm publishes for this version before it is installed (#313).
-ARG PNPM_VERSION=12.30.1
-ARG PNPM_SHA512=d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9
+ARG PNPM_VERSION=12.31.0
+ARG PNPM_SHA512=90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0
 RUN npm pack "pnpm@$PNPM_VERSION" --pack-destination /tmp \
   && echo "$PNPM_SHA512  /tmp/pnpm-$PNPM_VERSION.tgz" | sha512sum --check --strict \
   && npm install -g "/tmp/pnpm-$PNPM_VERSION.tgz" \
