@@ -205,7 +205,7 @@ jobs:
           path: .vitest-reports
           merge-multiple: true
       - run: pnpm exec vitest run --merge-reports=.vitest-reports --coverage --coverage.reporter=text-summary --coverage.reporter=lcov
-      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           # Codecov refuses a public repository's upload without its upload token. The token can only add a report to
           # this repository on Codecov.
