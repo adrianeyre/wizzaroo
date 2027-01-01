@@ -47,7 +47,7 @@
   },
   "packageManager": "pnpm@12.31.0",
   "devDependencies": {
-    "@ai-hero/sandcastle": "^0.20.0",
+    "@ai-hero/sandcastle": "^0.21.0",
     "@eslint/js": "^10.0.1",
     "@react-three/test-renderer": "^9.1.1",
     "@semantic-release/exec": "^8.0.1",
